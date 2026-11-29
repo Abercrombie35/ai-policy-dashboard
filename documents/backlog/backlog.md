@@ -49,8 +49,8 @@ Built from the project proposal and the dashboard as deployed on Nov. 26, 2026 (
 | AIPD-106 | Track A: 2026 Senate candidates | Measure AI salience per candidate | 8 | **Must** | Done (Nov. 29; a 0-4 score from four signals per candidate, shown on every race page and People page, defined on the Methodology page, in ai-salience.csv) | AIPD-101 |
 | AIPD-108 | Track A: 2026 Senate candidates | Certified election results | 2 | **Must** | In progress (certification tracked; certified figures to be relayed: Michigan now, California after Dec. 11, Texas governor in January) | - |
 | AIPD-109 | Track A: 2026 Senate candidates | Build out Florida | 8 | **Must** | Done (Nov. 27; governor and Senate special races, 14 candidate records, 12 bills and actions, 5 polls) | AIPD-111 |
-| AIPD-201 | Verification, coding and reliability | Raise claims to High confidence from primary sources | 13 | **Must** | In progress (79 claims at High from the 14 relays; batches 15-19 with the 85 claims from Florida and the five new Senate races are ready to send, written by tools/make_chatgpt_batches.py) | AIPD-205 |
-| AIPD-202 | Verification, coding and reliability | Human review of AI-drafted coding | 8 | **Must** | In progress (review sheet and import tool built; a person now reviews the 184 coded items) | - |
+| AIPD-201 | Verification, coding and reliability | Raise claims to High confidence from primary sources | 13 | **Must** | In progress (79 claims at High from the 14 relays; batches 15-19 with the 85 claims from Florida and the five new Senate races sent to the project owner on Nov. 29 to run in ChatGPT) | AIPD-205 |
+| AIPD-202 | Verification, coding and reliability | Human review of AI-drafted coding | 8 | **Must** | In progress (review sheet re-exported Nov. 29 with policy positions, 39 flagged rows first and an import --check step; a person now reviews the 184 coded items) | - |
 | AIPD-203 | Verification, coding and reliability | Inter-coder reliability test | 8 | **Must** | In progress (20% blind sample and Krippendorff alpha tool built; needs two coders after AIPD-202) | AIPD-202 |
 | AIPD-204 | Verification, coding and reliability | Codebook version 1.0 | 3 | **Must** | In progress (1.0-rc1 with changelog; frozen as 1.0 after AIPD-202 and AIPD-203) | AIPD-203 |
 | AIPD-301 | Track B: officeholders and state legislation | Officeholder profiles | 13 | **Must** | Done (Nov. 27; People pages for every candidate and bill sponsor; structured votes wait for AIPD-305) | - |
@@ -280,7 +280,7 @@ Note: Built Nov. 27: certification tracked per result (Michigan certified Nov. 2
 ### Epic: Verification, coding and reliability
 
 #### AIPD-201: Raise claims to High confidence from primary sources
-*Must · 13 points · In progress (79 claims at High from the 14 relays; batches 15-19 with the 85 claims from Florida and the five new Senate races are ready to send, written by tools/make_chatgpt_batches.py) · Proposal: §5, §10 item 4 · Depends on: AIPD-205*
+*Must · 13 points · In progress (79 claims at High from the 14 relays; batches 15-19 with the 85 claims from Florida and the five new Senate races sent to the project owner on Nov. 29 to run in ChatGPT) · Proposal: §5, §10 item 4 · Depends on: AIPD-205*
 
 As a reader, I want key claims checked against their primary source so that I can cite them.
 
@@ -292,7 +292,7 @@ Acceptance criteria:
 Note: Now done mainly through AIPD-211 and AIPD-212 (ChatGPT hand-off), since the cloud environment blocks the source sites.
 
 #### AIPD-202: Human review of AI-drafted coding
-*Must · 8 points · In progress (review sheet and import tool built; a person now reviews the 184 coded items) · Proposal: §5 (codebook piloted on MI and TX)*
+*Must · 8 points · In progress (review sheet re-exported Nov. 29 with policy positions, 39 flagged rows first and an import --check step; a person now reviews the 184 coded items) · Proposal: §5 (codebook piloted on MI and TX)*
 
 As a researcher, I want a person to review every AI-drafted code so that the dataset is not model output.
 
