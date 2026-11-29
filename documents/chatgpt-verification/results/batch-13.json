@@ -1,0 +1,352 @@
+[
+  {
+    "id": "vp-mi-the-glengariff-group-inc-issue-1",
+    "verdict": "not-found",
+    "source_type": "news",
+    "source_url": "https://www.clickondetroit.com/decision-2026/2026/10/28/what-issues-do-michigan-voters-care-about-most-heres-what-a-new-poll-found/",
+    "source_title": "What issues do Michigan voters care about most? Here’s what a new poll found",
+    "source_date": null,
+    "exact_quote": "",
+    "corrections": [],
+    "not_confirmed": [
+      "The figures and their corresponding question.",
+      "Field dates, sample size and margin of error from an opened release or topline."
+    ],
+    "notes": "The supplied page returned payment-required and redirect errors, and search excerpts were excluded from the verdict."
+  },
+  {
+    "id": "vp-mi-the-glengariff-group-inc-ai-qu-1",
+    "verdict": "not-found",
+    "source_type": "news",
+    "source_url": "https://www.clickondetroit.com/news/local/2026/09/10/nearly-two-thirds-of-michigan-voters-are-against-construction-of-data-centers-poll-finds/",
+    "source_title": "Nearly two-thirds of Michigan voters are against construction of data centers, poll finds",
+    "source_date": null,
+    "exact_quote": "",
+    "corrections": [],
+    "not_confirmed": [
+      "The four percentages.",
+      "Exact separate questions on construction and a moratorium.",
+      "Field dates, sample size and margin of error from an opened primary record."
+    ],
+    "notes": "The commissioning outlet’s page returned payment-required errors, and no readable pollster topline was opened."
+  },
+  {
+    "id": "vp-tx-university-of-texas-texa-issue-1",
+    "verdict": "partly-verified",
+    "source_type": "other",
+    "source_url": "https://texaspolitics.utexas.edu/set/what-one-issue-is-the-most-important-to-your-vote-in-the-2026-election-october-2026",
+    "source_title": "What one issue is the most important to your vote in the 2026 Election? (October 2026)",
+    "source_date": null,
+    "exact_quote": "What one issue is the most important to your vote in the 2026 Election? [OPEN-ENDED]",
+    "corrections": [],
+    "not_confirmed": [
+      "The five percentages, which were not exposed in the retrieved chart text.",
+      "September 25–October 5 field dates, sample size and error estimate for this wave."
+    ],
+    "notes": "The primary page confirms an October 2026 open-ended question, but its retrieved text does not establish the numerical distribution."
+  },
+  {
+    "id": "vp-tx-university-of-houston-ho-ai-qu-1",
+    "verdict": "verified",
+    "source_type": "other",
+    "source_url": "https://www.uh.edu/hobby/texas2026/centers.pdf",
+    "source_title": "Texas Votes 2026: Data Centers and Artificial Intelligence",
+    "source_date": null,
+    "exact_quote": "The survey was fielded between October 10 and October 14, 2026.",
+    "corrections": [],
+    "not_confirmed": [],
+    "notes": "The primary report confirms 2,000 likely voters, ±2.19 points, 79% support and 21% opposition to limits, and 69% extremely or very concerned about electricity prices; these are separate questions."
+  },
+  {
+    "id": "vp-tx-university-of-texas-texa-ai-qu-2",
+    "verdict": "verified",
+    "source_type": "other",
+    "source_url": "https://texaspolitics.utexas.edu/blog/new-ut-texas-politics-project-poll-finds-talarico-leading-paxton-abbott-leading-hinojosa-continued-resistance-to-data-centers-2",
+    "source_title": "New UT/Texas Politics Project Poll Finds Talarico Leading Paxton, Abbott Leading Hinojosa, Continued Resistance to Data Centers",
+    "source_date": "2026-08-25",
+    "exact_quote": "a majority of Texans, 57%, said that they oppose",
+    "corrections": [
+      {
+        "field": "margin of error",
+        "correct": "±2.83 percentage points, or ±3.58 when accounting for the weighted sample.",
+        "evidence": "The pollster’s methodology gives both estimates for the August 5–13 survey of 1,200 registered voters."
+      }
+    ],
+    "not_confirmed": [],
+    "notes": "The pollster confirms 57% opposed, 30% supportive and 14% expressing no opinion, with rounding."
+  },
+  {
+    "id": "vp-ct-quinnipiac-university-po-issue-1",
+    "verdict": "verified",
+    "source_type": "other",
+    "source_url": "https://poll.qu.edu/poll-release?releaseid=3971",
+    "source_title": "CT Governor’s Race: Lamont 58%, Fazio 38% In The Final Stretch",
+    "source_date": "2026-10-14",
+    "exact_quote": "the cost of living (24 percent) and the economy (21 percent) top the list, followed by taxes (13 percent)",
+    "corrections": [
+      {
+        "field": "margin of error",
+        "correct": "±3.8 percentage points, including the design effect.",
+        "evidence": "The release specifies 1,225 likely voters interviewed October 8–12."
+      },
+      {
+        "field": "question format",
+        "correct": "Respondents selected from a list of nine issues.",
+        "evidence": "The release explicitly describes the closed-list question."
+      }
+    ],
+    "not_confirmed": [],
+    "notes": "The primary release confirms all three issue shares and the claimed field dates and sample."
+  },
+  {
+    "id": "vp-ct-emerson-college-polling--ai-qu-1",
+    "verdict": "verified",
+    "source_type": "other",
+    "source_url": "https://emersoncollegepolling.com/connecticut-2026-poll-ned-lamont-holds-13-point-lead-over-ryan-fazio/",
+    "source_title": "Connecticut 2026 Poll: Ned Lamont Holds 13-Point Lead Over Ryan Fazio",
+    "source_date": null,
+    "exact_quote": "Voters oppose data centers being built in their communities, 59% to 27%, while 15% are neutral.",
+    "corrections": [
+      {
+        "field": "uncertainty interval",
+        "correct": "±3.5 percentage points, described as a credibility interval.",
+        "evidence": "Emerson reports an October 10–12 survey of 800 likely voters."
+      }
+    ],
+    "not_confirmed": [],
+    "notes": "The primary release confirms the figures; their sum of 101% reflects rounded percentages."
+  },
+  {
+    "id": "vp-ca-emerson-college-polling-issue-1",
+    "verdict": "verified",
+    "source_type": "other",
+    "source_url": "https://emersoncollegepolling.com/california-2026-poll-xavier-becerra-holds-27-point-lead-over-steve-hilton/",
+    "source_title": "California 2026 Poll: Xavier Becerra Holds 27-Point Lead over Steve Hilton",
+    "source_date": null,
+    "exact_quote": "The economy is the top issue for 45% of California voters",
+    "corrections": [
+      {
+        "field": "field dates",
+        "correct": "October 17–19, 2026.",
+        "evidence": "The primary methodology states these dates."
+      },
+      {
+        "field": "uncertainty terminology",
+        "correct": "±3.1 percentage points, described as a credibility interval.",
+        "evidence": "Emerson identifies a sample of 1,000 likely voters."
+      }
+    ],
+    "not_confirmed": [],
+    "notes": "The release also confirms housing affordability at 17%, healthcare at 10% and immigration at 10%."
+  },
+  {
+    "id": "vp-ca-public-policy-institute--ai-qu-1",
+    "verdict": "verified",
+    "source_type": "other",
+    "source_url": "https://www.ppic.org/publication/ppic-statewide-survey-californians-and-the-environment-july-2026/",
+    "source_title": "PPIC Statewide Survey: Californians and the Environment",
+    "source_date": null,
+    "exact_quote": "adults: 44% strongly, 29% somewhat; likely voters: 50% strongly, 27% somewhat",
+    "corrections": [
+      {
+        "field": "margin of error",
+        "correct": "±3.1 points for adults and ±3.8 points for likely voters.",
+        "evidence": "PPIC provides these design-adjusted estimates for 1,578 adults and 1,003 likely voters."
+      }
+    ],
+    "not_confirmed": [],
+    "notes": "The opposition components sum to 73% and 77%, and the methodology confirms June 29–July 6 fieldwork."
+  },
+  {
+    "id": "vp-ca-carnegie-endowment-for-i-ai-qu-2",
+    "verdict": "verified",
+    "source_type": "other",
+    "source_url": "https://carnegieendowment.org/research/2026/09/2026-carnegie-california-ai-survey",
+    "source_title": "2026 Carnegie California AI Survey",
+    "source_date": null,
+    "exact_quote": "at least “somewhat important” to a majority of Californians (52 percent) or “very important” (18 percent)",
+    "corrections": [],
+    "not_confirmed": [],
+    "notes": "The primary report confirms YouGov fieldwork April 21–May 11 and a final matched sample of 1,500 California adults."
+  },
+  {
+    "id": "vp-fr-elabe-issue-1",
+    "verdict": "verified",
+    "source_type": "other",
+    "source_url": "https://elabe.fr/fichier-pdf/13003-20260418_elabe_la-tribune-dimanche_les-francais-et-lela-presidente-ideale/",
+    "source_title": "Les Français et le(la) président(e) de la République idéal(e)",
+    "source_date": "2026-04-18",
+    "exact_quote": "Interrogation par Internet du 14 au 15 avril 2026.",
+    "corrections": [
+      {
+        "field": "sample",
+        "correct": "1,000 metropolitan-France residents aged 18 and older.",
+        "evidence": "The methodology identifies a quota sample of this size."
+      },
+      {
+        "field": "question perspective",
+        "correct": "Respondents identified priorities they would address if they were president.",
+        "evidence": "The report allows three answers from sixteen items."
+      }
+    ],
+    "not_confirmed": [],
+    "notes": "The topline confirms purchasing power 44%, security 31% and health 30%, with an illustrative sampling-error table rather than one universal error estimate."
+  },
+  {
+    "id": "vp-fr-elabe-ai-qu-1",
+    "verdict": "partly-verified",
+    "source_type": "other",
+    "source_url": "https://elabe.fr/fichier-pdf/13095-les-francais-et-lintelligence-artificielle/",
+    "source_title": "Les Français et l’Intelligence Artificielle",
+    "source_date": "2026-06-12",
+    "exact_quote": "Du lundi 1er juin au mardi 2 juin 2026",
+    "corrections": [],
+    "not_confirmed": [
+      "All four percentages and the exact wording associated with each from the retrieved topline text."
+    ],
+    "notes": "The primary PDF confirms 1,503 metropolitan-France adults, online quota sampling and the claimed field dates, but its chart extraction did not reliably expose every figure."
+  },
+  {
+    "id": "vp-fr-odoxa-ai-qu-2",
+    "verdict": "verified",
+    "source_type": "other",
+    "source_url": "https://www.agipi.com/wp-content/uploads/2026/03/Odoxa-Barometre-de-leconomie-Mars-2026.pdf",
+    "source_title": "Odoxa — Baromètre de l’économie, mars 2026",
+    "source_date": "2026-03-05",
+    "exact_quote": "59% la perçoivent comme une menace",
+    "corrections": [
+      {
+        "field": "sample",
+        "correct": "1,005 French adults.",
+        "evidence": "The methodology specifies an online quota sample interviewed February 18–19."
+      }
+    ],
+    "not_confirmed": [],
+    "notes": "The primary report confirms the threat figure and provides an illustrative error table."
+  },
+  {
+    "id": "po-pew-1",
+    "verdict": "verified",
+    "source_type": "other",
+    "source_url": "https://www.pewresearch.org/short-reads/2026/09/16/democrats-are-now-more-worried-than-republicans-about-ai-and-its-impact-on-jobs/",
+    "source_title": "Democrats are now more worried than Republicans about AI and its impact on jobs",
+    "source_date": "2026-09-16",
+    "exact_quote": "2026 | More concerned than excited | 52 | 49 | 56",
+    "corrections": [],
+    "not_confirmed": [],
+    "notes": "The table confirms 52% overall, 49% Republican-leaning and 56% Democratic-leaning, with June 22–28 fieldwork among 3,488 adults."
+  },
+  {
+    "id": "po-pew-2",
+    "verdict": "verified",
+    "source_type": "other",
+    "source_url": "https://www.pewresearch.org/chart/in-a-shift-democrats-are-now-more-skeptical-than-the-gop-of-the-u-s-governments-ability-to-regulate-ai/",
+    "source_title": "In a shift, Democrats are now more skeptical than the GOP of the U.S. government’s ability to regulate AI",
+    "source_date": "2026-06-17",
+    "exact_quote": "The U.S. government to regulate use of AI effectively",
+    "corrections": [],
+    "not_confirmed": [],
+    "notes": "The primary table confirms 67% overall, 61% Republican-leaning and 74% Democratic-leaning reporting not too much or no confidence, from February 17–23 fieldwork."
+  },
+  {
+    "id": "po-pew-3",
+    "verdict": "verified",
+    "source_type": "other",
+    "source_url": "https://www.pewresearch.org/chart/in-a-shift-democrats-are-now-more-skeptical-than-the-gop-of-the-u-s-governments-ability-to-regulate-ai/",
+    "source_title": "In a shift, Democrats are now more skeptical than the GOP of the U.S. government’s ability to regulate AI",
+    "source_date": "2026-06-17",
+    "exact_quote": "U.S. companies to develop and use AI responsibly",
+    "corrections": [],
+    "not_confirmed": [],
+    "notes": "The same primary table confirms 59% overall, 53% Republican-leaning and 65% Democratic-leaning with little or no confidence, from February 17–23 fieldwork."
+  },
+  {
+    "id": "po-gallup-4",
+    "verdict": "contradicted",
+    "source_type": "other",
+    "source_url": "https://news.gallup.com/poll/709772/americans-oppose-data-centers-area.aspx",
+    "source_title": "Americans Oppose AI Data Centers in Their Area",
+    "source_date": "2026-05-13",
+    "exact_quote": "71% opposed to data center construction",
+    "corrections": [
+      {
+        "field": "publication date",
+        "correct": "May 13, 2026.",
+        "evidence": "The opened Gallup page displays May 13."
+      }
+    ],
+    "not_confirmed": [
+      "The exact 75%, 63% and 74% partisan totals from the retrieved chart.",
+      "The complete verbatim questionnaire."
+    ],
+    "notes": "Gallup confirms 71% overall opposition and March 2–18 fieldwork, while partisan chart values were not reliably exposed."
+  },
+  {
+    "id": "po-pew-5",
+    "verdict": "partly-verified",
+    "source_type": "other",
+    "source_url": "https://www.pewresearch.org/short-reads/2025/11/06/republicans-democrats-now-equally-concerned-about-ai-in-daily-life-but-views-on-regulation-differ/",
+    "source_title": "Republicans, Democrats now equally concerned about AI in daily life, but views on regulation differ",
+    "source_date": "2025-11-06",
+    "exact_quote": "50% and 51%, respectively",
+    "corrections": [],
+    "not_confirmed": [
+      "The 38% equally concerned and 10% more excited figures against the original topline."
+    ],
+    "notes": "Pew confirms 50% overall concern, 50% Republican-leaning and 51% Democratic-leaning, with June 9–15 fieldwork among 5,023 adults."
+  },
+  {
+    "id": "po-pew-6",
+    "verdict": "verified",
+    "source_type": "other",
+    "source_url": "https://www.pewresearch.org/short-reads/2025/11/06/republicans-democrats-now-equally-concerned-about-ai-in-daily-life-but-views-on-regulation-differ/",
+    "source_title": "Republicans, Democrats now equally concerned about AI in daily life, but views on regulation differ",
+    "source_date": "2025-11-06",
+    "exact_quote": "Overall, 44% say they trust the U.S. a lot or some",
+    "corrections": [
+      {
+        "field": "field dates and sample",
+        "correct": "March 24–30, 2025; 3,605 adults.",
+        "evidence": "Pew distinguishes the regulation-trust survey from the June survey used for concern about AI."
+      }
+    ],
+    "not_confirmed": [],
+    "notes": "Pew confirms 54% Republican-leaning and 36% Democratic-leaning trust, alongside 47% overall distrust."
+  },
+  {
+    "id": "po-gallup-7",
+    "verdict": "partly-verified",
+    "source_type": "other",
+    "source_url": "https://news.gallup.com/poll/694685/americans-prioritize-safety-data-security.aspx",
+    "source_title": "Americans Prioritize AI Safety and Data Security",
+    "source_date": "2025-09-16",
+    "exact_quote": "80% of U.S. adults believe the government should maintain rules for AI safety and data security",
+    "corrections": [
+      {
+        "field": "publication date",
+        "correct": "September 16, 2025.",
+        "evidence": "The primary release displays this date."
+      }
+    ],
+    "not_confirmed": [
+      "Exact field dates and full questionnaire.",
+      "The 9% speed and 11% unsure distribution against an opened topline."
+    ],
+    "notes": "Gallup confirms 88% of Democrats and 79% of Republicans and independents favor maintaining safety and security rules."
+  },
+  {
+    "id": "po-pew-8",
+    "verdict": "partly-verified",
+    "source_type": "other",
+    "source_url": "https://www.pewresearch.org/internet/2025/04/03/views-of-risks-opportunities-and-regulation-of-ai/",
+    "source_title": "Views of risks, opportunities and regulation of AI",
+    "source_date": "2025-04-03",
+    "exact_quote": "Democrats (64%) are more likely than Republicans (55%)",
+    "corrections": [],
+    "not_confirmed": [
+      "The overall percentage.",
+      "August 12–18 field dates and full question wording against the original questionnaire."
+    ],
+    "notes": "The primary report confirms both partisan percentages concern government failing to regulate AI sufficiently and includes party-leaning independents."
+  }
+]

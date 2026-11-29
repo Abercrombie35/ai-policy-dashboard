@@ -40,10 +40,10 @@ Built from the project proposal and the dashboard as deployed on Nov. 26, 2026 (
 | AIPD-111 | Track A: 2026 Senate candidates | Voter priorities: where AI ranks for voters in each race | 8 | **Must-Must** | Done (Nov. 26) | AIPD-211 |
 | AIPD-112 | Dashboard experience and context | Bar charts: importance of AI against the top issues, per race | 5 | **Must-Must** | Done (Nov. 26) | AIPD-111 |
 | AIPD-211 | Verification, coding and reliability | Hand-off list and ChatGPT prompt for claims Claude cannot verify | 3 | **Must-Must** | Done (Nov. 26) | - |
-| AIPD-212 | Verification, coding and reliability | Import ChatGPT verification results | 5 | **Must-Must** | In progress (batches 01-12 of 14 imported; tool in tools/import_chatgpt.py) | AIPD-211 |
+| AIPD-212 | Verification, coding and reliability | Import ChatGPT verification results | 5 | **Must-Must** | In progress (batches 01-13 of 14 imported; tool in tools/import_chatgpt.py) | AIPD-211 |
 | AIPD-311 | Track B: officeholders and state legislation | Public opinion on AI by party from Gallup and Pew | 5 | **Must-Must** | Done (Nov. 26) | AIPD-211 |
 | AIPD-312 | Track B: officeholders and state legislation | Legislation sourced from the IAPP, NCSL and MultiState trackers | 8 | **Must-Must** | Done (Nov. 26) | AIPD-302 |
-| AIPD-101 | Track A: 2026 Senate candidates | Archive campaign pages before they go offline | 3 | **Must** | In progress (143 pages listed and tooling built; run documents/archive/archive_pages.py and send back archived.csv) | - |
+| AIPD-101 | Track A: 2026 Senate candidates | Archive campaign pages before they go offline | 3 | **Must** | In progress (181 pages listed and tooling built; run documents/archive/archive_pages.py and send back archived.csv) | - |
 | AIPD-102 | Track A: 2026 Senate candidates | Final race list with published selection criteria | 3 | **Must** | Done (Nov. 27; 15 races; update the proposal text to match) | - |
 | AIPD-103 | Track A: 2026 Senate candidates | Add the next five Senate races | 8 | **Must** | Done for this round (Nov. 27; Kansas, Maine, Ohio, Iowa and Alaska added; next: NH, NE, SC, MN, NC) | AIPD-102, AIPD-101 |
 | AIPD-106 | Track A: 2026 Senate candidates | Measure AI salience per candidate | 8 | **Must** | To do | AIPD-101 |
@@ -130,7 +130,7 @@ Acceptance criteria:
 Note: Done Nov. 26, 2026: 138 claims in 12 batches. Every source site tested (Congress, the four legislatures, NCSL, IAPP, MultiState, Gallup, Pew, AP, NBC, EU and French official sites) was blocked from the cloud environment.
 
 #### AIPD-212: Import ChatGPT verification results
-*Must-Must · 5 points · In progress (batches 01-12 of 14 imported; tool in tools/import_chatgpt.py) · Proposal: §5, §8, §10 item 4 · Depends on: AIPD-211*
+*Must-Must · 5 points · In progress (batches 01-13 of 14 imported; tool in tools/import_chatgpt.py) · Proposal: §5, §8, §10 item 4 · Depends on: AIPD-211*
 
 As the project owner, I want to paste ChatGPT's answers here and have them applied consistently so that verified claims rise to High confidence and wrong ones are corrected.
 
@@ -173,7 +173,7 @@ Note: Delivered Nov. 26: terms of use checked; 25 bills added (MI 6, TX 6, CT 4,
 ### Epic: Track A: 2026 Senate candidates
 
 #### AIPD-101: Archive campaign pages before they go offline
-*Must · 3 points · In progress (143 pages listed and tooling built; run documents/archive/archive_pages.py and send back archived.csv) · Proposal: §4 Track A (archive and timestamp)*
+*Must · 3 points · In progress (181 pages listed and tooling built; run documents/archive/archive_pages.py and send back archived.csv) · Proposal: §4 Track A (archive and timestamp)*
 
 As a researcher, I want every candidate's campaign pages and cited statements archived with a timestamp so that sources survive after campaigns take their sites down.
 

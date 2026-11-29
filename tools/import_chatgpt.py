@@ -69,7 +69,12 @@ results_file = load('results.json')
 partylines = load('party-lines.json')
 headlines = load('headlines.json')
 ver = load('verification.json')
+polls = load('voter-priorities.json')
+opinion = load('public-opinion.json')
 recs = {r['id']: r for r in research['records']}
+# Voter-priority polls and Gallup/Pew findings are checked against the pollster's own release.
+recs.update({p['id']: p for p in polls['polls']})
+recs.update({f['id']: f for f in opinion['findings']})
 recs.update({b['id']: b for b in legislation['bills']})
 recs.update({r['id']: r for r in results_file['results']})
 # Party-line evidence is checked piece by piece ("<position id>#<index>").
@@ -141,6 +146,7 @@ for pos in partylines['positions']:
 ver.setdefault('relays', []).append({'batch': LABEL, 'date': TODAY, 'claims': len(results), 'tool': 'ChatGPT (web browsing)',
                                     'relayedBy': 'project owner'})
 for name, data in [('candidate-research.json', research), ('legislation.json', legislation), ('results.json', results_file),
-                   ('party-lines.json', partylines), ('headlines.json', headlines), ('verification.json', ver)]:
+                   ('party-lines.json', partylines), ('headlines.json', headlines), ('verification.json', ver),
+                   ('voter-priorities.json', polls), ('public-opinion.json', opinion)]:
     save(name, data)
 print('imported', len(results), 'claims:', tally)

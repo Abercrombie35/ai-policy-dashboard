@@ -54,14 +54,19 @@
         }
       ],
       "publishedDate": "2026-10-28",
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-11-29",
       "confidence": "low",
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-26",
           "note": "Entered from web search results on 2026-11-26; the pollster's page could not be opened from the build environment. Figures need checking against the pollster's release."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 13): not confirmed, Low confidence. Not confirmed: the WDIV/Detroit News page is paywalled and no pollster topline was opened, so the figures, which question they belong to, and the field dates, sample and margin of error are unchecked."
         }
       ]
     },
@@ -113,14 +118,19 @@
         }
       ],
       "publishedDate": "2026-09-10",
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-11-29",
       "confidence": "low",
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-26",
           "note": "Entered from web search results on 2026-11-26; the pollster's page could not be opened from the build environment. Figures need checking against the pollster's release."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 13): not confirmed, Low confidence. Not confirmed: the commissioning outlet's page is paywalled and no readable pollster topline was opened, so the four figures and the exact construction and moratorium questions are unchecked."
         }
       ]
     },
@@ -176,14 +186,19 @@
         }
       ],
       "publishedDate": null,
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-11-29",
       "confidence": "low",
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-26",
           "note": "Entered from web search results on 2026-11-26; the pollster's page could not be opened from the build environment. Figures need checking against the pollster's release."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 13): partly confirmed, Low confidence. Partly confirmed: the Texas Politics Project's page confirms the October 2026 open-ended question (\"What one issue is the most important to your vote in the 2026 Election?\"), but its chart text did not expose the percentages, and the field dates, sample and error for this wave were not checked."
         }
       ]
     },
@@ -221,8 +236,8 @@
       ],
       "labelType": "reported-fact",
       "source": {
-        "title": "UH Hobby School: Texas Votes 2026 data centers report (PDF)",
-        "url": "https://uh.edu/hobby/texas2026/centers.pdf"
+        "title": "University of Houston Hobby School: Texas Votes 2026, data centers and artificial intelligence (October 2026)",
+        "url": "https://www.uh.edu/hobby/texas2026/centers.pdf"
       },
       "additionalSources": [
         {
@@ -235,14 +250,19 @@
         }
       ],
       "publishedDate": null,
-      "lastVerified": "2026-11-26",
-      "confidence": "medium",
-      "version": 1,
+      "lastVerified": "2026-11-29",
+      "confidence": "high",
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-26",
           "note": "Entered from web search results on 2026-11-26; the pollster's page could not be opened from the build environment. Figures need checking against the pollster's release."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 13): confirmed, High confidence. Confirmed in the Hobby School's report: fielded Oct. 10-14, 2026 among 2,000 likely voters (margin of error 2.19 points); 79% support and 21% oppose limiting data centers, and 69% are extremely or very concerned about electricity prices (separate questions). The report is now the source."
         }
       ]
     },
@@ -260,7 +280,7 @@
       "fieldEnd": "2026-08-13",
       "population": "registered voters",
       "sampleSize": 1200,
-      "marginOfError": null,
+      "marginOfError": 2.83,
       "question": "Do you support or oppose the construction of a data center in your community? (reported wording)",
       "result": "57% oppose a data center being built in their community (41% strongly); about 30% support. Opposition: 43% of Republicans, 54% of independents, 60% of rural voters",
       "figures": [
@@ -271,12 +291,16 @@
         {
           "label": "Support data center in community",
           "pct": 30
+        },
+        {
+          "label": "No opinion",
+          "pct": 14
         }
       ],
       "labelType": "reported-fact",
       "source": {
-        "title": "Washington Post: Texas poll shows solid bipartisan opposition to data centers",
-        "url": "https://www.washingtonpost.com/nation/2026/08/26/texas-poll-shows-solid-bipartisan-opposition-data-centers/"
+        "title": "UT/Texas Politics Project: Poll finds Talarico leading Paxton, Abbott leading Hinojosa, continued resistance to data centers (Aug. 25, 2026)",
+        "url": "https://texaspolitics.utexas.edu/blog/new-ut-texas-politics-project-poll-finds-talarico-leading-paxton-abbott-leading-hinojosa-continued-resistance-to-data-centers-2"
       },
       "additionalSources": [
         {
@@ -288,15 +312,20 @@
           "url": "https://sanangelolive.com/news/politics/2026-08-25/new-polls-show-data-centers-issue-toxic"
         }
       ],
-      "publishedDate": null,
-      "lastVerified": "2026-11-26",
-      "confidence": "medium",
-      "version": 1,
+      "publishedDate": "2026-08-25",
+      "lastVerified": "2026-11-29",
+      "confidence": "high",
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-26",
           "note": "Entered from web search results on 2026-11-26; the pollster's page could not be opened from the build environment. Figures need checking against the pollster's release."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 13): corrected, High confidence. Confirmed in the Texas Politics Project's Aug. 25, 2026 release: 57% oppose and 30% support a data center in their community, 14% have no opinion (Aug. 5-13, 1,200 registered voters). Added the margin of error: 2.83 points, or 3.58 accounting for weighting."
         }
       ]
     },
@@ -314,8 +343,8 @@
       "fieldEnd": "2026-10-12",
       "population": "likely voters",
       "sampleSize": 1225,
-      "marginOfError": null,
-      "question": "Which issue is most important to your vote for governor? (reported wording)",
+      "marginOfError": 3.8,
+      "question": "Which issue is most important to your vote for governor? (chosen from a list of nine issues; reported wording)",
       "questionType": "single",
       "issues": [
         {
@@ -334,7 +363,7 @@
       "aiOffered": null,
       "labelType": "reported-fact",
       "source": {
-        "title": "Quinnipiac University Poll: 10/14/26 - CT Governor's Race: Lamont 58%, Fazio 38% In The Final Stretch",
+        "title": "Quinnipiac University Poll: CT governor's race, Lamont 58%, Fazio 38% in the final stretch (Oct. 14, 2026)",
         "url": "https://poll.qu.edu/poll-release?releaseid=3971"
       },
       "additionalSources": [
@@ -347,15 +376,20 @@
           "url": "https://www.fingerlakes1.com/2026/10/15/quinnipiac-poll-finds-lamont-leading-fazio-in-connecticut-governor-race/"
         }
       ],
-      "publishedDate": null,
-      "lastVerified": "2026-11-26",
-      "confidence": "medium",
-      "version": 1,
+      "publishedDate": "2026-10-14",
+      "lastVerified": "2026-11-29",
+      "confidence": "high",
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-26",
           "note": "Entered from web search results on 2026-11-26; the pollster's page could not be opened from the build environment. Figures need checking against the pollster's release."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 13): corrected, High confidence. Confirmed in Quinnipiac's Oct. 14, 2026 release: cost of living 24%, the economy 21%, taxes 13% (1,225 likely voters, Oct. 8-12). Added the margin of error (3.8 points with the design effect) and that respondents chose from a list of nine issues."
         }
       ]
     },
@@ -373,7 +407,7 @@
       "fieldEnd": "2026-10-12",
       "population": "likely voters",
       "sampleSize": 800,
-      "marginOfError": null,
+      "marginOfError": 3.5,
       "question": "Do you support or oppose data centers being built in your community? (reported wording)",
       "result": "59% oppose, 27% support, 15% neutral. Oppose: Democrats 66%, independents 62%; Republicans split 43% support / 41% oppose",
       "figures": [
@@ -393,7 +427,7 @@
       ],
       "labelType": "reported-fact",
       "source": {
-        "title": "Emerson College Polling: Connecticut 2026 Poll: Ned Lamont Holds 13-Point Lead Over Ryan Fazio",
+        "title": "Emerson College Polling: Connecticut 2026 poll, Ned Lamont holds 13-point lead over Ryan Fazio (October 2026)",
         "url": "https://emersoncollegepolling.com/connecticut-2026-poll-ned-lamont-holds-13-point-lead-over-ryan-fazio/"
       },
       "additionalSources": [
@@ -403,14 +437,19 @@
         }
       ],
       "publishedDate": null,
-      "lastVerified": "2026-11-26",
-      "confidence": "low",
-      "version": 1,
+      "lastVerified": "2026-11-29",
+      "confidence": "high",
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-26",
           "note": "Entered from web search results on 2026-11-26; the pollster's page could not be opened from the build environment. Figures need checking against the pollster's release."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 13): corrected, High confidence. Confirmed in Emerson's release: voters oppose data centers in their communities 59% to 27%, 15% neutral (800 likely voters, Oct. 10-12; shares are rounded). Added the 3.5-point credibility interval."
         }
       ]
     },
@@ -423,8 +462,8 @@
       "kind": "issue-priorities",
       "pollster": "Emerson College Polling",
       "sponsor": "Inside California Politics (Nexstar Media)",
-      "fieldStart": null,
-      "fieldEnd": null,
+      "fieldStart": "2026-10-17",
+      "fieldEnd": "2026-10-19",
       "population": "likely voters",
       "sampleSize": 1000,
       "marginOfError": 3.1,
@@ -451,8 +490,8 @@
       "aiOffered": null,
       "labelType": "reported-fact",
       "source": {
-        "title": "FOX40: New poll shows Becerra with wide lead over Hilton in California governor race",
-        "url": "https://fox40.com/inside-california-politics/new-poll-shows-becerra-with-wide-lead-over-hilton-in-california-governor-race/amp/"
+        "title": "Emerson College Polling: California 2026 poll, Xavier Becerra holds 27-point lead over Steve Hilton (October 2026)",
+        "url": "https://emersoncollegepolling.com/california-2026-poll-xavier-becerra-holds-27-point-lead-over-steve-hilton/"
       },
       "additionalSources": [
         {
@@ -461,14 +500,19 @@
         }
       ],
       "publishedDate": "2026-10-21",
-      "lastVerified": "2026-11-26",
-      "confidence": "low",
-      "version": 1,
+      "lastVerified": "2026-11-29",
+      "confidence": "high",
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-26",
           "note": "Entered from web search results on 2026-11-26; the pollster's page could not be opened from the build environment. Figures need checking against the pollster's release."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 13): corrected, High confidence. Confirmed in Emerson's release: the economy 45%, housing affordability 17%, health care 10%, immigration 10% (1,000 likely voters; 3.1-point credibility interval). Added the field dates, Oct. 17-19, 2026."
         }
       ]
     },
@@ -485,7 +529,7 @@
       "fieldEnd": "2026-07-06",
       "population": "adults (including 1,003 likely voters)",
       "sampleSize": 1578,
-      "marginOfError": null,
+      "marginOfError": 3.1,
       "question": "Do you favor or oppose the construction of a data center in your area to support artificial intelligence technology? (reported wording)",
       "result": "73% of adults and 77% of likely voters oppose a data center in their area to support AI (adults: 44% strongly, 29% somewhat oppose)",
       "figures": [
@@ -501,7 +545,7 @@
       ],
       "labelType": "reported-fact",
       "source": {
-        "title": "PPIC: PPIC Statewide Survey: Californians and the Environment (July 2026)",
+        "title": "PPIC Statewide Survey: Californians and the Environment (July 2026)",
         "url": "https://www.ppic.org/publication/ppic-statewide-survey-californians-and-the-environment-july-2026/"
       },
       "additionalSources": [
@@ -515,14 +559,19 @@
         }
       ],
       "publishedDate": null,
-      "lastVerified": "2026-11-26",
-      "confidence": "medium",
-      "version": 1,
+      "lastVerified": "2026-11-29",
+      "confidence": "high",
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-26",
           "note": "Entered from web search results on 2026-11-26; the pollster's page could not be opened from the build environment. Figures need checking against the pollster's release."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 13): corrected, High confidence. Confirmed in PPIC's July 2026 survey report: 73% of adults (44% strongly, 29% somewhat) and 77% of likely voters (50% strongly, 27% somewhat) oppose a local AI data center (June 29-July 6). Added the margins of error: 3.1 points for adults, 3.8 for likely voters."
         }
       ]
     },
@@ -554,18 +603,23 @@
       ],
       "labelType": "reported-fact",
       "source": {
-        "title": "Carnegie Endowment: 2026 Carnegie California AI Survey",
+        "title": "Carnegie Endowment for International Peace: 2026 Carnegie California AI Survey (September 2026)",
         "url": "https://carnegieendowment.org/research/2026/09/2026-carnegie-california-ai-survey"
       },
       "publishedDate": null,
-      "lastVerified": "2026-11-26",
-      "confidence": "low",
-      "version": 1,
+      "lastVerified": "2026-11-29",
+      "confidence": "high",
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-26",
           "note": "Entered from web search results on 2026-11-26; the pollster's page could not be opened from the build environment. Figures need checking against the pollster's release."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 13): confirmed, High confidence. Confirmed in Carnegie's 2026 California AI Survey: candidates' AI positions are at least \"somewhat important\" to 52% and \"very important\" to 18% (YouGov, April 21-May 11, 1,500 California adults). The report is now the source."
         }
       ]
     },
@@ -578,12 +632,12 @@
       "kind": "issue-priorities",
       "pollster": "Elabe",
       "sponsor": "La Tribune Dimanche",
-      "fieldStart": "2026-04",
-      "fieldEnd": "2026-04",
-      "population": "adults",
-      "sampleSize": null,
+      "fieldStart": "2026-04-14",
+      "fieldEnd": "2026-04-15",
+      "population": "adults in metropolitan France",
+      "sampleSize": 1000,
       "marginOfError": null,
-      "question": "Which issues should the next president deal with first? (three answers from 16 issues; reported wording) [« Les Français et le/la président(e) idéal(e) »]",
+      "question": "Priorities respondents would address first if they were president (up to three of sixteen items; reported wording) [« Les Français et le/la président(e) idéal(e) »]",
       "questionType": "up-to-three",
       "issues": [
         {
@@ -602,18 +656,23 @@
       "aiOffered": null,
       "labelType": "reported-fact",
       "source": {
-        "title": "Elabe: Les Français et le/la président(e) idéal(e), for La Tribune Dimanche (April 18, 2026)",
+        "title": "Elabe for La Tribune Dimanche: Les Français et le/la président(e) de la République idéal(e) (April 18, 2026)",
         "url": "https://elabe.fr/fichier-pdf/13003-20260418_elabe_la-tribune-dimanche_les-francais-et-lela-presidente-ideale/"
       },
-      "publishedDate": null,
-      "lastVerified": "2026-11-26",
-      "confidence": "medium",
-      "version": 1,
+      "publishedDate": "2026-04-18",
+      "lastVerified": "2026-11-29",
+      "confidence": "high",
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-26",
           "note": "Entered from web search results on 2026-11-26; the pollster's page could not be opened from the build environment. Figures need checking against the pollster's release."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 13): corrected, High confidence. Confirmed in Elabe's topline (published April 18, 2026): purchasing power 44%, security 31%, health 30%. Corrected the details: fielded online April 14-15, 2026 among 1,000 adults in metropolitan France, who chose up to three of sixteen priorities they would address if they were president."
         }
       ]
     },
@@ -668,14 +727,19 @@
         }
       ],
       "publishedDate": null,
-      "lastVerified": "2026-11-26",
-      "confidence": "medium",
-      "version": 1,
+      "lastVerified": "2026-11-29",
+      "confidence": "low",
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-26",
           "note": "Entered from web search results on 2026-11-26; the pollster's page could not be opened from the build environment. Figures need checking against the pollster's release."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 13): partly confirmed, Low confidence. Partly confirmed: Elabe's report confirms the survey (June 1-2, 2026; 1,503 adults in metropolitan France, online quota sample), but the four percentages and their wording could not be read from the PDF's charts."
         }
       ]
     },
@@ -691,7 +755,7 @@
       "fieldStart": "2026-02-18",
       "fieldEnd": "2026-02-19",
       "population": "adults",
-      "sampleSize": null,
+      "sampleSize": 1005,
       "marginOfError": null,
       "question": "Do you see artificial intelligence as an opportunity or a threat? (reported wording)",
       "result": "59% see AI as a threat, up 12 points in under ten years. 51% see robotisation as a threat.",
@@ -703,7 +767,7 @@
       ],
       "labelType": "reported-fact",
       "source": {
-        "title": "Odoxa Baromètre de l'économie Mars 2026 (PDF hosted by AGIPI)",
+        "title": "Odoxa: Baromètre de l'économie, mars 2026",
         "url": "https://www.agipi.com/wp-content/uploads/2026/03/Odoxa-Barometre-de-leconomie-Mars-2026.pdf"
       },
       "additionalSources": [
@@ -712,15 +776,20 @@
           "url": "https://www.cbnews.fr/node/99369"
         }
       ],
-      "publishedDate": null,
-      "lastVerified": "2026-11-26",
-      "confidence": "medium",
-      "version": 1,
+      "publishedDate": "2026-03-05",
+      "lastVerified": "2026-11-29",
+      "confidence": "high",
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-26",
           "note": "Entered from web search results on 2026-11-26; the pollster's page could not be opened from the build environment. Figures need checking against the pollster's release."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 13): corrected, High confidence. Confirmed in Odoxa's economic barometer (March 5, 2026): \"59% la perçoivent comme une menace\" (59% see AI as a threat). Added the sample: 1,005 French adults, online, Feb. 18-19."
         }
       ]
     },
