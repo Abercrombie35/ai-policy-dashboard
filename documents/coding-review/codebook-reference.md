@@ -78,3 +78,12 @@ Use these ids in the sheets; separate several values with semicolons.
 - `ai-consumer-protection`: Consumer protection and enforcement
 - `ai-workers`: Workers and the AI economy
 - `ai-innovation`: Innovation and public investment
+
+## Policy positions (`stances`, written question=option; "none" removes all; candidate records only)
+
+- `preemption` (Federal preemption of state AI laws): `supports-preemption` Supports preemption, `mixed` Mixed / conditional, `opposes-preemption` Opposes preemption
+- `data-centers` (AI data center buildout): `accelerate` Accelerate buildout, `conditional` Build with binding conditions, `pause` Pause / moratorium
+- `chip-sales-china` (AI chip sales to China): `allow-sales` Allow licensed sales, `restrict-sales` Restrict sales
+- `safety-rules` (Binding rules on AI developers): `voluntary` Voluntary / light-touch, `targeted-binding` Targeted binding rules, `broad-binding` Broad binding guardrails, `pause-or-public-control` Freeze or public control
+- `harmful-content` (Child safety and deepfakes): `supports-rules` Supports rules, `opposes-rules` Opposes rules
+- `workers` (Workers and AI): `retraining-led` Retraining and market adjustment, `active-protections` Active worker protections
