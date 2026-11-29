@@ -1,5 +1,7 @@
 import React from 'react';
 import RaceSelection from '../components/RaceSelection';
+import { SALIENCE_SIGNALS } from '../lib/salience';
+import { MATCH } from '../lib/rhetoric';
 import { codebook, dimensions, resultLabel, domains, categoryLabel, partyLines, verification, CHECK_RESULTS, blocs, BLOC_IDS, results, raceById, placeOf, resultStatuses, certificationStatuses, certificationText } from '../lib/data';
 
 // How many checks ended in each result.
@@ -26,6 +28,64 @@ function MethodsView() {
       <section id="race-selection">
         <h3>Which Senate races, and why</h3>
         <RaceSelection />
+      </section>
+
+      <section id="salience">
+        <h3>How much a candidate talked about AI (salience)</h3>
+        <p>
+          The project cannot read every press release, debate and ad, so it does not report a share of all campaign speech.
+          Instead each candidate gets one point for each of four signals in their documented campaign, from 0 to 4:
+        </p>
+        <ol>{SALIENCE_SIGNALS.map((s) => <li key={s.id}>{s.label}.</li>)}</ol>
+        <p>
+          0-1 is Low, 2 Medium, 3-4 High. Records are this project's sourced, non-draft records on AI or data centers; a
+          proposal or action is a record coded as a concrete proposal or legislative action; the campaign-site signal counts
+          an issue page, plan or post on the campaign's own site, from the list of each candidate's campaign pages gathered
+          by web search; an ad or debate is a record whose text or source names one, or an ad on AI or data centers posted on the campaign's own site. The measure depends on how much was found as well as on what candidates said: a low
+          score can mean little coverage, and sparse coverage is itself recorded as a finding. Each race shows the signals
+          behind every score.
+        </p>
+      </section>
+
+      <section id="party-figures">
+        <h3>Party comparison figures (research question 1)</h3>
+        <p>
+          The unit is a Democratic or Republican candidate in a tracked U.S. race, not a record, so a candidate with many
+          records does not count more. Figure 1 places each candidate at their salience score and shows the party mean with a
+          95% confidence interval (t distribution). Figure 2 counts, out of all of a party's candidates, the position each
+          candidate's sourced records take on each policy question; a candidate whose records take more than one position is
+          counted once as "more than one position", and candidates with no recorded position stay visible as the empty part
+          of the bar. Figure 3 gives the share of each party's candidates with at least one record in each policy category,
+          policy instrument and level of government, with Wilson 95% intervals in the table and CSV. With about 14
+          candidates per party, intervals are wide; the figures describe documented coverage, and the coding they rest on
+          has not yet been reviewed by a person.
+        </p>
+      </section>
+
+      <section id="rhetoric-action">
+        <h3>Rhetoric versus action (research question 3)</h3>
+        <p>
+          Words are a politician's sourced records coded as general rhetoric, a stated principle or a concrete proposal (a
+          campaign promise is still words). Actions are records coded as legislative action (a bill, vote, signed law,
+          executive order or official act) plus bills in the legislation dataset that list the politician as a sponsor. Drafts
+          are left out.
+        </p>
+        <p>
+          <strong>Topics.</strong> The policy categories of their words are compared with the categories of their actions.
+          The topic overlap is the share of the categories they talk about that they have also acted on. It is reported only
+          when there is at least one action.
+        </p>
+        <p>
+          <strong>Positions.</strong> For each policy question, the set of positions in their words is compared with the set
+          in their action records (bills carry no position coding, so they count for topics only):
+        </p>
+        <ul>{Object.entries(MATCH).map(([id, m]) => <li key={id}><strong>{m.label}</strong>: {m.description}</li>)}</ul>
+        <p>
+          A politician is marked as diverging if any compared question diverges, partly consistent if any is partly
+          consistent, and consistent if every compared question matches. No official action in this dataset does not mean
+          no action at all: it means none was found and sourced. Results are on the{' '}
+          <a href="#/analysis">Policy analysis</a> page and in rhetoric-action.csv on the <a href="#/data">Data</a> page.
+        </p>
       </section>
 
       <section>

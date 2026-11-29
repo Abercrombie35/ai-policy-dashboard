@@ -118,6 +118,21 @@ Built:
 - Party comparison: for each codebook dimension, the share of each party's
   coded records in each category. Campaign and legislation records can be
   filtered separately.
+- Research question 1 figures (AIPD-501), on the Party comparison page: how much
+  AI featured by party (dot plot with means and 95% intervals), positions on the
+  six policy questions by party, and where the parties converge and diverge
+  (policy categories, instruments, level of government). The unit is the
+  candidate. Each figure downloads as SVG, PNG and CSV for the paper.
+- AI salience per candidate (AIPD-106): a 0-4 score from four signals (three or
+  more sourced records; a concrete proposal or action; an AI, technology or
+  data center page or post on the campaign's own site; AI raised in an ad or a
+  debate). Shown on every race page and People page; defined on the
+  Methodology page; ai-salience.csv on the Data page.
+- Rhetoric versus action (AIPD-306, research question 3), on the Policy
+  analysis page: each politician's words (rhetoric, principles, campaign
+  proposals) against their actions (bills, votes, signed laws, official acts,
+  sponsored bills), by topic and by position, per politician and per state;
+  rhetoric-action.csv on the Data page.
 - International page listing the 2027 elections from the proposal, with
   France as the pilot.
 - Methodology page: labels, confidence levels, codebook, neutrality rules,
@@ -278,12 +293,19 @@ Key files:
   elections (France: `rounds` in results.json, first round with the two who advance, then the runoff).
 - src/lib/analysis.js, src/components/Analysis.jsx, src/pages/AnalysisPage.jsx:
   party-line deviation analysis.
+- src/lib/salience.js, src/components/Salience.jsx: AI salience per candidate (AIPD-106), using
+  src/data/campaign-pages.json (each candidate's campaign site and issue pages, found by web search).
+- src/lib/rq1.js, src/components/RQ1Figures.jsx: the research question 1 figures with SVG, PNG and CSV export
+  (AIPD-501).
+- src/lib/rhetoric.js, src/components/RhetoricAction.jsx: rhetoric versus action (AIPD-306).
 - src/components/ProposalsPanel.jsx: proposed bills and moratoriums.
 - src/pages/: Party comparison, Legislation, International, Methodology,
   Download data.
 - src/lib/drafts.jsx: the drafts switch. Set SHOW_DRAFTS_BY_DEFAULT to change
   the default.
 - tools/validate-data.mjs: the data checks.
+- tools/make_chatgpt_batches.py: writes the next ChatGPT verification batches for every claim not yet checked
+  against its primary source; tools/import_chatgpt.py imports the replies (AIPD-201, AIPD-212).
 - tools/build-state-paths.mjs: regenerates the map shapes from us-atlas (U.S.
   Census Bureau boundaries).
 - tools/build-europe-paths.mjs: regenerates the Europe map from world-atlas

@@ -43,22 +43,22 @@ Built from the project proposal and the dashboard as deployed on Nov. 26, 2026 (
 | AIPD-212 | Verification, coding and reliability | Import ChatGPT verification results | 5 | **Must-Must** | Done (Nov. 29; all 14 batches imported with tools/import_chatgpt.py) | AIPD-211 |
 | AIPD-311 | Track B: officeholders and state legislation | Public opinion on AI by party from Gallup and Pew | 5 | **Must-Must** | Done (Nov. 26) | AIPD-211 |
 | AIPD-312 | Track B: officeholders and state legislation | Legislation sourced from the IAPP, NCSL and MultiState trackers | 8 | **Must-Must** | Done (Nov. 26) | AIPD-302 |
-| AIPD-101 | Track A: 2026 Senate candidates | Archive campaign pages before they go offline | 3 | **Must** | In progress (181 pages listed and tooling built; run documents/archive/archive_pages.py and send back archived.csv) | - |
+| AIPD-101 | Track A: 2026 Senate candidates | Archive campaign pages before they go offline | 3 | **Must** | In progress (234 pages listed, including the 14 new candidates' campaign sites, and tooling built; run documents/archive/archive_pages.py and send back archived.csv) | - |
 | AIPD-102 | Track A: 2026 Senate candidates | Final race list with published selection criteria | 3 | **Must** | Done (Nov. 27; 15 races; update the proposal text to match) | - |
 | AIPD-103 | Track A: 2026 Senate candidates | Add the next five Senate races | 8 | **Must** | Done for this round (Nov. 27; Kansas, Maine, Ohio, Iowa and Alaska added; next: NH, NE, SC, MN, NC) | AIPD-102, AIPD-101 |
-| AIPD-106 | Track A: 2026 Senate candidates | Measure AI salience per candidate | 8 | **Must** | To do | AIPD-101 |
+| AIPD-106 | Track A: 2026 Senate candidates | Measure AI salience per candidate | 8 | **Must** | Done (Nov. 29; a 0-4 score from four signals per candidate, shown on every race page and People page, defined on the Methodology page, in ai-salience.csv) | AIPD-101 |
 | AIPD-108 | Track A: 2026 Senate candidates | Certified election results | 2 | **Must** | In progress (certification tracked; certified figures to be relayed: Michigan now, California after Dec. 11, Texas governor in January) | - |
 | AIPD-109 | Track A: 2026 Senate candidates | Build out Florida | 8 | **Must** | Done (Nov. 27; governor and Senate special races, 14 candidate records, 12 bills and actions, 5 polls) | AIPD-111 |
-| AIPD-201 | Verification, coding and reliability | Raise claims to High confidence from primary sources | 13 | **Must** | In progress (79 claims at High from the 14 relays; the new races' claims and the remaining Medium claims still to check) | AIPD-205 |
+| AIPD-201 | Verification, coding and reliability | Raise claims to High confidence from primary sources | 13 | **Must** | In progress (79 claims at High from the 14 relays; batches 15-19 with the 85 claims from Florida and the five new Senate races are ready to send, written by tools/make_chatgpt_batches.py) | AIPD-205 |
 | AIPD-202 | Verification, coding and reliability | Human review of AI-drafted coding | 8 | **Must** | In progress (review sheet and import tool built; a person now reviews the 184 coded items) | - |
 | AIPD-203 | Verification, coding and reliability | Inter-coder reliability test | 8 | **Must** | In progress (20% blind sample and Krippendorff alpha tool built; needs two coders after AIPD-202) | AIPD-202 |
 | AIPD-204 | Verification, coding and reliability | Codebook version 1.0 | 3 | **Must** | In progress (1.0-rc1 with changelog; frozen as 1.0 after AIPD-202 and AIPD-203) | AIPD-203 |
 | AIPD-301 | Track B: officeholders and state legislation | Officeholder profiles | 13 | **Must** | Done (Nov. 27; People pages for every candidate and bill sponsor; structured votes wait for AIPD-305) | - |
 | AIPD-302 | Track B: officeholders and state legislation | Check licences for legislative data sources | 2 | **Must** | Done (Nov. 26, with AIPD-312) | - |
 | AIPD-303 | Track B: officeholders and state legislation | Automatic bill data from official or open sources | 13 | **Must** | To do | AIPD-302 |
-| AIPD-306 | Track B: officeholders and state legislation | Rhetoric-versus-action measure | 8 | **Must** | To do | AIPD-301, AIPD-305 |
+| AIPD-306 | Track B: officeholders and state legislation | Rhetoric-versus-action measure | 8 | **Must** | Done (Nov. 29; topic and position matching on the Policy analysis page, per politician and per state, method on the Methodology page, rhetoric-action.csv; votes data waits for AIPD-305) | AIPD-301, AIPD-305 |
 | AIPD-404 | Track C: elections outside the U.S. (2027) | Record France's two-round result | 3 | **Must** | In progress (two-round model built; results after Apr. 18 and May 2, 2027) | - |
-| AIPD-501 | Analysis and paper | RQ1 party comparison for the paper | 5 | **Must** | To do | AIPD-106, AIPD-202 |
+| AIPD-501 | Analysis and paper | RQ1 party comparison for the paper | 5 | **Must** | Done (Nov. 29; three figures on the Party comparison page with 95% intervals, each downloadable as SVG, PNG and CSV; re-run once AIPD-202 review is done) | AIPD-106, AIPD-202 |
 | AIPD-503 | Analysis and paper | Conditional regulatory scenarios | 8 | **Must** | Done (Nov. 27; four labelled projections on #/scenarios with assumptions and evidence; review each against new records) | - |
 | AIPD-504 | Analysis and paper | Methods appendix | 3 | **Must** | In progress (appendix generated by npm run appendix; reliability results pending AIPD-203) | AIPD-203 |
 | AIPD-506 | Analysis and paper | Paper draft | 13 | **Must** | To do | AIPD-501, AIPD-306, AIPD-503 |
@@ -173,7 +173,7 @@ Note: Delivered Nov. 26: terms of use checked; 25 bills added (MI 6, TX 6, CT 4,
 ### Epic: Track A: 2026 Senate candidates
 
 #### AIPD-101: Archive campaign pages before they go offline
-*Must · 3 points · In progress (181 pages listed and tooling built; run documents/archive/archive_pages.py and send back archived.csv) · Proposal: §4 Track A (archive and timestamp)*
+*Must · 3 points · In progress (234 pages listed, including the 14 new candidates' campaign sites, and tooling built; run documents/archive/archive_pages.py and send back archived.csv) · Proposal: §4 Track A (archive and timestamp)*
 
 As a researcher, I want every candidate's campaign pages and cited statements archived with a timestamp so that sources survive after campaigns take their sites down.
 
@@ -232,14 +232,14 @@ Acceptance criteria:
 Note: Skipped by your decision on Nov. 26, 2026; voter-priority polling (AIPD-111, AIPD-112) is used instead.
 
 #### AIPD-106: Measure AI salience per candidate
-*Must · 8 points · To do · Proposal: RQ1 · Depends on: AIPD-101*
+*Must · 8 points · Done (Nov. 29; a 0-4 score from four signals per candidate, shown on every race page and People page, defined on the Methodology page, in ai-salience.csv) · Proposal: RQ1 · Depends on: AIPD-101*
 
 As a researcher, I want to measure how often and how prominently each candidate discusses AI so that RQ1's salience question can be answered.
 
 Acceptance criteria:
-- [ ] A written definition (e.g. share of press releases, debates and ads that mention AI, normalised per candidate)
-- [ ] A salience figure per candidate with its sources
-- [ ] Shown on race and party pages; method on the Methodology page
+- [x] A written definition (e.g. share of press releases, debates and ads that mention AI, normalised per candidate)
+- [x] A salience figure per candidate with its sources
+- [x] Shown on race and party pages; method on the Methodology page
 
 Note: Sparse coverage is itself a finding (§11).
 
@@ -280,7 +280,7 @@ Note: Built Nov. 27: certification tracked per result (Michigan certified Nov. 2
 ### Epic: Verification, coding and reliability
 
 #### AIPD-201: Raise claims to High confidence from primary sources
-*Must · 13 points · In progress (79 claims at High from the 14 relays; the new races' claims and the remaining Medium claims still to check) · Proposal: §5, §10 item 4 · Depends on: AIPD-205*
+*Must · 13 points · In progress (79 claims at High from the 14 relays; batches 15-19 with the 85 claims from Florida and the five new Senate races are ready to send, written by tools/make_chatgpt_batches.py) · Proposal: §5, §10 item 4 · Depends on: AIPD-205*
 
 As a reader, I want key claims checked against their primary source so that I can cite them.
 
@@ -397,14 +397,14 @@ Acceptance criteria:
 - [ ] Shown on bill and person pages
 
 #### AIPD-306: Rhetoric-versus-action measure
-*Must · 8 points · To do · Proposal: RQ3, §6 item 3 · Depends on: AIPD-301, AIPD-305*
+*Must · 8 points · Done (Nov. 29; topic and position matching on the Policy analysis page, per politician and per state, method on the Methodology page, rhetoric-action.csv; votes data waits for AIPD-305) · Proposal: RQ3, §6 item 3 · Depends on: AIPD-301, AIPD-305*
 
 As a researcher, I want each politician's statements compared with their bills and votes so that RQ3 is answered with a stated method.
 
 Acceptance criteria:
-- [ ] A published method for matching stances to bills and votes
-- [ ] A table per politician and per state on the Policy analysis page
-- [ ] Included in downloads
+- [x] A published method for matching stances to bills and votes
+- [x] A table per politician and per state on the Policy analysis page
+- [x] Included in downloads
 
 Note: Core contribution of the paper.
 
@@ -480,14 +480,14 @@ Acceptance criteria:
 ### Epic: Analysis and paper
 
 #### AIPD-501: RQ1 party comparison for the paper
-*Must · 5 points · To do · Proposal: RQ1, §6 item 2 · Depends on: AIPD-106, AIPD-202*
+*Must · 5 points · Done (Nov. 29; three figures on the Party comparison page with 95% intervals, each downloadable as SVG, PNG and CSV; re-run once AIPD-202 review is done) · Proposal: RQ1, §6 item 2 · Depends on: AIPD-106, AIPD-202*
 
 As the author, I want the salience and substance comparison by party, with tables and tests, so that RQ1 has results.
 
 Acceptance criteria:
-- [ ] Salience and position by party, with uncertainty
-- [ ] Convergence on specific harms vs. divergence on instruments and level of government reported
-- [ ] Figures exportable for the paper
+- [x] Salience and position by party, with uncertainty
+- [x] Convergence on specific harms vs. divergence on instruments and level of government reported
+- [x] Figures exportable for the paper
 
 #### AIPD-502: RQ2 deviation patterns
 *Should · 5 points · To do · Proposal: RQ2 · Depends on: AIPD-107*

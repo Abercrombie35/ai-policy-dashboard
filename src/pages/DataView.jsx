@@ -4,6 +4,8 @@ import { scenarios, senateSelection } from '../lib/data';
 import { codebook, races, bills, results, elections, filterDrafts, jurisdictionKey, placeOf, checkOf, verification, voterPriorities, publicOpinion, datasetUpdated, countRecords, raceById, itemsForRace, trackOf, domainsOf, partyLines, researchRecords, policyQuestions, categoriesOf } from '../lib/data';
 import { allCandidates, deviationCell } from '../lib/analysis';
 import { useDrafts } from '../lib/drafts';
+import { allSalience, SALIENCE_SIGNALS } from '../lib/salience';
+import { rhetoricRows } from '../lib/rhetoric';
 
 // Quote every field and neutralise spreadsheet formulas (CSV injection).
 function csvCell(value) {
@@ -146,6 +148,18 @@ function fullJson(includeDrafts) {
   );
 }
 
+// AI salience (AIPD-106): one row per candidate with the four signals.
+function salienceRows() {
+  return toCsv(
+    ['candidate_id', 'name', 'party', 'race_id', 'score', 'level', ...SALIENCE_SIGNALS.map((x) => `signal_${x.id}`), 'records', 'proposals', 'campaign_ai_pages', 'ad_or_debate_evidence'],
+    allSalience().map((r) => [
+      r.candidate.id, r.candidate.name, r.candidate.party, r.race.id, r.score, r.level,
+      ...SALIENCE_SIGNALS.map((x) => (r.signals[x.id] === null ? 'not checked' : r.signals[x.id] ? 'yes' : 'no')),
+      r.records.length, r.proposals.length, r.aiPages.map((p) => p.url).join(' '), r.adDebate.map((x) => x.id).join('; '),
+    ]),
+  );
+}
+
 function download(filename, content, type) {
   const url = URL.createObjectURL(new Blob([content], { type }));
   const a = document.createElement('a');
@@ -169,6 +183,8 @@ function DataView() {
     { name: `campaign-records${suffix}.csv`, label: 'Campaign records (CSV)', desc: 'One row per candidate record, with labels and coding.', make: () => itemRows(includeDrafts), type: 'text/csv' },
     { name: `party-line-deviation${suffix}.csv`, label: 'Party-line deviation (CSV)', desc: 'One row per candidate per policy question: party line, latest said and proposed stances, status and sources.', make: () => deviationRows(includeDrafts), type: 'text/csv' },
     { name: `ai-bills${suffix}.csv`, label: 'AI bills and moratoriums (CSV)', desc: 'One row per federal or state bill, with sponsors, status, policy area, labels and coding.', make: () => billRows(includeDrafts), type: 'text/csv' },
+    { name: 'ai-salience.csv', label: 'AI salience (CSV)', desc: 'One row per candidate: the four salience signals, the 0-4 score and level, and the records and campaign pages behind them.', make: () => salienceRows(), type: 'text/csv' },
+    { name: 'rhetoric-action.csv', label: 'Rhetoric versus action (CSV)', desc: 'One row per politician per policy question compared, plus a topic row: words and action records, sponsored bills, topic overlap, positions in words and in action, and the match.', make: () => rhetoricRows(), type: 'text/csv' },
     { name: 'codebook.json', label: 'Codebook (JSON)', desc: 'Dimensions, categories, label types and confidence levels.', make: () => JSON.stringify(codebook, null, 2), type: 'application/json' },
   ];
 

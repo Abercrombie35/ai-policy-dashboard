@@ -105,6 +105,18 @@ p();
 p(`${partyLines.length} party-line positions built from ${partyLines.reduce((n, x) => n + x.evidence.length, 0)} pieces of evidence. Party lines are an editorial judgment from the evidence listed; their confidence is Medium only when every piece of evidence is confirmed.`);
 p();
 table(['Confidence', 'Positions'], Object.entries(count(partyLines, (x) => x.confidence)));
+p('### Salience (AIPD-106)');
+p();
+p('Each candidate scores one point for each of four signals in their documented campaign (0 to 4): three or more sourced, non-draft records on AI or data centers; at least one record coded as a concrete proposal or legislative action; an issue page, plan or post on AI, technology or data centers on the campaign\'s own site (src/data/campaign-pages.json, found by web search); and AI or data centers raised in an ad or a debate (a record naming one, or an ad posted on the campaign site). 0-1 is Low, 2 Medium, 3-4 High. The score depends on coverage as well as on emphasis. Per-candidate signals are in ai-salience.csv.');
+p();
+p('### Party comparison figures (AIPD-501)');
+p();
+p('The unit is a Democratic or Republican candidate in a tracked U.S. race. Figure 1: salience scores with each party\'s mean and a 95% t interval. Figure 2: each candidate\'s position on each policy question from their sourced records, counted out of all of the party\'s candidates (more than one position is its own category; no position stays visible). Figure 3: the share of each party\'s candidates with at least one record in each policy category, instrument and level of government, with Wilson 95% intervals. Figures and their data download from the Party comparison page as SVG, PNG and CSV.');
+p();
+p('### Rhetoric versus action (AIPD-306)');
+p();
+p('Words are records coded as general rhetoric, a stated principle or a concrete proposal; actions are records coded as legislative action plus bills listing the politician as a sponsor. Topics: the share of policy categories in a politician\'s words that also appear in their actions. Positions: for each policy question, the set of positions in words against the set in action records (bills carry no position coding): consistent (same set), partly consistent (overlap), diverges (no overlap), words only, or action only. Results per politician and per state are on the Policy analysis page and in rhetoric-action.csv.');
+p();
 
 p('## 7. Voter priorities, public opinion and trackers');
 p();
