@@ -1,0 +1,14 @@
+/* Rhetoric versus action (AIPD-306). Match outcomes carry an icon and a word,
+   never colour alone. */
+.rhetoric-action { margin: 28px 0; }
+.rhetoric-action h4 { margin: 18px 0 6px; }
+.rhetoric-summary { font-weight: 600; }
+.rhetoric-table th, .rhetoric-table td { font-size: 0.84rem; vertical-align: top; }
+.rhetoric-meta { display: block; font-size: 0.76rem; color: var(--research-muted, #5b6d72); font-weight: 400; }
+.match-list { list-style: none; margin: 0; padding: 0; }
+.match-list li { margin: 0 0 3px; }
+.match-tag { display: inline-block; padding: 0 6px; border: 1px solid var(--research-rule, #d6ddd7); border-radius: 10px; font-size: 0.76rem; white-space: nowrap; }
+.match-tag span { font-weight: 700; }
+.match-diverges { border-color: #a33d38; }
+.match-consistent { border-color: #245f9f; }
+.rhetoric-none { columns: 2 320px; font-size: 0.84rem; }

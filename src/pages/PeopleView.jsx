@@ -4,6 +4,8 @@ import BillCard from '../components/BillCard';
 import { people, personById, recordsForPerson } from '../lib/people';
 import { filterDrafts, placeOf, domains, domainsOf, trackOf } from '../lib/data';
 import { useDrafts } from '../lib/drafts';
+import { salienceFor } from '../lib/salience';
+import { SaliencePips } from '../components/Salience';
 
 const partyClass = (p) => (p || '').toLowerCase().split(' ')[0];
 const raceLink = (race) => (race.country ? `#/country/${race.country}/${race.id}` : `#/state/${race.state}/${race.id}`);
@@ -21,6 +23,15 @@ function Roles({ person }) {
         <li key={race.id}>
           {title ? <strong>{title}. </strong> : null}
           {race.cycle} {race.office}, {placeOf(race)}: {outcome.label}. <a href={raceLink(race)}>Open the race</a>
+          {(() => {
+            const sal = salienceFor(race, person.races.find((r) => r.race.id === race.id).candidate);
+            return (
+              <span className="person-salience">
+                {' '}· Attention to AI: <SaliencePips score={sal.score} label={`${sal.score} of 4 signals`} /> {sal.level}{' '}
+                <a href="#/methods#salience">(how measured)</a>
+              </span>
+            );
+          })()}
         </li>
       ))}
       {person.bills.length > 0 && (

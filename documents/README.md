@@ -8,6 +8,8 @@ Working documents for the project (not part of the website).
   Batches 01-03 first (claims still not or only partly confirmed), then 04-05 (corrected), then 06-12
   (confirmed, to raise to High confidence). `verify-list.csv` lists all 138 claims.
   `certified-results.txt` asks for the official certified vote counts of each tracked race (AIPD-108).
+  Batches 15-19 (85 claims from Florida and the five new Senate races) were written on Nov. 29 by
+  `tools/make_chatgpt_batches.py`; re-run it to write batches for anything still unchecked.
 - `archive/`: the pages to archive (cited sources and every candidate's campaign pages) and
   `archive_pages.py`, which you run on your own computer to save them in the Wayback Machine. Start with
   `archive/README.md` (AIPD-101).

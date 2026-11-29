@@ -1,6 +1,6 @@
 # Methods appendix
 
-Generated from the dashboard's data on 2026-11-29 (site version 2026-11-29.2, codebook 1.0-rc1) by `npm run appendix`. The Methodology page on the site is the readable version of the same definitions; this appendix adds the current counts, the reliability results (when available) and the limitations.
+Generated from the dashboard's data on 2026-11-29 (site version 2026-11-29.3, codebook 1.0-rc1) by `npm run appendix`. The Methodology page on the site is the readable version of the same definitions; this appendix adds the current counts, the reliability results (when available) and the limitations.
 
 ## 1. Scope and sample
 
@@ -135,6 +135,18 @@ Results carry their own label and are stored apart from statements. Each records
 |---|---|
 | medium | 10 |
 | low | 2 |
+
+### Salience (AIPD-106)
+
+Each candidate scores one point for each of four signals in their documented campaign (0 to 4): three or more sourced, non-draft records on AI or data centers; at least one record coded as a concrete proposal or legislative action; an issue page, plan or post on AI, technology or data centers on the campaign's own site (src/data/campaign-pages.json, found by web search); and AI or data centers raised in an ad or a debate (a record naming one, or an ad posted on the campaign site). 0-1 is Low, 2 Medium, 3-4 High. The score depends on coverage as well as on emphasis. Per-candidate signals are in ai-salience.csv.
+
+### Party comparison figures (AIPD-501)
+
+The unit is a Democratic or Republican candidate in a tracked U.S. race. Figure 1: salience scores with each party's mean and a 95% t interval. Figure 2: each candidate's position on each policy question from their sourced records, counted out of all of the party's candidates (more than one position is its own category; no position stays visible). Figure 3: the share of each party's candidates with at least one record in each policy category, instrument and level of government, with Wilson 95% intervals. Figures and their data download from the Party comparison page as SVG, PNG and CSV.
+
+### Rhetoric versus action (AIPD-306)
+
+Words are records coded as general rhetoric, a stated principle or a concrete proposal; actions are records coded as legislative action plus bills listing the politician as a sponsor. Topics: the share of policy categories in a politician's words that also appear in their actions. Positions: for each policy question, the set of positions in words against the set in action records (bills carry no position coding): consistent (same set), partly consistent (overlap), diverges (no overlap), words only, or action only. Results per politician and per state are on the Policy analysis page and in rhetoric-action.csv.
 
 ## 7. Voter priorities, public opinion and trackers
 

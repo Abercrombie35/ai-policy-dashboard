@@ -1,0 +1,12 @@
+/* AI salience (AIPD-106): a 0-4 magnitude drawn as four pips in one hue. */
+.salience-pips { display: inline-flex; align-items: center; gap: 3px; vertical-align: middle; }
+.salience-pips .pip { width: 10px; height: 10px; border-radius: 2px; background: #ebe8f6; }
+.salience-pips .pip.on { background: #6a4ce2; }
+.salience-pips .salience-score { margin-left: 6px; font-variant-numeric: tabular-nums; font-size: 0.82rem; color: var(--research-ink, #253e46); }
+.salience-table th, .salience-table td { font-size: 0.84rem; vertical-align: top; }
+.salience-table thead th { font-weight: 600; }
+.sig-yes { font-weight: 600; }
+.sig-no { color: var(--research-muted, #5b6d72); }
+.sig-unknown { color: var(--research-muted, #5b6d72); font-style: italic; }
+.sig-detail { color: var(--research-muted, #5b6d72); font-size: 0.78rem; }
+.race-salience { margin: 18px 0; }

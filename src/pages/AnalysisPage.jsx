@@ -2,6 +2,7 @@ import React from 'react';
 import { AiRankSummary } from '../components/OpinionCharts';
 import { PartyLineCell, DeviationMatrix, DeviationTimeline, StatusTag } from '../components/Analysis';
 import CategoryBreakdown from '../components/CategoryBreakdown';
+import RhetoricAction from '../components/RhetoricAction';
 import { partyLines, domains } from '../lib/data';
 import { allCandidates, questionsInDomain, deviationSummary, referenceActors } from '../lib/analysis';
 import { useDrafts } from '../lib/drafts';
@@ -134,6 +135,8 @@ function AnalysisPage() {
 
       <DomainSection domainId="data-centers" />
       <DomainSection domainId="ai-general" />
+
+      <RhetoricAction />
     </div>
   );
 }

@@ -5,7 +5,7 @@ usage (from the repository root):
   python3 tools/import_archives.py . archived.csv  # also merge captured copies into src/data/archives.json
 
 urls.csv lists every page a candidate record cites plus each candidate's campaign homepage and issue pages
-(documents/archive/campaign-pages.json). archived.csv is written by documents/archive/archive_pages.py, which the
+(src/data/campaign-pages.json). archived.csv is written by documents/archive/archive_pages.py, which the
 project owner runs on their own computer because this environment cannot reach the Wayback Machine.
 """
 import csv
@@ -20,7 +20,7 @@ SNAPSHOT = re.compile(r'^https://(web\.archive\.org/web/\d{8,14}|perma\.cc/|arch
 
 records = json.load(open(D + 'candidate-research.json'))['records']
 archives = json.load(open(D + 'archives.json'))
-campaign = json.load(open(A + 'campaign-pages.json'))['candidates']
+campaign = json.load(open(D + 'campaign-pages.json'))['candidates']
 
 pages = {}  # url -> row
 for r in records:
