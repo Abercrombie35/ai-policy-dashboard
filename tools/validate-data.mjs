@@ -81,6 +81,12 @@ function checkCoding(where, coding) {
   if (coding == null) return;
   for (const [key, value] of Object.entries(coding)) {
     if (['coder', 'reviewed', 'note'].includes(key)) continue;
+    if (key === 'check') {
+      // The automated coding check (tools/coding_review.py): never a claim of human review.
+      if (value?.method !== 'ai-double-coded' || !/^\d{4}-\d{2}-\d{2}$/.test(value?.date || '')) fail(where, 'coding.check needs method "ai-double-coded" and a date');
+      if (coding.reviewed === true && !String(coding.coder || '').includes('reviewed by')) fail(where, 'coding marked reviewed without a named reviewer');
+      continue;
+    }
     const dim = DIMENSIONS[key];
     if (!dim) {
       fail(where, `unknown coding dimension "${key}"`);

@@ -1,6 +1,6 @@
 # Methods appendix
 
-Generated from the dashboard's data on 2026-11-29 (site version 2026-11-29.3, codebook 1.0-rc1) by `npm run appendix`. The Methodology page on the site is the readable version of the same definitions; this appendix adds the current counts, the reliability results (when available) and the limitations.
+Generated from the dashboard's data on 2026-11-29 (site version 2026-11-29.4, codebook 1.0-rc1) by `npm run appendix`. The Methodology page on the site is the readable version of the same definitions; this appendix adds the current counts, the reliability results (when available) and the limitations.
 
 ## 1. Scope and sample
 
@@ -158,14 +158,38 @@ Words are records coded as general rhetoric, a stated principle or a concrete pr
 
 ## 9. Reliability
 
-Pending (AIPD-202, AIPD-203). A person reviews every AI-drafted code (documents/coding-review/review-sheet.csv); then two coders independently code a 20% sample (reliability-sheet.csv) and Krippendorff's alpha is reported for each coding dimension (`python3 tools/coding_review.py alpha`), with codebook rules revised where agreement is low. Results will be reported here, and the codebook frozen as version 1.0.
+Round 1, 2026-11-29: 184 items. The two coders are AI models: the original AI draft and an independent, blind AI recode against the coding guide (Nov. 29, 2026); no person coded. Agreement was low on regulatory orientation and evidence type, so the coding guide's rules for those dimensions were tightened (revision rc2) and every disagreement was adjudicated under the revised rules (documents/coding-review/adjudication-log.csv).
+
+| Dimension | Krippendorff's alpha | Items |
+|---|---|---|
+| Regulatory orientation | 0.298 | 184 |
+| Level of government | 0.81 | 184 |
+| Policy instruments | 0.642 | 184 |
+| Issue areas | 0.785 | 184 |
+| Specificity | 0.845 | 184 |
+| Evidence type | 0.61 | 184 |
+| Policy categories | 0.858 | 184 |
+| Policy positions | 0.868 | 98 |
+
+Inter-coder reliability, 2026-11-29: 2 coders, 37 items coded by both. Round 2: the final codes (after adjudication under guide revision rc2) against a fresh, blind AI coder on the 20% reliability sample under the same guide (Nov. 29, 2026); both coders are AI models, no person coded. Krippendorff's alpha, nominal. Multi-valued dimensions are scored as one present/absent decision per category and item; policy positions as one decision per question and candidate record ("none" when no position). 0.80 or above is conventionally reliable; 0.667-0.80 supports tentative conclusions.
+
+| Dimension | Krippendorff's alpha | Items coded by 2+ coders |
+|---|---|---|
+| Regulatory orientation | 0.9 | 37 |
+| Level of government | 0.934 | 37 |
+| Policy instruments | 0.969 | 37 |
+| Issue areas | 0.932 | 37 |
+| Specificity | 1 | 37 |
+| Evidence type | 0.914 | 37 |
+| Policy categories | 0.934 | 37 |
+| Policy positions | 0.943 | 20 |
 
 ## 10. Limitations
 
 - Sample size: 15 races and 36 candidates; findings describe these races, not all 2026 contests.
 - Search-based checks: 125 claims were last checked by comparing other published reports on the web, not the primary source; these are at most Medium confidence.
 - Relayed primary-source checks: primary sources were opened by the project owner through ChatGPT, not directly by the build environment; each relay and decision is kept in documents/chatgpt-verification so it can be audited.
-- Coding: 98 of 98 records have AI-drafted coding not yet reviewed by a person, and inter-coder reliability has not yet been measured.
+- Coding: no person has reviewed the codes. By the project owner's decision the AI draft was checked by an independent, blind AI recode with AI adjudication of disagreements (documents/coding-review/adjudication-log.csv); agreement between two AI coders can overstate accuracy because their errors may be correlated.
 - Election results: 14 of 14 results still show unofficial figures until certified figures are entered.
 - Sparse coverage: candidates who said little about AI have few records; that sparseness is recorded rather than filled in, and is itself a finding about salience.
 - Party lines: built from leaders' statements and actions (the Trump administration; incoming Democratic congressional leaders), so they simplify parties with internal disagreement.

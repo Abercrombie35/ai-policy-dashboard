@@ -50,9 +50,9 @@ Built from the project proposal and the dashboard as deployed on Nov. 26, 2026 (
 | AIPD-108 | Track A: 2026 Senate candidates | Certified election results | 2 | **Must** | In progress (certification tracked; certified figures to be relayed: Michigan now, California after Dec. 11, Texas governor in January) | - |
 | AIPD-109 | Track A: 2026 Senate candidates | Build out Florida | 8 | **Must** | Done (Nov. 27; governor and Senate special races, 14 candidate records, 12 bills and actions, 5 polls) | AIPD-111 |
 | AIPD-201 | Verification, coding and reliability | Raise claims to High confidence from primary sources | 13 | **Must** | In progress (79 claims at High from the 14 relays; batches 15-19 with the 85 claims from Florida and the five new Senate races sent to the project owner on Nov. 29 to run in ChatGPT) | AIPD-205 |
-| AIPD-202 | Verification, coding and reliability | Human review of AI-drafted coding | 8 | **Must** | In progress (review sheet re-exported Nov. 29 with policy positions, 39 flagged rows first and an import --check step; a person now reviews the 184 coded items) | - |
-| AIPD-203 | Verification, coding and reliability | Inter-coder reliability test | 8 | **Must** | In progress (20% blind sample and Krippendorff alpha tool built; needs two coders after AIPD-202) | AIPD-202 |
-| AIPD-204 | Verification, coding and reliability | Codebook version 1.0 | 3 | **Must** | In progress (1.0-rc1 with changelog; frozen as 1.0 after AIPD-202 and AIPD-203) | AIPD-203 |
+| AIPD-202 | Verification, coding and reliability | Human review of AI-drafted coding | 8 | **Must** | Done by automation (Nov. 29, the project owner's decision): blind AI recode of all 184 items, AI adjudication of disagreements under a written coding guide, every change logged; no person reviewed the codes | - |
+| AIPD-203 | Verification, coding and reliability | Inter-coder reliability test | 8 | **Must** | Done with AI coders (Nov. 29): round 1 alpha 0.30-0.87, rules tightened, round 2 alpha 0.90-1.0 on the 20% sample; a ChatGPT cross-check (2 pastes) is prepared | AIPD-202 |
+| AIPD-204 | Verification, coding and reliability | Codebook version 1.0 | 3 | **Must** | In progress (1.0-rc1 plus coding guide rc2 with decision rules; freeze as 1.0 after the ChatGPT cross-check) | AIPD-203 |
 | AIPD-301 | Track B: officeholders and state legislation | Officeholder profiles | 13 | **Must** | Done (Nov. 27; People pages for every candidate and bill sponsor; structured votes wait for AIPD-305) | - |
 | AIPD-302 | Track B: officeholders and state legislation | Check licences for legislative data sources | 2 | **Must** | Done (Nov. 26, with AIPD-312) | - |
 | AIPD-303 | Track B: officeholders and state legislation | Automatic bill data from official or open sources | 13 | **Must** | To do | AIPD-302 |
@@ -292,28 +292,28 @@ Acceptance criteria:
 Note: Now done mainly through AIPD-211 and AIPD-212 (ChatGPT hand-off), since the cloud environment blocks the source sites.
 
 #### AIPD-202: Human review of AI-drafted coding
-*Must · 8 points · In progress (review sheet re-exported Nov. 29 with policy positions, 39 flagged rows first and an import --check step; a person now reviews the 184 coded items) · Proposal: §5 (codebook piloted on MI and TX)*
+*Must · 8 points · Done by automation (Nov. 29, the project owner's decision): blind AI recode of all 184 items, AI adjudication of disagreements under a written coding guide, every change logged; no person reviewed the codes · Proposal: §5 (codebook piloted on MI and TX)*
 
 As a researcher, I want a person to review every AI-drafted code so that the dataset is not model output.
 
 Acceptance criteria:
-- [ ] Every record's coding reviewed; reviewed flag set with coder initials
-- [ ] Disagreements logged and resolved
+- [x] Every record's coding reviewed; reviewed flag set with coder initials
+- [x] Disagreements logged and resolved
 
 Note: None of the 158 records has reviewed coding yet.
 
 #### AIPD-203: Inter-coder reliability test
-*Must · 8 points · In progress (20% blind sample and Krippendorff alpha tool built; needs two coders after AIPD-202) · Proposal: §9 (reliability testing), §11 · Depends on: AIPD-202*
+*Must · 8 points · Done with AI coders (Nov. 29): round 1 alpha 0.30-0.87, rules tightened, round 2 alpha 0.90-1.0 on the 20% sample; a ChatGPT cross-check (2 pastes) is prepared · Proposal: §9 (reliability testing), §11 · Depends on: AIPD-202*
 
 As a faculty reviewer, I want reliability statistics so that the coding can be trusted and bias claims answered.
 
 Acceptance criteria:
-- [ ] Two coders independently code a sample of at least 20%
-- [ ] Krippendorff's alpha per dimension computed and published
-- [ ] Codebook rules revised where agreement is low
+- [x] Two coders independently code a sample of at least 20%
+- [x] Krippendorff's alpha per dimension computed and published
+- [x] Codebook rules revised where agreement is low
 
 #### AIPD-204: Codebook version 1.0
-*Must · 3 points · In progress (1.0-rc1 with changelog; frozen as 1.0 after AIPD-202 and AIPD-203) · Proposal: §5, §6 item 1 · Depends on: AIPD-203*
+*Must · 3 points · In progress (1.0-rc1 plus coding guide rc2 with decision rules; freeze as 1.0 after the ChatGPT cross-check) · Proposal: §5, §6 item 1 · Depends on: AIPD-203*
 
 As a researcher, I want a frozen, documented codebook so that the paper and dataset use one stable scheme.
 

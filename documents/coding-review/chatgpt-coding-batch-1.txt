@@ -143,8 +143,10 @@ Descriptions from the codebook:
 - `ai-workers` (Workers and the AI economy): Jobs, training and sharing the gains from AI.
 - `ai-innovation` (Innovation and public investment): Public funding and support for AI development.
 
-Rules: Data center items take `dc-` categories; other AI items take `ai-`
-categories; an item covering both takes both. `dc-moratorium` for any pause, moratorium or ban on new data centers;
+Rules: a record sits in one policy area, or both: the areas of its policy positions; with no positions, the data center
+area if it has the `energy-data-centers` issue area, otherwise general AI. Choose categories only from its area(s):
+`dc-` categories in the data center area, `ai-` categories in general AI. An item covering both areas takes both
+only when its positions span both. `dc-moratorium` for any pause, moratorium or ban on new data centers;
 `ai-preemption` whenever the item is about federal versus state authority over AI.
 
 ## Policy positions (candidate records only; zero or more)

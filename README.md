@@ -304,6 +304,9 @@ Key files:
 - src/lib/drafts.jsx: the drafts switch. Set SHOW_DRAFTS_BY_DEFAULT to change
   the default.
 - tools/validate-data.mjs: the data checks.
+- tools/coding_review.py: the coding check (AIPD-202, AIPD-203). By the project owner's decision the AI-drafted codes
+  were checked by an independent blind AI recode, AI adjudication of disagreements under documents/coding-review/
+  coding-guide.md, and two rounds of Krippendorff's alpha; no person reviewed them. See documents/coding-review/README.md.
 - tools/make_chatgpt_batches.py: writes the next ChatGPT verification batches for every claim not yet checked
   against its primary source; tools/import_chatgpt.py imports the replies (AIPD-201, AIPD-212).
 - tools/build-state-paths.mjs: regenerates the map shapes from us-atlas (U.S.

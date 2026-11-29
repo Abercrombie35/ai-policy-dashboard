@@ -133,9 +133,16 @@ p();
 p('## 9. Reliability');
 p();
 const relPath = new URL('../documents/coding-review/reliability-results.json', import.meta.url).pathname;
+const round1Path = new URL('../documents/coding-review/reliability-round1.json', import.meta.url).pathname;
+if (existsSync(round1Path)) {
+  const r1 = JSON.parse(readFileSync(round1Path, 'utf8'));
+  p(`Round 1, ${r1.date}: ${r1.items} items. ${r1.coderDescription || ''} Agreement was low on regulatory orientation and evidence type, so the coding guide's rules for those dimensions were tightened (revision rc2) and every disagreement was adjudicated under the revised rules (documents/coding-review/adjudication-log.csv).`);
+  p();
+  table(['Dimension', "Krippendorff's alpha", 'Items'], Object.values(r1.dimensions).map((d) => [d.label, d.alpha ?? 'n/a', d.units]));
+}
 if (existsSync(relPath)) {
   const rel = JSON.parse(readFileSync(relPath, 'utf8'));
-  p(`Inter-coder reliability, ${rel.date}: ${rel.coders} coders, ${rel.items} items. ${rel.coderDescription ? rel.coderDescription + ' ' : ''}${rel.method}`);
+  p(`Inter-coder reliability, ${rel.date}: ${rel.coders} coders, ${Math.max(...Object.values(rel.dimensions).map((d) => d.units))} items coded by both. ${rel.coderDescription ? rel.coderDescription + ' ' : ''}${rel.method}`);
   p();
   table(['Dimension', "Krippendorff's alpha", 'Items coded by 2+ coders'], Object.values(rel.dimensions).map((d) => [d.label, d.alpha ?? 'n/a', d.units]));
 } else {

@@ -3,6 +3,18 @@
 The codebook is `src/data/codebook.json`. The Methodology page shows it, and the dataset downloads include it. Every
 record's coding uses the version listed here. The validator rejects any value that is not in the codebook.
 
+## Coding guide rc2 (2026-11-29)
+
+- New `documents/coding-review/coding-guide.md`: decision rules for every dimension (the codebook itself lists
+  categories by label only).
+- After round 1 of the reliability test (AI draft against a blind AI recode of all 184 items: alpha 0.30 for
+  regulatory orientation, 0.61 for evidence type, 0.64 for instruments), seven ordered rules were added for
+  regulatory orientation and the evidence-type definitions were tightened. `federal` now means the national
+  government in any country (France's national law was coded `state` in some items and `international` in others).
+- Categories must match the record's policy area (the site's existing rule, now written down).
+- Round 2 (final codes against a fresh blind AI coder on the 20% sample, under rc2): alpha 0.90 to 1.0 on every
+  dimension. Both coders are AI models; a cross-check by a coder from another company (ChatGPT) is prepared.
+
 ## 1.0-rc1 (Nov. 27, 2026): release candidate
 
 This is the scheme as it is used across Michigan, Texas, Connecticut and California, and France (2027). It is not yet

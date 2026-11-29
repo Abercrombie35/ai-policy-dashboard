@@ -188,7 +188,12 @@ def blind():
     with open(os.path.join(OUT, 'blind-items.json'), 'w') as f:
         json.dump(data, f, indent=1, ensure_ascii=False)
     head = ['id', 'text', 'source_url'] + [d['id'] for d in DIMS] + ['categories', 'stances', 'coder_initials']
-    with open(os.path.join(OUT, 'coders', 'ai-draft.csv'), 'w', newline='') as f:
+    draft_path = os.path.join(OUT, 'coders', 'ai-draft.csv')
+    if os.path.exists(draft_path) or any((rec['coding'].get('check') or {}) for _, _, rec, _, _ in items()):
+        # Never overwrite the snapshot of the original AI draft: once checked, the data holds the final codes.
+        print(f'Wrote blind-items.json ({len(data)} items, no codes); kept the existing draft snapshot.')
+        return
+    with open(draft_path, 'w', newline='') as f:
         w = csv.writer(f)
         w.writerow(head)
         for _, key, rec, _, text in items():
@@ -699,6 +704,9 @@ if __name__ == '__main__':
         blind()
     elif cmd == 'merge-parts':
         merge_parts(sys.argv[2:])
+    elif cmd == 'merge-sample':
+        # merge-sample OUT.csv INITIALS part.json ...  (a coder who coded only some items, e.g. the reliability sample)
+        merge_parts(sys.argv[4:], out_name=sys.argv[2], initials=sys.argv[3], require_all=False)
     elif cmd == 'snapshot':
         snapshot(sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else 'FINAL')
     elif cmd == 'summary':
