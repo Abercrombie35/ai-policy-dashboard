@@ -1,0 +1,369 @@
+You are an independent coder for a research dataset on AI policy. Code each item below with the coding guide. Code only from each item's own fields: do not browse the web or use outside knowledge. Apply the rules exactly and use only the ids they give.
+
+Reply with ONLY one JSON code block: an array with one object per item, in the same order, exactly in this shape:
+{"id": "...", "regulatoryOrientation": "one id", "levelOfGovernment": ["ids"], "instruments": ["ids, may be empty"], "issueAreas": ["ids"], "specificity": "one id", "evidenceType": "one id", "categories": ["ids"], "stances": {"question id": "option id"}, "note": "at most 20 words"}
+Use "stances": {} when the item takes no position, and always for a "bill or official action".
+
+=== CODING GUIDE ===
+# Coding guide (decision rules for codebook 1.0-rc1)
+
+The codebook lists each dimension's categories by label. This guide adds the decision rules a coder (person or model)
+applies to one item: a candidate record (what a candidate said, proposed or did) or a bill (a bill, law or official
+action). Code only what the item's own text supports. Do not use outside knowledge of the politician.
+
+## Regulatory orientation (one value)
+
+The item's overall stance on regulating AI or data centers.
+
+- `precautionary`: puts preventing harm first. Favours binding limits, pauses or moratoriums, strict preconditions,
+  strong liability, or public control, even at the cost of slower development or buildout.
+- `balanced`: supports development or buildout **and** specific, targeted safeguards. Examples: build data centers but
+  make them pay their own power costs; ban a few specific harmful uses while promoting AI.
+- `innovation-first`: puts speed, growth and competitiveness first. Opposes or minimises new rules, prefers voluntary
+  approaches, deregulation or faster permitting, or backs preemption mainly to lift burdens on industry.
+- `unclear`: the item does not reveal an orientation (purely descriptive, procedural or mixed without a lean).
+
+A bill or record about one narrow harm (for example deepfakes or child safety) is `balanced` unless it also rejects
+development or argues against regulation generally.
+
+## Level of government (several allowed)
+
+The level or levels at which the item's policy acts or that it is directed at.
+
+- `federal`: the national government. In the U.S., Congress, federal agencies and the President; abroad, the national
+  parliament and government (for France, French national law and the French state).
+- `state`: sub-national government: U.S. states (legislature, governor, agencies, attorney general) and local
+  governments (counties, cities, utilities commissions).
+- `international`: the EU, international agreements and bodies, or relations with other countries.
+- `preemption`: the item takes a position on whether national law should override state AI laws (for or against).
+  Add it alongside the level(s) above.
+
+## Policy instruments (several allowed; may be empty)
+
+The policy tools the item proposes, enacts, uses or explicitly argues about. Leave empty for general rhetoric with
+no tool.
+
+- `disclosure`: labelling, transparency, notices, reporting duties, public disclosure (including data center energy and
+  water reporting, and studies the government must publish).
+- `audits`: testing, evaluations, risk or impact assessments, audits.
+- `liability`: legal liability and enforcement: penalties, private rights of action, lawsuits, criminal offences,
+  attorney-general investigations or enforcement against harms.
+- `licensing`: a licence, permit, certification or government approval required before developing, deploying, selling
+  or connecting (including export licences and approval of grid connections).
+- `bans`: prohibitions of specific uses, products or conduct, and moratoriums, pauses, freezes or halts (including
+  pauses on new data centers or on grid connections).
+- `funding`: public money: grants, investment, subsidies, tax incentives (granting or repealing them), training or
+  research programmes.
+- `procurement`: rules for how government buys or uses AI.
+- `voluntary-standards`: voluntary commitments, industry standards, frameworks, pledges, codes of conduct.
+
+## Issue areas (several allowed; at least one)
+
+- `safety`: risks from AI systems in general: frontier or high-risk models, catastrophic risk, reliability, broad AI
+  governance.
+- `labor`: jobs, wages, unions, retraining, employment effects (including job promises from data centers).
+- `privacy`: personal data, surveillance, biometrics, use of a person's name, image or likeness.
+- `child-safety`: minors, chatbots and children, child sexual abuse material.
+- `deepfakes-elections`: deepfakes and synthetic media, election integrity.
+- `discrimination`: bias, civil rights, algorithmic discrimination.
+- `national-security-china`: defence, competition with China, export controls, foreign adversaries, security of
+  infrastructure.
+- `energy-data-centers`: data centers, electricity prices and the grid, water use, energy supply.
+- `innovation-competitiveness`: economic growth, investment, competitiveness, research, "winning the AI race".
+
+## Specificity (one value)
+
+- `general-rhetoric`: broad concern, praise or attack with no stated policy principle ("AI threatens our kids", an
+  attack on an opponent's ties to tech companies).
+- `stated-principle`: a position on what policy should be, without a specific mechanism ("data centers should pay
+  their own way", "states must keep the right to regulate AI").
+- `concrete-proposal`: a specific proposal that is not (yet) an official act: a platform plan, a call for a named law,
+  moratorium, rule or programme, or a campaign pledge with a mechanism.
+- `legislative-action`: an official act by an officeholder or government: introducing, sponsoring or co-sponsoring a
+  bill, a recorded vote, signing or vetoing, an executive order, an official directive or letter, an
+  attorney-general action, or an enacted law. Bills in the legislation list are `legislative-action`, except an
+  official's statement or announced proposal with no bill, which is coded by its content (usually `concrete-proposal`
+  or `stated-principle`).
+
+## Evidence type (one value)
+
+What the claim rests on.
+
+- `direct-quote`: the person's own words, quoted, or their own campaign page, post or release in their own words.
+- `reported`: a summary from news or other third-party reports.
+- `voting-record`: a recorded vote.
+- `bill`: legislation or an official government document: bill text or status, an executive order, an official letter,
+  directive or release.
+- `questionnaire`: a response to a questionnaire.
+
+## Policy categories (several allowed; at least one)
+
+Descriptions from the codebook:
+
+- `dc-moratorium` (Moratoriums and bans): Pauses or prohibitions on new data centers.
+- `dc-ratepayer` (Electricity costs and grid): Making data centers pay for their power and grid upgrades, surcharges, bring-your-own-power rules.
+- `dc-tax-incentives` (Tax breaks): Repealing, limiting or opposing tax incentives for data centers.
+- `dc-local-control` (Siting and local control): Local votes, local approval and where data centers may be built.
+- `dc-water-environment` (Water and environment): Water use, cooling and environmental limits.
+- `dc-economy-jobs` (Investment and jobs): Data centers as economic development: investment, jobs and union standards.
+- `dc-permitting` (Permitting and faster buildout): Speeding up permits and construction.
+- `dc-security` (Security and foreign technology): Security rules for data centers, including limits on foreign technology.
+- `dc-transparency` (Disclosure and studies): Reporting duties and studies of data center impacts.
+- `ai-comprehensive` (Broad AI governance laws): Laws setting rules across many AI uses, such as Texas TRAIGA or Connecticut SB 5.
+- `ai-frontier-safety` (Frontier and high-risk AI safety): Licensing, testing, impact assessments, whistleblower protections or freezes for powerful or high-risk AI.
+- `ai-child-safety` (Children, chatbots and online safety): Protections for minors and rules for AI chatbots.
+- `ai-deepfakes` (Deepfakes): Election deepfakes and AI-generated intimate images.
+- `ai-privacy-surveillance` (Privacy and surveillance): Consumer privacy and limits on AI surveillance, including in the workplace.
+- `ai-copyright` (Copyright and creators): Training-data disclosure, copyright compliance and compensation for creators.
+- `ai-sovereignty` (Digital sovereignty and European champions): Control over AI and cloud infrastructure, support for European AI companies, public AI investment for sovereignty.
+- `ai-chips-china` (Chips and China): Export controls and chip security.
+- `ai-national-security` (National security and defense): Cybersecurity, defense uses of AI and security-focused international coordination (chip export rules are under Chips and China).
+- `ai-preemption` (Federal vs. state authority): Who may regulate AI: preemption of state laws or protection of state power.
+- `ai-consumer-protection` (Consumer protection and enforcement): Enforcement against AI companies under consumer-protection law.
+- `ai-workers` (Workers and the AI economy): Jobs, training and sharing the gains from AI.
+- `ai-innovation` (Innovation and public investment): Public funding and support for AI development.
+
+Rules: Data center items take `dc-` categories; other AI items take `ai-`
+categories; an item covering both takes both. `dc-moratorium` for any pause, moratorium or ban on new data centers;
+`ai-preemption` whenever the item is about federal versus state authority over AI.
+
+## Policy positions (candidate records only; zero or more)
+
+Code a position on a question only when this record itself takes one. Bills carry no positions.
+
+- `preemption`: `supports-preemption` (national rules should displace state AI laws), `mixed` (a national floor with
+  room for states, or conflicting signals), `opposes-preemption` (states keep the power to regulate AI).
+- `data-centers`: `accelerate` (faster permitting or incentives; opposition seen as a threat to competitiveness),
+  `conditional` (allowed if conditions on costs, local say, water, security or jobs are met), `pause` (halt new data
+  centers or their grid connections until rules are in place).
+- `chip-sales-china`: `allow-sales` (permit sales, for example under licences or a revenue share), `restrict-sales`
+  (tighter export controls).
+- `safety-rules`: `voluntary` (voluntary commitments and industry standards), `targeted-binding` (specific prohibitions,
+  disclosure duties or enforcement against specific harms), `broad-binding` (testing, audits, liability or licensing
+  across AI developers), `pause-or-public-control` (freeze powerful AI development or put AI under public ownership or
+  control).
+- `harmful-content`: `supports-rules` (backs legal limits or enforcement against harmful AI content: sexual deepfakes,
+  harms to children, election deepfakes), `opposes-rules`.
+- `workers`: `retraining-led` (upskilling and retraining, no new protections), `active-protections` (job or union
+  standards, surveillance limits, sharing AI gains with workers).
+
+=== ITEMS (JSON) ===
+[
+ {
+  "id": "ca-2025-ab621",
+  "kind": "bill or official action",
+  "place": "CA",
+  "number": "AB 621",
+  "title": "Deepfake pornography: wider civil liability",
+  "session": "2025-2026",
+  "sponsors": "Rebecca Bauer-Kahan (Democratic)",
+  "status": "enacted",
+  "statusNote": "Signed Oct. 13, 2025.",
+  "text": "Expands California's civil remedies for nonconsensual sexually explicit deepfakes, including claims for depicted minors and against those who knowingly facilitate or recklessly aid the conduct, such as services that keep deepfake pornography sites running.",
+  "source": "Governor Newsom signs bills to further strengthen California's leadership in protecting children online (Oct. 13, 2025)"
+ },
+ {
+  "id": "ca-2026-ab1331",
+  "kind": "bill or official action",
+  "place": "CA",
+  "number": "AB 1331",
+  "title": "Limits on workplace surveillance",
+  "session": "2025-2026 session",
+  "sponsors": "Sade Elhawary (Democratic)",
+  "status": "enacted",
+  "statusNote": "Signed Sept. 30, 2026.",
+  "text": "Limits employers' use of AI-powered workplace surveillance, including restrictions on surveillance in workplace bathrooms.",
+  "source": "Office of the Governor of California: Governor Newsom signs more first-in-the-nation AI worker protections (Sept. 30, 2026)"
+ },
+ {
+  "id": "ca-2026-sb1168",
+  "kind": "bill or official action",
+  "place": "CA",
+  "number": "SB 1168",
+  "title": "Data centers: rate structures",
+  "session": "2025-2026 session",
+  "sponsors": "Jerry McNerney (Democratic)",
+  "status": "enacted",
+  "statusNote": "Signed Sept. 21, 2026 (Chapter 440 of 2026).",
+  "text": "Requires the Public Utilities Commission to assess options for rate structures that address the rate impacts of data centers (grid costs, buying power to serve added load, pressure on household rates). It does not itself set prices.",
+  "source": "California Senate: Summary of chaptered and vetoed legislation, 2026"
+ },
+ {
+  "id": "ca-2026-sb887",
+  "kind": "bill or official action",
+  "place": "CA",
+  "number": "SB 887",
+  "title": "No exemption from environmental review for data centers",
+  "session": "2025-2026 session",
+  "sponsors": "Steve Padilla (Democratic)",
+  "status": "enacted",
+  "statusNote": "Passed the Senate 30-8 and the Assembly 59-11; signed Sept. 21, 2026.",
+  "text": "Prevents data centers from skipping the state-mandated environmental review for new projects. The package also requires developers to disclose projected water use and pay for water supply upgrades.",
+  "source": "Sen. Steve Padilla: Nation-leading data center regulations signed into law (Sept. 21, 2026)"
+ },
+ {
+  "id": "cr-ak-sen-peltola-1",
+  "kind": "candidate record",
+  "candidate": "Mary Peltola",
+  "party": "Democratic",
+  "office": "U.S. Senate",
+  "place": "AK",
+  "date": "2026-11",
+  "text": "Newsweek reported that Peltola has emphasized that local communities should have a voice in decisions on data centers and that data centers should pay their own way.",
+  "source": "Newsweek: Alaska could become more unwelcoming to data centers (Nov. 2026)"
+ },
+ {
+  "id": "cr-ca-gov-hilton-1",
+  "kind": "candidate record",
+  "candidate": "Steve Hilton",
+  "party": "Republican",
+  "office": "Governor",
+  "place": "CA",
+  "date": "2026-08-15",
+  "text": "His AI plan argues against \"sweeping, preemptive regulation on evolving technologies\" and would limit new AI rules to children's safety, fraud prevention and intellectual property.",
+  "source": "Tech Times: California governor race 2026, Becerra and Hilton split sharply on AI regulation"
+ },
+ {
+  "id": "cr-ct-gov-lamont-5",
+  "kind": "candidate record",
+  "candidate": "Ned Lamont",
+  "party": "Democratic",
+  "office": "Governor",
+  "place": "CT",
+  "date": "2026-09-07",
+  "text": "Said Connecticut is open to IT infrastructure but there is \"no place\" for massive data centers in the state, because they would raise residents' electric rates; proposals that bring their own water and electricity could be considered case by case, after review by the Public Utilities Regulatory Authority, with towns deciding.",
+  "source": "WSHU: Lamont says no to big data centers in CT"
+ },
+ {
+  "id": "cr-ct-house04-goldstein-1",
+  "kind": "candidate record",
+  "candidate": "Michael Goldstein",
+  "party": "Republican",
+  "office": "U.S. House (CT-4)",
+  "place": "CT",
+  "date": "2026-02-07",
+  "text": "In a campaign email, argued the country faces an electricity problem driven by data centers, AI computing and electrification mandates.",
+  "source": "Political Emails archive: The Goldstein Substack, \"Why Connecticut Republicans should care about congressional elections\""
+ },
+ {
+  "id": "cr-fl-gov-donalds-1",
+  "kind": "candidate record",
+  "candidate": "Byron Donalds",
+  "party": "Republican",
+  "office": "Governor",
+  "place": "FL",
+  "date": "2026-02-17",
+  "text": "In a Fox Business appearance, Donalds said parents and the state of Florida should lead decisions on regulating AI, and that protecting children and making sure parents know what their children are doing with AI tools is the top priority.",
+  "source": "Floridian Press: Byron Donalds Says Parents, Florida Should Lead Regulation of AI (Feb. 17, 2026)"
+ },
+ {
+  "id": "cr-fl-gov-jolly-3",
+  "kind": "candidate record",
+  "candidate": "David Jolly",
+  "party": "Democratic",
+  "office": "Governor",
+  "place": "FL",
+  "date": "2026-07-22",
+  "text": "Jolly credited Gov. DeSantis for examining AI's effect on children, saying that until it is known AI cannot convince a young person to self-harm, \"we need to pump the brakes.\" Reports say he has raised concerns about chatbots' effects on teenagers.",
+  "source": "Floridian Press: David Jolly Details Moratorium on Data Centers, Attacks Donalds on Issue (July 2026)"
+ },
+ {
+  "id": "cr-fl-sen-nixon-1",
+  "kind": "candidate record",
+  "candidate": "Angie Nixon",
+  "party": "Democratic",
+  "office": "U.S. Senate (special)",
+  "place": "FL",
+  "date": "2026-10",
+  "text": "Nixon called for a moratorium on new data centers until more research is done and federal safeguards exist, telling Inside Climate News \"There needs to be a moratorium\" and \"You cannot build any more data centers\"; she also wants communities to receive economic benefits where data centers are built.",
+  "source": "Inside Climate News: Data Centers, Power Bills, Hurricanes: What's at Stake for the Environment in Florida's Senate Race (Oct. 27, 2026)"
+ },
+ {
+  "id": "cr-fr-melenchon-2",
+  "kind": "candidate record",
+  "candidate": "Jean-Luc Mélenchon",
+  "party": "La France Insoumise (LFI)",
+  "office": "President",
+  "place": "FR",
+  "date": "2026-06-01",
+  "text": "His movement's parliamentary groups (June 1, 2026) proposed \"a large public hub for digital technology and AI\" and described data centers, computing and cloud as infrastructure as strategic as energy, transport and telecoms; his own 2027 programme proposes a public cloud of interconnected public data centers.",
+  "source": "La France insoumise: Choose France, Macron transforme la France en colonie numérique des géants de l'IA (June 1, 2026)"
+ },
+ {
+  "id": "cr-fr-philippe-2",
+  "kind": "candidate record",
+  "candidate": "Édouard Philippe",
+  "party": "Horizons",
+  "office": "President",
+  "place": "FR",
+  "date": "2026-06",
+  "text": "His campaign programme aims to make Europe a sovereign digital power, including in AI. At VivaTech in June 2026 he reportedly made AI sovereignty a central theme, which Ecostylia called an early credibility test of his campaign.",
+  "source": "Ecostylia: At VivaTech, Edouard Philippe turns AI sovereignty into an early credibility test"
+ },
+ {
+  "id": "cr-ia-sen-hinson-1",
+  "kind": "candidate record",
+  "candidate": "Ashley Hinson",
+  "party": "Republican",
+  "office": "U.S. Senate",
+  "place": "IA",
+  "date": "2026-03-20",
+  "text": "In an op-ed, Hinson argued that Washington's AI decisions will shape the world children grow up in, said AI risks should be scrutinized as carefully as its benefits are celebrated, and questioned whether current export controls go far enough to keep advanced AI chips away from China. She called for smart policy, strong enforcement and a ready workforce.",
+  "source": "Ashley Hinson campaign: Op-Ed: Congress needs to ensure that the AI future belongs to our kids, not to Beijing (Mar. 20, 2026)"
+ },
+ {
+  "id": "cr-ks-sen-marshall-1",
+  "kind": "candidate record",
+  "candidate": "Roger Marshall",
+  "party": "Republican",
+  "office": "U.S. Senate",
+  "place": "KS",
+  "date": "2026-07-22",
+  "text": "At a Semafor event, Marshall said he supports the local data center moratoriums adopted by several dozen Kansas counties and that such decisions belong at the local level. He did not endorse a statewide moratorium like New York's but left open congressional action on national-security aspects of AI infrastructure.",
+  "source": "Semafor: Republican senator rails against AI data centers (July 22, 2026)"
+ },
+ {
+  "id": "cr-ks-sen-marshall-3",
+  "kind": "candidate record",
+  "candidate": "Roger Marshall",
+  "party": "Republican",
+  "office": "U.S. Senate",
+  "place": "KS",
+  "date": "2026-10-16",
+  "text": "Marshall said Kansans are \"on fire\" over data centers and called for keeping the U.S. ahead of China on AI while setting guardrails on the facilities.",
+  "source": "KCUR/Kansas Reflector: Where Marshall and Hamilton stand on everyday issues (Oct. 16, 2026)"
+ },
+ {
+  "id": "cr-me-sen-jackson-1",
+  "kind": "candidate record",
+  "candidate": "Troy Jackson",
+  "party": "Democratic",
+  "office": "U.S. Senate",
+  "place": "ME",
+  "date": "2026-06-04",
+  "text": "In an \"Agency over AI\" plan released as a candidate for governor, Jackson proposed requiring AI companies that bring data centers to Maine to build their own power sources and pay for grid upgrades, and pledged to regulate data centers so they don't \"raise power bills, drain the local water supply or make nearby homes unlivable.\" He said he would have signed the vetoed LD 307 moratorium.",
+  "source": "Spectrum News Maine: Jackson says AI, 'tech billionaires' will face scrutiny in Maine if he's elected governor (June 4, 2026)"
+ },
+ {
+  "id": "cr-me-sen-jackson-2",
+  "kind": "candidate record",
+  "candidate": "Troy Jackson",
+  "party": "Democratic",
+  "office": "U.S. Senate",
+  "place": "ME",
+  "date": "2026-06-04",
+  "text": "The same plan would strip state contracts and tax breaks from major employers that attribute mass layoffs to AI, and called for safeguards against AI replacing Maine workers and for transparency when state government uses AI.",
+  "source": "Spectrum News Maine: Jackson says AI, 'tech billionaires' will face scrutiny in Maine if he's elected governor (June 4, 2026)"
+ },
+ {
+  "id": "cr-mi-gov-james-4",
+  "kind": "candidate record",
+  "candidate": "John James",
+  "party": "Republican",
+  "office": "Governor",
+  "place": "MI",
+  "date": "2026-10-29",
+  "text": "At an Oct. 29 campaign stop in Bay County, said: \"No new data centers until we have a plan to protect our communities,\" naming five concerns: local control, water, electricity bills, pollution, and building on brownfields rather than farmland.",
+  "source": "WNEM: John James says no new data centers until plan to protect communities"
+ }
+]

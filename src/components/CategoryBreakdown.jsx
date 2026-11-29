@@ -93,7 +93,7 @@ function CategoryBreakdown({ domainId, state, showByState = !state }) {
       <p className="fine-print">
         Counts of candidate statements, candidate proposals and official actions, and bills. Each record counts once, under
         its first category in this area. Bills count as proposed, by their sponsors' parties (both parties = bipartisan;
-        other or unrecorded sponsors = other). Categories were assigned by an AI model and have not been reviewed.
+        other or unrecorded sponsors = other). Categories were assigned by an AI model and checked by a second, independent AI coding (no person has reviewed it).
       </p>
     </div>
   );

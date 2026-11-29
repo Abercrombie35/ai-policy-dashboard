@@ -135,7 +135,7 @@ p();
 const relPath = new URL('../documents/coding-review/reliability-results.json', import.meta.url).pathname;
 if (existsSync(relPath)) {
   const rel = JSON.parse(readFileSync(relPath, 'utf8'));
-  p(`Inter-coder reliability, ${rel.date}: ${rel.coders} coders, ${rel.items} items. ${rel.method}`);
+  p(`Inter-coder reliability, ${rel.date}: ${rel.coders} coders, ${rel.items} items. ${rel.coderDescription ? rel.coderDescription + ' ' : ''}${rel.method}`);
   p();
   table(['Dimension', "Krippendorff's alpha", 'Items coded by 2+ coders'], Object.values(rel.dimensions).map((d) => [d.label, d.alpha ?? 'n/a', d.units]));
 } else {
@@ -149,7 +149,9 @@ p();
   `Sample size: ${races.length} races and ${candidates.length} candidates; findings describe these races, not all 2026 contests.`,
   `Search-based checks: ${byMethod['web search, other reports'] || 0} claims were last checked by comparing other published reports on the web, not the primary source; these are at most Medium confidence.`,
   'Relayed primary-source checks: primary sources were opened by the project owner through ChatGPT, not directly by the build environment; each relay and decision is kept in documents/chatgpt-verification so it can be audited.',
-  `Coding: ${research.length - reviewed} of ${research.length} records have AI-drafted coding not yet reviewed by a person, and inter-coder reliability has not yet been measured.`,
+  (research.some((r) => r.coding?.check?.method === 'ai-double-coded')
+    ? `Coding: no person has reviewed the codes. By the project owner's decision the AI draft was checked by an independent, blind AI recode with AI adjudication of disagreements (documents/coding-review/adjudication-log.csv); agreement between two AI coders can overstate accuracy because their errors may be correlated.`
+    : `Coding: ${research.length - reviewed} of ${research.length} records have AI-drafted coding not yet reviewed by a person, and inter-coder reliability has not yet been measured.`),
   `Election results: ${results.filter((r) => r.resultStatus !== 'certified').length} of ${results.length} results still show unofficial figures until certified figures are entered.`,
   'Sparse coverage: candidates who said little about AI have few records; that sparseness is recorded rather than filled in, and is itself a finding about salience.',
   'Party lines: built from leaders\' statements and actions (the Trump administration; incoming Democratic congressional leaders), so they simplify parties with internal disagreement.',

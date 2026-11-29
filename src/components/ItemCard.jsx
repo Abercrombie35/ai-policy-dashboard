@@ -63,7 +63,7 @@ export function CodingChips({ coding }) {
   return (
     <details className="coding">
       <summary>
-        Coding {coding.reviewed ? '(reviewed)' : '(AI-model draft, not reviewed)'}
+        Coding {coding.reviewed ? '(reviewed)' : coding.check?.method === 'ai-double-coded' ? '(AI-coded, checked by an independent AI recode; not reviewed by a person)' : '(AI-model draft, not reviewed)'}
       </summary>
       <ul>
         {chips.map((c) => (

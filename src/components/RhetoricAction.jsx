@@ -44,7 +44,8 @@ export default function RhetoricAction() {
         <a href="#/methods#rhetoric-action">The method</a>.
       </p>
       <div className="warning-panel" role="note">
-        Model-coded analysis: an AI model coded every record and no person has reviewed the coding yet. A politician with
+        Model-coded analysis: an AI model coded every record and a second, independent AI coding checked it; no person has
+        reviewed the coding. A politician with
         no official action in this dataset may still have acted; the dataset holds only what the research found and
         sourced. Of {rows.length} candidates in the tracked U.S. races, {acted.length} have at least one recorded action.
       </div>
