@@ -40,14 +40,19 @@
         }
       ],
       "publishedDate": "2026-09-16",
-      "lastVerified": "2026-11-26",
-      "confidence": "medium",
-      "version": 1,
+      "lastVerified": "2026-11-29",
+      "confidence": "high",
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-26",
           "note": "Entered from web search results on 2026-11-26; the pollster's page could not be opened from the build environment. Figures need checking against the pollster's release."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 13): confirmed, High confidence. Confirmed in Pew's table: 52% more concerned than excited overall, 49% of Republicans and 56% of Democrats (June 22-28, 2026; 3,488 adults)."
         }
       ],
       "context": "First time Democrats exceed Republicans on this measure (Democrats were 46% in 2023; Republicans down 10 points since 2023). Same survey: 75% of Democrats vs. 68% of Republicans expect AI to mean fewer jobs over the next 20 years."
@@ -86,14 +91,19 @@
         }
       ],
       "publishedDate": "2026-06-17",
-      "lastVerified": "2026-11-26",
-      "confidence": "medium",
-      "version": 1,
+      "lastVerified": "2026-11-29",
+      "confidence": "high",
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-26",
           "note": "Entered from web search results on 2026-11-26; the pollster's page could not be opened from the build environment. Figures need checking against the pollster's release."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 13): confirmed, High confidence. Confirmed in Pew's chart: 67% overall, 61% of Republicans and 74% of Democrats have little or no confidence in the U.S. government to regulate AI effectively (Feb. 17-23, 2026)."
         }
       ],
       "context": "Reversal since the 2024 survey, when 70% of Republicans and 54% of Democrats lacked confidence."
@@ -132,14 +142,19 @@
         }
       ],
       "publishedDate": "2026-06-17",
-      "lastVerified": "2026-11-26",
-      "confidence": "medium",
-      "version": 1,
+      "lastVerified": "2026-11-29",
+      "confidence": "high",
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-26",
           "note": "Entered from web search results on 2026-11-26; the pollster's page could not be opened from the build environment. Figures need checking against the pollster's release."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 13): confirmed, High confidence. Confirmed in the same Pew chart: 59% overall, 53% of Republicans and 65% of Democrats have little or no confidence in U.S. companies to develop and use AI responsibly (Feb. 17-23, 2026)."
         }
       ],
       "context": "In the 2024 survey the parties were even (60% of Republicans, 59% of Democrats lacked confidence). Party figures come from the data table of Pew's chart page as returned in search results."
@@ -177,15 +192,20 @@
           "url": "https://www.washingtontimes.com/news/2026/may/13/gallup-poll-7-10-americans-dont-want-ai-data-centers-near/"
         }
       ],
-      "publishedDate": "2026-05-12",
-      "lastVerified": "2026-11-26",
-      "confidence": "medium",
-      "version": 1,
+      "publishedDate": "2026-05-13",
+      "lastVerified": "2026-11-29",
+      "confidence": "low",
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-26",
           "note": "Entered from web search results on 2026-11-26; the pollster's page could not be opened from the build environment. Figures need checking against the pollster's release."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 13): partly confirmed, Low confidence. Partly confirmed: Gallup's release (published May 13, 2026, corrected from May 12) confirms 71% oppose a local AI data center (March 2-18 fieldwork), but the party figures (Democrats 75%, Republicans 63%, independents 74%) could not be read from its chart."
         }
       ],
       "context": "Favor: Democrats 23%, independents 24%, Republicans 34%. Strongly oppose: Democrats 56%, independents 48%, Republicans 39% (48% overall). Opponents cite energy use (18%) and utility-bill and cost-of-living worries; no party split found for those reasons. Same survey: 53% oppose a local nuclear plant."
@@ -199,7 +219,7 @@
       "population": "U.S. adults (American Trends Panel)",
       "sampleSize": 5023,
       "marginOfError": null,
-      "question": "Overall, would you say the increased use of artificial intelligence in daily life makes you feel more excited than concerned, more concerned than excited, or equally concerned and excited? (overall: 50% more concerned, 38% equally, 10% more excited)",
+      "question": "Overall, would you say the increased use of artificial intelligence in daily life makes you feel more excited than concerned, more concerned than excited, or equally concerned and excited? (overall: 50% more concerned)",
       "measure": "More concerned than excited about AI in daily life (2025)",
       "overall": 50,
       "byParty": {
@@ -224,14 +244,19 @@
         }
       ],
       "publishedDate": "2025-11-06",
-      "lastVerified": "2026-11-26",
-      "confidence": "medium",
-      "version": 1,
+      "lastVerified": "2026-11-29",
+      "confidence": "high",
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-26",
           "note": "Entered from web search results on 2026-11-26; the pollster's page could not be opened from the build environment. Figures need checking against the pollster's release."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 13): confirmed, High confidence. Confirmed in Pew's Nov. 6, 2025 report: 50% overall more concerned than excited, 50% of Republicans and 51% of Democrats (June 9-15, 2025; 5,023 adults). The other two answer shares, not checked, were removed from the question note."
         }
       ],
       "context": "Democrats up from 31% (2021) and 46% (2023); Republicans down 9 points since 2023."
@@ -240,10 +265,10 @@
       "id": "po-pew-6",
       "org": "Pew",
       "report": "Republicans, Democrats now equally concerned about AI in daily life, but views on regulation differ",
-      "fieldStart": null,
-      "fieldEnd": null,
+      "fieldStart": "2025-03-24",
+      "fieldEnd": "2025-03-30",
       "population": "U.S. adults (American Trends Panel)",
-      "sampleSize": null,
+      "sampleSize": 3605,
       "marginOfError": null,
       "question": "How much do you trust the U.S. to regulate the use of AI effectively? (share saying a lot or some trust; wording as reported; overall 44% trust, 47% do not)",
       "measure": "Trust the U.S. to regulate AI effectively (2025)",
@@ -270,17 +295,22 @@
         }
       ],
       "publishedDate": "2025-11-06",
-      "lastVerified": "2026-11-26",
-      "confidence": "medium",
-      "version": 1,
+      "lastVerified": "2026-11-29",
+      "confidence": "high",
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-26",
           "note": "Entered from web search results on 2026-11-26; the pollster's page could not be opened from the build environment. Figures need checking against the pollster's release."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 13): corrected, High confidence. Confirmed in Pew's Nov. 6, 2025 report: 44% overall trust the U.S. to regulate AI a lot or some (47% do not), 54% of Republicans and 36% of Democrats. Added the survey: March 24-30, 2025, 3,605 adults (Pew separates it from the June survey on concern)."
         }
       ],
-      "context": "Mirror image for the EU: 54% of Democrats vs. about a third of Republicans trust the EU to regulate AI. Field dates and sample are those of Pew's March 2025 ATP wave; linking this question to that wave is inferred from search summaries (Pew says the U.S. questions came from a March 2025 wave)."
+      "context": "Mirror image for the EU: 54% of Democrats vs. about a third of Republicans trust the EU to regulate AI. The U.S. trust questions come from Pew's March 24-30, 2025 survey."
     },
     {
       "id": "po-gallup-7",
@@ -291,7 +321,7 @@
       "population": "U.S. adults",
       "sampleSize": null,
       "marginOfError": null,
-      "question": "Should the government prioritize maintaining rules for AI safety and data security, even if it means developing AI capabilities at a slower rate, or prioritize developing AI capabilities as quickly as possible? (paraphrase from Gallup's text; 80% maintain rules, 9% speed, 11% unsure)",
+      "question": "Should the government prioritize maintaining rules for AI safety and data security, even if it means developing AI capabilities at a slower rate, or prioritize developing AI capabilities as quickly as possible? (paraphrase from Gallup's text; 80% maintain rules)",
       "measure": "Government should keep AI safety and data-security rules even if it slows AI development",
       "overall": 80,
       "byParty": {
@@ -311,18 +341,23 @@
           "url": "https://www.citizen.org/article/years-of-polling-show-overwhelming-voter-support-for-a-crackdown-on-ai/"
         }
       ],
-      "publishedDate": null,
-      "lastVerified": "2026-11-26",
-      "confidence": "medium",
-      "version": 1,
+      "publishedDate": "2025-09-16",
+      "lastVerified": "2026-11-29",
+      "confidence": "high",
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-26",
           "note": "Entered from web search results on 2026-11-26; the pollster's page could not be opened from the build environment. Figures need checking against the pollster's release."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 13): corrected, High confidence. Confirmed in Gallup's release of Sept. 16, 2025 (date added): 80% say the government should maintain rules for AI safety and data security, 88% of Democrats and 79% of Republicans and independents. The 9% and 11% shares, not checked, were removed from the question note; field dates were not checked."
         }
       ],
-      "context": "Publication date, field dates and sample size were not visible in search results; a Public Citizen memo dates the poll to September 2025. Same release: 97% say AI safety and security should be subject to rules; 54% favor U.S. government rules for AI companies; 72% want independent experts to run safety tests."
+      "context": "Published Sept. 16, 2025; field dates and sample size were not checked. Same release: 97% say AI safety and security should be subject to rules; 54% favor U.S. government rules for AI companies; 72% want independent experts to run safety tests."
     },
     {
       "id": "po-pew-8",
@@ -358,14 +393,19 @@
         }
       ],
       "publishedDate": "2025-04-03",
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-11-29",
       "confidence": "medium",
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-26",
           "note": "Entered from web search results on 2026-11-26; the pollster's page could not be opened from the build environment. Figures need checking against the pollster's release."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 13): confirmed, Medium confidence. Confirmed in Pew's April 3, 2025 report: Democrats (64%) are more likely than Republicans (55%) to worry the government will not go far enough regulating AI. The Aug. 12-18, 2024 field dates and exact wording were not checked, so Medium."
         }
       ],
       "context": "Pew's text gives the overall figure only as 'about six-in-ten' (vs. 56% of AI experts); one non-Pew aggregator (vop.org) cites 58% overall and 65% for Democrats, which does not match Pew's 64%, so overall left blank. Same report: 62% of adults have not too much or no confidence in government to regulate AI (Republicans 70%, Democrats 54%)."
