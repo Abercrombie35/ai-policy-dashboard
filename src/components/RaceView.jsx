@@ -6,6 +6,7 @@ import ProposalsPanel from './ProposalsPanel';
 import { RaceDeviation, RaceStances } from './Analysis';
 import { CheckNote } from './PolicyBox';
 import { VoterPriorities } from './OpinionCharts';
+import { RaceSalience } from './Salience';
 import { filterDrafts, placeOf, blocs, BLOC_IDS } from '../lib/data';
 import { useDrafts } from '../lib/drafts';
 import '../styles/RaceView.css';
@@ -84,6 +85,7 @@ function RaceView({ race, onBack }) {
       </div>
 
       <VoterPriorities race={race} />
+      <RaceSalience race={race} />
 
       {/* Pre-election tracking comes first; the election result follows it. */}
       <h2 className="section-title">Pre-election tracking</h2>

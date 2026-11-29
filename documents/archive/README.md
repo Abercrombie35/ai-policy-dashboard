@@ -30,7 +30,7 @@ https://web.archive.org/save and add a line to `archived.csv`: the original URL,
 - `urls.csv`: the pages to archive. It is rebuilt from the data by `python3 tools/import_archives.py .`.
   - `kind` is `cited-source` (a page a record cites) or `campaign-page` (a campaign homepage or issue page).
   - `already_archived` marks pages done.
-- `campaign-pages.json`: each candidate's official campaign homepage and issue pages, found through web search
+- `src/data/campaign-pages.json` (moved there so the site can read it for the salience measure): each candidate's official campaign homepage and issue pages, found through web search
   on Nov. 27, 2026. Candidates with no official page found say so.
 - `archive_pages.py`: the capture script. It needs Python 3.8 or later and no extra packages.
 

@@ -279,6 +279,172 @@
       ],
       "evidence": "WebSearch restricted to francoisruffin.fr ('2027 programme candidature site officiel intelligence artificielle').",
       "notFound": "No dedicated 2027 programme/AI page found. Results mention a headline 'Presidentielle 2027 : Face au risque du pire, je retire ma candidature' (URL not shown, date unclear) - candidacy status needs checking."
+    },
+    {
+      "candidateId": "byron-donalds",
+      "name": "Byron Donalds",
+      "homepage": "https://byrondonalds.com/",
+      "issuePages": [
+        {"title": "Issues: Space and Tech", "url": "https://byrondonalds.com/issues/space-and-tech/"},
+        {"title": "Issues (index)", "url": "https://byrondonalds.com/issues/"},
+        {"title": "Florida Means Business agenda", "url": "https://byrondonalds.com/florida-means-business/"},
+        {"title": "Issues: Affordability", "url": "https://byrondonalds.com/issues/affordability/"},
+        {"title": "Issues: Environment", "url": "https://byrondonalds.com/issues/environment/"}
+      ],
+      "evidence": "WebSearch restricted to byrondonalds.com ('Byron Donalds governor space and technology issues'); domain first surfaced via news coverage of his site redesign ('Byron Donalds for governor campaign website issues').",
+      "notFound": "The Space and Tech page is mostly about space and aerospace jobs. Search results did not show AI or data-center content on it. No dedicated AI or data center page surfaced."
+    },
+    {
+      "candidateId": "david-jolly",
+      "name": "David Jolly",
+      "homepage": "https://davidjolly.com/",
+      "issuePages": [
+        {"title": "Issues: Data centers (Day One Florida moratorium)", "url": "https://davidjolly.com/issues/data-centers/"},
+        {"title": "David Jolly calls for halt on construction of data centers", "url": "https://davidjolly.com/david-jolly-calls-for-halt-on-construction-of-data-centers/"},
+        {"title": "Issues (index)", "url": "https://davidjolly.com/issues/"}
+      ],
+      "evidence": "WebSearch restricted to davidjolly.com ('David Jolly governor issues artificial intelligence data centers').",
+      "notFound": null
+    },
+    {
+      "candidateId": "ashley-moody",
+      "name": "Ashley Moody",
+      "homepage": "https://ashleymoody.com/",
+      "issuePages": [
+        {"title": "About", "url": "https://ashleymoody.com/about/"},
+        {"title": "News", "url": "https://ashleymoody.com/news/"}
+      ],
+      "evidence": "WebSearch restricted to ashleymoody.com ('Ashley Moody Senate issues'; 'Ashley Moody artificial intelligence technology data centers').",
+      "notFound": "No issues index page and no AI, technology or data center page surfaced on ashleymoody.com. The site is mostly news and endorsement posts."
+    },
+    {
+      "candidateId": "angie-nixon",
+      "name": "Angie Nixon",
+      "homepage": "https://angienixon.com/",
+      "issuePages": [
+        {"title": "Statement: Angie Nixon responds to whistleblower warnings on Big Tech's AI arms race", "url": "https://angienixon.com/u-s-senate-candidate-angie-nixon-responds-to-whistleblower-warnings-on-big-techs-ai-arms-race-we-must-put-human-lives-over-corporate-greed/"},
+        {"title": "Statements", "url": "https://angienixon.com/statements/"},
+        {"title": "The Latest (media)", "url": "https://angienixon.com/media"}
+      ],
+      "evidence": "WebSearch restricted to angienixon.com ('Angie Nixon Senate issues'; 'artificial intelligence AI data centers technology').",
+      "notFound": "No dedicated AI, tech or data center issues page; one AI statement or press release only. No issues index URL surfaced in results."
+    },
+    {
+      "candidateId": "roger-marshall",
+      "name": "Roger Marshall",
+      "homepage": "https://kansansformarshall.com/",
+      "issuePages": [
+        {"title": "The record (issues index)", "url": "https://kansansformarshall.com/record/"},
+        {"title": "Record: Energy", "url": "https://kansansformarshall.com/record/energy/"},
+        {"title": "Record: Ogallala Aquifer", "url": "https://kansansformarshall.com/record/ogallala-aquifer/"},
+        {"title": "Record: Border & Security", "url": "https://kansansformarshall.com/record/border-security/"},
+        {"title": "The facts", "url": "https://kansansformarshall.com/facts/"}
+      ],
+      "evidence": "Domain from 'Roger Marshall for Senate 2026 campaign website issues' (kansansformarshall.com/llms.txt); pages from WebSearch restricted to kansansformarshall.com ('Roger Marshall issues artificial intelligence technology').",
+      "notFound": "No AI, technology or data center page surfaced. The issues content is organized as 'the record' pages."
+    },
+    {
+      "candidateId": "adam-hamilton",
+      "name": "Adam Hamilton",
+      "homepage": "https://hamiltonforkansas.com/",
+      "issuePages": [
+        {"title": "Issues (includes position that data centers must pay their own electricity costs)", "url": "https://hamiltonforkansas.com/issues/"}
+      ],
+      "evidence": "WebSearch restricted to hamiltonforkansas.com ('Adam Hamilton Senate issues data centers'). The committee name 'Hamilton for Kansas' came from FEC results.",
+      "notFound": "No standalone AI or data center page. The data center position is a section of the general issues page."
+    },
+    {
+      "candidateId": "susan-collins",
+      "name": "Susan Collins",
+      "homepage": "https://www.susancollins.com/",
+      "issuePages": [
+        {"title": "Track Record", "url": "https://susancollins.com/track-record/"}
+      ],
+      "evidence": "Domain from '\"Susan Collins for Senate\" official campaign site susancollins.com'; pages from WebSearch restricted to susancollins.com ('Susan Collins issues technology artificial intelligence').",
+      "notFound": "No AI, technology or data center page surfaced. The site is mostly a track record page plus op-eds and letters."
+    },
+    {
+      "candidateId": "troy-jackson",
+      "name": "Troy Jackson",
+      "homepage": "https://www.jacksonformaine.com/",
+      "issuePages": [
+        {"title": "Issues & Positions (index)", "url": "https://jacksonformaine.com/issues/"},
+        {"title": "Troy at a Glance", "url": "https://www.jacksonformaine.com/troy-at-a-glance"}
+      ],
+      "evidence": "Issues page from 'Troy Jackson campaign website Maine official site issues'; homepage from WebSearch restricted to jacksonformaine.com ('Troy Jackson artificial intelligence data centers AI plan'; 'issues positions AI workers data centers Big Tech').",
+      "notFound": "No AI or data center page found on jacksonformaine.com. The June 2026 'Agency over AI' plan appears only in news coverage (Spectrum News, June 4, 2026; Bangor Daily News, Sept. 16, 2026) from his governor-candidate period. No campaign-domain URL for it surfaced, and an exact-phrase search returned nothing."
+    },
+    {
+      "candidateId": "jon-husted",
+      "name": "Jon Husted",
+      "homepage": "https://www.jonhustedforsenate.com/",
+      "issuePages": [
+        {"title": "Meet Senator Jon Husted (bio)", "url": "https://www.jonhustedforsenate.com/bio/"},
+        {"title": "Press", "url": "https://www.jonhustedforsenate.com/press/"},
+        {"title": "News", "url": "https://www.jonhustedforsenate.com/news/"}
+      ],
+      "evidence": "Domain from 'Jon Husted for Senate campaign website issues' (jonhustedforsenate.com/llms.txt); pages from WebSearch restricted to jonhustedforsenate.com ('Jon Husted issues artificial intelligence data centers technology').",
+      "notFound": "No issues page and no AI or data center page surfaced. The bio mentions InnovateOhio and Intel but nothing on AI or data centers. His data center legislation shows up only in news coverage."
+    },
+    {
+      "candidateId": "sherrod-brown",
+      "name": "Sherrod Brown",
+      "homepage": "https://www.sherrodbrown.com/",
+      "issuePages": [
+        {"title": "New ad: Corporations must pay the full cost of their data centers", "url": "https://www.sherrodbrown.com/2026/07/10/new-ad-sherrod-brown-for-corporations-to-pay-the-full-cost-of-their-data-centers/"},
+        {"title": "Billboards: Jon Husted is 'the face' of data centers", "url": "https://www.sherrodbrown.com/2026/10/05/new-billboards-across-the-state-remind-ohioans-that-jon-husted-is-the-face-of-data-centers/"},
+        {"title": "Our Fight (issues index)", "url": "https://www.sherrodbrown.com/our-fight/"},
+        {"title": "Press releases", "url": "https://www.sherrodbrown.com/press/"}
+      ],
+      "evidence": "WebSearch restricted to sherrodbrown.com ('Sherrod Brown Senate data centers plan issues').",
+      "notFound": "No standalone data center or AI issues page. Data centers are covered in press releases and ad announcements, and possibly in a section of Our Fight."
+    },
+    {
+      "candidateId": "ashley-hinson",
+      "name": "Ashley Hinson",
+      "homepage": "https://ashleyhinson.com/",
+      "issuePages": [
+        {"title": "Op-ed: Congress needs to ensure the AI future belongs to our kids, not to Beijing", "url": "https://ashleyhinson.com/op-ed-rep-ashley-hinson-congress-needs-to-ensure-that-the-ai-future-belongs-to-our-kids-not-to-beijing/"},
+        {"title": "Meet Ashley", "url": "https://ashleyhinson.com/meet-ashley/"},
+        {"title": "News", "url": "https://ashleyhinson.com/news/"},
+        {"title": "Ashley Hinson For Senate (landing page)", "url": "https://vote.ashleyhinson.com/"}
+      ],
+      "evidence": "WebSearch restricted to ashleyhinson.com ('Ashley Hinson Senate issues technology artificial intelligence data centers'). Results did not show the domain root itself, but many pages on it are titled 'Ashley Hinson for Iowa'.",
+      "notFound": "No dedicated AI or data center issues page and no issues index surfaced. AI and data centers are covered in one op-ed post."
+    },
+    {
+      "candidateId": "josh-turek",
+      "name": "Josh Turek",
+      "homepage": "https://www.joshturek.com/",
+      "issuePages": [
+        {"title": "Platform: Pushing for Change", "url": "https://www.joshturek.com/platform/"},
+        {"title": "Meet Josh Turek", "url": "https://www.joshturek.com/about/"}
+      ],
+      "evidence": "WebSearch restricted to joshturek.com ('Josh Turek Senate issues data centers').",
+      "notFound": "No AI, technology or data center page surfaced on joshturek.com."
+    },
+    {
+      "candidateId": "dan-sullivan",
+      "name": "Dan Sullivan",
+      "homepage": "https://dansullivanforalaska.com/",
+      "issuePages": [
+        {"title": "Dan Delivers for Juneau", "url": "https://dansullivanforalaska.com/dan-delivers-for-juneau/"}
+      ],
+      "evidence": "WebSearch restricted to dansullivanforalaska.com plus other candidate domains ('Dan Sullivan Senate Alaska issues'; 'artificial intelligence AI data centers technology'; 'home issues priorities'). Results did not show the domain root itself, but many pages on it are titled 'Dan Sullivan for Alaska'. Note: sullivanforsenate.com belongs to a different candidate, Daniel J. Sullivan of Petersburg, and is not the senator's site.",
+      "notFound": "No issues index and no AI, technology or data center page surfaced. An AP profile describes it as a 'basic campaign website'."
+    },
+    {
+      "candidateId": "mary-peltola",
+      "name": "Mary Peltola",
+      "homepage": "https://marypeltola.com/",
+      "issuePages": [
+        {"title": "Press: Peltola campaign launches 'DanLovesDataCenters.com' attacking Sullivan's support for data centers", "url": "https://marypeltola.com/press/mary-peltola-campaign-launches-danlovesdatacenters-com-slamming-dan-sullivans-self-dealing-support-for-price-hiking-data-centers/"},
+        {"title": "Press: Ad slamming Sullivan's support for price-hiking data centers", "url": "https://marypeltola.com/press/peltola-campaign-launches-ad-slamming-sullivans-self-dealing-support-for-price-hiking-data-centers/"},
+        {"title": "Issues: Making Energy Affordable for Alaskans", "url": "https://marypeltola.com/energy/"},
+        {"title": "Alaska Belongs To All Of Us", "url": "https://marypeltola.com/campus/"}
+      ],
+      "evidence": "WebSearch restricted to marypeltola.com ('Mary Peltola Senate issues'; 'artificial intelligence AI data centers technology'). Results did not show the domain root itself, but many pages on it are titled '- Mary Peltola'.",
+      "notFound": "No standalone AI or data center issues page. Data centers are covered in two press releases, plus a separate attack site, DanLovesDataCenters.com, which appears only in a press release title. Its URL was not shown in results, so it is not listed."
     }
   ]
 }
