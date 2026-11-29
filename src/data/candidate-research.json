@@ -3506,7 +3506,7 @@
         "url": "https://floridianpress.com/2026/02/byron-donalds-says-parents-florida-should-lead-regulation-of-ai/"
       },
       "publishedDate": "2026-02-17",
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-11-29",
       "confidence": "medium",
       "coding": {
         "regulatoryOrientation": "balanced",
@@ -3536,7 +3536,7 @@
         "ai-child-safety",
         "ai-preemption"
       ],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -3547,6 +3547,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: levelOfGovernment: state -> state;preemption."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 15): confirmed, Medium confidence. Confirmed in The Floridian's report quoting Donalds (Feb. 17, 2026): parents and Florida should lead on AI, with children's safety first. The original broadcast was not opened, so Medium."
         }
       ]
     },
@@ -3562,7 +3567,7 @@
         "url": "https://floridaphoenix.com/2026/04/20/floridas-ai-bill-of-rights-what-happened-whats-in-it-and-whats-next/"
       },
       "publishedDate": "2026-04-20",
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-11-29",
       "confidence": "low",
       "coding": {
         "regulatoryOrientation": "innovation-first",
@@ -3590,7 +3595,7 @@
       "categories": [
         "ai-preemption"
       ],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -3601,6 +3606,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: issueAreas: innovation-competitiveness -> safety."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 15): not confirmed, Low confidence. The supplied article returned HTTP 403, so its characterization could not be checked."
         }
       ]
     },
@@ -3610,13 +3620,13 @@
       "candidateId": "byron-donalds",
       "kind": "position",
       "labelType": "source-summary",
-      "text": "During the general-election campaign, Donalds called for an AI bill of rights similar to the proposal Gov. Ron DeSantis introduced to protect children and families, and said there are common-sense guardrails around AI that Florida can lead on.",
+      "text": "During the general-election campaign, Donalds called for an AI bill of rights similar to the proposal Gov. Ron DeSantis introduced earlier in the year to protect children and families.",
       "source": {
         "title": "Fox 13: Florida governor candidates clash over home insurance and AI data centers (2026)",
         "url": "https://www.fox13news.com/news/florida-governor-candidates-clash-over-home-insurance-ai-data-centers"
       },
       "publishedDate": "2026-09",
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-11-29",
       "confidence": "medium",
       "coding": {
         "regulatoryOrientation": "balanced",
@@ -3645,7 +3655,7 @@
         "ai-child-safety",
         "ai-comprehensive"
       ],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -3656,6 +3666,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced; instruments: disclosure -> none; categories: ai-child-safety;ai-consumer-protection -> ai-child-safety;ai-comprehensive."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 15): corrected, Medium confidence. Cut back to what FOX 13 reports: Donalds called for an AI bill of rights like Gov. DeSantis's proposal to protect children and families. The \"common-sense guardrails Florida can lead on\" wording and the exact September date were not confirmed."
         }
       ]
     },
@@ -3667,12 +3682,12 @@
       "labelType": "source-summary",
       "text": "As a U.S. House member, Donalds introduced H.R. 9777, the Protecting Ratepayers Act, which would require hyperscale AI data centers to supply their own power generation and water instead of relying on public utilities, so their costs do not raise utility bills.",
       "source": {
-        "title": "GovInfo: H.R. 9777 (introduced in House), Protecting Ratepayers Act, 119th Congress (July 20, 2026)",
-        "url": "https://www.govinfo.gov/app/details/BILLS-119hr9777ih"
+        "title": "GovInfo: H.R. 9777, Protecting Ratepayers Act (introduced text)",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9777ih/pdf/BILLS-119hr9777ih.pdf"
       },
       "publishedDate": "2026-07-20",
-      "lastVerified": "2026-11-27",
-      "confidence": "medium",
+      "lastVerified": "2026-11-29",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
@@ -3699,7 +3714,7 @@
         "dc-ratepayer",
         "dc-water-environment"
       ],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -3710,6 +3725,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. The draft codes were kept."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 15): confirmed, High confidence. Confirmed in the introduced text of H.R. 9777 (July 20, 2026): covered data centers must draw power and water from sources \"separate from, and not deriving water from, the public water system\", and on Rep. Donalds's release."
         }
       ]
     },
@@ -3725,7 +3745,7 @@
         "url": "https://www.wusf.org/politics-issues/2026-07-24/byron-donalds-opposes-statewide-moratorium-data-centers"
       },
       "publishedDate": "2026-07-24",
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-11-29",
       "confidence": "medium",
       "coding": {
         "regulatoryOrientation": "balanced",
@@ -3757,7 +3777,7 @@
         "dc-water-environment",
         "dc-ratepayer"
       ],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -3768,6 +3788,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: instruments: none -> bans."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 15): confirmed, Medium confidence. No separate primary transcript was located, so WUSF’s direct reporting of the Clearwater campaign event supplies the evidence for local control and utility and water safeguards."
         }
       ]
     },
@@ -3777,13 +3802,13 @@
       "candidateId": "david-jolly",
       "kind": "position",
       "labelType": "source-summary",
-      "text": "Jolly said that if elected he would impose a one-year moratorium on data center construction to study environmental, health and economic effects, citing a lack of environmental and labor protections and privacy and safety concerns.",
+      "text": "Jolly said he favors a moratorium on data center construction, citing a lack of environmental and labor protections and privacy and safety concerns.",
       "source": {
         "title": "David Jolly campaign: David Jolly calls for halt on construction of data centers (July 2026)",
         "url": "https://davidjolly.com/david-jolly-calls-for-halt-on-construction-of-data-centers/"
       },
       "publishedDate": "2026-07-21",
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-11-29",
       "confidence": "medium",
       "coding": {
         "regulatoryOrientation": "precautionary",
@@ -3791,8 +3816,7 @@
           "state"
         ],
         "instruments": [
-          "bans",
-          "disclosure"
+          "bans"
         ],
         "issueAreas": [
           "energy-data-centers",
@@ -3814,10 +3838,9 @@
       },
       "categories": [
         "dc-moratorium",
-        "dc-transparency",
         "dc-water-environment"
       ],
-      "version": 2,
+      "version": 4,
       "history": [
         {
           "version": 1,
@@ -3828,6 +3851,16 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: instruments: bans -> bans;disclosure; issueAreas: energy-data-centers -> energy-data-centers;labor;privacy; evidenceType: reported -> direct-quote; categories: dc-moratorium -> dc-moratorium;dc-transparency;dc-water-environment."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 15): corrected, Medium confidence. Corrected from his campaign page: Jolly favors a moratorium on data center construction, citing environmental, labor, privacy and safety concerns. The \"one-year\" pause on that page refers to Lakeland's separate local proposal, not his pledge. The page is undated, so Medium."
+        },
+        {
+          "version": 4,
+          "date": "2026-11-29",
+          "note": "Coding adjusted to the corrected text: instruments: bans;disclosure -> bans; categories: dc-moratorium;dc-transparency;dc-water-environment -> dc-moratorium;dc-water-environment, because the one-year study belonged to a separate local proposal and was removed from the text (batch 15)."
         }
       ]
     },
@@ -3843,7 +3876,7 @@
         "url": "https://floridaphoenix.com/2026/09/18/david-jolly-a-complete-ban-on-data-centers-in-florida-should-be-on-the-table/"
       },
       "publishedDate": "2026-09-18",
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-11-29",
       "confidence": "medium",
       "coding": {
         "regulatoryOrientation": "precautionary",
@@ -3872,7 +3905,7 @@
       "categories": [
         "dc-moratorium"
       ],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -3883,6 +3916,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: specificity: general-rhetoric -> stated-principle; evidenceType: reported -> direct-quote."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 15): confirmed, Medium confidence. Jolly’s campaign confirms his property-value argument, and the opened September 18 Florida Phoenix report directly documents his willingness to consider a complete ban: https://floridaphoenix.com/2026/09/18/david-jolly-a-complete-ban-on-data-centers-in-florida-should-be-on-the-table/"
         }
       ]
     },
@@ -3898,8 +3936,8 @@
         "url": "https://floridianpress.com/2026/07/david-jolly-details-moratorium-on-data-centers-attacks-donalds-on-issue/"
       },
       "publishedDate": "2026-07-22",
-      "lastVerified": "2026-11-27",
-      "confidence": "low",
+      "lastVerified": "2026-11-29",
+      "confidence": "medium",
       "coding": {
         "regulatoryOrientation": "precautionary",
         "levelOfGovernment": [
@@ -3925,7 +3963,7 @@
       "categories": [
         "ai-child-safety"
       ],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -3936,6 +3974,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. The draft codes were kept."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 15): confirmed, Medium confidence. Confirmed in The Floridian's report quoting Jolly (\"we need to pump the brakes\"), crediting Gov. DeSantis and citing the risk of AI inducing young people to self-harm. The exact date and original recording were not checked, so Medium."
         }
       ]
     },
@@ -3951,7 +3994,7 @@
         "url": "https://www.news4jax.com/news/politics/2026/10/06/jolly-vs-donalds-where-floridas-governor-candidates-stand-on-ai-data-centers-and-amendment-3/"
       },
       "publishedDate": "2026-10-06",
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-11-29",
       "confidence": "low",
       "coding": {
         "regulatoryOrientation": "balanced",
@@ -3980,7 +4023,7 @@
         "ai-workers",
         "ai-child-safety"
       ],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -3991,6 +4034,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 15): not confirmed, Low confidence. The supplied page returned HTTP 402 Payment Required, and no readable original interview was located."
         }
       ]
     },
@@ -4006,8 +4054,8 @@
         "url": "https://myfloridalegal.com/node/26608"
       },
       "publishedDate": "2023-09",
-      "lastVerified": "2026-11-27",
-      "confidence": "medium",
+      "lastVerified": "2026-11-29",
+      "confidence": "low",
       "coding": {
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
@@ -4037,7 +4085,7 @@
         "ai-child-safety",
         "ai-deepfakes"
       ],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -4048,6 +4096,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced; levelOfGovernment: federal;state -> federal; specificity: concrete-proposal -> legislative-action; evidenceType: reported -> bill."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 15): not confirmed, Low confidence. The supplied page, alternative official release and official letter PDF failed to open, including HTTP 403 responses."
         }
       ]
     },
@@ -4057,14 +4110,14 @@
       "candidateId": "ashley-moody",
       "kind": "action",
       "labelType": "source-summary",
-      "text": "The Senate voted 99-1 to strip a proposed 10-year moratorium on state AI laws from the budget reconciliation bill; Sen. Thom Tillis was the only senator voting no, which means Moody voted to remove the moratorium.",
+      "text": "Moody voted to strip a proposed 10-year moratorium on state AI laws from the budget reconciliation bill (roll call vote 363, July 1, 2025). The amendment passed 99-1; Sen. Thom Tillis was the only senator voting no.",
       "source": {
-        "title": "Time: Senators reject 10-year ban on state-level AI regulation in blow to Big Tech (July 1, 2025)",
-        "url": "https://www.time.com/7299044/senators-reject-10-year-ban-on-state-level-ai-regulation-in-blow-to-big-tech/"
+        "title": "U.S. Senate: Roll Call Vote 363, 119th Congress, 1st Session (July 1, 2025)",
+        "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00363.htm"
       },
       "publishedDate": "2025-07-01",
-      "lastVerified": "2026-11-27",
-      "confidence": "medium",
+      "lastVerified": "2026-11-29",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "unclear",
         "levelOfGovernment": [
@@ -4092,7 +4145,7 @@
       "categories": [
         "ai-preemption"
       ],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -4103,6 +4156,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: levelOfGovernment: federal;preemption -> federal;state;preemption; issueAreas: innovation-competitiveness -> safety; stances: none -> preemption=opposes-preemption."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 15): confirmed, High confidence. Confirmed by name on the official roll call (vote 363, July 1, 2025: \"Moody (R-FL), Yea\"); no longer inferred from the tally."
         }
       ]
     },
@@ -4112,13 +4170,13 @@
       "candidateId": "ashley-moody",
       "kind": "position",
       "labelType": "source-summary",
-      "text": "Moody has said consumers should not be left paying the costs associated with data centers, that environmental protections and local input are important, and that decisions about data centers belong to communities and states.",
+      "text": "Moody has said Floridians \"should not be left to foot the bill\" for data centers' energy costs, cosponsoring a ratepayer protection bill, and that decisions about data centers belong to communities and states.",
       "source": {
-        "title": "Inside Climate News: Data Centers, Power Bills, Hurricanes: What's at Stake for the Environment in Florida's Senate Race (Oct. 27, 2026)",
-        "url": "https://insideclimatenews.org/news/27102026/florida-senate-race-data-centers-power-bills-hurricanes/"
+        "title": "Sen. Moody: Senator Moody cosponsors legislation to protect ratepayers from energy-consuming data centers (Sept. 25, 2026)",
+        "url": "https://www.moody.senate.gov/press-releases/senator-moody-cosponsors-legislation-to-protect-ratepayers-from-energy-consuming-data-centers/"
       },
       "publishedDate": "2026-10",
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-11-29",
       "confidence": "medium",
       "coding": {
         "regulatoryOrientation": "balanced",
@@ -4144,10 +4202,9 @@
       },
       "categories": [
         "dc-ratepayer",
-        "dc-local-control",
-        "dc-water-environment"
+        "dc-local-control"
       ],
-      "version": 2,
+      "version": 4,
       "history": [
         {
           "version": 1,
@@ -4158,6 +4215,16 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. The draft codes were kept."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 16): corrected, Medium confidence. Cut back to what is confirmed: her Senate release (Sept. 25, 2026: \"Floridians should not be left to foot the bill\") and her remarks to Inside Climate News on decisions by communities and states. Her remarks on environmental protections were not found, so they are removed. Part rests on a news report, so Medium."
+        },
+        {
+          "version": 4,
+          "date": "2026-11-29",
+          "note": "Coding adjusted to the corrected text: categories: dc-ratepayer;dc-local-control;dc-water-environment -> dc-ratepayer;dc-local-control, because her remarks on environmental protections were not confirmed and were removed from the text (batch 16)."
         }
       ]
     },
@@ -4167,13 +4234,13 @@
       "candidateId": "angie-nixon",
       "kind": "position",
       "labelType": "source-summary",
-      "text": "Nixon called for a moratorium on new data centers until more research is done and federal safeguards exist, telling Inside Climate News \"There needs to be a moratorium\" and \"You cannot build any more data centers\"; she also wants communities to receive economic benefits where data centers are built.",
+      "text": "Nixon called for a moratorium on new data centers until more research is done and federal safeguards exist, telling Inside Climate News \"There needs to be a moratorium\" and \"You cannot build any more data centers.\"",
       "source": {
         "title": "Inside Climate News: Data Centers, Power Bills, Hurricanes: What's at Stake for the Environment in Florida's Senate Race (Oct. 27, 2026)",
         "url": "https://insideclimatenews.org/news/27102026/florida-senate-race-data-centers-power-bills-hurricanes/"
       },
       "publishedDate": "2026-10",
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-11-29",
       "confidence": "medium",
       "coding": {
         "regulatoryOrientation": "precautionary",
@@ -4200,10 +4267,9 @@
         "data-centers": "pause"
       },
       "categories": [
-        "dc-moratorium",
-        "dc-economy-jobs"
+        "dc-moratorium"
       ],
-      "version": 2,
+      "version": 4,
       "history": [
         {
           "version": 1,
@@ -4214,6 +4280,16 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: evidenceType: reported -> direct-quote."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 16): corrected, Medium confidence. Cut back to what the Inside Climate News report confirms: Nixon's call for a moratorium on new data centers until federal safeguards exist (\"There needs to be a moratorium\"). Her proposal that communities share in the economic benefits was not confirmed (her platform page did not open), so it is removed. News-based, so Medium."
+        },
+        {
+          "version": 4,
+          "date": "2026-11-29",
+          "note": "Coding adjusted to the corrected text: categories: dc-moratorium;dc-economy-jobs -> dc-moratorium, because her economic-benefits proposal was not confirmed and was removed from the text (batch 16)."
         }
       ]
     },
@@ -4229,7 +4305,7 @@
         "url": "https://www.newsweek.com/angie-nixon-ashley-moody-trump-florida-data-center-mar-a-lago-12490702"
       },
       "publishedDate": "2026-09",
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-11-29",
       "confidence": "low",
       "coding": {
         "regulatoryOrientation": "balanced",
@@ -4261,7 +4337,7 @@
         "ai-workers",
         "dc-local-control"
       ],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -4272,6 +4348,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced; issueAreas: privacy;labor -> privacy;labor;energy-data-centers; categories: ai-privacy-surveillance;ai-workers -> ai-privacy-surveillance;ai-workers;dc-local-control; stances: workers=active-protections -> data-centers=conditional; workers=active-protections."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 16): not confirmed, Low confidence. The supplied Newsweek page failed to open, and aggregator summaries were excluded from the verdict."
         }
       ]
     },
@@ -4287,8 +4368,8 @@
         "url": "https://semafor.com/article/07/22/2026/republican-senator-roger-marshall-rails-against-ai-data-centers"
       },
       "publishedDate": "2026-07-22",
-      "lastVerified": "2026-11-27",
-      "confidence": "medium",
+      "lastVerified": "2026-11-29",
+      "confidence": "low",
       "coding": {
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
@@ -4317,7 +4398,7 @@
         "dc-moratorium",
         "dc-local-control"
       ],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -4328,6 +4409,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. The draft codes were kept."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 16): not confirmed, Low confidence. The Semafor page and event-video retrieval failed, while an alternative syndicated article returned HTTP 429."
         }
       ]
     },
@@ -4343,7 +4429,7 @@
         "url": "https://semafor.com/article/07/22/2026/republican-senator-roger-marshall-rails-against-ai-data-centers"
       },
       "publishedDate": "2026-07-22",
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-11-29",
       "confidence": "low",
       "coding": {
         "regulatoryOrientation": "balanced",
@@ -4375,7 +4461,7 @@
         "dc-water-environment",
         "dc-economy-jobs"
       ],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -4386,6 +4472,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: instruments: none -> funding; issueAreas: energy-data-centers -> energy-data-centers;labor; categories: dc-tax-incentives;dc-water-environment -> dc-tax-incentives;dc-water-environment;dc-economy-jobs."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 16): not confirmed, Low confidence. The supplied report and attempted alternative article did not open, so search excerpts were not treated as evidence."
         }
       ]
     },
@@ -4401,7 +4492,7 @@
         "url": "https://www.kcur.org/politics-elections-and-government/2026-10-16/marshall-hamilton-everyday-issues"
       },
       "publishedDate": "2026-10-16",
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-11-29",
       "confidence": "medium",
       "coding": {
         "regulatoryOrientation": "balanced",
@@ -4429,7 +4520,7 @@
       "categories": [
         "dc-local-control"
       ],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -4440,6 +4531,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: specificity: general-rhetoric -> stated-principle; categories: dc-security;dc-local-control -> dc-local-control."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 16): confirmed, Medium confidence. Confirmed in KCUR's report (Oct. 16, 2026): Marshall said Kansans are \"on fire\" over data centers and backed keeping the U.S. ahead of China on AI with guardrails on the facilities; KCUR ties the remarks to earlier appearances, whose recordings were not opened, so Medium."
         }
       ]
     },
@@ -4454,9 +4550,9 @@
         "title": "Office of Sen. Marshall: Senator Marshall Introduces Bill to Modernize Workforce Data",
         "url": "https://www.marshall.senate.gov/newsroom/press-releases/senator-marshall-introduces-bill-to-modernize-workforce-data"
       },
-      "publishedDate": "2026-07-29",
-      "lastVerified": "2026-11-27",
-      "confidence": "medium",
+      "publishedDate": "2026-07-30",
+      "lastVerified": "2026-11-29",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
@@ -4485,7 +4581,7 @@
       "categories": [
         "ai-workers"
       ],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -4496,6 +4592,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. The draft codes were kept."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 16): corrected, High confidence. Confirmed on Marshall's Senate release, dated July 30, 2026 (not July 29): with Sen. Blunt Rochester he introduced the RESULTS Act so states can \"respond to potential education and workforce shifts caused by AI and other emerging technologies\". Date corrected to the release."
         }
       ]
     },
@@ -4505,14 +4606,14 @@
       "candidateId": "roger-marshall",
       "kind": "action",
       "labelType": "source-summary",
-      "text": "Marshall voted for cloture on the House-passed Ratepayer Protection Act (H.R. 9340), which would have state utility regulators consider standards making data centers and other large users pay for grid upgrades. The motion failed 57-43. His vote is inferred from the tally (all Republicans voted yes) rather than seen by name.",
+      "text": "Marshall voted for cloture on the motion to proceed to the House-passed Ratepayer Protection Act (H.R. 9340), which would have state utility regulators consider standards making data centers and other large users pay for grid upgrades. The motion failed 57-43 (roll call vote 254, Sept. 30, 2026).",
       "source": {
-        "title": "Roll Call: Voluntary ratepayer protection bill blocked in Senate again (Sept. 30, 2026)",
-        "url": "https://rollcall.com/2026/09/30/voluntary-ratepayer-protection-bill-blocked-in-senate-again/"
+        "title": "U.S. Senate: Roll Call Vote 254, 119th Congress, 2nd Session (Sept. 30, 2026)",
+        "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00254.htm"
       },
       "publishedDate": "2026-09-30",
-      "lastVerified": "2026-11-27",
-      "confidence": "medium",
+      "lastVerified": "2026-11-29",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
@@ -4541,7 +4642,7 @@
       "categories": [
         "dc-ratepayer"
       ],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -4552,6 +4653,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: levelOfGovernment: federal -> federal;state; instruments: none -> voluntary-standards."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 16): confirmed, High confidence. Confirmed by name on the official roll call (vote 254, Sept. 30, 2026: \"Marshall (R-KS), Yea\"); cloture on the motion to proceed failed 57-43. No longer inferred from the tally."
         }
       ]
     },
@@ -4563,12 +4669,12 @@
       "labelType": "source-summary",
       "text": "Marshall voted for the Blackburn-Cantwell amendment that removed a 10-year moratorium on state AI laws from the budget reconciliation bill. The amendment passed 99-1, with Sen. Thom Tillis the only no vote.",
       "source": {
-        "title": "Senate Commerce Committee: Senate strikes AI moratorium from budget reconciliation bill in 99-1 vote (July 1, 2025)",
-        "url": "https://www.commerce.senate.gov/2025/7/senate-strikes-ai-moratorium-from-budget-reconciliation-bill-in-overwhelming-99-1-vote/"
+        "title": "U.S. Senate: Roll Call Vote 363, 119th Congress, 1st Session (July 1, 2025)",
+        "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00363.htm"
       },
       "publishedDate": "2025-07-01",
-      "lastVerified": "2026-11-27",
-      "confidence": "medium",
+      "lastVerified": "2026-11-29",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "unclear",
         "levelOfGovernment": [
@@ -4596,7 +4702,7 @@
       "categories": [
         "ai-preemption"
       ],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -4607,6 +4713,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: levelOfGovernment: federal;preemption -> federal;state;preemption; issueAreas: innovation-competitiveness -> safety; stances: none -> preemption=opposes-preemption."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 16): confirmed, High confidence. Confirmed by name on the official roll call (vote 363, July 1, 2025: \"Marshall (R-KS), Yea\")."
         }
       ]
     },
@@ -4616,13 +4727,13 @@
       "candidateId": "adam-hamilton",
       "kind": "position",
       "labelType": "source-summary",
-      "text": "Hamilton said local communities, not the state, should decide on data centers: \"the heart of the data center debate is who decides, and that ought to be the local community.\" He said he does not favor a statewide policy on data center siting or permitting in Kansas.",
+      "text": "Hamilton said local communities should decide on data centers: \"the heart of the data center debate is who decides, and that ought to be the local community.\"",
       "source": {
-        "title": "KCUR/Kansas Reflector: Where Marshall and Hamilton stand on everyday issues (Oct. 16, 2026)",
-        "url": "https://www.kcur.org/politics-elections-and-government/2026-10-16/marshall-hamilton-everyday-issues"
+        "title": "KSHB: Voter guide, Kansas candidates' stances on data center development",
+        "url": "https://www.kshb.com/news/local-news/kansas/johnson-county/voters-guide-kansas-political-candidates-stances-on-data-center-development"
       },
       "publishedDate": "2026-10-16",
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-11-29",
       "confidence": "medium",
       "coding": {
         "regulatoryOrientation": "balanced",
@@ -4649,7 +4760,7 @@
       "categories": [
         "dc-local-control"
       ],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -4660,6 +4771,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: evidenceType: reported -> direct-quote."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 16): corrected, Medium confidence. Corrected attribution: in the KSHB voter guide Hamilton said \"the heart of the data center debate is who decides, and that ought to be the local community\"; the sentence against a statewide siting or permitting policy was Scott Schwab's answer, not his, and is removed. News-based (the outlet printing his answer), so Medium."
         }
       ]
     },
@@ -4675,7 +4791,7 @@
         "url": "https://www.kcur.org/politics-elections-and-government/2026-10-16/marshall-hamilton-everyday-issues"
       },
       "publishedDate": "2026-10-16",
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-11-29",
       "confidence": "medium",
       "coding": {
         "regulatoryOrientation": "balanced",
@@ -4703,7 +4819,7 @@
         "dc-ratepayer",
         "dc-water-environment"
       ],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -4714,6 +4830,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: levelOfGovernment: state -> federal; specificity: concrete-proposal -> stated-principle; evidenceType: reported -> questionnaire."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 16): confirmed, Medium confidence. The outlet’s direct candidate response confirms Hamilton’s pay-your-own-way position and protections for irrigation and neighbors’ bills; the supplied KCUR article was a later summary."
         }
       ]
     },
@@ -4723,13 +4844,13 @@
       "candidateId": "susan-collins",
       "kind": "action",
       "labelType": "source-summary",
-      "text": "Collins cosponsored, with Sens. Marsha Blackburn, Maria Cantwell and Ed Markey, the amendment that removed a 10-year moratorium on state AI laws from the budget reconciliation bill. It passed 99-1.",
+      "text": "Collins voted for the amendment that removed a 10-year moratorium on state AI laws from the budget reconciliation bill (roll call vote 363, July 1, 2025; passed 99-1). Route Fifty reported her among the amendment's proponents, with Sens. Marsha Blackburn, Maria Cantwell and Ed Markey.",
       "source": {
-        "title": "Route Fifty: Senate overwhelmingly passes amendment removing state AI moratorium (July 2025)",
-        "url": "https://www.route-fifty.com/artificial-intelligence/2025/07/senate-overwhelmingly-passes-amendment-removing-state-ai-moratorium/406469"
+        "title": "U.S. Senate: Roll Call Vote 363, 119th Congress, 1st Session (July 1, 2025)",
+        "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00363.htm"
       },
       "publishedDate": "2025-07-01",
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-11-29",
       "confidence": "medium",
       "coding": {
         "regulatoryOrientation": "balanced",
@@ -4743,7 +4864,7 @@
           "safety"
         ],
         "specificity": "legislative-action",
-        "evidenceType": "bill",
+        "evidenceType": "voting-record",
         "coder": "model-draft; independent blind AI recode; AI adjudication",
         "reviewed": false,
         "check": {
@@ -4758,7 +4879,7 @@
       "categories": [
         "ai-preemption"
       ],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -4769,6 +4890,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: issueAreas: innovation-competitiveness -> safety."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 16): corrected, Medium confidence. Corrected: the official roll call confirms Collins voted for the amendment (vote 363, July 1, 2025: \"Collins (R-ME), Yea\"; passed 99-1), but her formal cosponsorship was not confirmed on a sponsorship record; Route Fifty names her among its proponents. That part is news-based, so Medium."
         }
       ]
     },
@@ -4778,13 +4904,13 @@
       "candidateId": "susan-collins",
       "kind": "action",
       "labelType": "source-summary",
-      "text": "Collins voted for the Ratepayer Protection Act, which would have state utility regulators consider standards making data centers pay for grid upgrades; the Senate motion failed 57-43. The American Prospect reports she also cosponsored the Senate bill.",
+      "text": "Collins voted for cloture on the motion to proceed to the Ratepayer Protection Act (H.R. 9340), which would have state utility regulators consider standards making data centers pay for grid upgrades; the motion failed 57-43 (roll call vote 254, Sept. 30, 2026). The American Prospect reported she also cosponsored the Senate companion bill.",
       "source": {
-        "title": "Newsweek: Susan Collins vs. Troy Jackson on AI data centers amid Maine voters' fears (Oct. 2026)",
-        "url": "https://newsweek.com/susan-collins-vs-troy-jackson-on-ai-data-centers-amid-maine-voters-fears-12621762"
+        "title": "U.S. Senate: Roll Call Vote 254, 119th Congress, 2nd Session (Sept. 30, 2026)",
+        "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00254.htm"
       },
       "publishedDate": "2026-09-30",
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-11-29",
       "confidence": "medium",
       "coding": {
         "regulatoryOrientation": "balanced",
@@ -4814,7 +4940,7 @@
       "categories": [
         "dc-ratepayer"
       ],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -4825,6 +4951,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: levelOfGovernment: federal -> federal;state; instruments: none -> voluntary-standards."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 16): corrected, Medium confidence. Corrected from the official roll call (vote 254, Sept. 30, 2026: \"Collins (R-ME), Yea\"): her vote was for cloture on the motion to proceed to the Ratepayer Protection Act, which failed 57-43, not a vote on passage. Her cosponsorship of the Senate companion rests on a news report and was not confirmed, so Medium."
         }
       ]
     },
@@ -4840,8 +4971,8 @@
         "url": "https://newsweek.com/susan-collins-vs-troy-jackson-on-ai-data-centers-amid-maine-voters-fears-12621762"
       },
       "publishedDate": "2026-10",
-      "lastVerified": "2026-11-27",
-      "confidence": "medium",
+      "lastVerified": "2026-11-29",
+      "confidence": "low",
       "coding": {
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
@@ -4870,7 +5001,7 @@
         "dc-water-environment",
         "dc-local-control"
       ],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -4881,6 +5012,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: levelOfGovernment: state -> federal;state."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 16): not confirmed, Low confidence. The supplied page did not open, and no original debate or forum transcript establishing these details was located."
         }
       ]
     },
@@ -4890,14 +5026,14 @@
       "candidateId": "susan-collins",
       "kind": "statement",
       "labelType": "source-summary",
-      "text": "Collins backs efforts to keep the U.S. ahead of China on AI and points to bipartisan work on AI scams and deceptive AI in elections; her campaign said it had not used AI in her re-election bid.",
+      "text": "Collins backs \"maintaining America's leadership in AI innovation\" against China and points to bipartisan work on AI scams and deceptive AI in elections.",
       "source": {
         "title": "Bangor Daily News: Maine politicians responding to AI warnings (Sept. 16, 2026)",
         "url": "https://www.bangordailynews.com/2026/09/16/politics/elections/maine-politicians-responding-to-ai-warnings-joam40zk0w/"
       },
       "publishedDate": "2026-09-16",
-      "lastVerified": "2026-11-27",
-      "confidence": "low",
+      "lastVerified": "2026-11-29",
+      "confidence": "medium",
       "coding": {
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
@@ -4925,7 +5061,7 @@
         "ai-national-security",
         "ai-deepfakes"
       ],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -4936,6 +5072,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: stances: none -> harmful-content=supports-rules."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 16): corrected, Medium confidence. Cut back to what the Bangor Daily News report (Sept. 16, 2026) confirms: her focus on \"maintaining America's leadership in AI innovation\" against China and her bipartisan work on AI scams and deceptive AI in elections. The campaign's statement that it had not used AI was not confirmed and is removed. News-based, so Medium."
         }
       ]
     },
@@ -4945,14 +5086,14 @@
       "candidateId": "susan-collins",
       "kind": "action",
       "labelType": "source-summary",
-      "text": "Collins joined Sens. Amy Klobuchar, Josh Hawley and Chris Coons in introducing the Protect Elections from Deceptive AI Act, which would bar materially deceptive AI-generated content depicting federal candidates in political ads.",
+      "text": "Collins joined Sens. Amy Klobuchar, Josh Hawley, Chris Coons and Michael Bennet in introducing the Protect Elections from Deceptive AI Act (April 16, 2025), which would bar materially deceptive AI-generated depictions of federal candidates in political ads, with exceptions for satire, parody and news.",
       "source": {
-        "title": "Office of Sen. Collins: Senator Collins, bipartisan group introduce bill to ban deceptive AI-generated content in elections",
+        "title": "Sen. Collins: Senator Collins, bipartisan group introduce bill to ban deceptive AI-generated content in elections (Apr. 16, 2025)",
         "url": "https://www.collins.senate.gov/newsroom/senator-collins-bipartisan-group-introduce-bill-to-ban-deceptive-ai-generated-content-in-elections"
       },
-      "publishedDate": "2023-09",
-      "lastVerified": "2026-11-27",
-      "confidence": "medium",
+      "publishedDate": "2025-04-16",
+      "lastVerified": "2026-11-29",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
@@ -4980,7 +5121,7 @@
       "categories": [
         "ai-deepfakes"
       ],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -4991,6 +5132,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 16): corrected, High confidence. Corrected from Collins's Senate release (Apr. 16, 2025): the introduction it documents is dated April 16, 2025, not September 2023, and the introducing group also included Sen. Michael Bennet."
         }
       ]
     },
@@ -5889,8 +6035,8 @@
         "url": "https://ashleyhinson.com/op-ed-rep-ashley-hinson-congress-needs-to-ensure-that-the-ai-future-belongs-to-our-kids-not-to-beijing"
       },
       "publishedDate": "2026-03-20",
-      "lastVerified": "2026-11-27",
-      "confidence": "medium",
+      "lastVerified": "2026-11-29",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
@@ -5920,7 +6066,7 @@
       "categories": [
         "ai-chips-china"
       ],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -5931,6 +6077,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: levelOfGovernment: federal -> federal;international; instruments: none -> licensing; evidenceType: reported -> direct-quote; categories: ai-chips-china;ai-national-security -> ai-chips-china."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 16): confirmed, High confidence. Hinson’s campaign reproduced the op-ed March 24, and the opened original confirms March 20 publication and the claimed arguments: https://washingtonreporter.news/op-ed-rep-ashley-hinson-congress-needs-to-ensure-that-the-ai-future-belongs-to-our-kids-not-to-beijing/"
         }
       ]
     },
@@ -5946,7 +6097,7 @@
         "url": "https://www.sullivan.senate.gov/newsroom/press-releases/sullivan-cornyn-and-colleagues-introduce-outbound-investment-legislation-to-counter-china"
       },
       "publishedDate": "2025-03-13",
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-11-29",
       "confidence": "medium",
       "coding": {
         "regulatoryOrientation": "balanced",
@@ -5975,7 +6126,7 @@
         "ai-national-security",
         "ai-chips-china"
       ],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -5986,6 +6137,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: levelOfGovernment: federal -> federal;international."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 15): confirmed, Medium confidence. Confirmed on Sullivan's Senate release: he joined Sen. Cornyn and 11 other senators in introducing the outbound-investment bill covering Chinese technologies. The Mar. 13 introduction date was not confirmed on the opened page, so Medium."
         }
       ]
     },
@@ -5997,12 +6153,12 @@
       "labelType": "source-summary",
       "text": "At a Senate Commerce Committee hearing titled 'Winning the AI Race,' Sullivan raised concerns that investment by American companies in Chinese AI could help make China's military more lethal.",
       "source": {
-        "title": "Tiber Creek Group: Senate Commerce hearing summary, 'Winning the AI Race' (May 8, 2025)",
-        "url": "https://www.tibercreekgroup.com/wp-content/uploads/sites/2/2025/07/5.8-Senate-Commerce_AI.pdf"
+        "title": "GovInfo: Winning the AI Race, Senate Commerce Committee hearing transcript (May 8, 2025)",
+        "url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg61426/pdf/CHRG-119shrg61426.pdf"
       },
       "publishedDate": "2025-05-08",
-      "lastVerified": "2026-11-27",
-      "confidence": "low",
+      "lastVerified": "2026-11-29",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
@@ -6014,7 +6170,7 @@
           "national-security-china"
         ],
         "specificity": "general-rhetoric",
-        "evidenceType": "reported",
+        "evidenceType": "direct-quote",
         "coder": "model-draft; independent blind AI recode; AI adjudication",
         "reviewed": false,
         "check": {
@@ -6026,7 +6182,7 @@
       "categories": [
         "ai-national-security"
       ],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -6037,6 +6193,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: unclear -> balanced; levelOfGovernment: federal -> federal;international."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 15): confirmed, High confidence. Confirmed in the official hearing transcript (Senate Commerce Committee, May 8, 2025): Sullivan said American investment could \"help make their military more lethal\". Now cited to the transcript."
         }
       ]
     },
@@ -6046,14 +6207,14 @@
       "candidateId": "dan-sullivan",
       "kind": "action",
       "labelType": "source-summary",
-      "text": "The Senate voted 99-1 to adopt Sen. Marsha Blackburn's amendment removing a 10-year moratorium on state AI regulation from the reconciliation bill; Sen. Thom Tillis cast the only no vote, so Sullivan voted to remove the moratorium.",
+      "text": "Sullivan voted for Sen. Marsha Blackburn's amendment removing a 10-year moratorium on state AI regulation from the reconciliation bill (roll call vote 363, July 1, 2025). It passed 99-1; Sen. Thom Tillis cast the only no vote.",
       "source": {
-        "title": "Route Fifty: Senate overwhelmingly passes amendment removing state AI moratorium (Jul. 1, 2025)",
-        "url": "https://www.route-fifty.com/artificial-intelligence/2025/07/senate-overwhelmingly-passes-amendment-removing-state-ai-moratorium/406469"
+        "title": "U.S. Senate: Roll Call Vote 363, 119th Congress, 1st Session (July 1, 2025)",
+        "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00363.htm"
       },
       "publishedDate": "2025-07-01",
-      "lastVerified": "2026-11-27",
-      "confidence": "medium",
+      "lastVerified": "2026-11-29",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
@@ -6081,7 +6242,7 @@
       "categories": [
         "ai-preemption"
       ],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -6092,6 +6253,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: unclear -> balanced; levelOfGovernment: federal;preemption -> federal;state;preemption; issueAreas: innovation-competitiveness -> safety; stances: none -> preemption=opposes-preemption."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 15): confirmed, High confidence. Confirmed by name on the official roll call (vote 363, July 1, 2025: \"Sullivan (R-AK), Yea\"); no longer inferred from the tally."
         }
       ]
     },
@@ -6101,13 +6267,13 @@
       "candidateId": "dan-sullivan",
       "kind": "statement",
       "labelType": "source-summary",
-      "text": "In his annual address to the Alaska Legislature, Sullivan listed Air Force data centers on Alaska bases, which would increase demand for natural gas, among recent progress, according to a Must Read Alaska summary. Newsweek separately reported that Sullivan petitioned to bring data centers onto Air Force and joint military installations and, with Gov. Mike Dunleavy, presented Alaska's cold climate and North Slope gas reserves as advantages for attracting AI data centers.",
+      "text": "In his annual address to the Alaska Legislature, Sullivan touted new federal data centers on Air Force bases in Alaska for AI computing, which would increase demand for Alaska's natural gas.",
       "source": {
-        "title": "Must Read Alaska: Sullivan Touts 'Alaska Comeback,' Historic Opportunities, in Annual Address to Legislature (Feb. 2026)",
-        "url": "https://mustreadalaska.com/sullivan-touts-alaska-comeback-historic-opportunities-in-annual-address-to-legislature"
+        "title": "Sen. Sullivan: Sullivan touts Alaska comeback, historic opportunities, in annual address to Legislature",
+        "url": "https://www.sullivan.senate.gov/newsroom/press-releases/sullivan-touts-alaska-comeback-historic-opportunities-in-annual-address-to-legislature/"
       },
       "publishedDate": "2026-02-18",
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-11-29",
       "confidence": "medium",
       "coding": {
         "regulatoryOrientation": "innovation-first",
@@ -6136,7 +6302,7 @@
       "categories": [
         "dc-economy-jobs"
       ],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -6147,8 +6313,14 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: issueAreas: energy-data-centers;national-security-china -> energy-data-centers;innovation-competitiveness; specificity: stated-principle -> concrete-proposal; categories: dc-economy-jobs;dc-security -> dc-economy-jobs."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 15): corrected, Medium confidence. Cut back to what Sullivan's own release of the speech confirms: he touted \"new federal data centers on Air Force bases in Alaska for AI computing\", which would raise natural-gas demand. The Feb. 18 date and the separate Newsweek account (joint installations, Gov. Dunleavy) were not confirmed, so Medium."
         }
-      ]
+      ],
+      "dateNote": "Annual address to the Alaska Legislature, 2026 (exact date not confirmed)"
     },
     {
       "id": "cr-ak-sen-sullivan-5",
@@ -6162,8 +6334,8 @@
         "url": "https://www.sullivan.senate.gov/newsroom/press-releases/sullivan-secures-56-provisions-historic-26-billion-for-alaska-in-fy-2027-defense-authorization"
       },
       "publishedDate": "2026-06",
-      "lastVerified": "2026-11-27",
-      "confidence": "low",
+      "lastVerified": "2026-11-29",
+      "confidence": "medium",
       "coding": {
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
@@ -6189,7 +6361,7 @@
       "categories": [
         "dc-local-control"
       ],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -6200,6 +6372,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: stances: none -> data-centers=conditional."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 15): confirmed, Medium confidence. His office confirms the roadmap provision, 56 Sullivan provisions and amendments, and committee approval by 18–9; the announcement concerns the committee bill."
         }
       ]
     },
@@ -6215,8 +6392,8 @@
         "url": "https://newsweek.com/alaska-could-become-more-unwelcoming-data-centers-12741506"
       },
       "publishedDate": "2026-11",
-      "lastVerified": "2026-11-27",
-      "confidence": "low",
+      "lastVerified": "2026-11-29",
+      "confidence": "medium",
       "coding": {
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
@@ -6243,7 +6420,7 @@
         "dc-ratepayer",
         "dc-local-control"
       ],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -6254,6 +6431,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. The draft codes were kept."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 15): confirmed, Medium confidence. Newsweek’s syndicated article confirms the reporting claim, but its linked original Facebook video was throttled and could not be independently checked."
         }
       ]
     }

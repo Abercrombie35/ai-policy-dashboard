@@ -1,0 +1,276 @@
+[
+  {
+    "id": "cr-fl-sen-moody-3",
+    "verdict": "partly-verified",
+    "source_type": "official",
+    "source_url": "https://www.moody.senate.gov/press-releases/senator-moody-cosponsors-legislation-to-protect-ratepayers-from-energy-consuming-data-centers/",
+    "source_title": "Senator Moody Cosponsors Legislation to Protect Ratepayers from Energy-Consuming Data Centers",
+    "source_date": "2026-09-25",
+    "exact_quote": "Floridians should not be left to foot the bill.",
+    "corrections": [],
+    "not_confirmed": [
+      "Her specific environmental-protection remarks from an original statement.",
+      "October as the date of all the attributed positions."
+    ],
+    "notes": "Moody’s release confirms cost protection and local control, while WUSF’s republication of Inside Climate News quotes her on community and state decision-making: https://www.wusf.org/politics-issues/2026-11-01/data-centers-power-bills-hurricanes-whats-at-stake-for-the-environment-in-floridas-senate-race"
+  },
+  {
+    "id": "cr-fl-sen-nixon-1",
+    "verdict": "partly-verified",
+    "source_type": "news",
+    "source_url": "https://www.wusf.org/politics-issues/2026-11-01/data-centers-power-bills-hurricanes-whats-at-stake-for-the-environment-in-floridas-senate-race",
+    "source_title": "Data centers, power bills, hurricanes: What’s at stake for the environment in Florida’s Senate race",
+    "source_date": "2026-11-01",
+    "exact_quote": "There needs to be a moratorium",
+    "corrections": [],
+    "not_confirmed": [
+      "The economic-benefit proposal from an opened primary statement.",
+      "The exact original interview date."
+    ],
+    "notes": "The opened Inside Climate News republication confirms Nixon’s demand to stop new construction pending federal guardrails, but her linked campaign platform did not open."
+  },
+  {
+    "id": "cr-fl-sen-nixon-2",
+    "verdict": "not-found",
+    "source_type": "news",
+    "source_url": "https://www.newsweek.com/angie-nixon-ashley-moody-trump-florida-data-center-mar-a-lago-12490702",
+    "source_title": "Supplied Newsweek interview with Angie Nixon",
+    "source_date": null,
+    "exact_quote": "",
+    "corrections": [],
+    "not_confirmed": [
+      "The specific statement distinguishing support for innovation from support for stricter safeguards.",
+      "The privacy and employment positions in the original interview.",
+      "The September interview date."
+    ],
+    "notes": "The supplied Newsweek page failed to open, and aggregator summaries were excluded from the verdict."
+  },
+  {
+    "id": "cr-ia-sen-hinson-1",
+    "verdict": "verified",
+    "source_type": "campaign",
+    "source_url": "https://ashleyhinson.com/op-ed-rep-ashley-hinson-congress-needs-to-ensure-that-the-ai-future-belongs-to-our-kids-not-to-beijing",
+    "source_title": "Congress needs to ensure that the AI future belongs to our kids, not to Beijing",
+    "source_date": "2026-03-24",
+    "exact_quote": "whether our existing export controls go far enough",
+    "corrections": [],
+    "not_confirmed": [],
+    "notes": "Hinson’s campaign reproduced the op-ed March 24, and the opened original confirms March 20 publication and the claimed arguments: https://washingtonreporter.news/op-ed-rep-ashley-hinson-congress-needs-to-ensure-that-the-ai-future-belongs-to-our-kids-not-to-beijing/"
+  },
+  {
+    "id": "cr-ks-sen-hamilton-1",
+    "verdict": "contradicted",
+    "source_type": "news",
+    "source_url": "https://www.kshb.com/news/local-news/kansas/johnson-county/voters-guide-kansas-political-candidates-stances-on-data-center-development",
+    "source_title": "Voter Guide: Kansas political candidates’ stances on data center development",
+    "source_date": null,
+    "exact_quote": "the heart of the data center debate is who decides",
+    "corrections": [
+      {
+        "field": "attribution",
+        "correct": "Hamilton endorsed local decision-making, but the explicit statement opposing statewide siting or permitting policy belongs to Scott Schwab.",
+        "evidence": "The voter guide places the local-community quotation under Hamilton and the statewide-policy sentence under Schwab."
+      }
+    ],
+    "not_confirmed": [
+      "Hamilton independently making the specific statewide-policy statement.",
+      "October 16 as the date of Hamilton’s answer."
+    ],
+    "notes": "The claim combines two candidates’ responses."
+  },
+  {
+    "id": "cr-ks-sen-hamilton-2",
+    "verdict": "verified",
+    "source_type": "news",
+    "source_url": "https://www.kshb.com/news/local-news/kansas/johnson-county/voters-guide-kansas-political-candidates-stances-on-data-center-development",
+    "source_title": "Voter Guide: Kansas political candidates’ stances on data center development",
+    "source_date": null,
+    "exact_quote": "A data center's water can't come at the expense of a town's drinking water",
+    "corrections": [],
+    "not_confirmed": [],
+    "notes": "The outlet’s direct candidate response confirms Hamilton’s pay-your-own-way position and protections for irrigation and neighbors’ bills; the supplied KCUR article was a later summary."
+  },
+  {
+    "id": "cr-ks-sen-marshall-1",
+    "verdict": "not-found",
+    "source_type": "news",
+    "source_url": "https://semafor.com/article/07/22/2026/republican-senator-roger-marshall-rails-against-ai-data-centers",
+    "source_title": "Republican senator Roger Marshall rails against AI data centers",
+    "source_date": null,
+    "exact_quote": "",
+    "corrections": [],
+    "not_confirmed": [
+      "Support for several dozen county moratoriums.",
+      "His distinction between local and statewide moratoriums.",
+      "His national-security qualification."
+    ],
+    "notes": "The Semafor page and event-video retrieval failed, while an alternative syndicated article returned HTTP 429."
+  },
+  {
+    "id": "cr-ks-sen-marshall-2",
+    "verdict": "not-found",
+    "source_type": "news",
+    "source_url": "https://semafor.com/article/07/22/2026/republican-senator-roger-marshall-rails-against-ai-data-centers",
+    "source_title": "Republican senator Roger Marshall rails against AI data centers",
+    "source_date": null,
+    "exact_quote": "",
+    "corrections": [],
+    "not_confirmed": [
+      "Opposition to data-center tax incentives.",
+      "His stated water, electricity and permanent-employment reasons."
+    ],
+    "notes": "The supplied report and attempted alternative article did not open, so search excerpts were not treated as evidence."
+  },
+  {
+    "id": "cr-ks-sen-marshall-3",
+    "verdict": "partly-verified",
+    "source_type": "news",
+    "source_url": "https://www.kcur.org/politics-elections-and-government/2026-10-16/marshall-hamilton-everyday-issues",
+    "source_title": "In Kansas U.S. Senate race, where do Marshall and Hamilton stand on the issues?",
+    "source_date": "2026-10-16",
+    "exact_quote": "on fire",
+    "corrections": [],
+    "not_confirmed": [
+      "The full original event recording underlying KCUR’s quotations."
+    ],
+    "notes": "KCUR attributes the phrase to Marshall and reports his support for maintaining an AI lead over China while establishing guardrails, but links those remarks to earlier appearances."
+  },
+  {
+    "id": "cr-ks-sen-marshall-4",
+    "verdict": "partly-verified",
+    "source_type": "official",
+    "source_url": "https://www.marshall.senate.gov/newsroom/press-releases/senator-marshall-introduces-bill-to-modernize-workforce-data/",
+    "source_title": "Senator Marshall Introduces Bill to Modernize Workforce Data",
+    "source_date": "2026-07-30",
+    "exact_quote": "respond to potential education and workforce shifts caused by AI and other emerging technologies",
+    "corrections": [
+      {
+        "field": "announcement date",
+        "correct": "July 30, 2026.",
+        "evidence": "Marshall’s official release displays July 30."
+      }
+    ],
+    "not_confirmed": [
+      "July 29 as the formal bill-introduction date."
+    ],
+    "notes": "The release confirms Marshall and Blunt Rochester introduced the RESULTS Act to improve connected state education and workforce data systems."
+  },
+  {
+    "id": "cr-ks-sen-marshall-5",
+    "verdict": "verified",
+    "source_type": "official",
+    "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00254.htm",
+    "source_title": "Senate Roll Call Vote 254, 119th Congress, Second Session",
+    "source_date": "2026-09-30",
+    "exact_quote": "Marshall (R-KS), Yea",
+    "corrections": [
+      {
+        "field": "evidence for vote",
+        "correct": "Marshall’s vote is directly recorded by name.",
+        "evidence": "The official roll call lists his yea and confirms rejection of cloture, 57–43."
+      }
+    ],
+    "not_confirmed": [],
+    "notes": "This was cloture on the motion to proceed to H.R. 9340."
+  },
+  {
+    "id": "cr-ks-sen-marshall-6",
+    "verdict": "verified",
+    "source_type": "official",
+    "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00363.htm",
+    "source_title": "Senate Roll Call Vote 363, 119th Congress, First Session",
+    "source_date": "2025-07-01",
+    "exact_quote": "Marshall (R-KS), Yea",
+    "corrections": [],
+    "not_confirmed": [],
+    "notes": "The primary record confirms Marshall supported removal of the AI moratorium in the 99–1 vote, with Tillis the only nay."
+  },
+  {
+    "id": "cr-me-sen-collins-1",
+    "verdict": "partly-verified",
+    "source_type": "official",
+    "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00363.htm",
+    "source_title": "Senate Roll Call Vote 363, 119th Congress, First Session",
+    "source_date": "2025-07-01",
+    "exact_quote": "Collins (R-ME), Yea",
+    "corrections": [],
+    "not_confirmed": [
+      "Her formal amendment-cosponsor status from an opened sponsorship record."
+    ],
+    "notes": "The official roll call confirms Collins’s vote and the 99–1 outcome, while the opened Route Fifty report identifies her among the amendment’s proponents."
+  },
+  {
+    "id": "cr-me-sen-collins-2",
+    "verdict": "partly-verified",
+    "source_type": "official",
+    "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00254.htm",
+    "source_title": "Senate Roll Call Vote 254, 119th Congress, Second Session",
+    "source_date": "2026-09-30",
+    "exact_quote": "Collins (R-ME), Yea",
+    "corrections": [
+      {
+        "field": "vote description",
+        "correct": "Collins voted for cloture on the motion to proceed to the bill.",
+        "evidence": "The official record identifies a procedural vote, rejected 57–43."
+      }
+    ],
+    "not_confirmed": [
+      "Her cosponsorship of the Senate companion."
+    ],
+    "notes": "The supplied Newsweek report failed to open, but the official roll call independently establishes her vote."
+  },
+  {
+    "id": "cr-me-sen-collins-3",
+    "verdict": "not-found",
+    "source_type": "news",
+    "source_url": "https://newsweek.com/susan-collins-vs-troy-jackson-on-ai-data-centers-amid-maine-voters-fears-12621762",
+    "source_title": "Supplied Newsweek report on Collins and Jackson’s data-center positions",
+    "source_date": null,
+    "exact_quote": "",
+    "corrections": [],
+    "not_confirmed": [
+      "The debate quotation about electricity prices.",
+      "Her case-by-case position.",
+      "The forum agreement on water, rates and local agreements.",
+      "The October dates."
+    ],
+    "notes": "The supplied page did not open, and no original debate or forum transcript establishing these details was located."
+  },
+  {
+    "id": "cr-me-sen-collins-4",
+    "verdict": "partly-verified",
+    "source_type": "news",
+    "source_url": "https://www.bangordailynews.com/2026/09/16/politics/elections/maine-politicians-responding-to-ai-warnings-joam40zk0w/",
+    "source_title": "How Susan Collins and other Maine politicians are responding to dire AI warnings",
+    "source_date": "2026-09-16",
+    "exact_quote": "maintaining America’s leadership in AI innovation.",
+    "corrections": [],
+    "not_confirmed": [
+      "The campaign’s statement that it had not used AI in her re-election bid."
+    ],
+    "notes": "The opened report confirms Collins’s innovation and China-competition positions and her bipartisan work on AI scams and deceptive election content."
+  },
+  {
+    "id": "cr-me-sen-collins-5",
+    "verdict": "contradicted",
+    "source_type": "official",
+    "source_url": "https://www.collins.senate.gov/newsroom/senator-collins-bipartisan-group-introduce-bill-to-ban-deceptive-ai-generated-content-in-elections",
+    "source_title": "Senator Collins, Bipartisan Group Introduce Bill to Ban Deceptive AI-Generated Content in Elections",
+    "source_date": "2025-04-16",
+    "exact_quote": "Susan Collins, Amy Klobuchar (D-MN), Josh Hawley (R-MO), Chris Coons (D-DE), and Michael Bennet (D-CO)",
+    "corrections": [
+      {
+        "field": "date",
+        "correct": "April 16, 2025 for the introduction documented by the cited source.",
+        "evidence": "Collins’s official release is dated April 16, 2025, rather than September 2023."
+      },
+      {
+        "field": "introducing group",
+        "correct": "The cited announcement also includes Senator Michael Bennet.",
+        "evidence": "Bennet appears in the release’s opening list."
+      }
+    ],
+    "not_confirmed": [],
+    "notes": "The proposal covers materially deceptive AI depictions in political and certain issue advertisements, with exceptions for satire, parody and news."
+  }
+]

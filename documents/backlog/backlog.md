@@ -49,7 +49,7 @@ Built from the project proposal and the dashboard as deployed on Nov. 26, 2026 (
 | AIPD-106 | Track A: 2026 Senate candidates | Measure AI salience per candidate | 8 | **Must** | Done (Nov. 29; a 0-4 score from four signals per candidate, shown on every race page and People page, defined on the Methodology page, in ai-salience.csv) | AIPD-101 |
 | AIPD-108 | Track A: 2026 Senate candidates | Certified election results | 2 | **Must** | In progress (certification tracked; certified figures to be relayed: Michigan now, California after Dec. 11, Texas governor in January) | - |
 | AIPD-109 | Track A: 2026 Senate candidates | Build out Florida | 8 | **Must** | Done (Nov. 27; governor and Senate special races, 14 candidate records, 12 bills and actions, 5 polls) | AIPD-111 |
-| AIPD-201 | Verification, coding and reliability | Raise claims to High confidence from primary sources | 13 | **Must** | In progress (79 claims at High from the 14 relays; batches 15-19 with the 85 claims from Florida and the five new Senate races sent to the project owner on Nov. 29 to run in ChatGPT) | AIPD-205 |
+| AIPD-201 | Verification, coding and reliability | Raise claims to High confidence from primary sources | 13 | **Must** | In progress (88 claims at High after 16 relays; batches 15-16 imported Nov. 29 with 9 more at High; batches 17-19 with 51 claims still to relay) | AIPD-205 |
 | AIPD-202 | Verification, coding and reliability | Human review of AI-drafted coding | 8 | **Must** | Done by automation (Nov. 29, the project owner's decision): blind AI recode of all 184 items, AI adjudication of disagreements under a written coding guide, every change logged; no person reviewed the codes | - |
 | AIPD-203 | Verification, coding and reliability | Inter-coder reliability test | 8 | **Must** | Done with AI coders (Nov. 29): round 1 alpha 0.30-0.87, rules tightened, round 2 alpha 0.90-1.0 on the 20% sample; a ChatGPT cross-check (2 pastes) is prepared | AIPD-202 |
 | AIPD-204 | Verification, coding and reliability | Codebook version 1.0 | 3 | **Must** | In progress (1.0-rc1 plus coding guide rc2 with decision rules; freeze as 1.0 after the ChatGPT cross-check) | AIPD-203 |
@@ -280,7 +280,7 @@ Note: Built Nov. 27: certification tracked per result (Michigan certified Nov. 2
 ### Epic: Verification, coding and reliability
 
 #### AIPD-201: Raise claims to High confidence from primary sources
-*Must · 13 points · In progress (79 claims at High from the 14 relays; batches 15-19 with the 85 claims from Florida and the five new Senate races sent to the project owner on Nov. 29 to run in ChatGPT) · Proposal: §5, §10 item 4 · Depends on: AIPD-205*
+*Must · 13 points · In progress (88 claims at High after 16 relays; batches 15-16 imported Nov. 29 with 9 more at High; batches 17-19 with 51 claims still to relay) · Proposal: §5, §10 item 4 · Depends on: AIPD-205*
 
 As a reader, I want key claims checked against their primary source so that I can cite them.
 

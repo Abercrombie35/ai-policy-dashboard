@@ -15,7 +15,8 @@ By the project owner's decision, nobody reviews the codes item by item. The codi
    tightened (revision rc2; see `documents/codebook/CHANGELOG.md`).
 4. **Adjudication.** For the 167 items where the codings differed, an AI adjudicator read the item, both codings
    (unlabelled) and the revised guide and chose each code with a reason (`adjudication/`). Codes both codings agreed on
-   were kept. 163 items and 374 codes changed; every change and its reason is in `adjudication-log.csv`, and each
+   were kept. 163 items and 374 codes changed (plus 4 codes on three records adjusted later the same day, after source
+   checks in batches 15-16 trimmed their text); every change and its reason is in `adjudication-log.csv`, and each
    record's history notes it. Records are marked `coding.check: ai-double-coded`, never `reviewed: true`.
 5. **Round 2 agreement** (`reliability-results.json`): the final codes against a fresh blind AI coder on the 20%
    sample, under the revised guide: alpha 0.90 to 1.0 on every dimension (`coders/final.csv`,

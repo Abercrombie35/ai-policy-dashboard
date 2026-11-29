@@ -1,0 +1,234 @@
+[
+  {
+    "id": "cr-ak-sen-peltola-1",
+    "verdict": "verified",
+    "source_type": "news",
+    "source_url": "https://www.aol.com/articles/alaska-could-become-more-unwelcoming-174637000.html",
+    "source_title": "Alaska could become more unwelcoming of data centers",
+    "source_date": null,
+    "exact_quote": "local communities should have a voice in the discussion and that data centers should pay their own way.",
+    "corrections": [],
+    "not_confirmed": [],
+    "notes": "Newsweek’s syndicated article confirms the reporting claim, but its linked original Facebook video was throttled and could not be independently checked."
+  },
+  {
+    "id": "cr-ak-sen-sullivan-1",
+    "verdict": "partly-verified",
+    "source_type": "official",
+    "source_url": "https://www.sullivan.senate.gov/newsroom/press-releases/sullivan-cornyn-and-colleagues-introduce-outbound-investment-legislation-to-counter-china/",
+    "source_title": "Sullivan, Cornyn & Colleagues Introduce Outbound Investment Legislation to Counter China",
+    "source_date": null,
+    "exact_quote": "John Cornyn (R-Texas) and 11 other senators",
+    "corrections": [],
+    "not_confirmed": [
+      "March 13 as the introduction date from the retrieved primary text."
+    ],
+    "notes": "Sullivan’s official announcement confirms his participation and the proposed restrictions and notifications covering investments in sensitive Chinese technologies."
+  },
+  {
+    "id": "cr-ak-sen-sullivan-2",
+    "verdict": "verified",
+    "source_type": "transcript",
+    "source_url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg61426/pdf/CHRG-119shrg61426.pdf",
+    "source_title": "Winning the AI Race: Strengthening U.S. Capabilities in Computing and Innovation",
+    "source_date": "2025-05-08",
+    "exact_quote": "help make their military more lethal",
+    "corrections": [],
+    "not_confirmed": [],
+    "notes": "The official hearing transcript records Sullivan criticizing American financing of Chinese AI and quantum technology and questioning Microsoft’s Brad Smith about it."
+  },
+  {
+    "id": "cr-ak-sen-sullivan-3",
+    "verdict": "verified",
+    "source_type": "official",
+    "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00363.htm",
+    "source_title": "Senate Roll Call Vote 363, 119th Congress, First Session",
+    "source_date": "2025-07-01",
+    "exact_quote": "Sullivan (R-AK), Yea",
+    "corrections": [],
+    "not_confirmed": [],
+    "notes": "The official roll call confirms 99–1 adoption of the amendment removing the AI moratorium, with Tillis the sole nay."
+  },
+  {
+    "id": "cr-ak-sen-sullivan-4",
+    "verdict": "partly-verified",
+    "source_type": "transcript",
+    "source_url": "https://www.sullivan.senate.gov/newsroom/press-releases/sullivan-touts-alaska-comeback-historic-opportunities-in-annual-address-to-legislature/",
+    "source_title": "Sullivan Touts Alaska Comeback, Historic Opportunities, in Annual Address to Legislature",
+    "source_date": null,
+    "exact_quote": "new federal data centers on Air Force bases in Alaska for AI computing.",
+    "corrections": [],
+    "not_confirmed": [
+      "February 18 as the address date.",
+      "The separate claim about Dunleavy’s participation and joint military installations."
+    ],
+    "notes": "Sullivan’s official speech confirms his advocacy, anticipated natural-gas demand and an Air Force information request, while his May 2025 hearing remarks separately promoted Alaska’s cold weather and gas."
+  },
+  {
+    "id": "cr-ak-sen-sullivan-5",
+    "verdict": "verified",
+    "source_type": "official",
+    "source_url": "https://www.sullivan.senate.gov/newsroom/press-releases/sullivan-secures-56-provisions-historic-26-billion-for-alaska-in-fy-2027-defense-authorization",
+    "source_title": "Sullivan Secures 56 Provisions, Historic $2.6 Billion for Alaska in FY 2027 Defense Authorization",
+    "source_date": null,
+    "exact_quote": "mitigate local community impacts during the construction of private data centers on military installations.",
+    "corrections": [],
+    "not_confirmed": [],
+    "notes": "His office confirms the roadmap provision, 56 Sullivan provisions and amendments, and committee approval by 18–9; the announcement concerns the committee bill."
+  },
+  {
+    "id": "cr-fl-gov-donalds-1",
+    "verdict": "partly-verified",
+    "source_type": "news",
+    "source_url": "https://floridianpress.com/2026/02/byron-donalds-says-parents-florida-should-lead-regulation-of-ai/",
+    "source_title": "Byron Donalds Says Parents, Florida Should Lead Regulation of AI",
+    "source_date": "2026-02-17",
+    "exact_quote": "parents are fully aware of what their children are doing with AI tools.",
+    "corrections": [],
+    "not_confirmed": [
+      "The complete original broadcast exchange."
+    ],
+    "notes": "The opened report directly quotes Donalds on Florida’s AI strategy and child protection, but the original broadcast was not independently verified."
+  },
+  {
+    "id": "cr-fl-gov-donalds-2",
+    "verdict": "not-found",
+    "source_type": "news",
+    "source_url": "https://floridaphoenix.com/2026/04/20/floridas-ai-bill-of-rights-what-happened-whats-in-it-and-whats-next/",
+    "source_title": "Florida’s AI Bill of Rights: What happened, what’s in it, and what’s next?",
+    "source_date": null,
+    "exact_quote": "",
+    "corrections": [],
+    "not_confirmed": [
+      "The outlet’s characterization of Donalds’s position.",
+      "Its April 20 publication date.",
+      "The underlying statement supporting federal rather than state regulation."
+    ],
+    "notes": "The supplied article returned HTTP 403, so its characterization could not be checked."
+  },
+  {
+    "id": "cr-fl-gov-donalds-3",
+    "verdict": "partly-verified",
+    "source_type": "news",
+    "source_url": "https://www.fox13news.com/news/florida-governor-candidates-clash-over-home-insurance-ai-data-centers",
+    "source_title": "Florida governor candidates clash over home insurance and AI data centers",
+    "source_date": null,
+    "exact_quote": "Donalds called for an AI bill of rights similar to a proposal Gov. Ron DeSantis introduced earlier this year",
+    "corrections": [],
+    "not_confirmed": [
+      "The exact September date.",
+      "The complete original remarks about Florida leading on common-sense guardrails."
+    ],
+    "notes": "The broadcaster’s opened report confirms support for an AI bill of rights protecting children and families."
+  },
+  {
+    "id": "cr-fl-gov-donalds-4",
+    "verdict": "verified",
+    "source_type": "official",
+    "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9777ih/pdf/BILLS-119hr9777ih.pdf",
+    "source_title": "H.R. 9777 — Protecting Ratepayers Act, introduced text",
+    "source_date": "2026-07-20",
+    "exact_quote": "separate from, and not deriving water from, the public water system.",
+    "corrections": [],
+    "not_confirmed": [],
+    "notes": "The primary bill and Donalds’s announcement confirm independent power and water requirements for covered new and existing data centers: https://donalds.house.gov/news/documentsingle.aspx?DocumentID=2635"
+  },
+  {
+    "id": "cr-fl-gov-donalds-5",
+    "verdict": "verified",
+    "source_type": "news",
+    "source_url": "https://www.wusf.org/politics-issues/2026-07-24/byron-donalds-opposes-statewide-moratorium-data-centers",
+    "source_title": "Byron Donalds opposes a statewide moratorium on data centers",
+    "source_date": "2026-07-24",
+    "exact_quote": "he's in favor of slowing down building new data centers — but opposes a statewide moratorium.",
+    "corrections": [],
+    "not_confirmed": [],
+    "notes": "No separate primary transcript was located, so WUSF’s direct reporting of the Clearwater campaign event supplies the evidence for local control and utility and water safeguards."
+  },
+  {
+    "id": "cr-fl-gov-jolly-1",
+    "verdict": "partly-verified",
+    "source_type": "campaign",
+    "source_url": "https://davidjolly.com/david-jolly-calls-for-halt-on-construction-of-data-centers/",
+    "source_title": "David Jolly calls for halt on construction of data centers",
+    "source_date": null,
+    "exact_quote": "he favors a moratorium on the construction of data centers.",
+    "corrections": [],
+    "not_confirmed": [
+      "July 21 as the date of this pledge.",
+      "A one-year statewide duration and study requirement from the cited campaign page."
+    ],
+    "notes": "The campaign page confirms environmental, labor, privacy and safety concerns, while its reference to a one-year pause concerns Lakeland’s separate local proposal."
+  },
+  {
+    "id": "cr-fl-gov-jolly-2",
+    "verdict": "verified",
+    "source_type": "campaign",
+    "source_url": "https://davidjolly.com/issues/data-centers/",
+    "source_title": "David Jolly on Data Centers: A Day One Florida Moratorium",
+    "source_date": null,
+    "exact_quote": "devalues real estate.",
+    "corrections": [],
+    "not_confirmed": [],
+    "notes": "Jolly’s campaign confirms his property-value argument, and the opened September 18 Florida Phoenix report directly documents his willingness to consider a complete ban: https://floridaphoenix.com/2026/09/18/david-jolly-a-complete-ban-on-data-centers-in-florida-should-be-on-the-table/"
+  },
+  {
+    "id": "cr-fl-gov-jolly-3",
+    "verdict": "partly-verified",
+    "source_type": "news",
+    "source_url": "https://floridianpress.com/2026/07/david-jolly-details-moratorium-on-data-centers-attacks-donalds-on-issue/",
+    "source_title": "David Jolly Details Moratorium on Data Centers, Attacks Donalds on Issue",
+    "source_date": null,
+    "exact_quote": "we need to pump the brakes",
+    "corrections": [],
+    "not_confirmed": [
+      "July 22 as the exact date of the underlying remarks.",
+      "The complete original interview or recording."
+    ],
+    "notes": "The opened report quotes Jolly crediting DeSantis and linking caution about AI to the risk of inducing young people to self-harm."
+  },
+  {
+    "id": "cr-fl-gov-jolly-4",
+    "verdict": "not-found",
+    "source_type": "news",
+    "source_url": "https://www.news4jax.com/news/politics/2026/10/06/jolly-vs-donalds-where-floridas-governor-candidates-stand-on-ai-data-centers-and-amendment-3/",
+    "source_title": "Jolly vs. Donalds: Where Florida’s governor candidates stand on AI, data centers and Amendment 3",
+    "source_date": null,
+    "exact_quote": "",
+    "corrections": [],
+    "not_confirmed": [
+      "The October 6 interview.",
+      "The statement that AI should not replace teachers.",
+      "The characterization that he supplied no regulatory details."
+    ],
+    "notes": "The supplied page returned HTTP 402 Payment Required, and no readable original interview was located."
+  },
+  {
+    "id": "cr-fl-sen-moody-1",
+    "verdict": "not-found",
+    "source_type": "official",
+    "source_url": "https://www.myfloridalegal.com/newsrelease/attorney-general-moody-calls-congress-investigate-ai-and-child-exploitation",
+    "source_title": "Attorney General Moody Calls on Congress to Investigate AI and Child Exploitation",
+    "source_date": null,
+    "exact_quote": "",
+    "corrections": [],
+    "not_confirmed": [
+      "The 54-signatory total.",
+      "The September 5 letter’s contents and Moody’s signature.",
+      "The exact expert-commission and legislative-expansion requests."
+    ],
+    "notes": "The supplied page, alternative official release and official letter PDF failed to open, including HTTP 403 responses."
+  },
+  {
+    "id": "cr-fl-sen-moody-2",
+    "verdict": "verified",
+    "source_type": "official",
+    "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00363.htm",
+    "source_title": "Senate Roll Call Vote 363, 119th Congress, First Session",
+    "source_date": "2025-07-01",
+    "exact_quote": "Moody (R-FL), Yea",
+    "corrections": [],
+    "not_confirmed": [],
+    "notes": "The primary roll call directly confirms Moody’s vote to remove the AI moratorium, with 99 yeas and Tillis the only nay."
+  }
+]
