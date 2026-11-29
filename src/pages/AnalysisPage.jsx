@@ -120,8 +120,8 @@ function AnalysisPage() {
         </div>
         <div className="warning-panel" role="note">
           Party lines are an <strong>editorial judgment</strong> built from the evidence listed. Deviation results are
-          <strong> model-generated analysis</strong>: an AI model coded every stance from web search summaries, and no
-          person has reviewed them yet. Every record cites its source and shows how far other reports confirm it. As of{' '}
+          <strong> model-generated analysis</strong>: an AI model coded every stance from web search summaries, and a
+          second, independent AI coding checked them; no person has reviewed them yet. Every record cites its source and shows how far other reports confirm it. As of{' '}
           {partyLines.asOf}.
         </div>
       </header>

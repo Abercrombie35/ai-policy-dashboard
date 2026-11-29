@@ -169,7 +169,7 @@ export function RaceDeviation({ race }) {
       <h3>Deviation from the party line</h3>
       <p className="section-note">
         Each candidate's stances compared with their party's line. Model-generated analysis: stances were coded by an
-        AI model from sourced records and have not been reviewed. <a href="#/analysis">Full analysis and party lines</a>.
+        AI model from sourced records and checked by a second, independent AI coding (no person has reviewed it). <a href="#/analysis">Full analysis and party lines</a>.
       </p>
       <h4 className="domain-heading data-centers">Data centers</h4>
       <DeviationMatrix domainId="data-centers" rows={rows} />
@@ -247,7 +247,7 @@ export function RaceStances({ race }) {
         Each candidate's stance on the policy questions, from the left to the far right, split into what they said and
         what they proposed. Outside the U.S. there is no party line to measure deviation against, so candidates are
         compared with each other. Model-generated analysis: stances were coded by an AI model from sourced records and
-        have not been reviewed. Questions that only apply in the U.S. (federal preemption, chip sales to China) are left
+        checked by a second, independent AI coding (no person has reviewed it). Questions that only apply in the U.S. (federal preemption, chip sales to China) are left
         out.
       </p>
       <h4 className="domain-heading data-centers">Data centers</h4>

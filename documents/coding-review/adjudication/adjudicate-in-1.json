@@ -1,0 +1,2283 @@
+[
+ {
+  "item": {
+   "id": "cr-mi-sen-elsayed-1",
+   "kind": "candidate record",
+   "candidate": "Abdul El-Sayed",
+   "party": "Democratic",
+   "office": "U.S. Senate",
+   "place": "MI",
+   "date": "2026-01-08",
+   "text": "His Jan. 8, 2026 \"terms of engagement\" for data centers say they \"must pay for their own energy demand\" (costs cannot be passed on to ratepayers), use closed-loop cooling and face penalties if promised local jobs do not appear. By September he was calling for federal standards and backing local and state moratoriums until then.",
+   "source": "El-Sayed campaign: Terms of engagement for data centers (Jan. 8, 2026)"
+  },
+  "fields_to_decide": [
+   "instruments",
+   "evidenceType"
+  ],
+  "coding_1": {
+   "instruments": [
+    "bans"
+   ],
+   "evidenceType": "reported"
+  },
+  "coding_2": {
+   "instruments": [
+    "liability",
+    "bans"
+   ],
+   "evidenceType": "direct-quote"
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "precautionary",
+   "levelOfGovernment": [
+    "federal",
+    "state"
+   ],
+   "issueAreas": [
+    "energy-data-centers",
+    "labor"
+   ],
+   "specificity": "concrete-proposal",
+   "categories": [
+    "dc-moratorium",
+    "dc-ratepayer",
+    "dc-water-environment",
+    "dc-economy-jobs"
+   ],
+   "stances": {
+    "data-centers": "pause"
+   }
+  },
+  "machine_pointers": [
+   "text was corrected by a source check after it was coded: do the codes still fit?"
+  ]
+ },
+ {
+  "item": {
+   "id": "cr-mi-sen-elsayed-2",
+   "kind": "candidate record",
+   "candidate": "Abdul El-Sayed",
+   "party": "Democratic",
+   "office": "U.S. Senate",
+   "place": "MI",
+   "date": "2026-06-29",
+   "text": "Released \"AI Under Democracy\", a 22-proposal AI platform built around democratic ownership and governance of AI, including support for public ownership of AI and protecting American jobs.",
+   "source": "El-Sayed campaign: AI Under Democracy platform"
+  },
+  "fields_to_decide": [
+   "evidenceType"
+  ],
+  "coding_1": {
+   "evidenceType": "reported"
+  },
+  "coding_2": {
+   "evidenceType": "direct-quote"
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "precautionary",
+   "levelOfGovernment": [
+    "federal"
+   ],
+   "instruments": [],
+   "issueAreas": [
+    "safety",
+    "labor"
+   ],
+   "specificity": "concrete-proposal",
+   "categories": [
+    "ai-comprehensive",
+    "ai-workers"
+   ],
+   "stances": {
+    "safety-rules": "pause-or-public-control",
+    "workers": "active-protections"
+   }
+  },
+  "machine_pointers": []
+ },
+ {
+  "item": {
+   "id": "cr-mi-sen-rogers-1",
+   "kind": "candidate record",
+   "candidate": "Mike Rogers",
+   "party": "Republican",
+   "office": "U.S. Senate",
+   "place": "MI",
+   "date": "2026-03-20",
+   "text": "Endorsed the White House AI framework on Mar. 20, 2026, saying a consistent national framework would \"supercharge innovation\" and \"shield communities from higher electric bills\". In a Mar. 27 statement to Michigan Advance, said Michigan must be \"competitive for new AI-supported jobs and investments ... while setting a responsible framework for safety and data privacy\"; the paper described him as backing faster permits.",
+   "source": "Rogers for Senate: Rogers applauds White House AI framework (Mar. 20, 2026)"
+  },
+  "fields_to_decide": [
+   "levelOfGovernment",
+   "instruments",
+   "issueAreas",
+   "evidenceType",
+   "categories"
+  ],
+  "coding_1": {
+   "levelOfGovernment": [
+    "federal",
+    "preemption"
+   ],
+   "instruments": [],
+   "issueAreas": [
+    "energy-data-centers",
+    "innovation-competitiveness"
+   ],
+   "evidenceType": "reported",
+   "categories": [
+    "dc-permitting",
+    "dc-economy-jobs",
+    "ai-preemption"
+   ]
+  },
+  "coding_2": {
+   "levelOfGovernment": [
+    "federal",
+    "state",
+    "preemption"
+   ],
+   "instruments": [
+    "licensing"
+   ],
+   "issueAreas": [
+    "innovation-competitiveness",
+    "energy-data-centers",
+    "labor",
+    "safety",
+    "privacy"
+   ],
+   "evidenceType": "direct-quote",
+   "categories": [
+    "ai-preemption",
+    "ai-innovation",
+    "dc-permitting",
+    "dc-ratepayer"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "innovation-first",
+   "specificity": "stated-principle",
+   "stances": {
+    "data-centers": "accelerate",
+    "preemption": "supports-preemption"
+   }
+  },
+  "machine_pointers": [
+   "their other records take a different position on data-centers (pause): a real change, or a coding slip?",
+   "text was corrected by a source check after it was coded: do the codes still fit?"
+  ]
+ },
+ {
+  "item": {
+   "id": "cr-mi-sen-rogers-2",
+   "kind": "candidate record",
+   "candidate": "Mike Rogers",
+   "party": "Republican",
+   "office": "U.S. Senate",
+   "place": "MI",
+   "date": "2026-08-20",
+   "text": "Called for a one-year moratorium on new data center construction in Michigan until \"we establish a fair, transparent approval process that puts local communities first.\" Continued to oppose a federal ban.",
+   "source": "E&E News: Republican Mike Rogers backs Michigan data center moratorium"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation",
+   "levelOfGovernment",
+   "instruments"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "balanced",
+   "levelOfGovernment": [
+    "state"
+   ],
+   "instruments": [
+    "bans"
+   ]
+  },
+  "coding_2": {
+   "regulatoryOrientation": "precautionary",
+   "levelOfGovernment": [
+    "state",
+    "federal"
+   ],
+   "instruments": [
+    "bans",
+    "licensing"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "issueAreas": [
+    "energy-data-centers"
+   ],
+   "specificity": "concrete-proposal",
+   "evidenceType": "reported",
+   "categories": [
+    "dc-moratorium",
+    "dc-local-control"
+   ],
+   "stances": {
+    "data-centers": "pause"
+   }
+  },
+  "machine_pointers": [
+   "their other records take a different position on data-centers (accelerate): a real change, or a coding slip?"
+  ]
+ },
+ {
+  "item": {
+   "id": "cr-tx-sen-talarico-1",
+   "kind": "candidate record",
+   "candidate": "James Talarico",
+   "party": "Democratic",
+   "office": "U.S. Senate",
+   "place": "TX",
+   "date": "Campaign platform, 2026",
+   "text": "Campaign platform calls for regulations that hold AI companies accountable while protecting workers, for AI companies to follow the same copyright laws as everyone else, and for limits on invasive workplace AI surveillance.",
+   "source": "Talarico campaign: Social media, AI and tech"
+  },
+  "fields_to_decide": [
+   "issueAreas",
+   "evidenceType",
+   "categories",
+   "stances"
+  ],
+  "coding_1": {
+   "issueAreas": [
+    "labor",
+    "privacy"
+   ],
+   "evidenceType": "reported",
+   "categories": [
+    "ai-comprehensive",
+    "ai-copyright",
+    "ai-privacy-surveillance"
+   ],
+   "stances": {
+    "safety-rules": "broad-binding",
+    "workers": "active-protections"
+   }
+  },
+  "coding_2": {
+   "issueAreas": [
+    "safety",
+    "labor",
+    "privacy"
+   ],
+   "evidenceType": "direct-quote",
+   "categories": [
+    "ai-workers",
+    "ai-copyright",
+    "ai-privacy-surveillance"
+   ],
+   "stances": {
+    "workers": "active-protections",
+    "safety-rules": "targeted-binding"
+   }
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "precautionary",
+   "levelOfGovernment": [
+    "federal"
+   ],
+   "instruments": [
+    "liability"
+   ],
+   "specificity": "stated-principle"
+  },
+  "machine_pointers": []
+ },
+ {
+  "item": {
+   "id": "cr-tx-sen-talarico-2",
+   "kind": "candidate record",
+   "candidate": "James Talarico",
+   "party": "Democratic",
+   "office": "U.S. Senate",
+   "place": "TX",
+   "date": "First proposed in Aug. 2026 (Austin American-Statesman); details from the current campaign platform",
+   "text": "Proposed an \"AI dividend\": a tax on AI-attributable profits that would fund annual dividends to Americans and grants for entrepreneurs. The tax rate and eligibility rules are not specified.",
+   "source": "Talarico campaign: Social media, AI and tech"
+  },
+  "fields_to_decide": [
+   "issueAreas",
+   "evidenceType",
+   "categories"
+  ],
+  "coding_1": {
+   "issueAreas": [
+    "labor"
+   ],
+   "evidenceType": "reported",
+   "categories": [
+    "ai-workers"
+   ]
+  },
+  "coding_2": {
+   "issueAreas": [
+    "labor",
+    "innovation-competitiveness"
+   ],
+   "evidenceType": "direct-quote",
+   "categories": [
+    "ai-workers",
+    "ai-innovation"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "balanced",
+   "levelOfGovernment": [
+    "federal"
+   ],
+   "instruments": [
+    "funding"
+   ],
+   "specificity": "concrete-proposal",
+   "stances": {
+    "workers": "active-protections"
+   }
+  },
+  "machine_pointers": [
+   "text was corrected by a source check after it was coded: do the codes still fit?"
+  ]
+ },
+ {
+  "item": {
+   "id": "cr-tx-sen-talarico-3",
+   "kind": "candidate record",
+   "candidate": "James Talarico",
+   "party": "Democratic",
+   "office": "U.S. Senate",
+   "place": "TX",
+   "date": "2026-07-22",
+   "text": "Called for tighter regulation of data centers, describing his approach as a balance between welcoming the investment and protecting working people.",
+   "source": "Texas Tribune: Talarico calls for tighter regulation of data centers"
+  },
+  "fields_to_decide": [
+   "levelOfGovernment"
+  ],
+  "coding_1": {
+   "levelOfGovernment": []
+  },
+  "coding_2": {
+   "levelOfGovernment": [
+    "federal"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "balanced",
+   "instruments": [],
+   "issueAreas": [
+    "energy-data-centers",
+    "labor"
+   ],
+   "specificity": "stated-principle",
+   "evidenceType": "reported",
+   "categories": [
+    "dc-economy-jobs"
+   ],
+   "stances": {
+    "data-centers": "conditional"
+   }
+  },
+  "machine_pointers": []
+ },
+ {
+  "item": {
+   "id": "cr-tx-sen-paxton-1",
+   "kind": "candidate record",
+   "candidate": "Ken Paxton",
+   "party": "Republican",
+   "office": "U.S. Senate",
+   "place": "TX",
+   "date": "2025-08-18",
+   "text": "As Texas attorney general, opened an investigation into Meta AI Studio and Character.AI for possible deceptive trade practices and for misleadingly marketing themselves as mental health tools. In Sept. 2024 he reached a settlement with Pieces Technologies, a generative-AI health care company, over allegedly misleading claims.",
+   "source": "Texas Attorney General: Paxton investigates Meta and Character.AI for misleading children with deceptive AI-generated mental health services (Aug. 18, 2025)"
+  },
+  "fields_to_decide": [
+   "issueAreas",
+   "evidenceType",
+   "categories",
+   "stances"
+  ],
+  "coding_1": {
+   "issueAreas": [
+    "privacy"
+   ],
+   "evidenceType": "reported",
+   "categories": [
+    "ai-consumer-protection"
+   ],
+   "stances": {
+    "safety-rules": "targeted-binding"
+   }
+  },
+  "coding_2": {
+   "issueAreas": [
+    "child-safety",
+    "safety"
+   ],
+   "evidenceType": "bill",
+   "categories": [
+    "ai-consumer-protection",
+    "ai-child-safety"
+   ],
+   "stances": {
+    "harmful-content": "supports-rules",
+    "safety-rules": "targeted-binding"
+   }
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "balanced",
+   "levelOfGovernment": [
+    "state"
+   ],
+   "instruments": [
+    "liability"
+   ],
+   "specificity": "legislative-action"
+  },
+  "machine_pointers": [
+   "official action coded with evidence type \"reported\""
+  ]
+ },
+ {
+  "item": {
+   "id": "cr-tx-sen-paxton-2",
+   "kind": "candidate record",
+   "candidate": "Ken Paxton",
+   "party": "Republican",
+   "office": "U.S. Senate",
+   "place": "TX",
+   "date": "2026-08-24",
+   "text": "Released a four-point AI data center plan calling for federal legislation to block Chinese technology in data centers and criminal liability for data centers that power AI chatbots that harm children, and backing Gov. Abbott's state-level plan.",
+   "source": "Texas Tribune: Paxton promises to ban Chinese technology and chatbots that endanger children in data center platform (Aug. 24, 2026)"
+  },
+  "fields_to_decide": [
+   "levelOfGovernment"
+  ],
+  "coding_1": {
+   "levelOfGovernment": [
+    "federal"
+   ]
+  },
+  "coding_2": {
+   "levelOfGovernment": [
+    "federal",
+    "state"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "balanced",
+   "instruments": [
+    "liability",
+    "bans"
+   ],
+   "issueAreas": [
+    "energy-data-centers",
+    "child-safety",
+    "national-security-china"
+   ],
+   "specificity": "concrete-proposal",
+   "evidenceType": "reported",
+   "categories": [
+    "dc-security",
+    "ai-child-safety"
+   ],
+   "stances": {
+    "data-centers": "conditional",
+    "harmful-content": "supports-rules",
+    "safety-rules": "targeted-binding"
+   }
+  },
+  "machine_pointers": [
+   "text was corrected by a source check after it was coded: do the codes still fit?"
+  ]
+ },
+ {
+  "item": {
+   "id": "cr-mi-gov-benson-1",
+   "kind": "candidate record",
+   "candidate": "Jocelyn Benson",
+   "party": "Democratic",
+   "office": "Governor",
+   "place": "MI",
+   "date": "2024-03-12",
+   "text": "As Michigan secretary of state, testified to the U.S. Senate Rules Committee that 2024 would be the first election cycle in which AI would be used to amplify election disinformation tactics \"exponentially\".",
+   "source": "U.S. Senate Rules Committee: Benson testimony"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation",
+   "levelOfGovernment",
+   "instruments",
+   "specificity",
+   "stances"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "precautionary",
+   "levelOfGovernment": [
+    "federal",
+    "state"
+   ],
+   "instruments": [
+    "disclosure"
+   ],
+   "specificity": "stated-principle",
+   "stances": {
+    "harmful-content": "supports-rules"
+   }
+  },
+  "coding_2": {
+   "regulatoryOrientation": "balanced",
+   "levelOfGovernment": [
+    "federal"
+   ],
+   "instruments": [],
+   "specificity": "general-rhetoric",
+   "stances": {}
+  },
+  "agreed_codes_for_context": {
+   "issueAreas": [
+    "deepfakes-elections"
+   ],
+   "evidenceType": "direct-quote",
+   "categories": [
+    "ai-deepfakes"
+   ]
+  },
+  "machine_pointers": []
+ },
+ {
+  "item": {
+   "id": "cr-mi-gov-james-1",
+   "kind": "candidate record",
+   "candidate": "John James",
+   "party": "Republican",
+   "office": "Governor",
+   "place": "MI",
+   "date": "2025-05-22",
+   "text": "As a U.S. representative, voted on May 22, 2025 for the House budget bill (H.R. 1), which carried a 10-year moratorium on state and local enforcement of AI regulations; Michigan Advance argues it could have reached data center rules. The moratorium was removed before the bill became law.",
+   "source": "Michigan Advance: As James pushes local control on data centers, past congressional votes sought to limit just that"
+  },
+  "fields_to_decide": [
+   "issueAreas",
+   "categories"
+  ],
+  "coding_1": {
+   "issueAreas": [
+    "energy-data-centers"
+   ],
+   "categories": [
+    "ai-preemption"
+   ]
+  },
+  "coding_2": {
+   "issueAreas": [
+    "safety",
+    "energy-data-centers"
+   ],
+   "categories": [
+    "ai-preemption",
+    "dc-local-control"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "innovation-first",
+   "levelOfGovernment": [
+    "federal",
+    "preemption"
+   ],
+   "instruments": [],
+   "specificity": "legislative-action",
+   "evidenceType": "voting-record",
+   "stances": {
+    "preemption": "supports-preemption"
+   }
+  },
+  "machine_pointers": [
+   "a moratorium in the text or categories but no \"bans\" instrument",
+   "text was corrected by a source check after it was coded: do the codes still fit?"
+  ]
+ },
+ {
+  "item": {
+   "id": "cr-mi-gov-james-2",
+   "kind": "candidate record",
+   "candidate": "John James",
+   "party": "Republican",
+   "office": "Governor",
+   "place": "MI",
+   "date": "2026-08-01",
+   "text": "His campaign said he supported a moratorium on new data centers until a local-control standard and protections for the environment and electricity bills were in place. On Face the Nation (Aug. 30) he said: \"Our electricity bills can't go up. We must protect our water. We have to prevent pollution.\"",
+   "source": "The Detroit News: John James favors moratorium on data centers, more local control"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation",
+   "categories"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "balanced",
+   "categories": [
+    "dc-moratorium",
+    "dc-local-control"
+   ]
+  },
+  "coding_2": {
+   "regulatoryOrientation": "precautionary",
+   "categories": [
+    "dc-moratorium",
+    "dc-local-control",
+    "dc-water-environment",
+    "dc-ratepayer"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "state"
+   ],
+   "instruments": [
+    "bans"
+   ],
+   "issueAreas": [
+    "energy-data-centers"
+   ],
+   "specificity": "concrete-proposal",
+   "evidenceType": "reported",
+   "stances": {
+    "data-centers": "pause"
+   }
+  },
+  "machine_pointers": [
+   "their other records take a different position on data-centers (conditional): a real change, or a coding slip?",
+   "Low-confidence claim: code only what the source supports"
+  ]
+ },
+ {
+  "item": {
+   "id": "cr-mi-gov-james-3",
+   "kind": "candidate record",
+   "candidate": "John James",
+   "party": "Republican",
+   "office": "Governor",
+   "place": "MI",
+   "date": "2026-10-06",
+   "text": "In the Oct. 6 debate said communities should decide on data centers (\"My moratorium is local led, not Lansing led\"); afterwards he told reporters \"The moratorium should be imposed on Lansing, not the people\" and ruled out a statewide moratorium.",
+   "source": "Bridge Michigan: Fact check, John James and Jocelyn Benson debate data centers, tariffs and more"
+  },
+  "fields_to_decide": [
+   "instruments",
+   "evidenceType",
+   "categories"
+  ],
+  "coding_1": {
+   "instruments": [],
+   "evidenceType": "reported",
+   "categories": [
+    "dc-local-control"
+   ]
+  },
+  "coding_2": {
+   "instruments": [
+    "bans"
+   ],
+   "evidenceType": "direct-quote",
+   "categories": [
+    "dc-local-control",
+    "dc-moratorium"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "balanced",
+   "levelOfGovernment": [
+    "state"
+   ],
+   "issueAreas": [
+    "energy-data-centers"
+   ],
+   "specificity": "stated-principle",
+   "stances": {
+    "data-centers": "conditional"
+   }
+  },
+  "machine_pointers": [
+   "a moratorium in the text or categories but no \"bans\" instrument",
+   "their other records take a different position on data-centers (pause): a real change, or a coding slip?",
+   "text was corrected by a source check after it was coded: do the codes still fit?"
+  ]
+ },
+ {
+  "item": {
+   "id": "cr-mi-gov-james-4",
+   "kind": "candidate record",
+   "candidate": "John James",
+   "party": "Republican",
+   "office": "Governor",
+   "place": "MI",
+   "date": "2026-10-29",
+   "text": "At an Oct. 29 campaign stop in Bay County, said: \"No new data centers until we have a plan to protect our communities,\" naming five concerns: local control, water, electricity bills, pollution, and building on brownfields rather than farmland.",
+   "source": "WNEM: John James says no new data centers until plan to protect communities"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation",
+   "evidenceType",
+   "categories"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "balanced",
+   "evidenceType": "reported",
+   "categories": [
+    "dc-moratorium",
+    "dc-local-control"
+   ]
+  },
+  "coding_2": {
+   "regulatoryOrientation": "precautionary",
+   "evidenceType": "direct-quote",
+   "categories": [
+    "dc-moratorium",
+    "dc-local-control",
+    "dc-water-environment",
+    "dc-ratepayer"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "state"
+   ],
+   "instruments": [
+    "bans"
+   ],
+   "issueAreas": [
+    "energy-data-centers"
+   ],
+   "specificity": "concrete-proposal",
+   "stances": {
+    "data-centers": "pause"
+   }
+  },
+  "machine_pointers": [
+   "their other records take a different position on data-centers (conditional): a real change, or a coding slip?",
+   "text was corrected by a source check after it was coded: do the codes still fit?"
+  ]
+ },
+ {
+  "item": {
+   "id": "cr-tx-gov-hinojosa-1",
+   "kind": "candidate record",
+   "candidate": "Gina Hinojosa",
+   "party": "Democratic",
+   "office": "Governor",
+   "place": "TX",
+   "date": "Campaign release of July 2026 and later campaign stops",
+   "text": "Pledged an immediate moratorium on new data centers until the Legislature puts protections in place, an end to data center subsidies and a local say over projects. Goals include American union jobs, transparency (no NDAs for data center companies), data centers paying for themselves and protecting Texans' water and electricity costs. FOX 4 reported she called Gov. Abbott's pause \"just words\".",
+   "source": "FOX 4: Hinojosa challenges Abbott's data center policies"
+  },
+  "fields_to_decide": [
+   "categories"
+  ],
+  "coding_1": {
+   "categories": [
+    "dc-moratorium",
+    "dc-tax-incentives",
+    "dc-local-control",
+    "dc-economy-jobs"
+   ]
+  },
+  "coding_2": {
+   "categories": [
+    "dc-moratorium",
+    "dc-tax-incentives",
+    "dc-local-control",
+    "dc-economy-jobs",
+    "dc-transparency",
+    "dc-ratepayer",
+    "dc-water-environment"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "precautionary",
+   "levelOfGovernment": [
+    "state"
+   ],
+   "instruments": [
+    "bans",
+    "funding",
+    "disclosure"
+   ],
+   "issueAreas": [
+    "energy-data-centers",
+    "labor"
+   ],
+   "specificity": "concrete-proposal",
+   "evidenceType": "reported",
+   "stances": {
+    "data-centers": "pause"
+   }
+  },
+  "machine_pointers": []
+ },
+ {
+  "item": {
+   "id": "cr-tx-gov-hinojosa-2",
+   "kind": "candidate record",
+   "candidate": "Gina Hinojosa",
+   "party": "Democratic",
+   "office": "Governor",
+   "place": "TX",
+   "date": "2026-11-05",
+   "text": "As governor-elect, told CNN the state will have laws to shield residents from data centers and that new projects should pause until then: \"We will have laws to protect Texans, and we need to stop what we are doing with data centers until we have those protections.\"",
+   "source": "Reuters (via Investing.com): Texas governor-elect says state will have laws to shield citizens from data centers (Nov. 5, 2026)"
+  },
+  "fields_to_decide": [
+   "instruments",
+   "specificity",
+   "evidenceType"
+  ],
+  "coding_1": {
+   "instruments": [],
+   "specificity": "stated-principle",
+   "evidenceType": "reported"
+  },
+  "coding_2": {
+   "instruments": [
+    "bans"
+   ],
+   "specificity": "concrete-proposal",
+   "evidenceType": "direct-quote"
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "precautionary",
+   "levelOfGovernment": [
+    "state"
+   ],
+   "issueAreas": [
+    "energy-data-centers"
+   ],
+   "categories": [
+    "dc-moratorium"
+   ],
+   "stances": {
+    "data-centers": "pause"
+   }
+  },
+  "machine_pointers": [
+   "a moratorium in the text or categories but no \"bans\" instrument",
+   "text was corrected by a source check after it was coded: do the codes still fit?"
+  ]
+ },
+ {
+  "item": {
+   "id": "cr-tx-gov-abbott-1",
+   "kind": "candidate record",
+   "candidate": "Greg Abbott",
+   "party": "Republican",
+   "office": "Governor",
+   "place": "TX",
+   "date": "2025-06-22",
+   "text": "Signed HB 149, the Texas Responsible Artificial Intelligence Governance Act (TRAIGA), effective Jan. 1, 2026. It bans a short list of AI uses, including AI-generated child sexual abuse material and government social scoring, and requires state agencies to disclose AI use to consumers.",
+   "source": "Texas Legislature Online: HB 149 history"
+  },
+  "fields_to_decide": [
+   "issueAreas"
+  ],
+  "coding_1": {
+   "issueAreas": [
+    "child-safety",
+    "discrimination"
+   ]
+  },
+  "coding_2": {
+   "issueAreas": [
+    "safety",
+    "child-safety"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "balanced",
+   "levelOfGovernment": [
+    "state"
+   ],
+   "instruments": [
+    "bans",
+    "disclosure"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "ai-comprehensive",
+    "ai-child-safety"
+   ],
+   "stances": {
+    "safety-rules": "targeted-binding",
+    "harmful-content": "supports-rules"
+   }
+  },
+  "machine_pointers": []
+ },
+ {
+  "item": {
+   "id": "cr-tx-gov-abbott-2",
+   "kind": "candidate record",
+   "candidate": "Greg Abbott",
+   "party": "Republican",
+   "office": "Governor",
+   "place": "TX",
+   "date": "2026-08-03",
+   "text": "Told state regulators and the grid operator ERCOT, in an Aug. 3, 2026 letter, to stop approving new data center grid connections until all data centers in the queue have been verified and audited for electricity and water use. Critics (Public Citizen) said the pause had no deadline and that projects generating their own power could bypass it.",
+   "source": "Office of the Texas Governor: letter to the PUC chairman and ERCOT CEO on data centers (Aug. 3, 2026)"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation",
+   "instruments",
+   "evidenceType",
+   "categories"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "balanced",
+   "instruments": [
+    "bans"
+   ],
+   "evidenceType": "reported",
+   "categories": [
+    "dc-moratorium",
+    "dc-ratepayer"
+   ]
+  },
+  "coding_2": {
+   "regulatoryOrientation": "precautionary",
+   "instruments": [
+    "bans",
+    "audits",
+    "licensing"
+   ],
+   "evidenceType": "bill",
+   "categories": [
+    "dc-moratorium",
+    "dc-ratepayer",
+    "dc-water-environment",
+    "dc-transparency"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "state"
+   ],
+   "issueAreas": [
+    "energy-data-centers"
+   ],
+   "specificity": "legislative-action",
+   "stances": {
+    "data-centers": "pause"
+   }
+  },
+  "machine_pointers": [
+   "official action coded with evidence type \"reported\"",
+   "their other records take a different position on data-centers (conditional): a real change, or a coding slip?",
+   "text was corrected by a source check after it was coded: do the codes still fit?"
+  ]
+ },
+ {
+  "item": {
+   "id": "cr-tx-gov-abbott-3",
+   "kind": "candidate record",
+   "candidate": "Greg Abbott",
+   "party": "Republican",
+   "office": "Governor",
+   "place": "TX",
+   "date": "2026-10-14",
+   "text": "Said he wants the Legislature to write his data center restrictions into law in 2027 and to give cities, counties and residents more authority over where data centers are built. His Sept. 21 release directing the state environmental agency (TCEQ) to halt data center permits said he would work with the Legislature to eliminate financial incentives for data centers.",
+   "source": "Texarkana Gazette: Abbott wants Texas lawmakers to turn data center restrictions into law"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation",
+   "instruments",
+   "categories",
+   "stances"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "balanced",
+   "instruments": [],
+   "categories": [
+    "dc-local-control"
+   ],
+   "stances": {
+    "data-centers": "conditional"
+   }
+  },
+  "coding_2": {
+   "regulatoryOrientation": "precautionary",
+   "instruments": [
+    "bans",
+    "licensing",
+    "funding"
+   ],
+   "categories": [
+    "dc-local-control",
+    "dc-moratorium",
+    "dc-tax-incentives"
+   ],
+   "stances": {
+    "data-centers": "pause"
+   }
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "state"
+   ],
+   "issueAreas": [
+    "energy-data-centers"
+   ],
+   "specificity": "concrete-proposal",
+   "evidenceType": "reported"
+  },
+  "machine_pointers": [
+   "their other records take a different position on data-centers (pause): a real change, or a coding slip?",
+   "Low-confidence claim: code only what the source supports"
+  ]
+ },
+ {
+  "item": {
+   "id": "cr-ct-gov-lamont-1",
+   "kind": "candidate record",
+   "candidate": "Ned Lamont",
+   "party": "Democratic",
+   "office": "Governor",
+   "place": "CT",
+   "date": "2024-04-24",
+   "text": "Threatened to veto Connecticut's comprehensive AI bill (SB 2), which passed the state Senate 24-12 and then died in the House without a vote.",
+   "source": "CT Mirror: CT AI standards bill passes Senate despite objections from Lamont"
+  },
+  "fields_to_decide": [
+   "issueAreas"
+  ],
+  "coding_1": {
+   "issueAreas": [
+    "innovation-competitiveness"
+   ]
+  },
+  "coding_2": {
+   "issueAreas": [
+    "safety"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "innovation-first",
+   "levelOfGovernment": [
+    "state"
+   ],
+   "instruments": [],
+   "specificity": "stated-principle",
+   "evidenceType": "reported",
+   "categories": [
+    "ai-comprehensive"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": [
+   "Low-confidence claim: code only what the source supports"
+  ]
+ },
+ {
+  "item": {
+   "id": "cr-ct-gov-lamont-2",
+   "kind": "candidate record",
+   "candidate": "Ned Lamont",
+   "party": "Democratic",
+   "office": "Governor",
+   "place": "CT",
+   "date": "2025-05-14",
+   "text": "As a revised SB 2 advanced in 2025, his position was that AI regulation should fall to federal bodies such as Congress and the Federal Trade Commission rather than the state.",
+   "source": "CT News Junkie: Appropriations Committee advances AI regulation bill as federal preemption looms"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation",
+   "levelOfGovernment",
+   "issueAreas",
+   "categories"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "innovation-first",
+   "levelOfGovernment": [
+    "federal",
+    "preemption"
+   ],
+   "issueAreas": [
+    "innovation-competitiveness"
+   ],
+   "categories": [
+    "ai-preemption"
+   ]
+  },
+  "coding_2": {
+   "regulatoryOrientation": "unclear",
+   "levelOfGovernment": [
+    "state",
+    "federal",
+    "preemption"
+   ],
+   "issueAreas": [
+    "safety"
+   ],
+   "categories": [
+    "ai-preemption",
+    "ai-comprehensive"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "instruments": [],
+   "specificity": "stated-principle",
+   "evidenceType": "reported",
+   "stances": {
+    "preemption": "supports-preemption"
+   }
+  },
+  "machine_pointers": [
+   "Low-confidence claim: code only what the source supports"
+  ]
+ },
+ {
+  "item": {
+   "id": "cr-ct-gov-lamont-3",
+   "kind": "candidate record",
+   "candidate": "Ned Lamont",
+   "party": "Democratic",
+   "office": "Governor",
+   "place": "CT",
+   "date": "2026-02",
+   "text": "In his February State of the State address, said Connecticut would \"slow down new data centers, unless they add more generation as well.\"",
+   "source": "Office of the Governor of Connecticut: 2026 State of the State address (transcript)"
+  },
+  "fields_to_decide": [
+   "evidenceType"
+  ],
+  "coding_1": {
+   "evidenceType": "reported"
+  },
+  "coding_2": {
+   "evidenceType": "direct-quote"
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "balanced",
+   "levelOfGovernment": [
+    "state"
+   ],
+   "instruments": [],
+   "issueAreas": [
+    "energy-data-centers"
+   ],
+   "specificity": "stated-principle",
+   "categories": [
+    "dc-ratepayer"
+   ],
+   "stances": {
+    "data-centers": "conditional"
+   }
+  },
+  "machine_pointers": [
+   "their other records take a different position on data-centers (pause): a real change, or a coding slip?"
+  ]
+ },
+ {
+  "item": {
+   "id": "cr-ct-gov-lamont-4",
+   "kind": "candidate record",
+   "candidate": "Ned Lamont",
+   "party": "Democratic",
+   "office": "Governor",
+   "place": "CT",
+   "date": "2026-05-27",
+   "text": "Signed SB 5 (Public Act 26-15), a broad AI law covering automated hiring decisions, consumer chatbots, frontier-model developers (including whistleblower protections), AI content provenance and platforms used by minors.",
+   "source": "Ropes & Gray: Connecticut enacts sweeping AI law covering employment, healthcare and online safety"
+  },
+  "fields_to_decide": [
+   "instruments",
+   "issueAreas",
+   "evidenceType",
+   "categories",
+   "stances"
+  ],
+  "coding_1": {
+   "instruments": [
+    "disclosure",
+    "liability"
+   ],
+   "issueAreas": [
+    "discrimination",
+    "child-safety",
+    "safety"
+   ],
+   "evidenceType": "bill",
+   "categories": [
+    "ai-comprehensive",
+    "ai-frontier-safety",
+    "ai-child-safety"
+   ],
+   "stances": {
+    "safety-rules": "targeted-binding",
+    "harmful-content": "supports-rules"
+   }
+  },
+  "coding_2": {
+   "instruments": [
+    "disclosure"
+   ],
+   "issueAreas": [
+    "safety",
+    "labor",
+    "child-safety",
+    "deepfakes-elections"
+   ],
+   "evidenceType": "reported",
+   "categories": [
+    "ai-comprehensive",
+    "ai-frontier-safety",
+    "ai-child-safety",
+    "ai-deepfakes",
+    "ai-workers"
+   ],
+   "stances": {
+    "safety-rules": "broad-binding",
+    "harmful-content": "supports-rules"
+   }
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "balanced",
+   "levelOfGovernment": [
+    "state"
+   ],
+   "specificity": "legislative-action"
+  },
+  "machine_pointers": []
+ },
+ {
+  "item": {
+   "id": "cr-ct-gov-lamont-5",
+   "kind": "candidate record",
+   "candidate": "Ned Lamont",
+   "party": "Democratic",
+   "office": "Governor",
+   "place": "CT",
+   "date": "2026-09-07",
+   "text": "Said Connecticut is open to IT infrastructure but there is \"no place\" for massive data centers in the state, because they would raise residents' electric rates; proposals that bring their own water and electricity could be considered case by case, after review by the Public Utilities Regulatory Authority, with towns deciding.",
+   "source": "WSHU: Lamont says no to big data centers in CT"
+  },
+  "fields_to_decide": [
+   "instruments",
+   "categories",
+   "stances"
+  ],
+  "coding_1": {
+   "instruments": [
+    "bans"
+   ],
+   "categories": [
+    "dc-moratorium",
+    "dc-ratepayer"
+   ],
+   "stances": {
+    "data-centers": "pause"
+   }
+  },
+  "coding_2": {
+   "instruments": [
+    "licensing"
+   ],
+   "categories": [
+    "dc-ratepayer",
+    "dc-water-environment",
+    "dc-local-control"
+   ],
+   "stances": {
+    "data-centers": "conditional"
+   }
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "precautionary",
+   "levelOfGovernment": [
+    "state"
+   ],
+   "issueAreas": [
+    "energy-data-centers"
+   ],
+   "specificity": "stated-principle",
+   "evidenceType": "reported"
+  },
+  "machine_pointers": [
+   "instrument \"bans\" but the text names no ban, moratorium or halt",
+   "their other records take a different position on data-centers (conditional): a real change, or a coding slip?"
+  ]
+ },
+ {
+  "item": {
+   "id": "cr-ct-gov-fazio-1",
+   "kind": "candidate record",
+   "candidate": "Ryan Fazio",
+   "party": "Republican",
+   "office": "Governor",
+   "place": "CT",
+   "date": "2026-04-21",
+   "text": "As a state senator, was one of four senators to vote against SB 5, the 2026 AI law (passed 32-4), saying the issue is more properly handled at the federal level.",
+   "source": "CT News Junkie: AI regulation takes center stage as campaign issue"
+  },
+  "fields_to_decide": [
+   "levelOfGovernment",
+   "issueAreas",
+   "stances"
+  ],
+  "coding_1": {
+   "levelOfGovernment": [
+    "federal",
+    "preemption"
+   ],
+   "issueAreas": [
+    "innovation-competitiveness"
+   ],
+   "stances": {
+    "safety-rules": "voluntary",
+    "preemption": "supports-preemption"
+   }
+  },
+  "coding_2": {
+   "levelOfGovernment": [
+    "state",
+    "federal",
+    "preemption"
+   ],
+   "issueAreas": [
+    "safety"
+   ],
+   "stances": {
+    "preemption": "supports-preemption"
+   }
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "innovation-first",
+   "instruments": [],
+   "specificity": "legislative-action",
+   "evidenceType": "voting-record",
+   "categories": [
+    "ai-comprehensive",
+    "ai-preemption"
+   ]
+  },
+  "machine_pointers": []
+ },
+ {
+  "item": {
+   "id": "cr-ct-house04-himes-1",
+   "kind": "candidate record",
+   "candidate": "Jim Himes",
+   "party": "Democratic",
+   "office": "U.S. House (CT-4)",
+   "place": "CT",
+   "date": "2026-10-21",
+   "text": "At a Brookings event, called restrictions on advanced chips Washington's main tool for prolonging America's frontier AI lead over China and said the U.S. should slow their spread to China for as long as it can.",
+   "source": "Brookings: AI on the Ballot, data centers and the 2026 midterms (transcript, Oct. 21, 2026)"
+  },
+  "fields_to_decide": [
+   "instruments",
+   "issueAreas",
+   "evidenceType"
+  ],
+  "coding_1": {
+   "instruments": [],
+   "issueAreas": [
+    "national-security-china"
+   ],
+   "evidenceType": "reported"
+  },
+  "coding_2": {
+   "instruments": [
+    "licensing"
+   ],
+   "issueAreas": [
+    "national-security-china",
+    "innovation-competitiveness"
+   ],
+   "evidenceType": "direct-quote"
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "balanced",
+   "levelOfGovernment": [
+    "federal",
+    "international"
+   ],
+   "specificity": "stated-principle",
+   "categories": [
+    "ai-chips-china"
+   ],
+   "stances": {
+    "chip-sales-china": "restrict-sales"
+   }
+  },
+  "machine_pointers": []
+ },
+ {
+  "item": {
+   "id": "cr-ct-house04-himes-2",
+   "kind": "candidate record",
+   "candidate": "Jim Himes",
+   "party": "Democratic",
+   "office": "U.S. House (CT-4)",
+   "place": "CT",
+   "date": "2026-10-21",
+   "text": "At the same event, said of claims that China and others were stoking opposition to U.S. data centers: \"I don't know if that's true, but it has a credible feeling to it.\"",
+   "source": "Brookings: AI on the Ballot, data centers and the 2026 midterms (transcript, Oct. 21, 2026)"
+  },
+  "fields_to_decide": [
+   "levelOfGovernment",
+   "evidenceType"
+  ],
+  "coding_1": {
+   "levelOfGovernment": [
+    "federal"
+   ],
+   "evidenceType": "reported"
+  },
+  "coding_2": {
+   "levelOfGovernment": [
+    "international"
+   ],
+   "evidenceType": "direct-quote"
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "unclear",
+   "instruments": [],
+   "issueAreas": [
+    "energy-data-centers",
+    "national-security-china"
+   ],
+   "specificity": "general-rhetoric",
+   "categories": [
+    "dc-security"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": []
+ },
+ {
+  "item": {
+   "id": "cr-ct-house04-himes-3",
+   "kind": "candidate record",
+   "candidate": "Jim Himes",
+   "party": "Democratic",
+   "office": "U.S. House (CT-4)",
+   "place": "CT",
+   "date": "2026-11-15",
+   "text": "On Face the Nation, raised concerns that Nvidia chips could reach China through intermediaries and questioned why the Commerce Department had not done more to stop the flow of the chips to China.",
+   "source": "CBS News: Transcript, Rep. Jim Himes on Face the Nation, Nov. 15, 2026"
+  },
+  "fields_to_decide": [
+   "instruments"
+  ],
+  "coding_1": {
+   "instruments": []
+  },
+  "coding_2": {
+   "instruments": [
+    "licensing"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "balanced",
+   "levelOfGovernment": [
+    "federal",
+    "international"
+   ],
+   "issueAreas": [
+    "national-security-china"
+   ],
+   "specificity": "stated-principle",
+   "evidenceType": "direct-quote",
+   "categories": [
+    "ai-chips-china"
+   ],
+   "stances": {
+    "chip-sales-china": "restrict-sales"
+   }
+  },
+  "machine_pointers": []
+ },
+ {
+  "item": {
+   "id": "cr-ct-house04-goldstein-1",
+   "kind": "candidate record",
+   "candidate": "Michael Goldstein",
+   "party": "Republican",
+   "office": "U.S. House (CT-4)",
+   "place": "CT",
+   "date": "2026-02-07",
+   "text": "In a campaign email, argued the country faces an electricity problem driven by data centers, AI computing and electrification mandates.",
+   "source": "Political Emails archive: The Goldstein Substack, \"Why Connecticut Republicans should care about congressional elections\""
+  },
+  "fields_to_decide": [
+   "evidenceType"
+  ],
+  "coding_1": {
+   "evidenceType": "reported"
+  },
+  "coding_2": {
+   "evidenceType": "direct-quote"
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "unclear",
+   "levelOfGovernment": [
+    "federal"
+   ],
+   "instruments": [],
+   "issueAreas": [
+    "energy-data-centers"
+   ],
+   "specificity": "general-rhetoric",
+   "categories": [
+    "dc-ratepayer"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": [
+   "Low-confidence claim: code only what the source supports"
+  ]
+ },
+ {
+  "item": {
+   "id": "cr-ct-house04-goldstein-2",
+   "kind": "candidate record",
+   "candidate": "Michael Goldstein",
+   "party": "Republican",
+   "office": "U.S. House (CT-4)",
+   "place": "CT",
+   "date": "During the 2026 campaign",
+   "text": "Proposed expanding trade schools to provide \"AI-proof\" jobs, and requiring universities to disclose graduate salary ranges by degree.",
+   "source": "Connecticut Public: Himes, Goldstein face off in CT's 4th District"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation",
+   "instruments"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "balanced",
+   "instruments": [
+    "funding"
+   ]
+  },
+  "coding_2": {
+   "regulatoryOrientation": "unclear",
+   "instruments": [
+    "funding",
+    "disclosure"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "federal"
+   ],
+   "issueAreas": [
+    "labor"
+   ],
+   "specificity": "concrete-proposal",
+   "evidenceType": "reported",
+   "categories": [
+    "ai-workers"
+   ],
+   "stances": {
+    "workers": "retraining-led"
+   }
+  },
+  "machine_pointers": [
+   "Low-confidence claim: code only what the source supports"
+  ]
+ },
+ {
+  "item": {
+   "id": "cr-ca-gov-becerra-1",
+   "kind": "candidate record",
+   "candidate": "Xavier Becerra",
+   "party": "Democratic",
+   "office": "Governor",
+   "place": "CA",
+   "date": "2026-05",
+   "text": "Released an 11-point AI plan: fully fund and launch CalCompute (the public AI computing cluster called for in SB 53), independent audits of every AI system deployed by a state agency, stronger enforcement of California's AI safety laws, tracking AI's effects on jobs, and protecting children from risky AI products.",
+   "source": "Becerra campaign: Artificial Intelligence"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation",
+   "instruments",
+   "evidenceType",
+   "categories",
+   "stances"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "precautionary",
+   "instruments": [
+    "audits",
+    "funding"
+   ],
+   "evidenceType": "reported",
+   "categories": [
+    "ai-comprehensive",
+    "ai-frontier-safety",
+    "ai-innovation",
+    "ai-child-safety",
+    "ai-workers"
+   ],
+   "stances": {
+    "safety-rules": "broad-binding",
+    "harmful-content": "supports-rules",
+    "workers": "active-protections"
+   }
+  },
+  "coding_2": {
+   "regulatoryOrientation": "balanced",
+   "instruments": [
+    "funding",
+    "audits",
+    "liability",
+    "procurement"
+   ],
+   "evidenceType": "direct-quote",
+   "categories": [
+    "ai-innovation",
+    "ai-frontier-safety",
+    "ai-child-safety",
+    "ai-workers"
+   ],
+   "stances": {
+    "safety-rules": "broad-binding",
+    "harmful-content": "supports-rules"
+   }
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "state"
+   ],
+   "issueAreas": [
+    "safety",
+    "child-safety",
+    "labor",
+    "innovation-competitiveness"
+   ],
+   "specificity": "concrete-proposal"
+  },
+  "machine_pointers": []
+ },
+ {
+  "item": {
+   "id": "cr-ca-gov-becerra-2",
+   "kind": "candidate record",
+   "candidate": "Xavier Becerra",
+   "party": "Democratic",
+   "office": "Governor",
+   "place": "CA",
+   "date": "Campaign AI plan (page undated; reported Aug. 15, 2026)",
+   "text": "His campaign's AI plan says data centers should be powered with clean energy, cover the costs of their own energy needs and meet environmental disclosure requirements, in return for policy certainty for the industry.",
+   "source": "Becerra campaign: Artificial Intelligence"
+  },
+  "fields_to_decide": [
+   "instruments",
+   "evidenceType",
+   "categories"
+  ],
+  "coding_1": {
+   "instruments": [],
+   "evidenceType": "reported",
+   "categories": [
+    "dc-ratepayer",
+    "dc-water-environment"
+   ]
+  },
+  "coding_2": {
+   "instruments": [
+    "disclosure"
+   ],
+   "evidenceType": "direct-quote",
+   "categories": [
+    "dc-ratepayer",
+    "dc-water-environment",
+    "dc-transparency"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "balanced",
+   "levelOfGovernment": [
+    "state"
+   ],
+   "issueAreas": [
+    "energy-data-centers"
+   ],
+   "specificity": "stated-principle",
+   "stances": {
+    "data-centers": "conditional"
+   }
+  },
+  "machine_pointers": []
+ },
+ {
+  "item": {
+   "id": "cr-ca-gov-hilton-1",
+   "kind": "candidate record",
+   "candidate": "Steve Hilton",
+   "party": "Republican",
+   "office": "Governor",
+   "place": "CA",
+   "date": "2026-08-15",
+   "text": "His AI plan argues against \"sweeping, preemptive regulation on evolving technologies\" and would limit new AI rules to children's safety, fraud prevention and intellectual property.",
+   "source": "Tech Times: California governor race 2026, Becerra and Hilton split sharply on AI regulation"
+  },
+  "fields_to_decide": [
+   "issueAreas",
+   "categories",
+   "stances"
+  ],
+  "coding_1": {
+   "issueAreas": [
+    "innovation-competitiveness",
+    "child-safety"
+   ],
+   "categories": [
+    "ai-comprehensive",
+    "ai-child-safety",
+    "ai-copyright"
+   ],
+   "stances": {
+    "safety-rules": "voluntary",
+    "harmful-content": "supports-rules"
+   }
+  },
+  "coding_2": {
+   "issueAreas": [
+    "safety",
+    "child-safety"
+   ],
+   "categories": [
+    "ai-comprehensive",
+    "ai-child-safety",
+    "ai-consumer-protection",
+    "ai-copyright"
+   ],
+   "stances": {
+    "safety-rules": "targeted-binding",
+    "harmful-content": "supports-rules"
+   }
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "innovation-first",
+   "levelOfGovernment": [
+    "state"
+   ],
+   "instruments": [],
+   "specificity": "stated-principle",
+   "evidenceType": "reported"
+  },
+  "machine_pointers": [
+   "Low-confidence claim: code only what the source supports"
+  ]
+ },
+ {
+  "item": {
+   "id": "cr-ca-gov-hilton-2",
+   "kind": "candidate record",
+   "candidate": "Steve Hilton",
+   "party": "Republican",
+   "office": "Governor",
+   "place": "CA",
+   "date": "2026-09-04",
+   "text": "Wants more electricity generation so that data center demand \"would be less of an issue\", and data centers sited farther from homes to limit noise. A policy analyst describes his plan as easing data center permits.",
+   "source": "PBS (KQED Political Breakdown): Steve Hilton's strategy to win over California"
+  },
+  "fields_to_decide": [
+   "instruments",
+   "issueAreas",
+   "specificity"
+  ],
+  "coding_1": {
+   "instruments": [],
+   "issueAreas": [
+    "energy-data-centers",
+    "innovation-competitiveness"
+   ],
+   "specificity": "concrete-proposal"
+  },
+  "coding_2": {
+   "instruments": [
+    "licensing"
+   ],
+   "issueAreas": [
+    "energy-data-centers"
+   ],
+   "specificity": "stated-principle"
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "innovation-first",
+   "levelOfGovernment": [
+    "state"
+   ],
+   "evidenceType": "reported",
+   "categories": [
+    "dc-permitting",
+    "dc-local-control"
+   ],
+   "stances": {
+    "data-centers": "accelerate"
+   }
+  },
+  "machine_pointers": [
+   "text was corrected by a source check after it was coded: do the codes still fit?"
+  ]
+ },
+ {
+  "item": {
+   "id": "cr-ca-gov-hilton-3",
+   "kind": "candidate record",
+   "candidate": "Steve Hilton",
+   "party": "Republican",
+   "office": "Governor",
+   "place": "CA",
+   "date": "2026-09-30",
+   "text": "In the Sept. 30 debate, called for \"an immediate pause on AI in the classroom\", citing concerns about \"cognitive stunting\" in children's learning, and has called for a thoughtful evaluation.",
+   "source": "CNN transcript: California governor debate (Sept. 30, 2026)"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation",
+   "instruments",
+   "evidenceType",
+   "stances"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "precautionary",
+   "instruments": [
+    "bans"
+   ],
+   "evidenceType": "reported",
+   "stances": {
+    "harmful-content": "supports-rules"
+   }
+  },
+  "coding_2": {
+   "regulatoryOrientation": "balanced",
+   "instruments": [
+    "bans",
+    "audits"
+   ],
+   "evidenceType": "direct-quote",
+   "stances": {
+    "harmful-content": "supports-rules",
+    "safety-rules": "targeted-binding"
+   }
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "state"
+   ],
+   "issueAreas": [
+    "child-safety"
+   ],
+   "specificity": "concrete-proposal",
+   "categories": [
+    "ai-child-safety"
+   ]
+  },
+  "machine_pointers": [
+   "text was corrected by a source check after it was coded: do the codes still fit?"
+  ]
+ },
+ {
+  "item": {
+   "id": "cr-fr-bardella-1",
+   "kind": "candidate record",
+   "candidate": "Jordan Bardella",
+   "party": "Rassemblement National (RN)",
+   "office": "President",
+   "place": "FR",
+   "date": "Reported by AFP during the 2026 campaign",
+   "text": "Called AI \"a major question of national sovereignty\", as reported by AFP.",
+   "source": "Fortuneo (AFP): Guerre de l'IA, souveraineté: la suspension d'Anthropic s'invite dans la présidentielle française"
+  },
+  "fields_to_decide": [
+   "levelOfGovernment",
+   "instruments",
+   "issueAreas",
+   "evidenceType"
+  ],
+  "coding_1": {
+   "levelOfGovernment": [
+    "international"
+   ],
+   "instruments": [
+    "funding"
+   ],
+   "issueAreas": [
+    "innovation-competitiveness"
+   ],
+   "evidenceType": "reported"
+  },
+  "coding_2": {
+   "levelOfGovernment": [
+    "federal"
+   ],
+   "instruments": [],
+   "issueAreas": [
+    "national-security-china"
+   ],
+   "evidenceType": "direct-quote"
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "unclear",
+   "specificity": "general-rhetoric",
+   "categories": [
+    "ai-sovereignty"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": [
+   "text was corrected by a source check after it was coded: do the codes still fit?"
+  ]
+ },
+ {
+  "item": {
+   "id": "cr-fr-philippe-1",
+   "kind": "candidate record",
+   "candidate": "Édouard Philippe",
+   "party": "Horizons",
+   "office": "President",
+   "place": "FR",
+   "date": "In his campaign plan by Sept. 26, 2026 (archived copy)",
+   "text": "AI plan: build a sovereign European AI infrastructure that doubles \"our\" computing capacity in five years, raise the number of engineers trained each year from 40,000 to 100,000, create a right to retraining for threatened occupations, and back European champions such as Mistral through a \"Buy European Tech Act\" and joint purchasing by EU member states.",
+   "source": "Philippe campaign: Pour une France plus conquérante (archived Sept. 26, 2026)"
+  },
+  "fields_to_decide": [
+   "levelOfGovernment",
+   "issueAreas",
+   "evidenceType",
+   "categories",
+   "stances"
+  ],
+  "coding_1": {
+   "levelOfGovernment": [
+    "international"
+   ],
+   "issueAreas": [
+    "innovation-competitiveness",
+    "labor",
+    "energy-data-centers"
+   ],
+   "evidenceType": "reported",
+   "categories": [
+    "dc-permitting",
+    "ai-sovereignty",
+    "ai-innovation",
+    "ai-workers"
+   ],
+   "stances": {
+    "data-centers": "accelerate",
+    "workers": "retraining-led"
+   }
+  },
+  "coding_2": {
+   "levelOfGovernment": [
+    "federal",
+    "international"
+   ],
+   "issueAreas": [
+    "innovation-competitiveness",
+    "labor"
+   ],
+   "evidenceType": "direct-quote",
+   "categories": [
+    "ai-sovereignty",
+    "ai-innovation",
+    "ai-workers"
+   ],
+   "stances": {
+    "workers": "retraining-led"
+   }
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "innovation-first",
+   "instruments": [
+    "funding",
+    "procurement"
+   ],
+   "specificity": "concrete-proposal"
+  },
+  "machine_pointers": [
+   "text was corrected by a source check after it was coded: do the codes still fit?"
+  ]
+ },
+ {
+  "item": {
+   "id": "cr-fr-philippe-2",
+   "kind": "candidate record",
+   "candidate": "Édouard Philippe",
+   "party": "Horizons",
+   "office": "President",
+   "place": "FR",
+   "date": "2026-06",
+   "text": "His campaign programme aims to make Europe a sovereign digital power, including in AI. At VivaTech in June 2026 he reportedly made AI sovereignty a central theme, which Ecostylia called an early credibility test of his campaign.",
+   "source": "Ecostylia: At VivaTech, Edouard Philippe turns AI sovereignty into an early credibility test"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation",
+   "specificity"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "innovation-first",
+   "specificity": "general-rhetoric"
+  },
+  "coding_2": {
+   "regulatoryOrientation": "unclear",
+   "specificity": "stated-principle"
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "international"
+   ],
+   "instruments": [],
+   "issueAreas": [
+    "innovation-competitiveness"
+   ],
+   "evidenceType": "reported",
+   "categories": [
+    "ai-sovereignty"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": [
+   "Low-confidence claim: code only what the source supports"
+  ]
+ },
+ {
+  "item": {
+   "id": "cr-fr-attal-1",
+   "kind": "candidate record",
+   "candidate": "Gabriel Attal",
+   "party": "Renaissance",
+   "office": "President",
+   "place": "FR",
+   "date": "Campaign programme page (undated; reported Oct. 5, 2026)",
+   "text": "Wants France to control the entire AI value chain, treats AI training as a basic skill, and lists AI among his four \"major projects\" alongside schools, wages and borders.",
+   "source": "Attal campaign: Gabriel Attal et l'IA, souveraineté et formation"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation",
+   "levelOfGovernment",
+   "evidenceType"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "innovation-first",
+   "levelOfGovernment": [
+    "international"
+   ],
+   "evidenceType": "reported"
+  },
+  "coding_2": {
+   "regulatoryOrientation": "unclear",
+   "levelOfGovernment": [
+    "federal"
+   ],
+   "evidenceType": "direct-quote"
+  },
+  "agreed_codes_for_context": {
+   "instruments": [],
+   "issueAreas": [
+    "innovation-competitiveness",
+    "labor"
+   ],
+   "specificity": "stated-principle",
+   "categories": [
+    "ai-sovereignty",
+    "ai-workers"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": []
+ },
+ {
+  "item": {
+   "id": "cr-fr-retailleau-1",
+   "kind": "candidate record",
+   "candidate": "Bruno Retailleau",
+   "party": "Les Républicains (LR)",
+   "office": "President",
+   "place": "FR",
+   "date": "2026-07",
+   "text": "His 56-page AI plan (July 2026) costs about €23 billion gross over five years, including about €11.6 billion of new AI investment (he had estimated about €25 billion in a July 7 interview). About €5 billion goes to AI in public administration: a single assistant for the public (\"Marianne\"), secure AI assistants for civil servants, 125,000 staff redeployed and 125,000 retirements left unfilled. It ties sovereign data center capacity to France's low-carbon nuclear fleet, favouring sites near existing plants.",
+   "source": "Les Républicains: L'IA au service des Français, progrès, souveraineté, vigilance (July 2026)"
+  },
+  "fields_to_decide": [
+   "levelOfGovernment",
+   "instruments",
+   "issueAreas",
+   "evidenceType",
+   "categories"
+  ],
+  "coding_1": {
+   "levelOfGovernment": [
+    "international"
+   ],
+   "instruments": [
+    "funding"
+   ],
+   "issueAreas": [
+    "innovation-competitiveness"
+   ],
+   "evidenceType": "reported",
+   "categories": [
+    "ai-sovereignty",
+    "ai-innovation"
+   ]
+  },
+  "coding_2": {
+   "levelOfGovernment": [
+    "federal"
+   ],
+   "instruments": [
+    "funding",
+    "procurement"
+   ],
+   "issueAreas": [
+    "innovation-competitiveness",
+    "labor",
+    "energy-data-centers"
+   ],
+   "evidenceType": "direct-quote",
+   "categories": [
+    "ai-innovation",
+    "ai-sovereignty",
+    "ai-workers",
+    "dc-local-control"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "innovation-first",
+   "specificity": "concrete-proposal",
+   "stances": {}
+  },
+  "machine_pointers": [
+   "text was corrected by a source check after it was coded: do the codes still fit?"
+  ]
+ },
+ {
+  "item": {
+   "id": "cr-fr-melenchon-1",
+   "kind": "candidate record",
+   "candidate": "Jean-Luc Mélenchon",
+   "party": "La France Insoumise (LFI)",
+   "office": "President",
+   "place": "FR",
+   "date": "2026-07-22",
+   "text": "Backs a moratorium on \"non-sovereign\" data centers built for foreign private companies subject to U.S. law. Asked whether he favours a moratorium and a slowdown of AI, he said yes, with safeguards written into a bill his movement is preparing.",
+   "source": "Jean-Luc Mélenchon: Interview with Reporterre (July 22, 2026)"
+  },
+  "fields_to_decide": [
+   "levelOfGovernment",
+   "issueAreas",
+   "evidenceType",
+   "categories",
+   "stances"
+  ],
+  "coding_1": {
+   "levelOfGovernment": [
+    "international"
+   ],
+   "issueAreas": [
+    "energy-data-centers",
+    "national-security-china"
+   ],
+   "evidenceType": "reported",
+   "categories": [
+    "dc-moratorium",
+    "dc-security"
+   ],
+   "stances": {
+    "data-centers": "pause"
+   }
+  },
+  "coding_2": {
+   "levelOfGovernment": [
+    "federal",
+    "international"
+   ],
+   "issueAreas": [
+    "energy-data-centers",
+    "national-security-china",
+    "safety"
+   ],
+   "evidenceType": "direct-quote",
+   "categories": [
+    "dc-moratorium",
+    "dc-security",
+    "ai-sovereignty",
+    "ai-frontier-safety"
+   ],
+   "stances": {
+    "data-centers": "pause",
+    "safety-rules": "pause-or-public-control"
+   }
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "precautionary",
+   "instruments": [
+    "bans"
+   ],
+   "specificity": "concrete-proposal"
+  },
+  "machine_pointers": []
+ },
+ {
+  "item": {
+   "id": "cr-fr-melenchon-2",
+   "kind": "candidate record",
+   "candidate": "Jean-Luc Mélenchon",
+   "party": "La France Insoumise (LFI)",
+   "office": "President",
+   "place": "FR",
+   "date": "2026-06-01",
+   "text": "His movement's parliamentary groups (June 1, 2026) proposed \"a large public hub for digital technology and AI\" and described data centers, computing and cloud as infrastructure as strategic as energy, transport and telecoms; his own 2027 programme proposes a public cloud of interconnected public data centers.",
+   "source": "La France insoumise: Choose France, Macron transforme la France en colonie numérique des géants de l'IA (June 1, 2026)"
+  },
+  "fields_to_decide": [
+   "levelOfGovernment",
+   "issueAreas",
+   "evidenceType",
+   "stances"
+  ],
+  "coding_1": {
+   "levelOfGovernment": [
+    "international"
+   ],
+   "issueAreas": [
+    "innovation-competitiveness"
+   ],
+   "evidenceType": "reported",
+   "stances": {}
+  },
+  "coding_2": {
+   "levelOfGovernment": [
+    "federal"
+   ],
+   "issueAreas": [
+    "energy-data-centers",
+    "national-security-china",
+    "innovation-competitiveness"
+   ],
+   "evidenceType": "direct-quote",
+   "stances": {
+    "safety-rules": "pause-or-public-control"
+   }
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "precautionary",
+   "instruments": [
+    "funding"
+   ],
+   "specificity": "concrete-proposal",
+   "categories": [
+    "ai-sovereignty",
+    "ai-innovation"
+   ]
+  },
+  "machine_pointers": [
+   "text was corrected by a source check after it was coded: do the codes still fit?"
+  ]
+ }
+]

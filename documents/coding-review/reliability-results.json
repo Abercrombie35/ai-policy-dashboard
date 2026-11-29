@@ -1,0 +1,53 @@
+{
+  "date": "2026-11-29",
+  "coders": 2,
+  "items": 184,
+  "method": "Krippendorff's alpha, nominal. Multi-valued dimensions are scored as one present/absent decision per category and item; policy positions as one decision per question and candidate record (\"none\" when no position). 0.80 or above is conventionally reliable; 0.667-0.80 supports tentative conclusions.",
+  "dimensions": {
+    "regulatoryOrientation": {
+      "label": "Regulatory orientation",
+      "alpha": 0.9,
+      "units": 37
+    },
+    "levelOfGovernment": {
+      "label": "Level of government",
+      "alpha": 0.934,
+      "units": 37
+    },
+    "instruments": {
+      "label": "Policy instruments",
+      "alpha": 0.969,
+      "units": 37
+    },
+    "issueAreas": {
+      "label": "Issue areas",
+      "alpha": 0.932,
+      "units": 37
+    },
+    "specificity": {
+      "label": "Specificity",
+      "alpha": 1.0,
+      "units": 37
+    },
+    "evidenceType": {
+      "label": "Evidence type",
+      "alpha": 0.914,
+      "units": 37
+    },
+    "categories": {
+      "label": "Policy categories",
+      "alpha": 0.934,
+      "units": 37
+    },
+    "stances": {
+      "label": "Policy positions",
+      "alpha": 0.943,
+      "units": 20
+    }
+  },
+  "coderDescription": "Round 2: the final codes (after adjudication under guide revision rc2) against a fresh, blind AI coder on the 20% reliability sample under the same guide (Nov. 29, 2026); both coders are AI models, no person coded.",
+  "sheets": [
+    "documents/coding-review/coders/final.csv",
+    "documents/coding-review/coders/claude-round2-sample.csv"
+  ]
+}

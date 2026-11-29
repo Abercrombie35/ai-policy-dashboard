@@ -13,8 +13,8 @@
 //   2. Positions: for each policy question, the positions taken in words and
 //      in actions. Bills carry no position coding, so only action records
 //      count here.
-// Drafts are excluded. This is model-coded analysis that no person has
-// reviewed yet (AIPD-202).
+// Drafts are excluded. This is model-coded analysis, checked by an independent
+// AI recode; no person has reviewed it.
 import { usRaces, itemsForRace, isVerified, categoriesOf, categoryById, codebook, placeOf, filterDrafts } from './data';
 import { personById } from './people';
 

@@ -36,19 +36,25 @@
           "state"
         ],
         "instruments": [
+          "bans",
           "disclosure",
-          "bans"
+          "procurement"
         ],
         "issueAreas": [
-          "child-safety",
-          "discrimination"
+          "safety",
+          "child-safety"
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 2
+        }
       },
-      "version": 6,
+      "version": 7,
       "history": [
         {
           "version": 1,
@@ -79,6 +85,11 @@
           "version": 6,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 11): confirmed, Medium confidence. Confirmed on Texas Legislature Online: Capriglione's HB 149 was signed June 22, 2025 and took effect Jan. 1, 2026, with its banned uses and state agencies' disclosure duty. That it narrowed an earlier, broader impact-assessment proposal (HB 1709) rests on news reports, so Medium; the summary now attributes it."
+        },
+        {
+          "version": 7,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: instruments: disclosure;bans -> bans;disclosure;procurement; issueAreas: child-safety;discrimination -> safety;child-safety."
         }
       ],
       "statusNote": "Signed June 22, 2025; effective Jan. 1, 2026.",
@@ -139,10 +150,15 @@
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 0
+        }
       },
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -163,6 +179,11 @@
           "version": 4,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 12): partly confirmed, Low confidence. Partly confirmed: Sen. Bernie Sanders's Mar. 25, 2026 release confirms the AI Data Center Moratorium Act, announced with Rep. Ocasio-Cortez. The bill number, the Commerce Committee referral, how far it limits upgrades to existing facilities and its status were not checked: the Congress.gov page would not open."
+        },
+        {
+          "version": 5,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. The draft codes were kept."
         }
       ]
     },
@@ -207,15 +228,19 @@
           "bans"
         ],
         "issueAreas": [
-          "energy-data-centers",
-          "safety"
+          "energy-data-centers"
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 1
+        }
       },
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -236,6 +261,11 @@
           "version": 4,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 12): partly confirmed, Low confidence. Partly confirmed: Rep. Alexandria Ocasio-Cortez's announcement confirms she introduced the House version of the AI Data Center Moratorium Act. The June 24 date, the bill number, the cosponsor count, the committee referrals and its status were not checked: the Congress.gov page would not open."
+        },
+        {
+          "version": 5,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: issueAreas: energy-data-centers;safety -> energy-data-centers."
         }
       ]
     },
@@ -285,10 +315,15 @@
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 0
+        }
       },
-      "version": 5,
+      "version": 6,
       "history": [
         {
           "version": 1,
@@ -314,6 +349,11 @@
           "version": 5,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 03): confirmed, High confidence. Confirmed in the bill text: introduced by Sen. Ron Wyden (D) on Sept. 30, 2026 and referred to Energy and Natural Resources; it covers National Forest System and Interior-managed land, excluding specified Tribal lands."
+        },
+        {
+          "version": 6,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. The draft codes were kept."
         }
       ]
     },
@@ -366,22 +406,27 @@
       "lastVerified": "2026-11-27",
       "confidence": "high",
       "coding": {
-        "regulatoryOrientation": "innovation-first",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "federal"
         ],
         "instruments": [
-          "funding"
+          "licensing"
         ],
         "issueAreas": [
           "energy-data-centers"
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 2
+        }
       },
-      "version": 5,
+      "version": 6,
       "history": [
         {
           "version": 1,
@@ -407,6 +452,11 @@
           "version": 5,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 03): corrected, High confidence. Corrected: S. 5653 was introduced Sept. 30, 2026 by Sen. Shelley Moore Capito (R) with Sens. Lee (R), Whitehouse (D) and Heinrich (D). The Senate voted on the package as an amendment to H.R. 2347: cloture 73-25 on Nov. 9, then passage 62-33 on Nov. 19, sending it back to the House. The White House says it puts the Ratepayer Protection Pledge into law; Heinrich's own codification wording was not found."
+        },
+        {
+          "version": 6,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: innovation-first -> balanced; instruments: funding -> licensing."
         }
       ]
     },
@@ -457,18 +507,21 @@
           "federal",
           "state"
         ],
-        "instruments": [
-          "funding"
-        ],
+        "instruments": [],
         "issueAreas": [
           "energy-data-centers"
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 1
+        }
       },
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -489,6 +542,11 @@
           "version": 4,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 05): corrected, High confidence. Confirmed on official records: the House passed H.R. 9340 417-3 on Sept. 16, 2026 (House Clerk), and Senate cloture on the motion to proceed failed 57-43 on Sept. 30 (Senate roll call 254). Rep. Gabe Evans's release confirms Rep. Kathy Castor's role, Sen. Jon Husted's Senate companion and the cost-recovery standards. Corrected: the Senate companion's number (S. 5028), the Sept. 17 unanimous consent attempt and the \"toothless messaging bill\" quote could not be confirmed and were removed."
+        },
+        {
+          "version": 5,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: instruments: funding -> none."
         }
       ]
     },
@@ -522,22 +580,25 @@
       "lastVerified": "2026-11-27",
       "confidence": "high",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "federal"
         ],
-        "instruments": [
-          "funding"
-        ],
+        "instruments": [],
         "issueAreas": [
           "energy-data-centers"
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 2
+        }
       },
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -558,6 +619,11 @@
           "version": 4,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 11): corrected, High confidence. Confirmed in Sen. Martin Heinrich's release of Sept. 17, 2026: S. 5199, the GRID Savings Act, would make large new loads such as AI data centers pay the cost of connecting them, and Sen. Bernie Moreno blocked his unanimous-consent request. Corrected: the bill number (S. 5199) and its status. No later action was confirmed."
+        },
+        {
+          "version": 5,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced; instruments: funding -> none."
         }
       ]
     },
@@ -594,8 +660,7 @@
         "moratorium"
       ],
       "categories": [
-        "dc-moratorium",
-        "dc-ratepayer"
+        "dc-moratorium"
       ],
       "summary": "Would pause data center approvals until April 1, 2027, including directing the Michigan Public Service Commission to halt approval of utility contracts or rates with data centers. Gov. Whitmer has said she will not sign a statewide moratorium.",
       "labelType": "source-summary",
@@ -619,10 +684,15 @@
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 1
+        }
       },
-      "version": 5,
+      "version": 6,
       "history": [
         {
           "version": 1,
@@ -648,6 +718,11 @@
           "version": 5,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 09): partly confirmed, Low confidence. Partly confirmed: the legislature's histories confirm HB 5594 (Wortz), HB 5595 (Wegela) and HB 5596 (Fox), introduced Feb. 26, 2026 and referred to the Committee on Government Operations with no later action. The April 1, 2027 end date and Gov. Whitmer's refusal to sign a statewide moratorium were not checked in the bill text or a statement of hers."
+        },
+        {
+          "version": 6,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: categories: dc-moratorium;dc-ratepayer -> dc-moratorium."
         }
       ]
     },
@@ -696,10 +771,15 @@
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 0
+        }
       },
-      "version": 5,
+      "version": 6,
       "history": [
         {
           "version": 1,
@@ -725,6 +805,11 @@
           "version": 5,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 09): corrected, High confidence. Confirmed on the legislature's histories: SB 1018-1020 were introduced June 4, 2026 and referred to the Committee on Government Operations with no later action. Corrected: Sen. Jim Runestad introduced all three; Sen. Ruth Johnson's role could not be confirmed."
+        },
+        {
+          "version": 6,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. The draft codes were kept."
         }
       ],
       "sponsorsNote": "Sen. Ruth Johnson (R) was also reported as a sponsor; her role is not confirmed on the official record."
@@ -771,7 +856,7 @@
       "lastVerified": "2026-11-27",
       "confidence": "high",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "state"
         ],
@@ -783,10 +868,15 @@
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 1
+        }
       },
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -807,6 +897,11 @@
           "version": 4,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 09): confirmed, High confidence. Confirmed on the legislature's histories: Wegela's HB 5396, Rep. James DeSana's HB 5397 and Rep. Erin Byrnes's property-tax companion HB 5398 were introduced Dec. 17, 2025 and referred to the Committee on Economic Competitiveness, where they remain. Companion sponsors added."
+        },
+        {
+          "version": 5,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced."
         }
       ]
     },
@@ -850,17 +945,22 @@
         ],
         "instruments": [
           "bans",
-          "funding"
+          "licensing"
         ],
         "issueAreas": [
           "energy-data-centers"
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 1
+        }
       },
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -881,6 +981,11 @@
           "version": 4,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 03): confirmed, High confidence. Confirmed in the bill text as filed: a two-year pause on new or expanded data center connections, then local majority approval and yearly payments to host-county residents."
+        },
+        {
+          "version": 5,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: instruments: bans;funding -> bans;licensing."
         }
       ]
     },
@@ -920,7 +1025,7 @@
       "lastVerified": "2026-11-27",
       "confidence": "low",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "state"
         ],
@@ -932,10 +1037,15 @@
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 1
+        }
       },
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -956,6 +1066,11 @@
           "version": 4,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 11): partly confirmed, Low confidence. Partly confirmed: the introduced text confirms Sen. Joan Huffman's bill to repeal the data center sales and use tax exemptions. The 23 Senate authors, the filing date and HB 167's author could not be checked: both bill histories would not open."
+        },
+        {
+          "version": 5,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced."
         }
       ]
     },
@@ -978,6 +1093,7 @@
       "statusNote": "Filed Nov. 9, 2026.",
       "categories": [
         "dc-ratepayer",
+        "dc-transparency",
         "dc-water-environment",
         "dc-tax-incentives"
       ],
@@ -991,7 +1107,7 @@
       "lastVerified": "2026-11-27",
       "confidence": "medium",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "state"
         ],
@@ -1004,10 +1120,15 @@
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 2
+        }
       },
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -1028,6 +1149,11 @@
           "version": 4,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 11): corrected, Medium confidence. Confirmed on the Senate's author report for Sen. Judith Zaffirini: all three bills were filed Nov. 9, 2026. Corrected from the official captions: SB 35 has ERCOT share information on large-load customers with the Texas Water Development Board (not a reporting duty on data centers), and SB 36 concerns eligibility for certain state and local incentive programs. The bills' full requirements were not checked, so Medium."
+        },
+        {
+          "version": 5,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced; categories: dc-ratepayer;dc-water-environment;dc-tax-incentives -> dc-ratepayer;dc-transparency;dc-water-environment;dc-tax-incentives."
         }
       ]
     },
@@ -1054,8 +1180,7 @@
       "status": "enacted",
       "statusDate": "2025-05-19",
       "categories": [
-        "ai-deepfakes",
-        "ai-child-safety"
+        "ai-deepfakes"
       ],
       "summary": "Makes it a federal crime to knowingly publish, or threaten to publish, non-consensual intimate images, real or AI-generated, with conditions and exceptions set in the law. Covered platforms must remove such images within 48 hours of a valid request; they had a year to set up the process.",
       "labelType": "source-summary",
@@ -1072,18 +1197,23 @@
           "federal"
         ],
         "instruments": [
-          "bans"
+          "liability"
         ],
         "issueAreas": [
-          "child-safety",
+          "deepfakes-elections",
           "privacy"
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 3
+        }
       },
-      "version": 6,
+      "version": 7,
       "history": [
         {
           "version": 1,
@@ -1114,6 +1244,11 @@
           "version": 6,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 12): corrected, High confidence. Confirmed in the enacted law: S. 146, Public Law 119-12, signed May 19, 2025. Corrected the bill number and the detail: the crimes cover specified knowing publication of, or threats to publish, authentic or AI-forged intimate images, with statutory conditions and exceptions; covered platforms must act within 48 hours of a valid removal request, with a year to set up the process. The law is now the source."
+        },
+        {
+          "version": 7,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: instruments: bans -> liability; issueAreas: child-safety;privacy -> deepfakes-elections;privacy; categories: ai-deepfakes;ai-child-safety -> ai-deepfakes."
         }
       ],
       "trackers": [
@@ -1153,8 +1288,9 @@
       "lastVerified": "2026-11-27",
       "confidence": "medium",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
+          "federal",
           "state",
           "preemption"
         ],
@@ -1164,10 +1300,15 @@
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 2
+        }
       },
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -1188,6 +1329,11 @@
           "version": 4,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 12): corrected, Medium confidence. Confirmed in Sen. Ed Markey's release: he introduced the States' Right to Regulate AI Act on Dec. 17, 2025 (date made precise) to stop the December 2025 executive order targeting state AI laws from being carried out. The bill number (reported as S. 3557) and status were not checked on Congress.gov, so Medium; the release is now the source."
+        },
+        {
+          "version": 5,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced; levelOfGovernment: state;preemption -> federal;state;preemption."
         }
       ],
       "statusNote": "Introduced Dec. 17, 2025; reported as S. 3557, a number not yet confirmed on Congress.gov."
@@ -1233,18 +1379,21 @@
           "federal",
           "international"
         ],
-        "instruments": [
-          "disclosure"
-        ],
+        "instruments": [],
         "issueAreas": [
           "national-security-china"
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 1
+        }
       },
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -1265,6 +1414,11 @@
           "version": 4,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 11): partly confirmed, Low confidence. Partly confirmed: the introduced text confirms the chip security and location-verification requirements. The 42-0 committee vote (Mar. 26, 2026), its inclusion in the Senate's FY2027 NDAA and its current status were not checked on official records."
+        },
+        {
+          "version": 5,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: instruments: disclosure -> none."
         }
       ]
     },
@@ -1303,16 +1457,24 @@
           "federal",
           "international"
         ],
-        "instruments": [],
+        "instruments": [
+          "disclosure",
+          "licensing"
+        ],
         "issueAreas": [
           "national-security-china"
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 1
+        }
       },
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -1333,6 +1495,11 @@
           "version": 4,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 12): partly confirmed, Low confidence. Partly confirmed: the House Foreign Affairs Committee's announcement confirms Chairman Brian Mast (R) introduced the AI OVERWATCH Act, for congressional oversight of advanced-chip exports (sponsor added). The 42-2 committee vote on Jan. 21, 2026, its inclusion in the Senate FY2027 NDAA and its current status were not checked on Congress.gov, which would not open."
+        },
+        {
+          "version": 5,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: instruments: none -> disclosure;licensing."
         }
       ]
     },
@@ -1365,16 +1532,23 @@
           "federal",
           "international"
         ],
-        "instruments": [],
+        "instruments": [
+          "licensing"
+        ],
         "issueAreas": [
           "national-security-china"
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 1
+        }
       },
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -1395,6 +1569,11 @@
           "version": 4,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 12): not confirmed, Low confidence. Not confirmed: the Congress.gov page and bill text gave no usable content, so the sponsors, the 36-8 committee vote, the export-control requirements, NDAA inclusion and status are unchecked against the official record."
+        },
+        {
+          "version": 5,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: instruments: none -> licensing."
         }
       ]
     },
@@ -1446,7 +1625,7 @@
       "lastVerified": "2026-11-27",
       "confidence": "high",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "state"
         ],
@@ -1459,10 +1638,15 @@
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 1
+        }
       },
-      "version": 5,
+      "version": 6,
       "history": [
         {
           "version": 1,
@@ -1488,6 +1672,11 @@
           "version": 5,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 02): corrected, High confidence. Corrected from the Senate's analysis: each bill has its own sponsor (SB 757 Camilleri, SB 758 Hertel, SB 759 Chang, SB 760 Polehanki, all Democrats); SB 760 creates a civil action with a presumption of causation when a chatbot encourages a minor's harmful conduct. The listed harms (self-harm, harm to others, disordered eating, drug or alcohol use) are confirmed. All four passed the Senate Apr. 29; no House vote as of Nov. 26."
+        },
+        {
+          "version": 6,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced."
         }
       ],
       "trackers": [
@@ -1533,24 +1722,28 @@
       "lastVerified": "2026-11-27",
       "confidence": "high",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "state"
         ],
         "instruments": [
-          "bans",
           "liability"
         ],
         "issueAreas": [
-          "privacy",
-          "child-safety"
+          "deepfakes-elections",
+          "privacy"
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 3
+        }
       },
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -1571,6 +1764,11 @@
           "version": 4,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 04): confirmed, High confidence. Confirmed on the official public acts: HB 4047 (Rep. Matt Bierlein, R) created civil remedies and criminal penalties for non-consensual intimate deepfakes; HB 4048 (Rep. Penelope Tsernoglou, D) added sentencing guidelines; both took effect Aug. 26, 2025."
+        },
+        {
+          "version": 5,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced; instruments: bans;liability -> liability; issueAreas: privacy;child-safety -> deepfakes-elections;privacy."
         }
       ]
     },
@@ -1615,17 +1813,23 @@
           "state"
         ],
         "instruments": [
-          "disclosure"
+          "disclosure",
+          "liability"
         ],
         "issueAreas": [
           "deepfakes-elections"
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 1
+        }
       },
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -1646,6 +1850,11 @@
           "version": 4,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 09): confirmed, High confidence. Confirmed in Gov. Whitmer's Nov. 30, 2023 signing release: political ads generated wholly or substantially with AI must carry a statement saying so, with penalties for specified deceptive election media; Tsernoglou authored HB 5141 and 5144 and Bierlein HB 5143. The release is now the source."
+        },
+        {
+          "version": 5,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: instruments: disclosure -> disclosure;liability."
         }
       ]
     },
@@ -1709,16 +1918,22 @@
           "liability"
         ],
         "issueAreas": [
+          "safety",
           "discrimination",
           "child-safety",
-          "safety"
+          "deepfakes-elections"
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 1
+        }
       },
-      "version": 6,
+      "version": 7,
       "history": [
         {
           "version": 1,
@@ -1749,6 +1964,11 @@
           "version": 6,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 08): corrected, Medium confidence. Corrected: the governor's official bill notification lists SB 5 as Public Act 26-15, signed May 27, 2026 (the alternative June 2 date was removed). Its formal title is \"An Act Concerning Online Safety\"; \"CART Act\" is the name used by the legislature's AI Caucus (Ropes & Gray). The vote counts, full sponsor list and provisions rest on secondary summaries, so Medium."
+        },
+        {
+          "version": 7,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: issueAreas: discrimination;child-safety;safety -> safety;discrimination;child-safety;deepfakes-elections."
         }
       ],
       "trackers": [
@@ -1783,8 +2003,7 @@
       "status": "failed",
       "statusDate": "2025",
       "categories": [
-        "ai-comprehensive",
-        "ai-privacy-surveillance"
+        "ai-comprehensive"
       ],
       "summary": "Revised version of the 2024 comprehensive AI bill, including algorithmic-discrimination duties. Passed the Senate but was not taken up in the House after Gov. Lamont threatened a veto.",
       "labelType": "source-summary",
@@ -1800,20 +2019,22 @@
         "levelOfGovernment": [
           "state"
         ],
-        "instruments": [
-          "audits",
-          "disclosure"
-        ],
+        "instruments": [],
         "issueAreas": [
           "discrimination",
           "safety"
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 2
+        }
       },
-      "version": 5,
+      "version": 6,
       "history": [
         {
           "version": 1,
@@ -1839,6 +2060,11 @@
           "version": 5,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 08): not confirmed, Low confidence. Not confirmed: the legislature's bill history would not open on repeated attempts, so the Senate vote, the House outcome, the veto threat and the date the bill died are unchecked against the official record."
+        },
+        {
+          "version": 6,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: instruments: audits;disclosure -> none; categories: ai-comprehensive;ai-privacy-surveillance -> ai-comprehensive."
         }
       ],
       "trackers": [
@@ -1865,8 +2091,7 @@
       "status": "failed",
       "statusDate": "2024-05-08",
       "categories": [
-        "ai-comprehensive",
-        "ai-privacy-surveillance"
+        "ai-comprehensive"
       ],
       "summary": "Comprehensive AI standards bill. Passed the Senate 24-12 along party lines; the House Speaker did not call it for a vote after Gov. Lamont said he would veto it.",
       "labelType": "source-summary",
@@ -1882,20 +2107,21 @@
         "levelOfGovernment": [
           "state"
         ],
-        "instruments": [
-          "audits",
-          "disclosure"
-        ],
+        "instruments": [],
         "issueAreas": [
-          "discrimination",
           "safety"
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 3
+        }
       },
-      "version": 5,
+      "version": 6,
       "history": [
         {
           "version": 1,
@@ -1921,6 +2147,11 @@
           "version": 5,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 08): partly confirmed, Low confidence. Partly confirmed, with the status date corrected: Apr. 24, 2024 was the Senate's 24-12 vote (CT Mirror), not the day the bill failed; it died when the session ended on May 8, 2024 (the Wednesday after the first Monday in May, as the state constitution sets for even years). Maroney as sponsor and Lamont's objections are confirmed in the report; the House outcome and veto threat could not be checked on the official record, which would not open, so Low."
+        },
+        {
+          "version": 6,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: instruments: audits;disclosure -> none; issueAreas: discrimination;safety -> safety; categories: ai-comprehensive;ai-privacy-surveillance -> ai-comprehensive."
         }
       ],
       "trackers": [
@@ -1955,7 +2186,7 @@
       "lastVerified": "2026-11-27",
       "confidence": "high",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "state"
         ],
@@ -1967,10 +2198,15 @@
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 1
+        }
       },
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -1991,6 +2227,11 @@
           "version": 4,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 02): corrected, High confidence. Confirmed on the legislature's record, with the dates made precise: introduced Feb. 19, 2026; last action Mar. 23 (referred to the Finance, Revenue and Bonding Committee); it died when the session ended May 6."
+        },
+        {
+          "version": 5,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced."
         }
       ]
     },
@@ -2024,22 +2265,25 @@
       "lastVerified": "2026-11-27",
       "confidence": "high",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "state"
         ],
-        "instruments": [
-          "funding"
-        ],
+        "instruments": [],
         "issueAreas": [
           "energy-data-centers"
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 2
+        }
       },
-      "version": 3,
+      "version": 4,
       "history": [
         {
           "version": 1,
@@ -2055,6 +2299,11 @@
           "version": 3,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 04): confirmed, High confidence. Confirmed on the legislature's bill history: Rep. Brandon Chafee's 2025 bill was referred to the Energy and Technology Committee on Jan. 22, 2025 and expired when the session adjourned June 4, 2025."
+        },
+        {
+          "version": 4,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced; instruments: funding -> none."
         }
       ]
     },
@@ -2094,10 +2343,15 @@
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 0
+        }
       },
-      "version": 3,
+      "version": 4,
       "history": [
         {
           "version": 1,
@@ -2113,6 +2367,11 @@
           "version": 3,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 04): corrected, High confidence. Corrected the end date: after the committee's 24-0 vote (Mar. 18, 2025) the bill reached the Senate calendar on Apr. 7 (Calendar No. 303) and expired without a floor vote when the session adjourned June 4, 2025."
+        },
+        {
+          "version": 4,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. The draft codes were kept."
         }
       ]
     },
@@ -2156,12 +2415,17 @@
         "issueAreas": [
           "energy-data-centers"
         ],
-        "specificity": "legislative-action",
-        "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "specificity": "concrete-proposal",
+        "evidenceType": "reported",
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 2
+        }
       },
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -2182,6 +2446,11 @@
           "version": 4,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 08): confirmed, Medium confidence. Confirmed in WFSB's Oct. 22, 2026 report: Duff proposes to \"pause new data centers until the state sets rules for power use, electricity costs, and environmental protections\"; it also reports East Lyme's local ban. No statement of his own was found, so Medium."
+        },
+        {
+          "version": 5,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: specificity: legislative-action -> concrete-proposal; evidenceType: bill -> reported."
         }
       ]
     },
@@ -2222,12 +2491,13 @@
       "lastVerified": "2026-11-27",
       "confidence": "high",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "federal"
         ],
         "instruments": [
           "bans",
+          "licensing",
           "disclosure"
         ],
         "issueAreas": [
@@ -2235,10 +2505,15 @@
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 2
+        }
       },
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -2259,6 +2534,11 @@
           "version": 4,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 03): corrected, High confidence. Corrected from the bill text: existing data centers keep grid power during a 10-year transition only while they hold a one-year \"Zero Rate Effect Certificate\"; planned sites would disclose utility-use estimates for their first year and the next five, existing sites for the current and next five years plus up to five past years. Introduced Feb. 11, 2026 by Hawley with Blumenthal."
+        },
+        {
+          "version": 5,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced; instruments: bans;disclosure -> bans;licensing;disclosure."
         }
       ]
     },
@@ -2304,10 +2584,15 @@
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 0
+        }
       },
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -2328,6 +2613,11 @@
           "version": 4,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 05): confirmed, High confidence. Confirmed in Gov. Newsom's veto message of Sept. 29, 2024 (\"I am returning Senate Bill 1047 without my signature\"); the governor's legislative update of the same day names Sen. Scott Wiener (D) as author."
+        },
+        {
+          "version": 5,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. The draft codes were kept."
         }
       ],
       "trackers": [
@@ -2372,17 +2662,24 @@
           "state"
         ],
         "instruments": [
-          "disclosure"
+          "disclosure",
+          "funding"
         ],
         "issueAreas": [
-          "safety"
+          "safety",
+          "innovation-competitiveness"
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 2
+        }
       },
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -2403,6 +2700,11 @@
           "version": 4,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 05): confirmed, Medium confidence. Confirmed in the governor's Sept. 29, 2025 signing release: public frontier safety frameworks, incident reporting to the Office of Emergency Services, whistleblower protections and the CalCompute consortium. The Jan. 1, 2026 effective date is not in the opened sources, so Medium."
+        },
+        {
+          "version": 5,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: instruments: disclosure -> disclosure;funding; issueAreas: safety -> safety;innovation-competitiveness."
         }
       ],
       "trackers": [
@@ -2445,7 +2747,7 @@
       "lastVerified": "2026-11-27",
       "confidence": "medium",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "state"
         ],
@@ -2457,10 +2759,15 @@
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 1
+        }
       },
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -2481,6 +2788,11 @@
           "version": 4,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 05): corrected, Medium confidence. Corrected: New York enacted AI companion safeguards first (signed May 9, 2025), so \"first state law\" was removed. The governor's Oct. 13, 2025 release confirms the signing, the disclosure that interactions are AI-generated and break reminders for minors, and names Sen. Steve Padilla (D) as author. The Jan. 1, 2026 effective date is not in the opened sources, so Medium."
+        },
+        {
+          "version": 5,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced."
         }
       ],
       "trackers": [
@@ -2519,7 +2831,7 @@
       "lastVerified": "2026-11-27",
       "confidence": "medium",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "state"
         ],
@@ -2531,10 +2843,15 @@
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 1
+        }
       },
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -2555,6 +2872,11 @@
           "version": 4,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 05): confirmed, Medium confidence. Confirmed in the governor's legislative update of Oct. 13, 2025, which lists AB 1064 by Assemblymember Rebecca Bauer-Kahan (D) among vetoed bills; author added. The bill text and veto message would not open, so the precise restrictions are not confirmed and confidence is Medium."
+        },
+        {
+          "version": 5,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced."
         }
       ],
       "trackers": [
@@ -2593,23 +2915,27 @@
       "lastVerified": "2026-11-27",
       "confidence": "high",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "state"
         ],
         "instruments": [
-          "disclosure"
+          "bans"
         ],
         "issueAreas": [
-          "labor",
-          "discrimination"
+          "labor"
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 3
+        }
       },
-      "version": 3,
+      "version": 4,
       "history": [
         {
           "version": 1,
@@ -2625,6 +2951,11 @@
           "version": 3,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 05): confirmed, High confidence. Confirmed in the governor's legislative update of Oct. 13, 2025, which lists SB 7 by Sen. Jerry McNerney (D) among vetoed bills; author added. McNerney's Sept. 30, 2026 release confirms the narrower SB 947 was enacted."
+        },
+        {
+          "version": 4,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced; instruments: disclosure -> bans; issueAreas: labor;discrimination -> labor."
         }
       ]
     },
@@ -2658,22 +2989,27 @@
       "lastVerified": "2026-11-27",
       "confidence": "high",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "state"
         ],
         "instruments": [
-          "disclosure"
+          "bans"
         ],
         "issueAreas": [
           "labor"
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 2
+        }
       },
-      "version": 3,
+      "version": 4,
       "history": [
         {
           "version": 1,
@@ -2689,6 +3025,11 @@
           "version": 3,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 06): confirmed, High confidence. Confirmed in Sen. Jerry McNerney's Sept. 30, 2026 release: the No Robo Bosses Act of 2026 bars employers from relying solely on automated decision systems to fire or discipline workers and requires human oversight; author added."
+        },
+        {
+          "version": 4,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced; instruments: disclosure -> bans."
         }
       ]
     },
@@ -2723,7 +3064,7 @@
       "lastVerified": "2026-11-27",
       "confidence": "high",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "state"
         ],
@@ -2736,10 +3077,15 @@
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 1
+        }
       },
-      "version": 3,
+      "version": 4,
       "history": [
         {
           "version": 1,
@@ -2755,6 +3101,11 @@
           "version": 3,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 05): confirmed, High confidence. Confirmed in the governor's Sept. 30, 2026 signing release, which names Assemblymember Sade Elhawary (D) as author (added) and describes the workplace surveillance limits, including restrictions on surveillance in workplace bathrooms."
+        },
+        {
+          "version": 4,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced."
         }
       ]
     },
@@ -2789,7 +3140,7 @@
       "lastVerified": "2026-11-27",
       "confidence": "low",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "state"
         ],
@@ -2802,10 +3153,15 @@
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 1
+        }
       },
-      "version": 3,
+      "version": 4,
       "history": [
         {
           "version": 1,
@@ -2821,6 +3177,11 @@
           "version": 3,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 05): partly confirmed, Low confidence. Partly confirmed: the governor's Sept. 30, 2026 signing release confirms the law on workplace surveillance tools and names Assemblymember Isaac Bryan (D) as author (added). The limits on neural data and on predicting workers' emotional states could not be checked: the bill text would not open."
+        },
+        {
+          "version": 4,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced."
         }
       ]
     },
@@ -2866,10 +3227,15 @@
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 0
+        }
       },
-      "version": 3,
+      "version": 4,
       "history": [
         {
           "version": 1,
@@ -2885,6 +3251,11 @@
           "version": 3,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 06): confirmed, Medium confidence. Confirmed in the governor's Sept. 30, 2026 signing release, which lists SB 1000 by Sen. Josh Becker (D) as the California AI Transparency Act; author added. The precise changes to the disclosure and provenance rules are not in the opened sources, so Medium."
+        },
+        {
+          "version": 4,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. The draft codes were kept."
         }
       ]
     },
@@ -2931,10 +3302,15 @@
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 0
+        }
       },
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -2955,6 +3331,11 @@
           "version": 4,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 05): confirmed, Medium confidence. Confirmed in Sen. Steve Padilla's Oct. 11, 2025 release: signed into law, requiring a study of whether data center load growth shifts costs to other ratepayers, due by 2027. The chapter number (647) and how the bill was narrowed from a tariff rest on CalMatters reporting, so Medium."
+        },
+        {
+          "version": 5,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. The draft codes were kept."
         }
       ]
     },
@@ -2994,22 +3375,25 @@
       "lastVerified": "2026-11-26",
       "confidence": "high",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "state"
         ],
-        "instruments": [
-          "funding"
-        ],
+        "instruments": [],
         "issueAreas": [
           "energy-data-centers"
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 2
+        }
       },
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -3030,6 +3414,11 @@
           "version": 4,
           "date": "2026-11-26",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-26 (batch 01): corrected, High confidence. Corrected sponsors: SB 886 is by Sens. Steve Padilla and Jerry McNerney (both D). Signed Sept. 21, 2026 as Chapter 438; takes effect Jan. 1, 2027, with tariffs due by Jan. 1, 2028."
+        },
+        {
+          "version": 5,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced; instruments: funding -> none."
         }
       ]
     },
@@ -3063,22 +3452,25 @@
       "lastVerified": "2026-11-27",
       "confidence": "low",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "state"
         ],
-        "instruments": [
-          "funding"
-        ],
+        "instruments": [],
         "issueAreas": [
           "energy-data-centers"
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 2
+        }
       },
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -3099,6 +3491,11 @@
           "version": 4,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 06): partly confirmed, Low confidence. Partly confirmed: the governor's Sept. 21, 2026 signing release and the Senate's final 2026 summary confirm the law and Assemblymember Rick Chavez Zbur's authorship, and the release cites \"preventing cost shifts to low-income customers\". The full list of costs data center tariffs must cover (wildfire, electrification, environmental and other programs) could not be checked in the bill text."
+        },
+        {
+          "version": 5,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced; instruments: funding -> none."
         }
       ]
     },
@@ -3120,7 +3517,8 @@
       "statusDate": "2026-09-21",
       "statusNote": "Signed Sept. 21, 2026 (Chapter 440 of 2026).",
       "categories": [
-        "dc-ratepayer"
+        "dc-ratepayer",
+        "dc-transparency"
       ],
       "summary": "Requires the Public Utilities Commission to assess options for rate structures that address the rate impacts of data centers (grid costs, buying power to serve added load, pressure on household rates). It does not itself set prices.",
       "labelType": "source-summary",
@@ -3132,22 +3530,27 @@
       "lastVerified": "2026-11-26",
       "confidence": "high",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "state"
         ],
         "instruments": [
-          "funding"
+          "disclosure"
         ],
         "issueAreas": [
           "energy-data-centers"
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 3
+        }
       },
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -3168,6 +3571,11 @@
           "version": 4,
           "date": "2026-11-26",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-26 (batch 01): corrected, High confidence. Corrected: SB 1168 (\"Data centers: rate structures\", Chapter 440 of 2026) requires the Public Utilities Commission to assess rate structures for the rate impacts of data centers; it does not itself charge data centers more when demand spikes."
+        },
+        {
+          "version": 5,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced; instruments: funding -> disclosure; categories: dc-ratepayer -> dc-ratepayer;dc-transparency."
         }
       ]
     },
@@ -3189,8 +3597,7 @@
       "statusDate": "2026-09-21",
       "statusNote": "Signed Sept. 21, 2026 (Chapter 434).",
       "categories": [
-        "dc-transparency",
-        "dc-local-control"
+        "dc-transparency"
       ],
       "summary": "Requires data centers to report energy use and operating information to the Energy Commission and permitting agencies, with their effect on electricity demand covered in the state's Integrated Energy Policy Report.",
       "labelType": "source-summary",
@@ -3214,10 +3621,15 @@
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 1
+        }
       },
-      "version": 3,
+      "version": 4,
       "history": [
         {
           "version": 1,
@@ -3233,6 +3645,11 @@
           "version": 3,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 05): confirmed, High confidence. Confirmed in the governor's Sept. 21, 2026 signing release and the Senate's final 2026 legislative summary: Chapter 434 requires data centers to report energy use and operating information to the Energy Commission and permitting agencies."
+        },
+        {
+          "version": 4,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: categories: dc-transparency;dc-local-control -> dc-transparency."
         }
       ]
     },
@@ -3255,7 +3672,7 @@
       "statusNote": "Passed the Senate 30-8 and the Assembly 59-11; signed Sept. 21, 2026.",
       "categories": [
         "dc-water-environment",
-        "dc-local-control"
+        "dc-transparency"
       ],
       "summary": "Prevents data centers from skipping the state-mandated environmental review for new projects. The package also requires developers to disclose projected water use and pay for water supply upgrades.",
       "labelType": "source-summary",
@@ -3267,11 +3684,12 @@
       "lastVerified": "2026-11-27",
       "confidence": "high",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "state"
         ],
         "instruments": [
+          "audits",
           "disclosure"
         ],
         "issueAreas": [
@@ -3279,10 +3697,15 @@
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 3
+        }
       },
-      "version": 3,
+      "version": 4,
       "history": [
         {
           "version": 1,
@@ -3298,6 +3721,11 @@
           "version": 3,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 06): confirmed, High confidence. Confirmed in Sen. Steve Padilla's Sept. 21, 2026 release (passed the Senate 30-8 and the Assembly 59-11) and the governor's signing release of the same day, which also covers the package's water-use disclosure and developer-funded water infrastructure."
+        },
+        {
+          "version": 4,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced; instruments: disclosure -> audits;disclosure; categories: dc-water-environment;dc-local-control -> dc-water-environment;dc-transparency."
         }
       ]
     },
@@ -3326,25 +3754,27 @@
       "lastVerified": "2026-11-27",
       "confidence": "high",
       "coding": {
-        "regulatoryOrientation": "balanced",
+        "regulatoryOrientation": "precautionary",
         "levelOfGovernment": [
           "international"
         ],
         "instruments": [
-          "bans",
-          "disclosure",
-          "audits"
+          "bans"
         ],
         "issueAreas": [
-          "safety",
-          "discrimination"
+          "safety"
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 3
+        }
       },
-      "version": 3,
+      "version": 4,
       "history": [
         {
           "version": 1,
@@ -3360,6 +3790,11 @@
           "version": 3,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 08): confirmed, High confidence. Confirmed on EUR-Lex's official summary of Regulation (EU) 2024/1689: a risk-based framework with requirements for high-risk AI systems, phased application and enforcement by national authorities. The summary reflects the 2026 amendment that moved the high-risk dates (added)."
+        },
+        {
+          "version": 4,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: balanced -> precautionary; instruments: bans;disclosure;audits -> bans; issueAreas: safety;discrimination -> safety."
         }
       ]
     },
@@ -3376,6 +3811,7 @@
       "statusNote": "Final Council approval June 29, 2026; regulation dated July 8; in force July 27, 2026.",
       "categories": [
         "ai-comprehensive",
+        "ai-deepfakes",
         "ai-child-safety"
       ],
       "summary": "Delays high-risk AI Act duties (stand-alone systems to Dec. 2, 2027; AI in regulated products to Aug. 2, 2028), bans AI systems that generate non-consensual intimate images or child sexual abuse material (from Dec. 2, 2026), and simplifies rules for smaller firms. Systems generating synthetic content that were on the market before Aug. 2, 2026 get until Dec. 2, 2026 to meet the labelling duty; the timetable for general-purpose AI models is unchanged.",
@@ -3388,23 +3824,31 @@
       "lastVerified": "2026-11-27",
       "confidence": "high",
       "coding": {
-        "regulatoryOrientation": "innovation-first",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "international"
         ],
         "instruments": [
-          "bans"
+          "bans",
+          "disclosure"
         ],
         "issueAreas": [
           "safety",
-          "child-safety"
+          "child-safety",
+          "deepfakes-elections",
+          "innovation-competitiveness"
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 4
+        }
       },
-      "version": 3,
+      "version": 4,
       "history": [
         {
           "version": 1,
@@ -3420,6 +3864,11 @@
           "version": 3,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 02): corrected, High confidence. Corrected from the regulation itself: transparency duties did change in part (systems generating synthetic content already on the market before Aug. 2, 2026 have until Dec. 2, 2026 to meet Article 50(2)); the general-purpose AI model timetable is unchanged; the new bans apply from Dec. 2, 2026. Dated July 8, in force July 27, 2026."
+        },
+        {
+          "version": 4,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: innovation-first -> balanced; instruments: bans -> bans;disclosure; issueAreas: safety;child-safety -> safety;child-safety;deepfakes-elections;innovation-competitiveness; categories: ai-comprehensive;ai-child-safety -> ai-comprehensive;ai-deepfakes;ai-child-safety."
         }
       ]
     },
@@ -3457,18 +3906,26 @@
       "coding": {
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
+          "federal",
           "state"
         ],
-        "instruments": [],
+        "instruments": [
+          "licensing"
+        ],
         "issueAreas": [
           "energy-data-centers"
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 2
+        }
       },
-      "version": 3,
+      "version": 4,
       "history": [
         {
           "version": 1,
@@ -3484,6 +3941,11 @@
           "version": 3,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 02): confirmed, High confidence. Confirmed on the National Assembly's record: adopted by the Senate Mar. 25, 2026, filed in the Assembly Mar. 26 as text no. 2584 and referred to its Economic Affairs Committee, with no later examination."
+        },
+        {
+          "version": 4,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: levelOfGovernment: state -> federal;state; instruments: none -> licensing."
         }
       ]
     },
@@ -3499,7 +3961,8 @@
       "statusDate": "2026-05-26",
       "statusNote": "Promulgated May 26, 2026 and published in the Journal officiel May 27, after the Constitutional Council struck out about 25 unrelated articles on May 21.",
       "categories": [
-        "dc-permitting"
+        "dc-permitting",
+        "dc-water-environment"
       ],
       "summary": "Among many simplification measures, lets data centers that meet set conditions be designated projects of major national interest by decree, which speeds up siting and grid connection (Article 35), while allowing permits to be refused in water-stressed areas.",
       "labelType": "source-summary",
@@ -3511,20 +3974,27 @@
       "lastVerified": "2026-11-27",
       "confidence": "high",
       "coding": {
-        "regulatoryOrientation": "innovation-first",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
-          "state"
+          "federal"
         ],
-        "instruments": [],
+        "instruments": [
+          "licensing"
+        ],
         "issueAreas": [
           "energy-data-centers"
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 4
+        }
       },
-      "version": 3,
+      "version": 4,
       "history": [
         {
           "version": 1,
@@ -3540,6 +4010,11 @@
           "version": 3,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 04): confirmed, High confidence. Confirmed on the Senate's legislative record: Law no. 2026-403 of May 26, 2026 (Journal officiel, May 27), after the Constitutional Council's May 21 ruling; its Article 35 extends fast-track siting and grid connection to qualifying data centers designated by decree and allows permits to be refused in water-stressed areas."
+        },
+        {
+          "version": 4,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: innovation-first -> balanced; levelOfGovernment: state -> federal; instruments: none -> licensing; categories: dc-permitting -> dc-permitting;dc-water-environment."
         }
       ]
     },
@@ -3576,20 +4051,25 @@
       "coding": {
         "regulatoryOrientation": "innovation-first",
         "levelOfGovernment": [
-          "state"
+          "federal",
+          "international"
         ],
-        "instruments": [
-          "funding"
-        ],
+        "instruments": [],
         "issueAreas": [
-          "energy-data-centers"
+          "energy-data-centers",
+          "innovation-competitiveness"
         ],
-        "specificity": "legislative-action",
-        "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "specificity": "concrete-proposal",
+        "evidenceType": "reported",
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 5
+        }
       },
-      "version": 3,
+      "version": 4,
       "history": [
         {
           "version": 1,
@@ -3605,6 +4085,11 @@
           "version": 3,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 08): partly confirmed, Low confidence. Partly confirmed: the Élysée's AI Action Summit document (Feb. 2025) describes a France-UAE AI campus of up to one gigawatt, but not a gigawatt of nuclear power set aside for AI; that rests on TechRadar's pre-summit report and is now attributed to it. Macron's March 2026 remark linking nuclear plants to new data centers was not found in an opened source."
+        },
+        {
+          "version": 4,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: levelOfGovernment: state -> federal;international; instruments: funding -> none; issueAreas: energy-data-centers -> energy-data-centers;innovation-competitiveness; specificity: legislative-action -> concrete-proposal; evidenceType: bill -> reported."
         }
       ]
     },
@@ -3641,14 +4126,21 @@
         "levelOfGovernment": [
           "state"
         ],
-        "instruments": [],
+        "instruments": [
+          "licensing"
+        ],
         "issueAreas": [
           "energy-data-centers"
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 1
+        }
       },
       "trackers": [
         {
@@ -3656,7 +4148,7 @@
           "url": "https://www.multistate.us/insider/2026/10/13/state-lawmakers-look-to-behind-the-meter-policies-for-data-centers"
         }
       ],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -3667,6 +4159,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 14): confirmed, Medium confidence. Confirmed on the enrolled bill analysis and Texas Legislature Online: Sen. Phil King's SB 6 sets large-load interconnection and emergency-curtailment rules and was signed June 20, 2025, effective immediately. No line was quoted, so Medium."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: instruments: none -> licensing."
         }
       ],
       "statusNote": "Signed June 20, 2025; effective immediately."
@@ -3694,7 +4191,8 @@
       "status": "enacted",
       "statusDate": "2025-06-20",
       "categories": [
-        "ai-comprehensive"
+        "ai-comprehensive",
+        "ai-innovation"
       ],
       "summary": "Sets an AI code of ethics and minimum standards for state agencies and local governments that use AI in decisions affecting people's rights or benefits, and directs the Department of Information Resources to run a public-sector AI sandbox and write rules for higher-risk government AI.",
       "labelType": "source-summary",
@@ -3711,17 +4209,21 @@
           "state"
         ],
         "instruments": [
-          "disclosure",
-          "audits"
+          "procurement"
         ],
         "issueAreas": [
           "safety",
-          "discrimination"
+          "innovation-competitiveness"
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 3
+        }
       },
       "trackers": [
         {
@@ -3729,7 +4231,7 @@
           "url": "https://www.ncsl.org/technology-and-communication/artificial-intelligence-2025-legislation"
         }
       ],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -3740,6 +4242,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 14): confirmed, High confidence. Confirmed on the enrolled bill analysis (\"Requires DIR to establish and administer a program to support eligible entities\") and the bill history: Sen. Tan Parker's SB 1964 was signed June 20, 2025, effective Sept. 1, 2025."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: instruments: disclosure;audits -> procurement; issueAreas: safety;discrimination -> safety;innovation-competitiveness; categories: ai-comprehensive -> ai-comprehensive;ai-innovation."
         }
       ],
       "statusNote": "Signed June 20, 2025; effective Sept. 1, 2025."
@@ -3761,7 +4268,8 @@
       "status": "enacted",
       "statusDate": "2025-06-20",
       "categories": [
-        "ai-child-safety"
+        "ai-child-safety",
+        "ai-deepfakes"
       ],
       "summary": "Creates criminal offenses for possessing, promoting or viewing obscene visual material, including AI-generated or computer-generated images, that appears to depict a child.",
       "labelType": "source-summary",
@@ -3773,20 +4281,26 @@
       "lastVerified": "2026-11-29",
       "confidence": "medium",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "state"
         ],
         "instruments": [
-          "bans"
+          "liability"
         ],
         "issueAreas": [
-          "child-safety"
+          "child-safety",
+          "deepfakes-elections"
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 4
+        }
       },
       "trackers": [
         {
@@ -3794,7 +4308,7 @@
           "url": "https://www.ncsl.org/technology-and-communication/artificial-intelligence-2025-legislation"
         }
       ],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -3805,6 +4319,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 14): confirmed, Medium confidence. Confirmed on Texas Legislature Online: Sen. Pete Flores's SB 20 was signed June 20, 2025, \"Effective on 9/1/25\". The enrolled text would not open, so the offense definitions and short title were not checked (Medium)."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced; instruments: bans -> liability; issueAreas: child-safety -> child-safety;deepfakes-elections; categories: ai-child-safety -> ai-child-safety;ai-deepfakes."
         }
       ],
       "statusNote": "Signed June 20, 2025; effective Sept. 1, 2025."
@@ -3840,7 +4359,7 @@
       "lastVerified": "2026-11-29",
       "confidence": "low",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "state"
         ],
@@ -3853,8 +4372,13 @@
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 1
+        }
       },
       "trackers": [
         {
@@ -3862,7 +4386,7 @@
           "url": "https://www.ncsl.org/technology-and-communication/artificial-intelligence-2025-legislation"
         }
       ],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -3873,6 +4397,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 14): partly confirmed, Low confidence. Partly confirmed: the enacted text confirms liability for AI tools used to create sexual material harmful to minors, effective Sept. 1, 2025, with definitions and conditions. Rep. Mary González's sponsorship and the June 20 signing were not checked on the bill history."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced."
         }
       ]
     },
@@ -3905,7 +4434,7 @@
       "lastVerified": "2026-11-29",
       "confidence": "high",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "state"
         ],
@@ -3917,8 +4446,13 @@
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 1
+        }
       },
       "trackers": [
         {
@@ -3926,7 +4460,7 @@
           "url": "https://www.ncsl.org/technology-and-communication/artificial-intelligence-2025-legislation"
         }
       ],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -3937,6 +4471,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 14): confirmed, High confidence. Confirmed on the enrolled bill analysis (\"without the effective consent of the person appearing to be depicted\") and the bill history: Sen. Juan \"Chuy\" Hinojosa's SB 441 was signed June 20, 2025, effective Sept. 1, 2025."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced."
         }
       ],
       "statusNote": "Signed June 20, 2025; effective Sept. 1, 2025."
@@ -3960,6 +4499,7 @@
       "statusNote": "Prefiled Nov. 12, 2026 for the session starting Jan. 12, 2027.",
       "categories": [
         "dc-water-environment",
+        "dc-transparency",
         "dc-tax-incentives"
       ],
       "summary": "Would set cooling and water-reporting requirements for large data centers on the ERCOT grid, with disconnection as a penalty, and would attach cooling, environmental cleanup and property-tax-abatement conditions to data center tax incentive agreements.",
@@ -3972,21 +4512,30 @@
       "lastVerified": "2026-11-29",
       "confidence": "low",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "state"
         ],
-        "instruments": [],
+        "instruments": [
+          "disclosure",
+          "liability",
+          "funding"
+        ],
         "issueAreas": [
           "energy-data-centers"
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 3
+        }
       },
       "trackers": [],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -3997,6 +4546,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 14): partly confirmed, Low confidence. Partly confirmed: the introduced text (\"relating to data centers\") contains the cooling and tax-incentive provisions. The Nov. 12 filing date, status and every condition in the long bill were not checked; the bill history gave no usable content."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced; instruments: none -> disclosure;liability;funding; categories: dc-water-environment;dc-tax-incentives -> dc-water-environment;dc-transparency;dc-tax-incentives."
         }
       ]
     },
@@ -4036,15 +4590,21 @@
         ],
         "instruments": [
           "disclosure",
-          "audits"
+          "audits",
+          "liability"
         ],
         "issueAreas": [
           "safety"
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 1
+        }
       },
       "trackers": [
         {
@@ -4056,7 +4616,7 @@
           "url": "https://www.ncsl.org/technology-and-communication/artificial-intelligence-2025-legislation"
         }
       ],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -4067,6 +4627,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 14): corrected, Medium confidence. Corrected on the legislature's record: Rep. Sarah Lightner introduced HB 4668 on June 24, 2025, and its last action is re-referral to the Committee on Communications and Technology on Mar. 19, 2026; there was no May referral to Rules. The safety-protocol, audit and whistleblower provisions were not checked against the full text (Medium)."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: instruments: disclosure;audits -> disclosure;audits;liability."
         }
       ]
     },
@@ -4088,7 +4653,8 @@
       "statusDate": "2026-05-19",
       "statusNote": "Introduced Apr. 23, 2026; referred to the Committee on Rules on May 19, 2026.",
       "categories": [
-        "ai-innovation"
+        "ai-innovation",
+        "ai-privacy-surveillance"
       ],
       "summary": "Would have the Department of Technology, Management and Budget run a generative AI pilot program for state agencies, overseen by a three-member board, with limits on entering confidential data and human review of AI outputs.",
       "labelType": "source-summary",
@@ -4108,15 +4674,22 @@
           "procurement"
         ],
         "issueAreas": [
-          "innovation-competitiveness"
+          "innovation-competitiveness",
+          "safety",
+          "privacy"
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 2
+        }
       },
       "trackers": [],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -4127,6 +4700,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 14): corrected, Medium confidence. Corrected on the legislature's record: Rep. Jaime Greene introduced HB 5899 on Apr. 23, 2026; it was reported with a recommendation for referral to the Committee on Rules, and the House concurred on May 19, 2026. The board and the confidentiality and human-review conditions were not checked against the full text (Medium)."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: issueAreas: innovation-competitiveness -> innovation-competitiveness;safety;privacy; categories: ai-innovation -> ai-innovation;ai-privacy-surveillance."
         }
       ]
     },
@@ -4159,7 +4737,7 @@
       "lastVerified": "2026-11-29",
       "confidence": "medium",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "state"
         ],
@@ -4167,16 +4745,20 @@
           "bans"
         ],
         "issueAreas": [
-          "safety",
-          "discrimination"
+          "safety"
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 2
+        }
       },
       "trackers": [],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -4187,6 +4769,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 14): confirmed, Medium confidence. Confirmed on the legislature's record for HB 4536: Rep. Carrie Rheingans's bill was re-referred to the Committee on Communications and Technology on Mar. 19, 2026. HB 4537's status and both bills' exact restrictions were not checked (Medium)."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced; issueAreas: safety;discrimination -> safety."
         }
       ],
       "statusNote": "HB 4536 re-referred to the Committee on Communications and Technology on Mar. 19, 2026."
@@ -4221,7 +4808,6 @@
       "statusDate": "2025-12-18",
       "categories": [
         "dc-water-environment",
-        "dc-ratepayer",
         "dc-transparency"
       ],
       "summary": "Would deny water withdrawal permits to users consuming 2 million gallons a day or more (SB 761), require annual state reports on data center energy and water use (SB 762), and bar water utilities from passing data center infrastructure costs to residential customers (SB 763).",
@@ -4234,11 +4820,13 @@
       "lastVerified": "2026-11-29",
       "confidence": "medium",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "state"
         ],
         "instruments": [
+          "licensing",
+          "bans",
           "disclosure"
         ],
         "issueAreas": [
@@ -4246,11 +4834,16 @@
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 3
+        }
       },
       "trackers": [],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -4261,6 +4854,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 14): confirmed, Medium confidence. Confirmed on the legislature's records: SB 761 (Bayer), SB 762 (Shink) and SB 763 (Geiss) were introduced Dec. 18, 2025 and referred to the Committee on Energy and Environment. The 2-million-gallon threshold and the reporting and cost provisions were not checked against the text (Medium)."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced; instruments: disclosure -> licensing;bans;disclosure; categories: dc-water-environment;dc-ratepayer;dc-transparency -> dc-water-environment;dc-transparency."
         }
       ],
       "statusNote": "Introduced Dec. 18, 2025 and referred to the Committee on Energy and Environment."
@@ -4316,20 +4914,27 @@
       "lastVerified": "2026-11-29",
       "confidence": "medium",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "state"
         ],
         "instruments": [
+          "licensing",
           "disclosure"
         ],
         "issueAreas": [
-          "energy-data-centers"
+          "energy-data-centers",
+          "labor"
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 3
+        }
       },
       "trackers": [
         {
@@ -4337,7 +4942,7 @@
           "url": "https://www.multistate.us/insider/2026/7/15/michigan-data-center-legislation-targets-energy-use-and-community-benefits"
         }
       ],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -4348,6 +4953,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 14): confirmed, Medium confidence. Confirmed in the Senate Democrats' June 18, 2026 announcement, and all six bill histories show them referred to the Committee on Energy and Environment with no passage. The numeric thresholds were not checked against the text, and odd Sept. 10 entries list Sen. Veronica Klinefelt on SB 1048 and SB 1050 (Medium)."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced; instruments: disclosure -> licensing;disclosure; issueAreas: energy-data-centers -> energy-data-centers;labor."
         }
       ],
       "statusNote": "Referred to the Committee on Energy and Environment; no passage recorded."
@@ -4398,7 +5008,7 @@
       "lastVerified": "2026-11-29",
       "confidence": "medium",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "state"
         ],
@@ -4406,12 +5016,18 @@
           "disclosure"
         ],
         "issueAreas": [
-          "energy-data-centers"
+          "energy-data-centers",
+          "labor"
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 2
+        }
       },
       "trackers": [
         {
@@ -4419,7 +5035,7 @@
           "url": "https://www.multistate.us/insider/2026/7/15/michigan-data-center-legislation-targets-energy-use-and-community-benefits"
         }
       ],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -4430,6 +5046,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 14): corrected, Medium confidence. Corrected on the legislature's records: all eight bills were introduced June 25, 2026 and referred to the Committee on Government Operations, each with its own author (Andrews, Wooden, Grant, Jason Morgan, Scott, Foreman, Farhat and Rheingans for HB 6135-6142). The provisions were not checked against the text (Medium)."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced; issueAreas: energy-data-centers -> energy-data-centers;labor."
         }
       ],
       "statusNote": "Introduced June 25, 2026 and referred to the Committee on Government Operations; no later action."
@@ -4458,7 +5079,7 @@
       "lastVerified": "2026-11-29",
       "confidence": "low",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "state"
         ],
@@ -4467,13 +5088,17 @@
           "audits"
         ],
         "issueAreas": [
-          "privacy",
-          "discrimination"
+          "privacy"
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 2
+        }
       },
       "trackers": [
         {
@@ -4481,7 +5106,7 @@
           "url": "https://iapp.org/news/a/a-view-from-dc-double-toil-and-trouble-in-connecticut-s-privacy-amendment"
         }
       ],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -4492,6 +5117,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 14): not confirmed, Low confidence. Not confirmed: neither official copy of Public Act 25-113 would open, so the signing date, sponsors and provisions are unchecked."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced; issueAreas: privacy;discrimination -> privacy."
         }
       ]
     },
@@ -4543,7 +5173,7 @@
       "lastVerified": "2026-11-29",
       "confidence": "medium",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "state"
         ],
@@ -4556,8 +5186,13 @@
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 1
+        }
       },
       "trackers": [
         {
@@ -4565,7 +5200,7 @@
           "url": "https://iapp.org/news/a/notable-ai-privacy-bills-hit-finish-line-in-illinois-connecticut-and-new-york"
         }
       ],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -4576,6 +5211,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 14): confirmed, Medium confidence. Confirmed by the Attorney General (\"Connecticut enacted Public Act 26-64 ('SB4') in May of this year\"), with expanded privacy rights from Oct. 1, and the governor's bill notification confirms the May 27 signature. The full sponsor list and every provision were not checked against the enacted text (Medium)."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced."
         }
       ]
     },
@@ -4603,7 +5243,7 @@
       "lastVerified": "2026-11-29",
       "confidence": "medium",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "state"
         ],
@@ -4615,11 +5255,16 @@
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 1
+        }
       },
       "trackers": [],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -4630,6 +5275,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 14): confirmed, Medium confidence. Confirmed in the governor's bill notification: HB 5312 was signed May 26, 2026 as Public Act 26-55. The civil remedy, 48-hour removal, penalties, effective date and sponsors were not checked against the enacted text, which would not open (Medium)."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced."
         }
       ]
     },
@@ -4657,7 +5307,7 @@
       "lastVerified": "2026-11-29",
       "confidence": "low",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "state"
         ],
@@ -4667,8 +5317,13 @@
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 1
+        }
       },
       "trackers": [
         {
@@ -4676,7 +5331,7 @@
           "url": "https://www.multistate.us/insider/2026/10/13/state-lawmakers-look-to-behind-the-meter-policies-for-data-centers"
         }
       ],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -4687,6 +5342,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 14): not confirmed, Low confidence. Not confirmed: the committee report and bill history would not open, so the committee vote, the 50 MW threshold, the supply requirement, the tariff deadline and the date it died are unchecked."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced."
         }
       ]
     },
@@ -4732,7 +5392,7 @@
       "lastVerified": "2026-11-29",
       "confidence": "medium",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "state"
         ],
@@ -4745,8 +5405,13 @@
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 1
+        }
       },
       "trackers": [
         {
@@ -4754,7 +5419,7 @@
           "url": "https://www.ncsl.org/technology-and-communication/social-media-and-children-2026-legislation"
         }
       ],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -4765,6 +5430,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 14): confirmed, Medium confidence. Confirmed in the governor's Sept. 10, 2026 signing release: Adam's Law with \"independent child safety audits and annual risk assessments\", crisis protocols, parental controls and alerts when a child turns off safeguards. The private right of action's scope and the full author list were not checked (Medium)."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced."
         }
       ]
     },
@@ -4810,8 +5480,13 @@
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 0
+        }
       },
       "trackers": [
         {
@@ -4823,7 +5498,7 @@
           "url": "https://www.ncsl.org/technology-and-communication/artificial-intelligence-2025-legislation"
         }
       ],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -4834,6 +5509,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 14): confirmed, Medium confidence. Confirmed in Assemblymember Maggy Krell's Oct. 13, 2025 release: the law bars defendants \"from asserting as a defense that the artificial intelligence autonomously caused harm to the plaintiff\". The Jan. 1, 2026 start date was not checked (Medium)."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. The draft codes were kept."
         }
       ]
     },
@@ -4855,7 +5535,8 @@
       "statusDate": "2025-10-13",
       "statusNote": "Signed Oct. 13, 2025.",
       "categories": [
-        "ai-deepfakes"
+        "ai-deepfakes",
+        "ai-child-safety"
       ],
       "summary": "Expands California's civil remedies for nonconsensual sexually explicit deepfakes, including claims for depicted minors and against those who knowingly facilitate or recklessly aid the conduct, such as services that keep deepfake pornography sites running.",
       "labelType": "source-summary",
@@ -4867,7 +5548,7 @@
       "lastVerified": "2026-11-29",
       "confidence": "medium",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "state"
         ],
@@ -4880,8 +5561,13 @@
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 2
+        }
       },
       "trackers": [
         {
@@ -4889,7 +5575,7 @@
           "url": "https://www.multistate.ai/nonconsensual-deepfake-laws"
         }
       ],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -4900,6 +5586,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 14): confirmed, Medium confidence. Confirmed in the governor's Oct. 13, 2025 signing release, which lists the expanded deepfake accountability among its child-protection bills. The exact knowledge and recklessness standards and the claims for minors and against service providers were not checked against the text (Medium)."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced; categories: ai-deepfakes -> ai-deepfakes;ai-child-safety."
         }
       ]
     },
@@ -4938,15 +5629,21 @@
           "state"
         ],
         "instruments": [
-          "disclosure"
+          "disclosure",
+          "procurement"
         ],
         "issueAreas": [
-          "privacy"
+          "safety"
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 2
+        }
       },
       "trackers": [
         {
@@ -4958,7 +5655,7 @@
           "url": "https://www.ncsl.org/technology-and-communication/artificial-intelligence-2025-legislation"
         }
       ],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -4969,6 +5666,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 14): corrected, Medium confidence. Confirmed in Sen. Jesse Arreguín's Oct. 13, 2025 release: the law requires agencies \"to disclose when Artificial Intelligence (AI) is used\" in police reports and to keep the first draft as long as the final report. Corrected: his party (Democratic) is now confirmed. The each-page wording and Jan. 1 start date were not checked (Medium)."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: instruments: disclosure -> disclosure;procurement; issueAreas: privacy -> safety."
         }
       ]
     },
@@ -5003,7 +5705,7 @@
       "lastVerified": "2026-11-29",
       "confidence": "high",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "state"
         ],
@@ -5015,8 +5717,13 @@
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 1
+        }
       },
       "trackers": [
         {
@@ -5024,7 +5731,7 @@
           "url": "https://www.multistate.us/insider/2026/3/3/state-data-center-water-usage-legislation-gains-momentum"
         }
       ],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -5035,6 +5742,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 14): corrected, High confidence. Confirmed in the governor's legislative update of Oct. 11, 2025 (\"AB 93 by Assemblymember Diane Papan (D-San Mateo) - Water resources: data centers\"). Corrected the date: Oct. 11 was the veto; Oct. 14 was Papan's statement, which confirms the water-use reporting the bill proposed."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced."
         }
       ]
     },
@@ -5074,20 +5786,27 @@
       "lastVerified": "2026-11-29",
       "confidence": "medium",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "federal"
         ],
         "instruments": [
-          "bans"
+          "bans",
+          "disclosure",
+          "liability"
         ],
         "issueAreas": [
           "child-safety"
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 2
+        }
       },
       "trackers": [
         {
@@ -5095,7 +5814,7 @@
           "url": "https://iapp.org/news/a/us-senate-judiciary-tees-up-ai-chatbot-companion-safety-debate"
         }
       ],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -5106,6 +5825,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 14): confirmed, Medium confidence. Confirmed in Sen. Josh Hawley's Apr. 30, 2026 release: the GUARD Act passed the Judiciary Committee unanimously and would \"Ban AI companies from providing AI companions ... to minors\", with age verification and disclosure. Its floor status and criminal provisions were not checked (Medium)."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced; instruments: bans -> bans;disclosure;liability."
         }
       ]
     },
@@ -5146,7 +5870,7 @@
       "statusNote": "Introduced May 20, 2026; reported by the Senate Judiciary Committee (reported text dated June 24, 2026). A request to pass it by unanimous consent was reported blocked in October 2026.",
       "categories": [
         "ai-deepfakes",
-        "ai-copyright"
+        "ai-privacy-surveillance"
       ],
       "summary": "Would create a federal right to sue over unauthorized AI digital replicas of a person's voice or likeness; the Senate Judiciary Committee reported it in June 2026, and a unanimous-consent request to pass it was reported blocked in October.",
       "labelType": "source-summary",
@@ -5166,12 +5890,18 @@
           "liability"
         ],
         "issueAreas": [
+          "privacy",
           "deepfakes-elections"
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 2
+        }
       },
       "trackers": [
         {
@@ -5179,7 +5909,7 @@
           "url": "https://iapp.org/news/a/us-sen-blackburn-proposes-ai-framework-to-protect-children-copyrights"
         }
       ],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -5190,6 +5920,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 14): corrected, Medium confidence. Confirmed on the reported Senate text: the NO FAKES Act of 2026 creates a federal right over digital replicas. Corrected the date: the reported text is dated June 24, 2026 (introduced May 20). The June 18 committee vote, the House companion's sponsors and the October objection rest on news reports (Medium)."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: issueAreas: deepfakes-elections -> privacy;deepfakes-elections; categories: ai-deepfakes;ai-copyright -> ai-deepfakes;ai-privacy-surveillance."
         }
       ]
     },
@@ -5217,7 +5952,8 @@
       "statusDate": "2026-07-23",
       "statusNote": "Introduced July 23, 2026.",
       "categories": [
-        "ai-frontier-safety"
+        "ai-frontier-safety",
+        "ai-preemption"
       ],
       "summary": "Would set tiered federal transparency and safety rules for frontier AI developers, scaled to company size, including model cards, risk-management frameworks, independent audits and incident reporting, as a uniform national standard; it sits with House Energy and Commerce.",
       "labelType": "source-summary",
@@ -5231,7 +5967,8 @@
       "coding": {
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
-          "federal"
+          "federal",
+          "preemption"
         ],
         "instruments": [
           "disclosure",
@@ -5242,8 +5979,13 @@
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 2
+        }
       },
       "trackers": [
         {
@@ -5251,7 +5993,7 @@
           "url": "https://iapp.org/news/a/congressional-stalemates-take-wind-out-of-us-digital-policy-sails"
         }
       ],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -5262,6 +6004,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 14): corrected, Medium confidence. Confirmed on the introduced text and Rep. Jay Obernolte's announcement: the bipartisan FRONTIER Act sets transparency and oversight rules for frontier AI developers. Corrected the date to July 23, 2026 (not September). Its committee status, tiers, audits and preemption were not checked against the full text (Medium)."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: levelOfGovernment: federal -> federal;preemption; categories: ai-frontier-safety -> ai-frontier-safety;ai-preemption."
         }
       ]
     },
@@ -5296,23 +6043,30 @@
       "lastVerified": "2026-11-29",
       "confidence": "medium",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
-          "federal"
+          "federal",
+          "state"
         ],
         "instruments": [
-          "disclosure"
+          "disclosure",
+          "liability"
         ],
         "issueAreas": [
           "energy-data-centers"
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 3
+        }
       },
       "trackers": [],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -5323,6 +6077,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 14): confirmed, Medium confidence. Confirmed on the introduced text and Sen. Dick Durbin's announcement: introduced Mar. 25, 2026, with energy and water reporting to states. Its committee status and enforcement provisions were not checked (Medium)."
+        },
+        {
+          "version": 3,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced; levelOfGovernment: federal -> federal;state; instruments: disclosure -> disclosure;liability."
         }
       ]
     },
@@ -5371,15 +6130,25 @@
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 0
+        }
       },
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (Office of the Governor, WUSF, Florida Phoenix). Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. The draft codes were kept."
         }
       ]
     },
@@ -5401,7 +6170,8 @@
       "statusDate": "2026-03-13",
       "statusNote": "The committee substitute from Community Affairs died on the Senate calendar when the regular session ended March 13, 2026; the House tracker cross-references the enacted SB 484.",
       "categories": [
-        "dc-transparency"
+        "dc-transparency",
+        "dc-local-control"
       ],
       "summary": "Would have created a temporary public records exemption for information about a person's plans or interest in locating a data center in a county or municipality, tied to the effective date of SB 484 and subject to future legislative review and repeal.",
       "labelType": "source-summary",
@@ -5417,21 +6187,33 @@
         "levelOfGovernment": [
           "state"
         ],
-        "instruments": [],
+        "instruments": [
+          "disclosure"
+        ],
         "issueAreas": [
           "energy-data-centers"
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 2
+        }
       },
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (FlaglerLive, Holland & Knight). Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: instruments: none -> disclosure; categories: dc-transparency -> dc-transparency;dc-local-control."
         }
       ]
     },
@@ -5463,21 +6245,33 @@
         "levelOfGovernment": [
           "state"
         ],
-        "instruments": [],
+        "instruments": [
+          "funding"
+        ],
         "issueAreas": [
           "energy-data-centers"
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 1
+        }
       },
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (Holland & Knight, Greenberg Traurig). Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: instruments: none -> funding."
         }
       ]
     },
@@ -5505,8 +6299,7 @@
       "statusDate": "2026-03-13",
       "statusNote": "The Senate passed it 35-2 on March 4, 2026, but the House never heard it and it died in messages on March 13, 2026; House companion HB 1395 died in the Information Technology Budget & Policy Subcommittee the same day.",
       "categories": [
-        "ai-child-safety",
-        "ai-consumer-protection"
+        "ai-child-safety"
       ],
       "summary": "Would have created a state 'Artificial Intelligence Bill of Rights,' including rules barring companion chatbots from interacting with minors without parental consent and requiring chatbots to disclose that they are not human. It was the legislative vehicle for Gov. DeSantis's AI proposal; House Speaker Daniel Perez said AI should be handled at the federal level.",
       "labelType": "source-summary",
@@ -5518,7 +6311,7 @@
       "lastVerified": "2026-11-27",
       "confidence": "medium",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "state"
         ],
@@ -5527,20 +6320,29 @@
           "bans"
         ],
         "issueAreas": [
-          "child-safety",
-          "safety"
+          "child-safety"
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 3
+        }
       },
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (Central Florida Public Media, Florida Phoenix). Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced; issueAreas: child-safety;safety -> child-safety; categories: ai-child-safety;ai-consumer-protection -> ai-child-safety."
         }
       ]
     },
@@ -5562,7 +6364,6 @@
       "statusDate": "2026-04-15",
       "statusNote": "Filed April 15, 2026, it moved the redistricting special session to April 28-May 1 and added AI and vaccine items; on April 28 Speaker Perez said the House would take up only redistricting.",
       "categories": [
-        "ai-child-safety",
         "ai-consumer-protection"
       ],
       "summary": "Expanded the congressional redistricting special session to include protecting Floridians from AI harms, including an AI Bill of Rights, and public records exemptions for investigations of alleged AI harms.",
@@ -5575,26 +6376,38 @@
       "lastVerified": "2026-11-27",
       "confidence": "medium",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "state"
         ],
-        "instruments": [],
+        "instruments": [
+          "disclosure",
+          "liability"
+        ],
         "issueAreas": [
-          "child-safety",
           "safety"
         ],
         "specificity": "legislative-action",
-        "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "evidenceType": "bill",
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 5
+        }
       },
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (WUSF, Route Fifty). Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced; instruments: none -> disclosure;liability; issueAreas: child-safety;safety -> safety; evidenceType: reported -> bill; categories: ai-child-safety;ai-consumer-protection -> ai-consumer-protection."
         }
       ]
     },
@@ -5623,13 +6436,13 @@
       "lastVerified": "2026-11-27",
       "confidence": "medium",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "state"
         ],
         "instruments": [
           "disclosure",
-          "bans"
+          "liability"
         ],
         "issueAreas": [
           "child-safety",
@@ -5637,15 +6450,25 @@
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 2
+        }
       },
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (The Florida Channel, The Floridian). Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced; instruments: disclosure;bans -> disclosure;liability."
         }
       ]
     },
@@ -5667,8 +6490,9 @@
       "statusDate": "2025-12-04",
       "statusNote": "Announced at a news conference in The Villages on Dec. 4, 2025; the proposals were later carried by SB 482 (AI) and SB 484 (data centers).",
       "categories": [
-        "ai-child-safety",
         "ai-deepfakes",
+        "ai-child-safety",
+        "ai-privacy-surveillance",
         "ai-consumer-protection"
       ],
       "summary": "Paired an AI consumer-protection package (deepfake and explicit-content protections, parental controls, limits on AI use of name, image and likeness, and a ban on \"licensed\" AI therapy) with a proposal to keep utility customers from paying for hyperscale AI data centers and let local governments reject them; the data center half became SB 484.",
@@ -5681,7 +6505,7 @@
       "lastVerified": "2026-11-27",
       "confidence": "medium",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "state"
         ],
@@ -5689,21 +6513,31 @@
           "bans"
         ],
         "issueAreas": [
-          "child-safety",
           "deepfakes-elections",
+          "child-safety",
           "privacy"
         ],
         "specificity": "concrete-proposal",
-        "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "evidenceType": "direct-quote",
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 3
+        }
       },
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (Greenberg Traurig, WUSF). Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced; evidenceType: reported -> direct-quote; categories: ai-child-safety;ai-deepfakes;ai-consumer-protection -> ai-deepfakes;ai-child-safety;ai-privacy-surveillance;ai-consumer-protection."
         }
       ]
     },
@@ -5740,23 +6574,34 @@
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "state",
+          "federal",
           "preemption"
         ],
         "instruments": [],
         "issueAreas": [
-          "innovation-competitiveness"
+          "safety"
         ],
         "specificity": "stated-principle",
         "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 2
+        }
       },
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (WLRN, Fox Business). Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: levelOfGovernment: state;preemption -> state;federal;preemption; issueAreas: innovation-competitiveness -> safety."
         }
       ]
     },
@@ -5790,7 +6635,7 @@
       "lastVerified": "2026-11-27",
       "confidence": "medium",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "state"
         ],
@@ -5798,20 +6643,29 @@
           "liability"
         ],
         "issueAreas": [
-          "deepfakes-elections",
-          "privacy"
+          "deepfakes-elections"
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 2
+        }
       },
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (WUSF, News4Jax). Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced; issueAreas: deepfakes-elections;privacy -> deepfakes-elections."
         }
       ]
     },
@@ -5845,11 +6699,12 @@
       "lastVerified": "2026-11-27",
       "confidence": "medium",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "state"
         ],
         "instruments": [
+          "bans",
           "disclosure"
         ],
         "issueAreas": [
@@ -5857,15 +6712,25 @@
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 2
+        }
       },
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (Repairer Driven News, Insurance Journal). Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced; instruments: disclosure -> bans;disclosure."
         }
       ]
     },
@@ -5899,7 +6764,7 @@
       "lastVerified": "2026-11-27",
       "confidence": "medium",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "state"
         ],
@@ -5911,15 +6776,25 @@
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 1
+        }
       },
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (Florida's Voice, LegiScan). Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced."
         }
       ]
     },
@@ -5964,15 +6839,25 @@
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 0
+        }
       },
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (WLRN (AP), Fortune). Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. The draft codes were kept."
         }
       ]
     }

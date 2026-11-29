@@ -2,6 +2,8 @@ import React from 'react';
 import RaceSelection from '../components/RaceSelection';
 import { SALIENCE_SIGNALS } from '../lib/salience';
 import { MATCH } from '../lib/rhetoric';
+// Written by the automated coding check (tools/coding_review.py); the section is hidden until it exists.
+const codingCheck = Object.values(import.meta.glob('../data/coding-check.json', { eager: true, import: 'default' }))[0] || null;
 import { codebook, dimensions, resultLabel, domains, categoryLabel, partyLines, verification, CHECK_RESULTS, blocs, BLOC_IDS, results, raceById, placeOf, resultStatuses, certificationStatuses, certificationText } from '../lib/data';
 
 // How many checks ended in each result.
@@ -47,6 +49,52 @@ function MethodsView() {
         </p>
       </section>
 
+      {codingCheck && <section id="coding-check">
+        <h3>How the coding was checked</h3>
+        <p>
+          An AI model drafted every code. Instead of a person's review, the coding was checked automatically, by the project
+          owner's decision on {codingCheck.date}: a second AI coder recoded all {codingCheck.items} items <strong>blind</strong>{' '}
+          (without seeing the draft codes) against a written coding guide; where the two codings differed, a third AI pass
+          read the item, both codings and the guide and chose the code, giving a reason for each change. Codes both
+          codings agreed on were kept. {codingCheck.itemsChanged} items and {codingCheck.codesChanged} codes changed; every
+          change and its reason is in documents/coding-review/adjudication-log.csv.
+        </p>
+        <p>
+          Agreement (Krippendorff's alpha, nominal; 0.80 or above is conventionally reliable, 0.667 to 0.80 supports
+          tentative conclusions). Round 1 compares the draft with the blind recode under the first guide. Where agreement
+          was low, the guide's rules were tightened (regulatory orientation and evidence type), the disagreements were
+          adjudicated under the revised rules, and round 2 compares the final codes with a fresh blind coder on the 20%
+          reliability sample under the revised guide.
+        </p>
+        <div className="table-wrap" role="region" aria-label="Agreement between AI codings" tabIndex={0}>
+          <table className="data-table">
+            <thead>
+              <tr>
+                <th scope="col">Dimension</th>
+                <th scope="col">Round 1 alpha (all items)</th>
+                <th scope="col">Round 2 alpha (sample)</th>
+              </tr>
+            </thead>
+            <tbody>
+              {Object.entries(codingCheck.alpha).map(([id, r]) => (
+                <tr key={id}>
+                  <th scope="row">{r.label}</th>
+                  <td>{r.alpha ?? 'n/a'} ({r.units} items)</td>
+                  <td>{codingCheck.alphaRound2?.[id] ? `${codingCheck.alphaRound2[id].alpha ?? 'n/a'} (${codingCheck.alphaRound2[id].units} items)` : 'n/a'}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p>
+          Limits: both coders are AI models, so their errors may be correlated and agreement can overstate accuracy, and no
+          person has reviewed the codes.{' '}
+          {codingCheck.chatgpt
+            ? `A third coder from a different company (ChatGPT) coded the ${codingCheck.chatgpt.items}-item reliability sample independently; its agreement with the final codes: ${codingCheck.chatgpt.summary}.`
+            : 'A third, independent coder from a different company (ChatGPT) is to code the 20% reliability sample.'}
+        </p>
+      </section>}
+
       <section id="party-figures">
         <h3>Party comparison figures (research question 1)</h3>
         <p>
@@ -58,7 +106,7 @@ function MethodsView() {
           of the bar. Figure 3 gives the share of each party's candidates with at least one record in each policy category,
           policy instrument and level of government, with Wilson 95% intervals in the table and CSV. With about 14
           candidates per party, intervals are wide; the figures describe documented coverage, and the coding they rest on
-          has not yet been reviewed by a person.
+          was checked by a second, independent AI coding, not by a person.
         </p>
       </section>
 
@@ -177,7 +225,7 @@ function MethodsView() {
           one category, so what is said and what is proposed can be compared category by category within each policy area,
           by party and by state. A record is counted under its first category in an area; any others are shown on it.
           Items stored in the race files are categorized through a separate lookup, so those files are not edited.
-          Categories were assigned by an AI model and have not been reviewed.
+          Categories were assigned by an AI model and checked by a second, independent AI coding (no person has reviewed it).
         </p>
         <div className="table-wrap">
           <table className="data-table">
@@ -211,8 +259,8 @@ function MethodsView() {
             latest stance in each of "said" and "proposed", and flags candidates whose stance shifted over time.
           </li>
           <li>
-            Stances were coded by an AI model from web search summaries and have not been reviewed. Results are
-            model-generated analysis, not findings.
+            Stances were coded by an AI model from web search summaries and checked by a second, independent AI
+            coding; no person has reviewed them. Results are model-generated analysis, not findings.
           </li>
         </ul>
         <div className="table-wrap" role="region" aria-label="Policy question stances" tabIndex={0}>

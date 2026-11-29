@@ -1,0 +1,654 @@
+[
+ {
+  "id": "ca-2026-sb887",
+  "final": {
+   "regulatoryOrientation": "balanced",
+   "instruments": [
+    "audits",
+    "disclosure"
+   ],
+   "categories": [
+    "dc-water-environment",
+    "dc-transparency"
+   ]
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 1: buildout allowed on conditions (environmental review, water disclosure, pay water upgrades), no pause.",
+   "instruments": "Mandated environmental review is an impact assessment (audits); water-use disclosure (disclosure).",
+   "categories": "Water use (dc-water-environment) and disclosure duty (dc-transparency); nothing on local votes or siting."
+  }
+ },
+ {
+  "id": "eu-ai-act",
+  "final": {
+   "regulatoryOrientation": "precautionary",
+   "instruments": [
+    "bans"
+   ],
+   "issueAreas": [
+    "safety"
+   ],
+   "categories": [
+    "ai-comprehensive",
+    "ai-frontier-safety"
+   ]
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 3 names comprehensive risk-based laws such as the EU AI Act: precautionary.",
+   "instruments": "Text names bans on certain uses; duties are unspecified, so no disclosure or audits coded.",
+   "issueAreas": "Broad AI governance is safety; text does not mention bias or discrimination.",
+   "categories": "Broad risk-based law plus duties for high-risk and general-purpose models (frontier and high-risk safety)."
+  }
+ },
+ {
+  "id": "eu-digital-omnibus-ai",
+  "final": {
+   "regulatoryOrientation": "balanced",
+   "instruments": [
+    "bans",
+    "disclosure"
+   ],
+   "issueAreas": [
+    "safety",
+    "child-safety",
+    "deepfakes-elections",
+    "innovation-competitiveness"
+   ],
+   "categories": [
+    "ai-comprehensive",
+    "ai-deepfakes",
+    "ai-child-safety"
+   ]
+  },
+  "reasons": {
+   "regulatoryOrientation": "Simplification paired with bans on specific harms (intimate images, CSAM): rule 4 and balanced definition.",
+   "instruments": "Bans on NCII/CSAM generators; synthetic-content labelling duty is disclosure.",
+   "issueAreas": "High-risk duties (safety), CSAM (child-safety), synthetic content/intimate images (deepfakes), easing rules for smaller firms.",
+   "categories": "Amends AI Act; AI-generated intimate images are ai-deepfakes; CSAM ban is ai-child-safety."
+  }
+ },
+ {
+  "id": "fr-ppl-centres-donnees",
+  "final": {
+   "levelOfGovernment": [
+    "federal",
+    "state"
+   ],
+   "instruments": [
+    "licensing"
+   ]
+  },
+  "reasons": {
+   "levelOfGovernment": "French national law is federal; strengthens local elected officials' planning role (local = state).",
+   "instruments": "Changes government approval of data centers (decree designation speeds approval): licensing."
+  }
+ },
+ {
+  "id": "fr-pjl-simplification",
+  "final": {
+   "regulatoryOrientation": "balanced",
+   "levelOfGovernment": [
+    "federal"
+   ],
+   "instruments": [
+    "licensing"
+   ],
+   "categories": [
+    "dc-permitting",
+    "dc-water-environment"
+   ]
+  },
+  "reasons": {
+   "regulatoryOrientation": "Faster buildout paired with permit refusal in water-stressed areas: buildout plus targeted safeguard, balanced.",
+   "levelOfGovernment": "Guide: French national law and the French state are federal.",
+   "instruments": "Permits and grid-connection approval are licensing.",
+   "categories": "Fast-track (dc-permitting) and water-stress permit refusal (dc-water-environment)."
+  }
+ },
+ {
+  "id": "fr-nuclear-ai-pledge",
+  "final": {
+   "levelOfGovernment": [
+    "federal",
+    "international"
+   ],
+   "instruments": [],
+   "issueAreas": [
+    "energy-data-centers",
+    "innovation-competitiveness"
+   ],
+   "specificity": "concrete-proposal",
+   "evidenceType": "reported",
+   "categories": [
+    "dc-economy-jobs"
+   ]
+  },
+  "reasons": {
+   "levelOfGovernment": "French state is federal; France-UAE AI campus is relations with another country (international).",
+   "instruments": "No public money, grant or subsidy stated; pledge of power only.",
+   "issueAreas": "Nuclear power for data centers, and growing France's computing capacity (growth).",
+   "specificity": "Announced pledge with no bill is coded by content: specific gigawatt pledge, concrete-proposal.",
+   "evidenceType": "Source is TechRadar; claims are 'reported' by third parties.",
+   "categories": "Site rule: a record sits in the policy area of its positions (or, with none, of its issue areas); categories must match."
+  }
+ },
+ {
+  "id": "tx-89r-sb6",
+  "final": {
+   "instruments": [
+    "licensing"
+   ]
+  },
+  "reasons": {
+   "instruments": "PUC interconnection standards: guide lists approval of grid connections under licensing."
+  }
+ },
+ {
+  "id": "tx-89r-sb1964",
+  "final": {
+   "instruments": [
+    "procurement"
+   ],
+   "issueAreas": [
+    "safety",
+    "innovation-competitiveness"
+   ],
+   "categories": [
+    "ai-comprehensive",
+    "ai-innovation"
+   ]
+  },
+  "reasons": {
+   "instruments": "Rules for how government uses AI are procurement; no disclosure or assessment named.",
+   "issueAreas": "Higher-risk government AI rules (safety); public-sector AI sandbox (innovation); no bias mentioned.",
+   "categories": "Agreed ai-comprehensive; public-sector AI sandbox supports AI development (ai-innovation)."
+  }
+ },
+ {
+  "id": "tx-89r-sb20",
+  "final": {
+   "regulatoryOrientation": "balanced",
+   "instruments": [
+    "liability"
+   ],
+   "issueAreas": [
+    "child-safety",
+    "deepfakes-elections"
+   ],
+   "categories": [
+    "ai-child-safety",
+    "ai-deepfakes"
+   ]
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 4: rules against one narrow harm (child sexual material): balanced.",
+   "instruments": "Guide lists criminal offences under liability.",
+   "issueAreas": "Child sexual abuse material (child-safety); AI-generated images are synthetic media (deepfakes).",
+   "categories": "Minors (ai-child-safety) and AI-generated sexual imagery (ai-deepfakes)."
+  }
+ },
+ {
+  "id": "tx-89r-hb581",
+  "final": {
+   "regulatoryOrientation": "balanced"
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 4: liability for one narrow harm (AI sexual material of minors): balanced."
+  }
+ },
+ {
+  "id": "tx-89r-sb441",
+  "final": {
+   "regulatoryOrientation": "balanced"
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 4: rules against one narrow harm (sexual deepfakes): balanced."
+  }
+ },
+ {
+  "id": "tx-90r-sb338",
+  "final": {
+   "regulatoryOrientation": "balanced",
+   "instruments": [
+    "disclosure",
+    "liability",
+    "funding"
+   ],
+   "categories": [
+    "dc-water-environment",
+    "dc-transparency",
+    "dc-tax-incentives"
+   ]
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 1: water limits and conditioning tax breaks allow buildout on conditions: balanced.",
+   "instruments": "Water reporting (disclosure), disconnection penalty (liability), conditions on tax incentives (funding).",
+   "categories": "Cooling/water rules, water-reporting duty, and limits on tax incentive agreements."
+  }
+ },
+ {
+  "id": "mi-hb4668",
+  "final": {
+   "instruments": [
+    "disclosure",
+    "audits",
+    "liability"
+   ]
+  },
+  "reasons": {
+   "instruments": "Published protocols (disclosure), risk assessments and audits (audits), civil penalties (liability)."
+  }
+ },
+ {
+  "id": "mi-hb5899",
+  "final": {
+   "issueAreas": [
+    "innovation-competitiveness",
+    "safety",
+    "privacy"
+   ],
+   "categories": [
+    "ai-innovation",
+    "ai-privacy-surveillance"
+   ]
+  },
+  "reasons": {
+   "issueAreas": "Pilot program (innovation), human review of outputs (reliability/safety), confidential-data limits (privacy).",
+   "categories": "AI pilot program (ai-innovation) and limits on entering confidential data (ai-privacy-surveillance)."
+  }
+ },
+ {
+  "id": "mi-hb4536-4537",
+  "final": {
+   "regulatoryOrientation": "balanced",
+   "issueAreas": [
+    "safety"
+   ]
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 4 names AI in a single setting such as insurance claims: balanced.",
+   "issueAreas": "Text does not mention bias or discrimination; safety only."
+  }
+ },
+ {
+  "id": "mi-sb761-763",
+  "final": {
+   "regulatoryOrientation": "balanced",
+   "instruments": [
+    "licensing",
+    "bans",
+    "disclosure"
+   ],
+   "categories": [
+    "dc-water-environment",
+    "dc-transparency"
+   ]
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 1: water limits and cost protection are conditions on buildout, not a pause: balanced.",
+   "instruments": "Water withdrawal permits (licensing), barred permits and cost pass-through (bans), state reports (disclosure).",
+   "categories": "Water use and state reports; dc-ratepayer covers power and grid costs, not water costs."
+  }
+ },
+ {
+  "id": "mi-sb1046-1051",
+  "final": {
+   "regulatoryOrientation": "balanced",
+   "instruments": [
+    "licensing",
+    "disclosure"
+   ],
+   "issueAreas": [
+    "energy-data-centers",
+    "labor"
+   ]
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 1: own power costs, water permits, local benefits are conditions on buildout: balanced.",
+   "instruments": "Water-use permits and approval conditions (licensing); limits on NDAs (disclosure).",
+   "issueAreas": "Labor standards are labor; data centers and power costs are energy-data-centers."
+  }
+ },
+ {
+  "id": "mi-hb6135-6142",
+  "final": {
+   "regulatoryOrientation": "balanced",
+   "issueAreas": [
+    "energy-data-centers",
+    "labor"
+   ]
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 1: rate class, cooling rules, community benefits are conditions on buildout: balanced.",
+   "issueAreas": "Labor standards (HB 6141) are labor."
+  }
+ },
+ {
+  "id": "ct-2025-sb1295",
+  "final": {
+   "regulatoryOrientation": "balanced",
+   "issueAreas": [
+    "privacy"
+   ]
+  },
+  "reasons": {
+   "regulatoryOrientation": "Targeted privacy safeguards (opt-outs, profiling assessments), not a broad regime across AI developers: balanced.",
+   "issueAreas": "Personal data and profiling are privacy; text names no bias or discrimination."
+  }
+ },
+ {
+  "id": "ct-2026-sb4",
+  "final": {
+   "regulatoryOrientation": "balanced"
+  },
+  "reasons": {
+   "regulatoryOrientation": "Targeted privacy rules (data brokers, geolocation, facial recognition), not a broad AI regime: balanced."
+  }
+ },
+ {
+  "id": "ct-2026-hb5312",
+  "final": {
+   "regulatoryOrientation": "balanced"
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 4: rules against one narrow harm (deepfake intimate images): balanced."
+  }
+ },
+ {
+  "id": "ct-2026-hb5469",
+  "final": {
+   "regulatoryOrientation": "balanced"
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 1: data centers supplying their own power is a condition on buildout: balanced."
+  }
+ },
+ {
+  "id": "ca-2026-sb1119",
+  "final": {
+   "regulatoryOrientation": "balanced"
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 4: rules against one narrow harm (child safety with companion chatbots): balanced."
+  }
+ },
+ {
+  "id": "ca-2025-ab316",
+  "final": {
+   "regulatoryOrientation": "precautionary"
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 3: liability rule across all AI developers and users, no pro-development framing: precautionary."
+  }
+ },
+ {
+  "id": "ca-2025-ab621",
+  "final": {
+   "regulatoryOrientation": "balanced",
+   "categories": [
+    "ai-deepfakes",
+    "ai-child-safety"
+   ]
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 4: rules against one narrow harm (sexual deepfakes): balanced.",
+   "categories": "Sexual deepfakes (ai-deepfakes) plus claims for depicted minors (ai-child-safety)."
+  }
+ },
+ {
+  "id": "ca-2025-sb524",
+  "final": {
+   "instruments": [
+    "disclosure",
+    "procurement"
+   ],
+   "issueAreas": [
+    "safety"
+   ]
+  },
+  "reasons": {
+   "instruments": "Disclosure of AI-written reports; rules for how police agencies use AI (procurement).",
+   "issueAreas": "Reliability of AI-written reports is safety; no personal data or surveillance in text."
+  }
+ },
+ {
+  "id": "ca-2025-ab93",
+  "final": {
+   "regulatoryOrientation": "balanced"
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 1: water-use reporting is a condition on buildout, not a pause: balanced."
+  }
+ },
+ {
+  "id": "us-s3062-guard-act",
+  "final": {
+   "regulatoryOrientation": "balanced",
+   "instruments": [
+    "bans",
+    "disclosure",
+    "liability"
+   ]
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 4: rules against one narrow harm (minors and AI companions): balanced.",
+   "instruments": "Bars AI companions for minors (bans), not-human disclosure (disclosure), new crime (liability)."
+  }
+ },
+ {
+  "id": "us-s4591-no-fakes-act",
+  "final": {
+   "issueAreas": [
+    "privacy",
+    "deepfakes-elections"
+   ],
+   "categories": [
+    "ai-deepfakes",
+    "ai-privacy-surveillance"
+   ]
+  },
+  "reasons": {
+   "issueAreas": "Guide puts use of a person's likeness under privacy; digital replicas are synthetic media.",
+   "categories": "Likeness right fits privacy; text mentions no copyright, training data or creators."
+  }
+ },
+ {
+  "id": "us-hr9925-frontier-act",
+  "final": {
+   "levelOfGovernment": [
+    "federal",
+    "preemption"
+   ],
+   "categories": [
+    "ai-frontier-safety",
+    "ai-preemption"
+   ]
+  },
+  "reasons": {
+   "levelOfGovernment": "'Uniform national standard' takes a position on national rules displacing state laws: add preemption.",
+   "categories": "Uniform national standard concerns federal versus state authority: ai-preemption added."
+  }
+ },
+ {
+  "id": "us-s4213",
+  "final": {
+   "regulatoryOrientation": "balanced",
+   "levelOfGovernment": [
+    "federal",
+    "state"
+   ],
+   "instruments": [
+    "disclosure",
+    "liability"
+   ]
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 1: reporting duties are conditions on buildout, no pause: balanced.",
+   "levelOfGovernment": "Federal bill directing states to collect and forward data: federal and state.",
+   "instruments": "Energy and water reporting (disclosure); agency fines (liability penalties)."
+  }
+ },
+ {
+  "id": "fl-2026-sb1118",
+  "final": {
+   "regulatoryOrientation": "innovation-first",
+   "instruments": [
+    "disclosure"
+   ],
+   "categories": [
+    "dc-transparency",
+    "dc-local-control"
+   ]
+  },
+  "reasons": {
+   "regulatoryOrientation": "Shields developers' siting plans from public records, favouring buildout; rule 7 unclear needs no direction.",
+   "instruments": "Explicitly changes public disclosure (records exemption); guide counts tools argued about.",
+   "categories": "Public records on data centers (dc-transparency); plans to locate in counties/municipalities (siting)."
+  }
+ },
+ {
+  "id": "fl-2025-hb7031",
+  "final": {
+   "regulatoryOrientation": "balanced",
+   "instruments": [
+    "funding"
+   ]
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 1: conditioning tax breaks (100 MW threshold, no grandfathering) is balanced.",
+   "instruments": "Guide: tax incentives, granted or repealed, are funding."
+  }
+ },
+ {
+  "id": "fl-2026-sb482",
+  "final": {
+   "regulatoryOrientation": "balanced",
+   "issueAreas": [
+    "child-safety"
+   ],
+   "categories": [
+    "ai-child-safety"
+   ]
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 4: rules against one narrow harm (chatbots and minors): balanced; bill takes no preemption stance.",
+   "issueAreas": "Text names only chatbot and minors rules (child-safety covers chatbots).",
+   "categories": "ai-child-safety covers minors and chatbot rules; no consumer-protection enforcement in text."
+  }
+ },
+ {
+  "id": "fl-2026-proclamation-ai-special-session",
+  "final": {
+   "regulatoryOrientation": "balanced",
+   "instruments": [
+    "disclosure",
+    "liability"
+   ],
+   "issueAreas": [
+    "safety"
+   ],
+   "evidenceType": "bill",
+   "categories": [
+    "ai-consumer-protection"
+   ]
+  },
+  "reasons": {
+   "regulatoryOrientation": "Targeted protections (AI Bill of Rights, investigation records), no broad binding regime: balanced.",
+   "instruments": "Public records exemptions (disclosure); investigations of alleged AI harms (liability).",
+   "issueAreas": "General AI harms are safety; text does not mention children.",
+   "evidenceType": "Source is the official proclamation, an official government document: bill.",
+   "categories": "Protection from AI harms and investigations fit consumer protection; children not mentioned."
+  }
+ },
+ {
+  "id": "fl-2026d-sb2d",
+  "final": {
+   "regulatoryOrientation": "balanced",
+   "instruments": [
+    "disclosure",
+    "liability"
+   ]
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 4: targeted chatbot and consumer protections: balanced.",
+   "instruments": "Text names no ban; AI-related investigations are liability; disclosure agreed by both."
+  }
+ },
+ {
+  "id": "fl-2025-desantis-ai-proposal",
+  "final": {
+   "regulatoryOrientation": "balanced",
+   "issueAreas": [
+    "deepfakes-elections",
+    "child-safety",
+    "privacy"
+   ],
+   "evidenceType": "direct-quote",
+   "categories": [
+    "ai-deepfakes",
+    "ai-child-safety",
+    "ai-privacy-surveillance",
+    "ai-consumer-protection"
+   ]
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 1 first: ratepayer protection and local say are conditions on buildout: balanced.",
+   "issueAreas": "Site rule: a record sits in the policy area of its positions (or, with none, of its issue areas); categories must match. Its data center half is recorded separately as SB 484.",
+   "evidenceType": "Governor's own release on a proposal, not an official act; not third-party: direct-quote.",
+   "categories": "Site rule: a record sits in the policy area of its positions (or, with none, of its issue areas); categories must match. Its data center half is recorded separately as SB 484."
+  }
+ },
+ {
+  "id": "fl-2025-desantis-preemption-statement",
+  "final": {
+   "levelOfGovernment": [
+    "state",
+    "federal",
+    "preemption"
+   ],
+   "issueAreas": [
+    "safety"
+   ]
+  },
+  "reasons": {
+   "levelOfGovernment": "Defends Florida laws and is directed at federal EO and Congress's power: state, federal, preemption.",
+   "issueAreas": "Who regulates AI is broad AI governance (safety); no growth framing in text."
+  }
+ },
+ {
+  "id": "fl-2025-hb1161",
+  "final": {
+   "regulatoryOrientation": "balanced",
+   "issueAreas": [
+    "deepfakes-elections"
+   ]
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 4: rules against one narrow harm (sexual deepfakes): balanced.",
+   "issueAreas": "Altered sexual depictions are deepfakes; intimate deepfakes coded deepfakes, not likeness/privacy."
+  }
+ },
+ {
+  "id": "fl-2026-hb527",
+  "final": {
+   "regulatoryOrientation": "balanced",
+   "instruments": [
+    "bans",
+    "disclosure"
+   ]
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 4 names AI in a single setting such as insurance claims: balanced.",
+   "instruments": "Bars AI as sole basis for denial (bans); documenting AI use (disclosure)."
+  }
+ },
+ {
+  "id": "fl-2026-hb281",
+  "final": {
+   "regulatoryOrientation": "balanced"
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 4 names AI in a single setting such as therapy: balanced."
+  }
+ }
+]

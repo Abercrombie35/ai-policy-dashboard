@@ -127,7 +127,7 @@ function PartySummary() {
         <>
           {(includeDrafts || anyUnreviewed) && (
             <div className="warning-panel" role="note">
-              This view includes unverified drafts and/or coding produced by an AI model that no person has reviewed.
+              This view includes unverified drafts and/or coding produced by AI models (a draft checked by an independent AI recode) that no person has reviewed.
               It shows how the view works. It is not a finding.
             </div>
           )}

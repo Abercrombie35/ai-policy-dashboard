@@ -426,7 +426,8 @@ export default function RQ1Figures() {
       </p>
       <div className="warning-panel" role="note">
         Read with care: with {rows.length} candidates, intervals are wide and small differences are not meaningful. Policy
-        coding was drafted by an AI model and has not yet been reviewed by a person (AIPD-202), and salience is a proxy (see{' '}
+        coding was drafted by an AI model and checked by a second, independent AI coding, not by a person (see{' '}
+        <a href="#/methods#coding-check">how</a>), and salience is a proxy (see{' '}
         <a href="#/methods#salience">how it is measured</a>).
       </div>
       <SalienceFigure rows={rows} />

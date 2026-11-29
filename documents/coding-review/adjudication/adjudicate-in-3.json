@@ -1,0 +1,2029 @@
+[
+ {
+  "item": {
+   "id": "cr-ia-sen-hinson-1",
+   "kind": "candidate record",
+   "candidate": "Ashley Hinson",
+   "party": "Republican",
+   "office": "U.S. Senate",
+   "place": "IA",
+   "date": "2026-03-20",
+   "text": "In an op-ed, Hinson argued that Washington's AI decisions will shape the world children grow up in, said AI risks should be scrutinized as carefully as its benefits are celebrated, and questioned whether current export controls go far enough to keep advanced AI chips away from China. She called for smart policy, strong enforcement and a ready workforce.",
+   "source": "Ashley Hinson campaign: Op-Ed: Congress needs to ensure that the AI future belongs to our kids, not to Beijing (Mar. 20, 2026)"
+  },
+  "fields_to_decide": [
+   "levelOfGovernment",
+   "instruments",
+   "evidenceType",
+   "categories"
+  ],
+  "coding_1": {
+   "levelOfGovernment": [
+    "federal"
+   ],
+   "instruments": [],
+   "evidenceType": "reported",
+   "categories": [
+    "ai-chips-china",
+    "ai-national-security"
+   ]
+  },
+  "coding_2": {
+   "levelOfGovernment": [
+    "federal",
+    "international"
+   ],
+   "instruments": [
+    "licensing"
+   ],
+   "evidenceType": "direct-quote",
+   "categories": [
+    "ai-chips-china"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "balanced",
+   "issueAreas": [
+    "national-security-china",
+    "safety"
+   ],
+   "specificity": "stated-principle",
+   "stances": {
+    "chip-sales-china": "restrict-sales"
+   }
+  },
+  "machine_pointers": []
+ },
+ {
+  "item": {
+   "id": "cr-ak-sen-sullivan-1",
+   "kind": "candidate record",
+   "candidate": "Dan Sullivan",
+   "party": "Republican",
+   "office": "U.S. Senate",
+   "place": "AK",
+   "date": "2025-03-13",
+   "text": "Sullivan joined Sen. John Cornyn and 11 other senators in introducing the FIGHT China Act, which would have Treasury prohibit or require notice of certain U.S. investments in Chinese technologies, including artificial intelligence and advanced semiconductors.",
+   "source": "Sen. Dan Sullivan: Sullivan, Cornyn, and Colleagues Introduce Outbound Investment Legislation to Counter China (Mar. 14, 2025)"
+  },
+  "fields_to_decide": [
+   "levelOfGovernment"
+  ],
+  "coding_1": {
+   "levelOfGovernment": [
+    "federal"
+   ]
+  },
+  "coding_2": {
+   "levelOfGovernment": [
+    "federal",
+    "international"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "balanced",
+   "instruments": [
+    "bans",
+    "disclosure"
+   ],
+   "issueAreas": [
+    "national-security-china"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "ai-national-security",
+    "ai-chips-china"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": []
+ },
+ {
+  "item": {
+   "id": "cr-ak-sen-sullivan-2",
+   "kind": "candidate record",
+   "candidate": "Dan Sullivan",
+   "party": "Republican",
+   "office": "U.S. Senate",
+   "place": "AK",
+   "date": "2025-05-08",
+   "text": "At a Senate Commerce Committee hearing titled 'Winning the AI Race,' Sullivan raised concerns that investment by American companies in Chinese AI could help make China's military more lethal.",
+   "source": "Tiber Creek Group: Senate Commerce hearing summary, 'Winning the AI Race' (May 8, 2025)"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation",
+   "levelOfGovernment"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "unclear",
+   "levelOfGovernment": [
+    "federal"
+   ]
+  },
+  "coding_2": {
+   "regulatoryOrientation": "balanced",
+   "levelOfGovernment": [
+    "federal",
+    "international"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "instruments": [],
+   "issueAreas": [
+    "national-security-china"
+   ],
+   "specificity": "general-rhetoric",
+   "evidenceType": "reported",
+   "categories": [
+    "ai-national-security"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": [
+   "Low-confidence claim: code only what the source supports"
+  ]
+ },
+ {
+  "item": {
+   "id": "cr-ak-sen-sullivan-3",
+   "kind": "candidate record",
+   "candidate": "Dan Sullivan",
+   "party": "Republican",
+   "office": "U.S. Senate",
+   "place": "AK",
+   "date": "2025-07-01",
+   "text": "The Senate voted 99-1 to adopt Sen. Marsha Blackburn's amendment removing a 10-year moratorium on state AI regulation from the reconciliation bill; Sen. Thom Tillis cast the only no vote, so Sullivan voted to remove the moratorium.",
+   "source": "Route Fifty: Senate overwhelmingly passes amendment removing state AI moratorium (Jul. 1, 2025)"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation",
+   "levelOfGovernment",
+   "issueAreas",
+   "stances"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "unclear",
+   "levelOfGovernment": [
+    "federal",
+    "preemption"
+   ],
+   "issueAreas": [
+    "innovation-competitiveness"
+   ],
+   "stances": {}
+  },
+  "coding_2": {
+   "regulatoryOrientation": "balanced",
+   "levelOfGovernment": [
+    "federal",
+    "state",
+    "preemption"
+   ],
+   "issueAreas": [
+    "safety"
+   ],
+   "stances": {
+    "preemption": "opposes-preemption"
+   }
+  },
+  "agreed_codes_for_context": {
+   "instruments": [],
+   "specificity": "legislative-action",
+   "evidenceType": "voting-record",
+   "categories": [
+    "ai-preemption"
+   ]
+  },
+  "machine_pointers": [
+   "a moratorium in the text or categories but no \"bans\" instrument"
+  ]
+ },
+ {
+  "item": {
+   "id": "cr-ak-sen-sullivan-4",
+   "kind": "candidate record",
+   "candidate": "Dan Sullivan",
+   "party": "Republican",
+   "office": "U.S. Senate",
+   "place": "AK",
+   "date": "2026-02-18",
+   "text": "In his annual address to the Alaska Legislature, Sullivan listed Air Force data centers on Alaska bases, which would increase demand for natural gas, among recent progress, according to a Must Read Alaska summary. Newsweek separately reported that Sullivan petitioned to bring data centers onto Air Force and joint military installations and, with Gov. Mike Dunleavy, presented Alaska's cold climate and North Slope gas reserves as advantages for attracting AI data centers.",
+   "source": "Must Read Alaska: Sullivan Touts 'Alaska Comeback,' Historic Opportunities, in Annual Address to Legislature (Feb. 2026)"
+  },
+  "fields_to_decide": [
+   "issueAreas",
+   "specificity",
+   "categories"
+  ],
+  "coding_1": {
+   "issueAreas": [
+    "energy-data-centers",
+    "national-security-china"
+   ],
+   "specificity": "stated-principle",
+   "categories": [
+    "dc-economy-jobs",
+    "dc-security"
+   ]
+  },
+  "coding_2": {
+   "issueAreas": [
+    "energy-data-centers",
+    "innovation-competitiveness"
+   ],
+   "specificity": "concrete-proposal",
+   "categories": [
+    "dc-economy-jobs"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "innovation-first",
+   "levelOfGovernment": [
+    "federal",
+    "state"
+   ],
+   "instruments": [],
+   "evidenceType": "reported",
+   "stances": {
+    "data-centers": "accelerate"
+   }
+  },
+  "machine_pointers": []
+ },
+ {
+  "item": {
+   "id": "cr-ak-sen-sullivan-5",
+   "kind": "candidate record",
+   "candidate": "Dan Sullivan",
+   "party": "Republican",
+   "office": "U.S. Senate",
+   "place": "AK",
+   "date": "2026-06",
+   "text": "Sullivan's office said he authored provisions in the Senate Armed Services Committee's FY2027 defense authorization bill, including one directing the Department of War to set up a strategy and roadmap to reduce local community impacts while private data centers are built on military installations. The committee approved the bill 18-9.",
+   "source": "Sen. Dan Sullivan: Sullivan Secures 56 Provisions, Historic $26 Billion for Alaska in FY 2027 Defense Authorization (June 2026)"
+  },
+  "fields_to_decide": [
+   "stances"
+  ],
+  "coding_1": {
+   "stances": {}
+  },
+  "coding_2": {
+   "stances": {
+    "data-centers": "conditional"
+   }
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "balanced",
+   "levelOfGovernment": [
+    "federal"
+   ],
+   "instruments": [],
+   "issueAreas": [
+    "energy-data-centers"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "dc-local-control"
+   ]
+  },
+  "machine_pointers": [
+   "Low-confidence claim: code only what the source supports"
+  ]
+ },
+ {
+  "item": {
+   "id": "tx-89r-hb149",
+   "kind": "bill or official action",
+   "place": "TX",
+   "number": "HB 149",
+   "title": "Texas Responsible Artificial Intelligence Governance Act (TRAIGA)",
+   "session": "89th Legislature, Regular Session (2025)",
+   "sponsors": "Giovanni Capriglione (Republican)",
+   "status": "enacted",
+   "statusNote": "Signed June 22, 2025; effective Jan. 1, 2026.",
+   "text": "Bans a short list of AI uses, including AI-generated child sexual abuse material and government social scoring, and requires Texas state agencies to disclose AI use to consumers. News reports describe it as a narrowed successor to an earlier proposal (HB 1709) that would have required impact assessments for high-risk AI.",
+   "source": "Texas Legislature Online: HB 149 history"
+  },
+  "fields_to_decide": [
+   "instruments",
+   "issueAreas"
+  ],
+  "coding_1": {
+   "instruments": [
+    "disclosure",
+    "bans"
+   ],
+   "issueAreas": [
+    "child-safety",
+    "discrimination"
+   ]
+  },
+  "coding_2": {
+   "instruments": [
+    "bans",
+    "disclosure",
+    "procurement"
+   ],
+   "issueAreas": [
+    "safety",
+    "child-safety"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "balanced",
+   "levelOfGovernment": [
+    "state"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "ai-comprehensive",
+    "ai-child-safety"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": []
+ },
+ {
+  "item": {
+   "id": "us-hr9442",
+   "kind": "bill or official action",
+   "place": "US",
+   "number": "H.R. 9442",
+   "title": "Artificial Intelligence Data Center Moratorium Act",
+   "session": "119th Congress (2025-2026)",
+   "sponsors": "Alexandria Ocasio-Cortez (Democratic)",
+   "status": "in-committee",
+   "statusNote": "Introduced June 24, 2026; referred to committee.",
+   "text": "House companion to S. 4214, with about 20 cosponsors. Referred to the Energy and Commerce and Foreign Affairs committees.",
+   "source": "Congress.gov: H.R.9442"
+  },
+  "fields_to_decide": [
+   "issueAreas"
+  ],
+  "coding_1": {
+   "issueAreas": [
+    "energy-data-centers",
+    "safety"
+   ]
+  },
+  "coding_2": {
+   "issueAreas": [
+    "energy-data-centers"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "precautionary",
+   "levelOfGovernment": [
+    "federal"
+   ],
+   "instruments": [
+    "bans"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "dc-moratorium"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": [
+   "instrument \"bans\" but the text names no ban, moratorium or halt",
+   "Low-confidence claim: code only what the source supports"
+  ]
+ },
+ {
+  "item": {
+   "id": "us-s5653",
+   "kind": "bill or official action",
+   "place": "US",
+   "number": "S. 5653 (passed as an amendment to H.R. 2347)",
+   "title": "Bipartisan American Affordability and Jobs Act (permitting bill)",
+   "session": "119th Congress (2025-2026)",
+   "sponsors": "Shelley Moore Capito (Republican), Mike Lee (Republican), Sheldon Whitehouse (Democratic), Martin Heinrich (Democratic)",
+   "status": "passed-one-chamber",
+   "statusNote": "Introduced Sept. 30, 2026. The Senate passed the package as an amendment to H.R. 2347 on Nov. 19, 2026 (62-33), after a 73-25 vote to begin debate on Nov. 9; it goes back to the House.",
+   "text": "Energy permitting package that bars utilities from recovering the extra retail costs of serving data centers and other large computing users from other customers. The White House says it puts the Ratepayer Protection Pledge into law; the Center for Biological Diversity calls it a giveaway to the data center industry.",
+   "source": "U.S. Senate Daily Press: Thursday, Nov. 19, 2026"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation",
+   "instruments"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "innovation-first",
+   "instruments": [
+    "funding"
+   ]
+  },
+  "coding_2": {
+   "regulatoryOrientation": "balanced",
+   "instruments": [
+    "licensing"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "federal"
+   ],
+   "issueAreas": [
+    "energy-data-centers"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "dc-permitting",
+    "dc-ratepayer"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": [
+   "text was corrected by a source check after it was coded: do the codes still fit?"
+  ]
+ },
+ {
+  "item": {
+   "id": "us-ratepayer-protection-act",
+   "kind": "bill or official action",
+   "place": "US",
+   "number": "H.R. 9340",
+   "title": "Ratepayer Protection Act",
+   "session": "119th Congress (2025-2026)",
+   "sponsors": "Gabe Evans (Republican), Kathy Castor (Democratic), Jon Husted (Republican)",
+   "status": "passed-one-chamber",
+   "statusNote": "Passed the House 417-3 on Sept. 16, 2026; Senate cloture on the motion to proceed failed 57-43 on Sept. 30.",
+   "text": "Would have state utility regulators consider standards for making data centers pay for new generation and grid upgrades. Passed the House with bipartisan support; blocked in the Senate when cloture on the motion to proceed failed.",
+   "source": "Rep. Gabe Evans: Bipartisan Ratepayer Protection Act passes House"
+  },
+  "fields_to_decide": [
+   "instruments"
+  ],
+  "coding_1": {
+   "instruments": [
+    "funding"
+   ]
+  },
+  "coding_2": {
+   "instruments": []
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "balanced",
+   "levelOfGovernment": [
+    "federal",
+    "state"
+   ],
+   "issueAreas": [
+    "energy-data-centers"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "dc-ratepayer"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": [
+   "text was corrected by a source check after it was coded: do the codes still fit?"
+  ]
+ },
+ {
+  "item": {
+   "id": "us-grid-savings-act",
+   "kind": "bill or official action",
+   "place": "US",
+   "number": "S. 5199",
+   "title": "GRID Savings Act",
+   "session": "119th Congress (2025-2026)",
+   "sponsors": "Martin Heinrich (Democratic)",
+   "status": "introduced",
+   "statusNote": "Heinrich asked for unanimous consent to pass it on Sept. 17, 2026; Sen. Bernie Moreno (R) objected. No later action confirmed.",
+   "text": "Would require large new electricity users such as AI data centers to pay the cost of the grid upgrades needed to connect them, rather than other ratepayers.",
+   "source": "Sen. Martin Heinrich: Heinrich offers his GRID Savings Act to force AI data centers to pay for grid upgrades (Sept. 17, 2026)"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation",
+   "instruments"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "precautionary",
+   "instruments": [
+    "funding"
+   ]
+  },
+  "coding_2": {
+   "regulatoryOrientation": "balanced",
+   "instruments": []
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "federal"
+   ],
+   "issueAreas": [
+    "energy-data-centers"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "dc-ratepayer"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": [
+   "text was corrected by a source check after it was coded: do the codes still fit?"
+  ]
+ },
+ {
+  "item": {
+   "id": "mi-2026-house-moratorium",
+   "kind": "bill or official action",
+   "place": "MI",
+   "number": "HB 5594-5596",
+   "title": "Statewide data center moratorium (bipartisan House package)",
+   "session": "2025-2026 session",
+   "sponsors": "Jennifer Wortz (Republican), Dylan Wegela (Democratic), Joseph Fox (Republican)",
+   "status": "introduced",
+   "statusNote": "Introduced Feb. 26, 2026 and referred to the Committee on Government Operations; no later action.",
+   "text": "Would pause data center approvals until April 1, 2027, including directing the Michigan Public Service Commission to halt approval of utility contracts or rates with data centers. Gov. Whitmer has said she will not sign a statewide moratorium.",
+   "source": "The Midwesterner: Bipartisan House bills put 1-year statewide moratorium on data centers"
+  },
+  "fields_to_decide": [
+   "categories"
+  ],
+  "coding_1": {
+   "categories": [
+    "dc-moratorium",
+    "dc-ratepayer"
+   ]
+  },
+  "coding_2": {
+   "categories": [
+    "dc-moratorium"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "precautionary",
+   "levelOfGovernment": [
+    "state"
+   ],
+   "instruments": [
+    "bans"
+   ],
+   "issueAreas": [
+    "energy-data-centers"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "stances": {}
+  },
+  "machine_pointers": [
+   "Low-confidence claim: code only what the source supports"
+  ]
+ },
+ {
+  "item": {
+   "id": "mi-hb5396",
+   "kind": "bill or official action",
+   "place": "MI",
+   "number": "HB 5396 (with HB 5397-5398)",
+   "title": "Repeal of data center sales and use tax exemptions",
+   "session": "2025-2026 session",
+   "sponsors": "Dylan Wegela (Democratic), James DeSana (Republican), Erin Byrnes (Democratic)",
+   "status": "introduced",
+   "statusNote": "Introduced Dec. 17, 2025 and referred to the Committee on Economic Competitiveness; still in committee (HB 5398 covers property tax).",
+   "text": "Would repeal the sales and use tax exemptions for data centers; companion bills address property tax treatment.",
+   "source": "Bridge Michigan: Michigan lawmakers unveil plan to repeal data center tax breaks"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "precautionary"
+  },
+  "coding_2": {
+   "regulatoryOrientation": "balanced"
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "state"
+   ],
+   "instruments": [
+    "funding"
+   ],
+   "issueAreas": [
+    "energy-data-centers"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "dc-tax-incentives"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": []
+ },
+ {
+  "item": {
+   "id": "tx-90r-sb296",
+   "kind": "bill or official action",
+   "place": "TX",
+   "number": "SB 296",
+   "title": "Two-year pause on new data centers, local votes and resident payments",
+   "session": "90th Legislature (2027), prefiled",
+   "sponsors": "Roland Gutierrez (Democratic)",
+   "status": "introduced",
+   "statusNote": "Prefiled Nov. 9, 2026 for the session starting Jan. 12, 2027.",
+   "text": "Would pause new and expanded data centers for two years (\"a utility may not energize a new or expanded electric service connection for a project\"), then require approval by a local majority vote and a yearly payment, the greater of 2% of gross receipts or $10,000 per megawatt, shared equally among the host county's residents.",
+   "source": "Texas Legislature: SB 296 (90th Legislature), as filed"
+  },
+  "fields_to_decide": [
+   "instruments"
+  ],
+  "coding_1": {
+   "instruments": [
+    "bans",
+    "funding"
+   ]
+  },
+  "coding_2": {
+   "instruments": [
+    "bans",
+    "licensing"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "precautionary",
+   "levelOfGovernment": [
+    "state"
+   ],
+   "issueAreas": [
+    "energy-data-centers"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "dc-moratorium",
+    "dc-local-control"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": []
+ },
+ {
+  "item": {
+   "id": "tx-90r-sb293",
+   "kind": "bill or official action",
+   "place": "TX",
+   "number": "SB 293 (also HB 167)",
+   "title": "Repeal of the data center sales tax exemption",
+   "session": "90th Legislature (2027), prefiled",
+   "sponsors": "Joan Huffman (Republican), Trey Martinez Fischer (Democratic)",
+   "status": "introduced",
+   "statusNote": "Filed Nov. 9, 2026.",
+   "text": "Would end existing data center sales tax breaks. SB 293 reportedly has 23 Senate authors; HB 167 is a House bill with the same aim.",
+   "source": "National Law Review: Texas lawmakers file to repeal data center sales tax exemption"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "precautionary"
+  },
+  "coding_2": {
+   "regulatoryOrientation": "balanced"
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "state"
+   ],
+   "instruments": [
+    "funding"
+   ],
+   "issueAreas": [
+    "energy-data-centers"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "dc-tax-incentives"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": [
+   "Low-confidence claim: code only what the source supports"
+  ]
+ },
+ {
+  "item": {
+   "id": "tx-90r-sb33",
+   "kind": "bill or official action",
+   "place": "TX",
+   "number": "SB 33, SB 35, SB 36",
+   "title": "Data center electricity costs, large-load information sharing and incentive eligibility",
+   "session": "90th Legislature (2027), prefiled",
+   "sponsors": "Judith Zaffirini (Democratic)",
+   "status": "introduced",
+   "statusNote": "Filed Nov. 9, 2026.",
+   "text": "SB 33: data centers may not raise electricity costs for Texas residents. SB 35: ERCOT shares information on large-load customers, such as data centers, with the Texas Water Development Board. SB 36: limits data centers' eligibility for certain state and local incentive programs.",
+   "source": "Texas Legislature Online: bills authored by Sen. Judith Zaffirini, 90th Legislature"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation",
+   "categories"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "precautionary",
+   "categories": [
+    "dc-ratepayer",
+    "dc-water-environment",
+    "dc-tax-incentives"
+   ]
+  },
+  "coding_2": {
+   "regulatoryOrientation": "balanced",
+   "categories": [
+    "dc-ratepayer",
+    "dc-transparency",
+    "dc-water-environment",
+    "dc-tax-incentives"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "state"
+   ],
+   "instruments": [
+    "disclosure",
+    "funding"
+   ],
+   "issueAreas": [
+    "energy-data-centers"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "stances": {}
+  },
+  "machine_pointers": [
+   "text was corrected by a source check after it was coded: do the codes still fit?"
+  ]
+ },
+ {
+  "item": {
+   "id": "us-take-it-down-act",
+   "kind": "bill or official action",
+   "place": "US",
+   "number": "S. 146 (Public Law 119-12)",
+   "title": "Take It Down Act",
+   "session": "119th Congress (2025-2026)",
+   "sponsors": "Ted Cruz (Republican), Amy Klobuchar (Democratic)",
+   "status": "enacted",
+   "statusNote": "Signed May 19, 2025 (Public Law 119-12).",
+   "text": "Makes it a federal crime to knowingly publish, or threaten to publish, non-consensual intimate images, real or AI-generated, with conditions and exceptions set in the law. Covered platforms must remove such images within 48 hours of a valid request; they had a year to set up the process.",
+   "source": "GovInfo: Public Law 119-12, TAKE IT DOWN Act (May 19, 2025)"
+  },
+  "fields_to_decide": [
+   "instruments",
+   "issueAreas",
+   "categories"
+  ],
+  "coding_1": {
+   "instruments": [
+    "bans"
+   ],
+   "issueAreas": [
+    "child-safety",
+    "privacy"
+   ],
+   "categories": [
+    "ai-deepfakes",
+    "ai-child-safety"
+   ]
+  },
+  "coding_2": {
+   "instruments": [
+    "liability"
+   ],
+   "issueAreas": [
+    "deepfakes-elections"
+   ],
+   "categories": [
+    "ai-deepfakes"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "balanced",
+   "levelOfGovernment": [
+    "federal"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "stances": {}
+  },
+  "machine_pointers": [
+   "instrument \"bans\" but the text names no ban, moratorium or halt",
+   "text was corrected by a source check after it was coded: do the codes still fit?"
+  ]
+ },
+ {
+  "item": {
+   "id": "us-states-right-to-regulate-ai",
+   "kind": "bill or official action",
+   "place": "US",
+   "number": "Number to verify",
+   "title": "States' Right to Regulate AI Act",
+   "session": "119th Congress (2025-2026)",
+   "sponsors": "Ed Markey (Democratic)",
+   "status": "introduced",
+   "statusNote": "Introduced Dec. 17, 2025; reported as S. 3557, a number not yet confirmed on Congress.gov.",
+   "text": "Would stop the December 2025 executive order targeting state AI laws from being carried out.",
+   "source": "Sen. Ed Markey: Legislation to block Trump's executive order blocking state AI regulation (Dec. 17, 2025)"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation",
+   "levelOfGovernment"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "precautionary",
+   "levelOfGovernment": [
+    "state",
+    "preemption"
+   ]
+  },
+  "coding_2": {
+   "regulatoryOrientation": "balanced",
+   "levelOfGovernment": [
+    "federal",
+    "state",
+    "preemption"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "instruments": [],
+   "issueAreas": [
+    "safety"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "ai-preemption"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": [
+   "text was corrected by a source check after it was coded: do the codes still fit?"
+  ]
+ },
+ {
+  "item": {
+   "id": "us-hr3447",
+   "kind": "bill or official action",
+   "place": "US",
+   "number": "H.R. 3447",
+   "title": "Chip Security Act",
+   "session": "119th Congress (2025-2026)",
+   "sponsors": "Bill Huizenga (Republican), Bill Foster (Democratic)",
+   "status": "in-committee",
+   "statusNote": "Ordered reported 42-0 by House Foreign Affairs; reportedly included in the Senate FY2027 NDAA.",
+   "text": "Would require advanced AI chips to carry security mechanisms that verify their location.",
+   "source": "MLQ: Speaker Johnson sees a developing consensus on limiting chip exports to China"
+  },
+  "fields_to_decide": [
+   "instruments"
+  ],
+  "coding_1": {
+   "instruments": [
+    "disclosure"
+   ]
+  },
+  "coding_2": {
+   "instruments": []
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "balanced",
+   "levelOfGovernment": [
+    "federal",
+    "international"
+   ],
+   "issueAreas": [
+    "national-security-china"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "ai-chips-china"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": [
+   "Low-confidence claim: code only what the source supports"
+  ]
+ },
+ {
+  "item": {
+   "id": "us-hr6875",
+   "kind": "bill or official action",
+   "place": "US",
+   "number": "H.R. 6875",
+   "title": "AI OVERWATCH Act",
+   "session": "119th Congress (2025-2026)",
+   "sponsors": "Brian Mast (Republican)",
+   "status": "in-committee",
+   "statusNote": "Ordered reported 42-2 by House Foreign Affairs; reportedly included in the Senate FY2027 NDAA.",
+   "text": "Would require the administration to notify Congress before approving advanced chip exports and let Congress block them.",
+   "source": "MLQ: Speaker Johnson sees a developing consensus on limiting chip exports to China"
+  },
+  "fields_to_decide": [
+   "instruments"
+  ],
+  "coding_1": {
+   "instruments": []
+  },
+  "coding_2": {
+   "instruments": [
+    "disclosure",
+    "licensing"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "balanced",
+   "levelOfGovernment": [
+    "federal",
+    "international"
+   ],
+   "issueAreas": [
+    "national-security-china"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "ai-chips-china"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": [
+   "Low-confidence claim: code only what the source supports"
+  ]
+ },
+ {
+  "item": {
+   "id": "us-hr8170",
+   "kind": "bill or official action",
+   "place": "US",
+   "number": "H.R. 8170",
+   "title": "MATCH Act",
+   "session": "119th Congress (2025-2026)",
+   "sponsors": "Sponsors to verify.",
+   "status": "in-committee",
+   "statusNote": "Ordered reported 36-8 by House Foreign Affairs; reportedly included in the Senate FY2027 NDAA.",
+   "text": "Would require allied nations to match U.S. controls on exports of advanced chipmaking equipment to China.",
+   "source": "MLQ: Speaker Johnson sees a developing consensus on limiting chip exports to China"
+  },
+  "fields_to_decide": [
+   "instruments"
+  ],
+  "coding_1": {
+   "instruments": []
+  },
+  "coding_2": {
+   "instruments": [
+    "licensing"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "balanced",
+   "levelOfGovernment": [
+    "federal",
+    "international"
+   ],
+   "issueAreas": [
+    "national-security-china"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "ai-chips-china"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": [
+   "Low-confidence claim: code only what the source supports"
+  ]
+ },
+ {
+  "item": {
+   "id": "mi-sb757-760",
+   "kind": "bill or official action",
+   "place": "MI",
+   "number": "SB 757-760",
+   "title": "\"Kids Over Clicks\" package (AI chatbots and social media for minors)",
+   "session": "2025-2026 session",
+   "sponsors": "Darrin Camilleri (Democratic), Kevin Hertel (Democratic), Stephanie Chang (Democratic), Dayna Polehanki (Democratic)",
+   "status": "passed-one-chamber",
+   "statusNote": "All four passed the Senate on Apr. 29, 2026 and went to the House Communications and Technology Committee; no House vote as of Nov. 26.",
+   "text": "Would limit minors' access to AI chatbots and addictive social media feeds. SB 760 would bar chatbot products for minors unless they cannot encourage suicide, self-harm, harm to others, disordered eating or drug or alcohol use, and would let families sue, with a presumption that the chatbot caused the harm.",
+   "source": "Michigan Senate Fiscal Agency: SB 757-760, summary as passed by the Senate"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "precautionary"
+  },
+  "coding_2": {
+   "regulatoryOrientation": "balanced"
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "state"
+   ],
+   "instruments": [
+    "bans",
+    "liability"
+   ],
+   "issueAreas": [
+    "child-safety"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "ai-child-safety"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": [
+   "text was corrected by a source check after it was coded: do the codes still fit?"
+  ]
+ },
+ {
+  "item": {
+   "id": "mi-hb4047-4048",
+   "kind": "bill or official action",
+   "place": "MI",
+   "number": "HB 4047-4048 (PA 11 and PA 12 of 2025)",
+   "title": "Intimate deepfake acts",
+   "session": "2025-2026 session",
+   "sponsors": "Matt Bierlein (Republican), Penelope Tsernoglou (Democratic)",
+   "status": "enacted",
+   "statusNote": "Signed and effective Aug. 26, 2025 (Public Acts 11 and 12 of 2025).",
+   "text": "Add a civil cause of action and criminal penalties for non-consensual intimate deepfakes (HB 4047), with sentencing guidelines (HB 4048).",
+   "source": "Michigan Legislature: Public Act 11 of 2025 (HB 4047)"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation",
+   "instruments",
+   "issueAreas"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "precautionary",
+   "instruments": [
+    "bans",
+    "liability"
+   ],
+   "issueAreas": [
+    "privacy",
+    "child-safety"
+   ]
+  },
+  "coding_2": {
+   "regulatoryOrientation": "balanced",
+   "instruments": [
+    "liability"
+   ],
+   "issueAreas": [
+    "deepfakes-elections"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "state"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "ai-deepfakes"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": [
+   "instrument \"bans\" but the text names no ban, moratorium or halt"
+  ]
+ },
+ {
+  "item": {
+   "id": "mi-2023-election-deepfakes",
+   "kind": "bill or official action",
+   "place": "MI",
+   "number": "HB 5141, 5143, 5144",
+   "title": "Election deepfake disclosure laws",
+   "session": "2023-2024 session",
+   "sponsors": "Penelope Tsernoglou (Democratic), Matt Bierlein (Republican)",
+   "status": "enacted",
+   "statusNote": "Signed Nov. 30, 2023.",
+   "text": "Require political ads generated wholly or substantially with AI to say so, and set penalties for distributing specified deceptive AI-generated election media.",
+   "source": "Office of the Governor of Michigan: Whitmer signs election bills package (Nov. 30, 2023)"
+  },
+  "fields_to_decide": [
+   "instruments"
+  ],
+  "coding_1": {
+   "instruments": [
+    "disclosure"
+   ]
+  },
+  "coding_2": {
+   "instruments": [
+    "disclosure",
+    "liability"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "balanced",
+   "levelOfGovernment": [
+    "state"
+   ],
+   "issueAreas": [
+    "deepfakes-elections"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "ai-deepfakes"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": []
+ },
+ {
+  "item": {
+   "id": "ct-2026-sb5",
+   "kind": "bill or official action",
+   "place": "CT",
+   "number": "SB 5 (Public Act 26-15)",
+   "title": "An Act Concerning Online Safety (the \"CART Act\")",
+   "session": "2026 session",
+   "sponsors": "James Maroney (Democratic), Martin Looney (Democratic), Bob Duff (Democratic), Saud Anwar (Democratic)",
+   "status": "enacted",
+   "statusNote": "Passed the Senate 32-4 and the House 131-17; signed May 27, 2026.",
+   "text": "Broad AI law: using an automated employment decision tool is no defense to a discrimination claim; rules for consumer chatbots and AI companions; whistleblower protections and reporting channels at frontier-model developers; AI content provenance; protections for minors. Provisions phase in from Oct. 1, 2026 to 2028.",
+   "source": "Ropes & Gray: Connecticut enacts sweeping AI law"
+  },
+  "fields_to_decide": [
+   "issueAreas",
+   "categories"
+  ],
+  "coding_1": {
+   "issueAreas": [
+    "discrimination",
+    "child-safety",
+    "safety"
+   ],
+   "categories": [
+    "ai-comprehensive",
+    "ai-frontier-safety",
+    "ai-child-safety"
+   ]
+  },
+  "coding_2": {
+   "issueAreas": [
+    "safety",
+    "discrimination",
+    "child-safety",
+    "deepfakes-elections"
+   ],
+   "categories": [
+    "ai-comprehensive",
+    "ai-frontier-safety",
+    "ai-child-safety",
+    "ai-deepfakes"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "balanced",
+   "levelOfGovernment": [
+    "state"
+   ],
+   "instruments": [
+    "disclosure",
+    "liability"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "stances": {}
+  },
+  "machine_pointers": [
+   "text was corrected by a source check after it was coded: do the codes still fit?"
+  ]
+ },
+ {
+  "item": {
+   "id": "ct-2025-sb2",
+   "kind": "bill or official action",
+   "place": "CT",
+   "number": "SB 2 (2025)",
+   "title": "An Act Concerning Artificial Intelligence (revised)",
+   "session": "2025 session",
+   "sponsors": "James Maroney (Democratic)",
+   "status": "failed",
+   "statusNote": null,
+   "text": "Revised version of the 2024 comprehensive AI bill, including algorithmic-discrimination duties. Passed the Senate but was not taken up in the House after Gov. Lamont threatened a veto.",
+   "source": "Pluribus News: Connecticut AI regulation bill crumbles amid governor's veto threat"
+  },
+  "fields_to_decide": [
+   "instruments",
+   "categories"
+  ],
+  "coding_1": {
+   "instruments": [
+    "audits",
+    "disclosure"
+   ],
+   "categories": [
+    "ai-comprehensive",
+    "ai-privacy-surveillance"
+   ]
+  },
+  "coding_2": {
+   "instruments": [],
+   "categories": [
+    "ai-comprehensive"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "precautionary",
+   "levelOfGovernment": [
+    "state"
+   ],
+   "issueAreas": [
+    "discrimination",
+    "safety"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "stances": {}
+  },
+  "machine_pointers": [
+   "Low-confidence claim: code only what the source supports"
+  ]
+ },
+ {
+  "item": {
+   "id": "ct-2024-sb2",
+   "kind": "bill or official action",
+   "place": "CT",
+   "number": "SB 2 (2024)",
+   "title": "An Act Concerning Artificial Intelligence",
+   "session": "2024 session",
+   "sponsors": "James Maroney (Democratic)",
+   "status": "failed",
+   "statusNote": "Passed the Senate 24-12 on Apr. 24, 2024; never called for a House vote and died when the session ended May 8.",
+   "text": "Comprehensive AI standards bill. Passed the Senate 24-12 along party lines; the House Speaker did not call it for a vote after Gov. Lamont said he would veto it.",
+   "source": "CT Mirror: CT AI standards bill passes Senate despite objections from Lamont"
+  },
+  "fields_to_decide": [
+   "instruments",
+   "issueAreas",
+   "categories"
+  ],
+  "coding_1": {
+   "instruments": [
+    "audits",
+    "disclosure"
+   ],
+   "issueAreas": [
+    "discrimination",
+    "safety"
+   ],
+   "categories": [
+    "ai-comprehensive",
+    "ai-privacy-surveillance"
+   ]
+  },
+  "coding_2": {
+   "instruments": [],
+   "issueAreas": [
+    "safety"
+   ],
+   "categories": [
+    "ai-comprehensive"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "precautionary",
+   "levelOfGovernment": [
+    "state"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "stances": {}
+  },
+  "machine_pointers": [
+   "Low-confidence claim: code only what the source supports"
+  ]
+ },
+ {
+  "item": {
+   "id": "ct-2026-sb245",
+   "kind": "bill or official action",
+   "place": "CT",
+   "number": "SB 245",
+   "title": "End new applications to the data center tax-incentive program",
+   "session": "2026 session",
+   "sponsors": "Raised by the Energy and Technology Committee.",
+   "status": "failed",
+   "statusNote": "Introduced Feb. 19, 2026; referred to the Finance, Revenue and Bonding Committee on Mar. 23 (last action); died when the session ended May 6.",
+   "text": "Would have stopped new applications from July 1, 2026 to the 2021 program offering sales, use and property tax exemptions of up to 30 years for data center investments, while keeping existing agreements.",
+   "source": "Connecticut General Assembly: SB 245 (2026) bill history"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "precautionary"
+  },
+  "coding_2": {
+   "regulatoryOrientation": "balanced"
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "state"
+   ],
+   "instruments": [
+    "funding"
+   ],
+   "issueAreas": [
+    "energy-data-centers"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "dc-tax-incentives"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": [
+   "text was corrected by a source check after it was coded: do the codes still fit?"
+  ]
+ },
+ {
+  "item": {
+   "id": "ct-2026-hb5926",
+   "kind": "bill or official action",
+   "place": "CT",
+   "number": "HB 5926",
+   "title": "Surcharge on electricity used by data centers",
+   "session": "2025 session",
+   "sponsors": "Brandon Chafee (Democratic)",
+   "status": "failed",
+   "statusNote": "Referred to the Energy and Technology Committee in Jan. 2025; no further action, so it died when the 2025 session ended.",
+   "text": "Would add a surcharge on electricity used by data centers to offset the public-benefits charge on household bills.",
+   "source": "Connecticut General Assembly: HB 5926 (2025) bill history"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation",
+   "instruments"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "precautionary",
+   "instruments": [
+    "funding"
+   ]
+  },
+  "coding_2": {
+   "regulatoryOrientation": "balanced",
+   "instruments": []
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "state"
+   ],
+   "issueAreas": [
+    "energy-data-centers"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "dc-ratepayer"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": []
+ },
+ {
+  "item": {
+   "id": "ct-2027-duff-moratorium",
+   "kind": "bill or official action",
+   "place": "CT",
+   "number": "To be filed",
+   "title": "Statewide moratorium on AI data centers",
+   "session": "2027 session (announced)",
+   "sponsors": "Bob Duff (Democratic)",
+   "status": "announced",
+   "statusNote": "Announced Oct. 22, 2026; not yet filed.",
+   "text": "Senate Majority Leader Bob Duff proposes to pause new data centers until the state sets rules for power use, electricity costs and environmental protections, with a bill planned for the 2027 session. Some towns, such as East Lyme, have passed local bans.",
+   "source": "WFSB: Senate leader proposes bill to pause new data centers in Connecticut"
+  },
+  "fields_to_decide": [
+   "specificity",
+   "evidenceType"
+  ],
+  "coding_1": {
+   "specificity": "legislative-action",
+   "evidenceType": "bill"
+  },
+  "coding_2": {
+   "specificity": "concrete-proposal",
+   "evidenceType": "reported"
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "precautionary",
+   "levelOfGovernment": [
+    "state"
+   ],
+   "instruments": [
+    "bans"
+   ],
+   "issueAreas": [
+    "energy-data-centers"
+   ],
+   "categories": [
+    "dc-moratorium"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": []
+ },
+ {
+  "item": {
+   "id": "us-s3852-grid-act",
+   "kind": "bill or official action",
+   "place": "US",
+   "number": "S. 3852",
+   "title": "GRID Act (Guaranteeing Rate Insulation from Data Centers Act)",
+   "session": "119th Congress (2025-2026)",
+   "sponsors": "Josh Hawley (Republican), Richard Blumenthal (Democratic)",
+   "status": "in-committee",
+   "statusNote": "Introduced Feb. 11, 2026; referred to the Senate Energy and Natural Resources Committee.",
+   "text": "Would bar private data centers drawing 20 megawatts or more (backup power included) from using grid power unless they rely on dedicated off-grid sources, starting 180 days after enactment. During a 10-year transition, existing centers can keep using grid power only while they hold a one-year federal \"Zero Rate Effect Certificate\". Planned sites would disclose estimated utility use for their first year and the next five; existing sites, current and next-five-year estimates plus up to five past years.",
+   "source": "GovInfo: S. 3852, Guaranteeing Rate Insulation from Data Centers Act (introduced)"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation",
+   "instruments"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "precautionary",
+   "instruments": [
+    "bans",
+    "disclosure"
+   ]
+  },
+  "coding_2": {
+   "regulatoryOrientation": "balanced",
+   "instruments": [
+    "bans",
+    "licensing",
+    "disclosure"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "federal"
+   ],
+   "issueAreas": [
+    "energy-data-centers"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "dc-ratepayer",
+    "dc-transparency"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": [
+   "instrument \"bans\" but the text names no ban, moratorium or halt",
+   "text was corrected by a source check after it was coded: do the codes still fit?"
+  ]
+ },
+ {
+  "item": {
+   "id": "ca-2025-sb53",
+   "kind": "bill or official action",
+   "place": "CA",
+   "number": "SB 53",
+   "title": "Transparency in Frontier Artificial Intelligence Act",
+   "session": "2025-2026 session",
+   "sponsors": "Scott Wiener (Democratic)",
+   "status": "enacted",
+   "statusNote": null,
+   "text": "Transparency duties for the largest AI developers, a channel for reporting critical safety incidents to the Office of Emergency Services, whistleblower protections, and a framework for CalCompute, a public AI computing cluster. In force from Jan. 1, 2026.",
+   "source": "Office of the Governor of California: Governor Newsom signs SB 53 (Sept. 29, 2025)"
+  },
+  "fields_to_decide": [
+   "instruments",
+   "issueAreas"
+  ],
+  "coding_1": {
+   "instruments": [
+    "disclosure"
+   ],
+   "issueAreas": [
+    "safety"
+   ]
+  },
+  "coding_2": {
+   "instruments": [
+    "disclosure",
+    "funding"
+   ],
+   "issueAreas": [
+    "safety",
+    "innovation-competitiveness"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "balanced",
+   "levelOfGovernment": [
+    "state"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "ai-frontier-safety",
+    "ai-innovation"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": []
+ },
+ {
+  "item": {
+   "id": "ca-2025-sb243",
+   "kind": "bill or official action",
+   "place": "CA",
+   "number": "SB 243",
+   "title": "Companion chatbot safeguards",
+   "session": "2025-2026 session",
+   "sponsors": "Steve Padilla (Democratic)",
+   "status": "enacted",
+   "statusNote": null,
+   "text": "Requires safeguards for AI companion chatbots: disclosure that users are talking to AI, break reminders for minors and protocols for suicidal ideation. In force from Jan. 1, 2026. New York enacted similar safeguards earlier, in May 2025.",
+   "source": "Office of the Governor of California: Governor Newsom signs bills to protect children online (Oct. 13, 2025)"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "precautionary"
+  },
+  "coding_2": {
+   "regulatoryOrientation": "balanced"
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "state"
+   ],
+   "instruments": [
+    "disclosure"
+   ],
+   "issueAreas": [
+    "child-safety"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "ai-child-safety"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": [
+   "text was corrected by a source check after it was coded: do the codes still fit?"
+  ]
+ },
+ {
+  "item": {
+   "id": "ca-2025-ab1064",
+   "kind": "bill or official action",
+   "place": "CA",
+   "number": "AB 1064",
+   "title": "LEAD for Kids Act",
+   "session": "2025-2026 session",
+   "sponsors": "Rebecca Bauer-Kahan (Democratic)",
+   "status": "vetoed",
+   "statusNote": null,
+   "text": "Would have restricted AI companion chatbots for children. Vetoed by Gov. Newsom.",
+   "source": "Office of the Governor of California: Legislative update 10.13.25 (signed and vetoed bills)"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "precautionary"
+  },
+  "coding_2": {
+   "regulatoryOrientation": "balanced"
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "state"
+   ],
+   "instruments": [
+    "bans"
+   ],
+   "issueAreas": [
+    "child-safety"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "ai-child-safety"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": [
+   "instrument \"bans\" but the text names no ban, moratorium or halt"
+  ]
+ },
+ {
+  "item": {
+   "id": "ca-2025-sb7",
+   "kind": "bill or official action",
+   "place": "CA",
+   "number": "SB 7",
+   "title": "Automated decision systems in employment (\"No Robo Bosses\")",
+   "session": "2025-2026 session",
+   "sponsors": "Jerry McNerney (Democratic)",
+   "status": "vetoed",
+   "statusNote": null,
+   "text": "Would have limited employers' use of automated decision systems in employment decisions. Vetoed by Gov. Newsom; a version was enacted in 2026 as SB 947.",
+   "source": "Office of the Governor of California: Legislative update 10.13.25 (signed and vetoed bills)"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation",
+   "instruments",
+   "issueAreas"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "precautionary",
+   "instruments": [
+    "disclosure"
+   ],
+   "issueAreas": [
+    "labor",
+    "discrimination"
+   ]
+  },
+  "coding_2": {
+   "regulatoryOrientation": "balanced",
+   "instruments": [
+    "bans"
+   ],
+   "issueAreas": [
+    "labor"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "state"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "ai-workers"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": []
+ },
+ {
+  "item": {
+   "id": "ca-2026-sb947",
+   "kind": "bill or official action",
+   "place": "CA",
+   "number": "SB 947",
+   "title": "Worker protections for AI and automated decision systems",
+   "session": "2025-2026 session",
+   "sponsors": "Jerry McNerney (Democratic)",
+   "status": "enacted",
+   "statusNote": "Signed Sept. 30, 2026.",
+   "text": "Bars employers from relying solely on AI or automated decision systems to fire or discipline workers and requires human oversight of those decisions (the \"No Robo Bosses Act of 2026\", a narrower version of the vetoed SB 7).",
+   "source": "Sen. Jerry McNerney: Newsom signs No Robo Bosses Act of 2026 (Sept. 30, 2026)"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation",
+   "instruments"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "precautionary",
+   "instruments": [
+    "disclosure"
+   ]
+  },
+  "coding_2": {
+   "regulatoryOrientation": "balanced",
+   "instruments": [
+    "bans"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "state"
+   ],
+   "issueAreas": [
+    "labor"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "ai-workers"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": []
+ },
+ {
+  "item": {
+   "id": "ca-2026-ab1331",
+   "kind": "bill or official action",
+   "place": "CA",
+   "number": "AB 1331",
+   "title": "Limits on workplace surveillance",
+   "session": "2025-2026 session",
+   "sponsors": "Sade Elhawary (Democratic)",
+   "status": "enacted",
+   "statusNote": "Signed Sept. 30, 2026.",
+   "text": "Limits employers' use of AI-powered workplace surveillance, including restrictions on surveillance in workplace bathrooms.",
+   "source": "Office of the Governor of California: Governor Newsom signs more first-in-the-nation AI worker protections (Sept. 30, 2026)"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "precautionary"
+  },
+  "coding_2": {
+   "regulatoryOrientation": "balanced"
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "state"
+   ],
+   "instruments": [
+    "bans"
+   ],
+   "issueAreas": [
+    "privacy",
+    "labor"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "ai-privacy-surveillance",
+    "ai-workers"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": [
+   "instrument \"bans\" but the text names no ban, moratorium or halt"
+  ]
+ },
+ {
+  "item": {
+   "id": "ca-2026-ab1883",
+   "kind": "bill or official action",
+   "place": "CA",
+   "number": "AB 1883",
+   "title": "Limits on collecting workplace data, including neural data",
+   "session": "2025-2026 session",
+   "sponsors": "Isaac Bryan (Democratic)",
+   "status": "enacted",
+   "statusNote": "Signed Sept. 30, 2026.",
+   "text": "Limits on collecting workers' data, including brain (neural) data, and on predicting workers' emotional states.",
+   "source": "Office of the Governor of California: Governor Newsom signs more first-in-the-nation AI worker protections (Sept. 30, 2026)"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "precautionary"
+  },
+  "coding_2": {
+   "regulatoryOrientation": "balanced"
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "state"
+   ],
+   "instruments": [
+    "bans"
+   ],
+   "issueAreas": [
+    "privacy",
+    "labor"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "ai-privacy-surveillance",
+    "ai-workers"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": [
+   "instrument \"bans\" but the text names no ban, moratorium or halt",
+   "Low-confidence claim: code only what the source supports"
+  ]
+ },
+ {
+  "item": {
+   "id": "ca-2026-sb886",
+   "kind": "bill or official action",
+   "place": "CA",
+   "number": "SB 886",
+   "title": "California Technology Innovation and Ratepayer Protection Act",
+   "session": "2025-2026 session",
+   "sponsors": "Steve Padilla (Democratic), Jerry McNerney (Democratic)",
+   "status": "enacted",
+   "statusNote": "Signed Sept. 21, 2026 (Chapter 438); takes effect Jan. 1, 2027; tariffs due by Jan. 1, 2028.",
+   "text": "Directs the Public Utilities Commission to set transmission-level tariffs for data centers by Jan. 1, 2028, so they pay to connect to the grid and for their power instead of general ratepayers. Part of a seven-bill data center package.",
+   "source": "Governor's office: Newsom signs most comprehensive data center laws in the nation"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation",
+   "instruments"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "precautionary",
+   "instruments": [
+    "funding"
+   ]
+  },
+  "coding_2": {
+   "regulatoryOrientation": "balanced",
+   "instruments": []
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "state"
+   ],
+   "issueAreas": [
+    "energy-data-centers"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "dc-ratepayer"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": [
+   "text was corrected by a source check after it was coded: do the codes still fit?"
+  ]
+ },
+ {
+  "item": {
+   "id": "ca-2026-ab2383",
+   "kind": "bill or official action",
+   "place": "CA",
+   "number": "AB 2383",
+   "title": "Data center tariffs for wildfire and societal program costs",
+   "session": "2025-2026 session",
+   "sponsors": "Rick Chavez Zbur (Democratic)",
+   "status": "enacted",
+   "statusNote": "Signed Sept. 21, 2026.",
+   "text": "Data center tariffs must also cover wildfire mitigation and liability, electrification, environmental programs and other costs usually paid by distribution-level ratepayers.",
+   "source": "Governor's office: Newsom signs most comprehensive data center laws in the nation"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation",
+   "instruments"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "precautionary",
+   "instruments": [
+    "funding"
+   ]
+  },
+  "coding_2": {
+   "regulatoryOrientation": "balanced",
+   "instruments": []
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "state"
+   ],
+   "issueAreas": [
+    "energy-data-centers"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "dc-ratepayer"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": [
+   "Low-confidence claim: code only what the source supports"
+  ]
+ },
+ {
+  "item": {
+   "id": "ca-2026-sb1168",
+   "kind": "bill or official action",
+   "place": "CA",
+   "number": "SB 1168",
+   "title": "Data centers: rate structures",
+   "session": "2025-2026 session",
+   "sponsors": "Jerry McNerney (Democratic)",
+   "status": "enacted",
+   "statusNote": "Signed Sept. 21, 2026 (Chapter 440 of 2026).",
+   "text": "Requires the Public Utilities Commission to assess options for rate structures that address the rate impacts of data centers (grid costs, buying power to serve added load, pressure on household rates). It does not itself set prices.",
+   "source": "California Senate: Summary of chaptered and vetoed legislation, 2026"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation",
+   "instruments",
+   "categories"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "precautionary",
+   "instruments": [
+    "funding"
+   ],
+   "categories": [
+    "dc-ratepayer"
+   ]
+  },
+  "coding_2": {
+   "regulatoryOrientation": "balanced",
+   "instruments": [
+    "disclosure"
+   ],
+   "categories": [
+    "dc-ratepayer",
+    "dc-transparency"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "state"
+   ],
+   "issueAreas": [
+    "energy-data-centers"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "stances": {}
+  },
+  "machine_pointers": [
+   "text was corrected by a source check after it was coded: do the codes still fit?"
+  ]
+ },
+ {
+  "item": {
+   "id": "ca-2026-ab1577",
+   "kind": "bill or official action",
+   "place": "CA",
+   "number": "AB 1577",
+   "title": "Data center energy demand and local impact reporting",
+   "session": "2025-2026 session",
+   "sponsors": "Rebecca Bauer-Kahan (Democratic)",
+   "status": "enacted",
+   "statusNote": "Signed Sept. 21, 2026 (Chapter 434).",
+   "text": "Requires data centers to report energy use and operating information to the Energy Commission and permitting agencies, with their effect on electricity demand covered in the state's Integrated Energy Policy Report.",
+   "source": "Governor's office: Newsom signs most comprehensive data center laws in the nation"
+  },
+  "fields_to_decide": [
+   "categories"
+  ],
+  "coding_1": {
+   "categories": [
+    "dc-transparency",
+    "dc-local-control"
+   ]
+  },
+  "coding_2": {
+   "categories": [
+    "dc-transparency"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "balanced",
+   "levelOfGovernment": [
+    "state"
+   ],
+   "instruments": [
+    "disclosure"
+   ],
+   "issueAreas": [
+    "energy-data-centers"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "stances": {}
+  },
+  "machine_pointers": []
+ }
+]
