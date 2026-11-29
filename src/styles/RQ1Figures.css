@@ -1,0 +1,21 @@
+/* RQ1 figures (AIPD-501). The SVGs carry their own colours so exports match
+   the page; this file only frames them. */
+.rq1-figures { margin: 28px 0; }
+.rq1-figures h3 { margin-bottom: 6px; }
+.rq1-figure {
+  margin: 18px 0 0;
+  padding: 16px 18px 12px;
+  border: 1px solid var(--research-rule, #d6ddd7);
+  border-radius: 8px;
+  background: #ffffff;
+  color: var(--research-ink, #253e46);
+}
+.rq1-figure figcaption { display: flex; flex-direction: column; gap: 4px; margin-bottom: 10px; }
+.rq1-figure-title { font-weight: 650; font-size: 1rem; }
+.rq1-figure-caption { font-size: 0.82rem; color: var(--research-muted, #5b6d72); line-height: 1.45; }
+.rq1-svg-wrap { width: 100%; overflow-x: auto; }
+.rq1-svg { display: block; max-width: 760px; min-width: 520px; height: auto; }
+.rq1-svg [tabindex]:focus { outline: none; }
+.rq1-svg [tabindex]:focus-visible circle,
+.rq1-svg circle[tabindex]:focus-visible { stroke: #253e46; stroke-width: 2.5; }
+.rq1-actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 4px; }
