@@ -40,7 +40,7 @@ Built from the project proposal and the dashboard as deployed on Nov. 26, 2026 (
 | AIPD-111 | Track A: 2026 Senate candidates | Voter priorities: where AI ranks for voters in each race | 8 | **Must-Must** | Done (Nov. 26) | AIPD-211 |
 | AIPD-112 | Dashboard experience and context | Bar charts: importance of AI against the top issues, per race | 5 | **Must-Must** | Done (Nov. 26) | AIPD-111 |
 | AIPD-211 | Verification, coding and reliability | Hand-off list and ChatGPT prompt for claims Claude cannot verify | 3 | **Must-Must** | Done (Nov. 26) | - |
-| AIPD-212 | Verification, coding and reliability | Import ChatGPT verification results | 5 | **Must-Must** | In progress (batches 01-13 of 14 imported; tool in tools/import_chatgpt.py) | AIPD-211 |
+| AIPD-212 | Verification, coding and reliability | Import ChatGPT verification results | 5 | **Must-Must** | Done (Nov. 29; all 14 batches imported with tools/import_chatgpt.py) | AIPD-211 |
 | AIPD-311 | Track B: officeholders and state legislation | Public opinion on AI by party from Gallup and Pew | 5 | **Must-Must** | Done (Nov. 26) | AIPD-211 |
 | AIPD-312 | Track B: officeholders and state legislation | Legislation sourced from the IAPP, NCSL and MultiState trackers | 8 | **Must-Must** | Done (Nov. 26) | AIPD-302 |
 | AIPD-101 | Track A: 2026 Senate candidates | Archive campaign pages before they go offline | 3 | **Must** | In progress (181 pages listed and tooling built; run documents/archive/archive_pages.py and send back archived.csv) | - |
@@ -49,7 +49,7 @@ Built from the project proposal and the dashboard as deployed on Nov. 26, 2026 (
 | AIPD-106 | Track A: 2026 Senate candidates | Measure AI salience per candidate | 8 | **Must** | To do | AIPD-101 |
 | AIPD-108 | Track A: 2026 Senate candidates | Certified election results | 2 | **Must** | In progress (certification tracked; certified figures to be relayed: Michigan now, California after Dec. 11, Texas governor in January) | - |
 | AIPD-109 | Track A: 2026 Senate candidates | Build out Florida | 8 | **Must** | Done (Nov. 27; governor and Senate special races, 14 candidate records, 12 bills and actions, 5 polls) | AIPD-111 |
-| AIPD-201 | Verification, coding and reliability | Raise claims to High confidence from primary sources | 13 | **Must** | To do | AIPD-205 |
+| AIPD-201 | Verification, coding and reliability | Raise claims to High confidence from primary sources | 13 | **Must** | In progress (79 claims at High from the 14 relays; the new races' claims and the remaining Medium claims still to check) | AIPD-205 |
 | AIPD-202 | Verification, coding and reliability | Human review of AI-drafted coding | 8 | **Must** | In progress (review sheet and import tool built; a person now reviews the 184 coded items) | - |
 | AIPD-203 | Verification, coding and reliability | Inter-coder reliability test | 8 | **Must** | In progress (20% blind sample and Krippendorff alpha tool built; needs two coders after AIPD-202) | AIPD-202 |
 | AIPD-204 | Verification, coding and reliability | Codebook version 1.0 | 3 | **Must** | In progress (1.0-rc1 with changelog; frozen as 1.0 after AIPD-202 and AIPD-203) | AIPD-203 |
@@ -130,16 +130,16 @@ Acceptance criteria:
 Note: Done Nov. 26, 2026: 138 claims in 12 batches. Every source site tested (Congress, the four legislatures, NCSL, IAPP, MultiState, Gallup, Pew, AP, NBC, EU and French official sites) was blocked from the cloud environment.
 
 #### AIPD-212: Import ChatGPT verification results
-*Must-Must · 5 points · In progress (batches 01-13 of 14 imported; tool in tools/import_chatgpt.py) · Proposal: §5, §8, §10 item 4 · Depends on: AIPD-211*
+*Must-Must · 5 points · Done (Nov. 29; all 14 batches imported with tools/import_chatgpt.py) · Proposal: §5, §8, §10 item 4 · Depends on: AIPD-211*
 
 As the project owner, I want to paste ChatGPT's answers here and have them applied consistently so that verified claims rise to High confidence and wrong ones are corrected.
 
 Acceptance criteria:
-- [ ] The reply is checked: valid JSON, known ids, a URL for every verified or contradicted claim
-- [ ] Verified from an official, campaign, transcript or election-office source with a verbatim quote and date: High confidence; from news only: Medium
-- [ ] Contradicted: the record is corrected with a new version and note; partly verified or not found: stays Low with the tiny note
-- [ ] The method is recorded on every change ("checked against the primary source with ChatGPT web browsing, relayed by the project owner on [date]") and summarised on the Methodology page
-- [ ] Validator, build, page tests pass; merged and deployed
+- [x] The reply is checked: valid JSON, known ids, a URL for every verified or contradicted claim
+- [x] Verified from an official, campaign, transcript or election-office source with a verbatim quote and date: High confidence; from news only: Medium
+- [x] Contradicted: the record is corrected with a new version and note; partly verified or not found: stays Low with the tiny note
+- [x] The method is recorded on every change ("checked against the primary source with ChatGPT web browsing, relayed by the project owner on [date]") and summarised on the Methodology page
+- [x] Validator, build, page tests pass; merged and deployed
 
 Note: Starts when you paste the first batch of results.
 
@@ -280,7 +280,7 @@ Note: Built Nov. 27: certification tracked per result (Michigan certified Nov. 2
 ### Epic: Verification, coding and reliability
 
 #### AIPD-201: Raise claims to High confidence from primary sources
-*Must · 13 points · To do · Proposal: §5, §10 item 4 · Depends on: AIPD-205*
+*Must · 13 points · In progress (79 claims at High from the 14 relays; the new races' claims and the remaining Medium claims still to check) · Proposal: §5, §10 item 4 · Depends on: AIPD-205*
 
 As a reader, I want key claims checked against their primary source so that I can cite them.
 
