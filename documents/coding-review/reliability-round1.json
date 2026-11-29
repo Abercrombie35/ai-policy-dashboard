@@ -1,0 +1,53 @@
+{
+  "date": "2026-11-29",
+  "coders": 2,
+  "items": 184,
+  "method": "Krippendorff's alpha, nominal. Multi-valued dimensions are scored as one present/absent decision per category and item; policy positions as one decision per question and candidate record (\"none\" when no position). 0.80 or above is conventionally reliable; 0.667-0.80 supports tentative conclusions.",
+  "dimensions": {
+    "regulatoryOrientation": {
+      "label": "Regulatory orientation",
+      "alpha": 0.298,
+      "units": 184
+    },
+    "levelOfGovernment": {
+      "label": "Level of government",
+      "alpha": 0.81,
+      "units": 184
+    },
+    "instruments": {
+      "label": "Policy instruments",
+      "alpha": 0.642,
+      "units": 184
+    },
+    "issueAreas": {
+      "label": "Issue areas",
+      "alpha": 0.785,
+      "units": 184
+    },
+    "specificity": {
+      "label": "Specificity",
+      "alpha": 0.845,
+      "units": 184
+    },
+    "evidenceType": {
+      "label": "Evidence type",
+      "alpha": 0.61,
+      "units": 184
+    },
+    "categories": {
+      "label": "Policy categories",
+      "alpha": 0.858,
+      "units": 184
+    },
+    "stances": {
+      "label": "Policy positions",
+      "alpha": 0.868,
+      "units": 98
+    }
+  },
+  "coderDescription": "The two coders are AI models: the original AI draft and an independent, blind AI recode against the coding guide (Nov. 29, 2026); no person coded.",
+  "sheets": [
+    "documents/coding-review/coders/ai-draft.csv",
+    "documents/coding-review/coders/claude-blind.csv"
+  ]
+}

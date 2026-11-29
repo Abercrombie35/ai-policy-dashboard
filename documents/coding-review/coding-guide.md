@@ -1,4 +1,4 @@
-# Coding guide (decision rules for codebook 1.0-rc1)
+# Coding guide (decision rules; codebook 1.0-rc1, guide revision rc2)
 
 The codebook lists each dimension's categories by label. This guide adds the decision rules a coder (person or model)
 applies to one item: a candidate record (what a candidate said, proposed or did) or a bill (a bill, law or official
@@ -16,8 +16,26 @@ The item's overall stance on regulating AI or data centers.
   approaches, deregulation or faster permitting, or backs preemption mainly to lift burdens on industry.
 - `unclear`: the item does not reveal an orientation (purely descriptive, procedural or mixed without a lean).
 
-A bill or record about one narrow harm (for example deepfakes or child safety) is `balanced` unless it also rejects
-development or argues against regulation generally.
+Decision rules, applied in this order (added in rc2 after the first reliability test, where agreement on this
+dimension was low):
+
+1. **Data centers.** A pause, moratorium or halt on new data centers or their grid connections: `precautionary`.
+   Allowing buildout on conditions (they pay their own power and grid costs, local say over siting, water limits,
+   ending or conditioning tax breaks, job guarantees): `balanced`. Faster permitting, new incentives or treating
+   opposition as a threat to competitiveness: `innovation-first`.
+2. **Preemption.** Supporting preemption to remove a "patchwork" or burdens on industry: `innovation-first`. Supporting
+   a national standard that is itself binding and protective: `balanced`. Opposing preemption or defending states'
+   power to regulate (including votes against a moratorium on state AI laws): `balanced`, or `precautionary` if the
+   item also calls for broad binding rules.
+3. **Broad binding regimes.** Licensing, testing, audits or liability across AI developers, comprehensive risk-based
+   laws (such as the EU AI Act), freezes of powerful AI or public control, with no pro-development framing:
+   `precautionary`.
+4. **One narrow harm.** Rules against one specific harm (deepfakes, child safety, intimate images, use of a person's
+   likeness, AI in a single setting such as insurance claims or therapy): `balanced`.
+5. **Security.** Export controls, chip security or foreign-technology limits: `balanced`.
+6. **Investment and growth.** Public funding, workforce or research programmes framed around growth or
+   competitiveness: `innovation-first`; paired with protections for workers or the public: `balanced`.
+7. **`unclear`** only when the item gives no policy direction at all (a purely factual or procedural note).
 
 ## Level of government (several allowed)
 
@@ -82,11 +100,13 @@ no tool.
 
 What the claim rests on.
 
-- `direct-quote`: the person's own words, quoted, or their own campaign page, post or release in their own words.
-- `reported`: a summary from news or other third-party reports.
+- `direct-quote`: the person's own words carry the claim: their own campaign site, post or release, a transcript or
+  video of them speaking, or a news report whose main point is a quotation from them.
+- `reported`: a summary from news or other third-party reports, including reports with only an incidental quote.
 - `voting-record`: a recorded vote.
-- `bill`: legislation or an official government document: bill text or status, an executive order, an official letter,
-  directive or release.
+- `bill`: legislation or an official government document: bill text or status, an executive order, an official letter
+  or directive, or a release from a government office (a Senate office, a governor, an attorney general) about an
+  official act.
 - `questionnaire`: a response to a questionnaire.
 
 ## Policy categories (several allowed; at least one)

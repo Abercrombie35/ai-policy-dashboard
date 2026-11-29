@@ -399,6 +399,46 @@ def apply_adjudicated(paths, a_path, b_path, date=None):
     print(f'Applied: {changed_items} items changed, {len(log)} codes changed (adjudication-log.csv).')
 
 
+def snapshot(name, initials):
+    """The dataset's current codes as a coder sheet (for alpha against another coder)."""
+    os.makedirs(os.path.join(OUT, 'coders'), exist_ok=True)
+    with open(os.path.join(OUT, 'coders', name), 'w', newline='') as f:
+        w = csv.writer(f)
+        w.writerow(CODER_HEAD)
+        for _, key, rec, _, _ in items():
+            w.writerow([rec['id'], '', ''] + [cell(rec['coding'].get(d['id'])) for d in DIMS]
+                       + [cell(rec.get('categories')), '' if key == 'bills' else stance_cell(rec.get('stances')), initials])
+    print(f'Wrote coders/{name}.')
+
+
+def summary():
+    """src/data/coding-check.json: what the site shows about the automated check."""
+    def dims(path):
+        if not os.path.exists(path):
+            return None
+        r = json.load(open(path))
+        return {k: {'label': v['label'], 'alpha': v['alpha'], 'units': v['units']} for k, v in r['dimensions'].items()}
+    log = list(csv.DictReader(open(os.path.join(OUT, 'adjudication-log.csv'), newline='')))
+    checked = [rec for _, _, rec, _, _ in items() if (rec['coding'].get('check') or {}).get('method') == 'ai-double-coded']
+    r1 = dims(os.path.join(OUT, 'reliability-round1.json'))
+    r2 = dims(os.path.join(OUT, 'reliability-results.json'))
+    gpt = dims(os.path.join(OUT, 'reliability-chatgpt.json'))
+    out = {
+        'date': max(rec['coding']['check']['date'] for rec in checked),
+        'items': len(checked),
+        'itemsChanged': len({row['id'] for row in log}),
+        'codesChanged': len(log),
+        'alpha': r1,
+        'alphaRound2': r2,
+        'chatgpt': ({'items': json.load(open(os.path.join(OUT, 'reliability-chatgpt.json')))['items'],
+                     'summary': '; '.join(f"{v['label'].lower()} {v['alpha']}" for v in gpt.values())} if gpt else None),
+    }
+    with open(os.path.join(D, 'coding-check.json'), 'w') as f:
+        json.dump(out, f, indent=2)
+        f.write('\n')
+    print(f"Wrote src/data/coding-check.json: {out['items']} items checked, {out['itemsChanged']} changed, {out['codesChanged']} codes changed.")
+
+
 def cell(value):
     if value is None:
         return ''
@@ -606,7 +646,9 @@ def alpha(paths, label=None):
     for d in DIMS + [{'id': 'categories', 'label': 'Policy categories', 'multi': True}]:
         dim = d['id']
         multi = d.get('multi', False)
-        values = lambda s, i: parse(dim, s[i].get(dim, '')) if i in s and (s[i].get(dim) or '').strip() else None
+        # A coder who coded the item (specificity filled in) and left a multi-valued cell blank chose "none of these".
+        coded_item = lambda s, i: i in s and (s[i].get('specificity') or '').strip()
+        values = lambda s, i: (parse(dim, s[i].get(dim, '')) if coded_item(s, i) and (multi or (s[i].get(dim) or '').strip()) else None)
         if multi:
             options = sorted(ALLOWED.get(dim, CATS))
             units = []
@@ -657,6 +699,10 @@ if __name__ == '__main__':
         blind()
     elif cmd == 'merge-parts':
         merge_parts(sys.argv[2:])
+    elif cmd == 'snapshot':
+        snapshot(sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else 'FINAL')
+    elif cmd == 'summary':
+        summary()
     elif cmd == 'chatgpt-coding':
         chatgpt_coding_batches()
     elif cmd == 'chatgpt-coding-import':

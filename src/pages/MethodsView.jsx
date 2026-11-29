@@ -60,15 +60,28 @@ function MethodsView() {
           change and its reason is in documents/coding-review/adjudication-log.csv.
         </p>
         <p>
-          Agreement between the draft and the blind recode (Krippendorff's alpha, nominal; 0.80 or above is conventionally
-          reliable, 0.667 to 0.80 supports tentative conclusions):
+          Agreement (Krippendorff's alpha, nominal; 0.80 or above is conventionally reliable, 0.667 to 0.80 supports
+          tentative conclusions). Round 1 compares the draft with the blind recode under the first guide. Where agreement
+          was low, the guide's rules were tightened (regulatory orientation and evidence type), the disagreements were
+          adjudicated under the revised rules, and round 2 compares the final codes with a fresh blind coder on the 20%
+          reliability sample under the revised guide.
         </p>
-        <div className="table-wrap" role="region" aria-label="Agreement between the two AI codings" tabIndex={0}>
+        <div className="table-wrap" role="region" aria-label="Agreement between AI codings" tabIndex={0}>
           <table className="data-table">
-            <thead><tr><th scope="col">Dimension</th><th scope="col">Alpha</th><th scope="col">Items</th></tr></thead>
+            <thead>
+              <tr>
+                <th scope="col">Dimension</th>
+                <th scope="col">Round 1 alpha (all items)</th>
+                <th scope="col">Round 2 alpha (sample)</th>
+              </tr>
+            </thead>
             <tbody>
               {Object.entries(codingCheck.alpha).map(([id, r]) => (
-                <tr key={id}><th scope="row">{r.label}</th><td>{r.alpha ?? 'n/a'}</td><td>{r.units}</td></tr>
+                <tr key={id}>
+                  <th scope="row">{r.label}</th>
+                  <td>{r.alpha ?? 'n/a'} ({r.units} items)</td>
+                  <td>{codingCheck.alphaRound2?.[id] ? `${codingCheck.alphaRound2[id].alpha ?? 'n/a'} (${codingCheck.alphaRound2[id].units} items)` : 'n/a'}</td>
+                </tr>
               ))}
             </tbody>
           </table>
