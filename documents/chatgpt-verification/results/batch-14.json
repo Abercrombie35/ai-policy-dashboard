@@ -1,0 +1,404 @@
+[
+  {
+    "id": "tx-89r-sb6",
+    "verdict": "verified",
+    "source_type": "official",
+    "source_url": "https://capitol.texas.gov/tlodocs/89R/analysis/html/SB00006F.htm",
+    "source_title": "SB 6 — Enrolled bill analysis",
+    "source_date": null,
+    "exact_quote": "",
+    "corrections": [],
+    "not_confirmed": [],
+    "notes": "The enrolled analysis confirms large-load interconnection and emergency-curtailment provisions, and the official history confirms King’s authorship and June 20 signing with immediate effect: https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB6"
+  },
+  {
+    "id": "tx-89r-sb1964",
+    "verdict": "verified",
+    "source_type": "official",
+    "source_url": "https://capitol.texas.gov/tlodocs/89R/analysis/html/SB01964F.htm",
+    "source_title": "SB 1964 — Enrolled bill analysis",
+    "source_date": null,
+    "exact_quote": "Requires DIR to establish and administer a program to support eligible entities",
+    "corrections": [],
+    "not_confirmed": [],
+    "notes": "The analysis confirms public-sector AI standards and supervised testing, while the history confirms Parker’s bill was signed June 20 and effective September 1, 2025: https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB1964"
+  },
+  {
+    "id": "tx-89r-sb20",
+    "verdict": "partly-verified",
+    "source_type": "official",
+    "source_url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB20",
+    "source_title": "History for 89(R) SB 20 by Flores",
+    "source_date": "2025-06-20",
+    "exact_quote": "Effective on 9/1/25",
+    "corrections": [],
+    "not_confirmed": [
+      "The complete offense definitions and short title against readable enrolled text."
+    ],
+    "notes": "The official history confirms Flores’s authorship and June 20 signing, but the supplied enrolled-text URL failed to open."
+  },
+  {
+    "id": "tx-89r-hb581",
+    "verdict": "partly-verified",
+    "source_type": "official",
+    "source_url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/HB00581F.htm",
+    "source_title": "89(R) HB 581 — Enrolled version",
+    "source_date": null,
+    "exact_quote": "This Act takes effect September 1, 2025.",
+    "corrections": [],
+    "not_confirmed": [
+      "June 20 signing and González’s sponsorship from an opened individual history."
+    ],
+    "notes": "The enacted text establishes liability relating to AI-generated sexual material harmful to minors, with definitions and conditions that should accompany any detailed description."
+  },
+  {
+    "id": "tx-89r-sb441",
+    "verdict": "verified",
+    "source_type": "official",
+    "source_url": "https://capitol.texas.gov/tlodocs/89R/analysis/html/SB00441F.htm",
+    "source_title": "SB 441 — Enrolled bill analysis",
+    "source_date": null,
+    "exact_quote": "without the effective consent of the person appearing to be depicted",
+    "corrections": [],
+    "not_confirmed": [],
+    "notes": "The analysis confirms expanded criminal and civil treatment of artificial intimate imagery, and the history confirms Hinojosa’s bill was signed June 20, effective September 1: https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB441"
+  },
+  {
+    "id": "tx-90r-sb338",
+    "verdict": "partly-verified",
+    "source_type": "official",
+    "source_url": "https://capitol.texas.gov/tlodocs/90R/billtext/pdf/SB00338I.pdf",
+    "source_title": "90(R) SB 338 — Introduced version",
+    "source_date": null,
+    "exact_quote": "relating to data centers.",
+    "corrections": [],
+    "not_confirmed": [
+      "November 12 filing date and latest status from an opened history.",
+      "Every cooling, reporting, disconnection and cleanup condition in the lengthy proposal."
+    ],
+    "notes": "The primary introduced bill contains data-center cooling and tax-incentive amendments, but the individual history did not supply usable content."
+  },
+  {
+    "id": "mi-hb4668",
+    "verdict": "partly-verified",
+    "source_type": "official",
+    "source_url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-4668",
+    "source_title": "House Bill 4668 of 2025",
+    "source_date": "2026-03-19",
+    "exact_quote": "re-referred to Committee on Communications and Technology",
+    "corrections": [
+      {
+        "field": "committee status",
+        "correct": "The last recorded referral is to Communications and Technology on March 19, 2026.",
+        "evidence": "The official history contains no May referral to Rules."
+      }
+    ],
+    "not_confirmed": [
+      "All safety-protocol, audit and whistleblower provisions against the full operative text."
+    ],
+    "notes": "The official record confirms Sarah Lightner introduced the bill June 24, 2025 and it remains in committee."
+  },
+  {
+    "id": "mi-hb5899",
+    "verdict": "partly-verified",
+    "source_type": "official",
+    "source_url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-5899",
+    "source_title": "House Bill 5899 of 2026",
+    "source_date": "2026-05-19",
+    "exact_quote": "reported with recommendation for referral to Committee on Rules",
+    "corrections": [
+      {
+        "field": "committee status",
+        "correct": "The House concurred in referral to Rules on May 19, 2026.",
+        "evidence": "The official history records the recommendation and concurrence."
+      }
+    ],
+    "not_confirmed": [
+      "The three-member board and every confidentiality and human-review condition against full bill text."
+    ],
+    "notes": "The history confirms Jaime Greene’s April 23 introduction and resolves the uncertainty about its committee movement."
+  },
+  {
+    "id": "mi-hb4536-4537",
+    "verdict": "partly-verified",
+    "source_type": "official",
+    "source_url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-4536",
+    "source_title": "House Bill 4536 of 2025",
+    "source_date": "2026-03-19",
+    "exact_quote": "re-referred to Committee on Communications and Technology",
+    "corrections": [],
+    "not_confirmed": [
+      "HB 4537’s current status and full companion scope.",
+      "The precise operative restrictions and exceptions in both bills."
+    ],
+    "notes": "The official HB 4536 history confirms Rheingans’s authorship and current committee referral, while the companion page and supplied text did not open."
+  },
+  {
+    "id": "mi-sb761-763",
+    "verdict": "partly-verified",
+    "source_type": "official",
+    "source_url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-SB-0761",
+    "source_title": "Senate Bill 761 of 2025",
+    "source_date": "2025-12-18",
+    "exact_quote": "REFERRED TO COMMITTEE ON ENERGY AND ENVIRONMENT",
+    "corrections": [],
+    "not_confirmed": [
+      "The exact two-million-gallon threshold and all reporting and cost-allocation provisions against bill text."
+    ],
+    "notes": "All three official histories confirm December 18 introduction and committee referral, with Bayer, Shink and Geiss as their respective authors: https://legislature.mi.gov/Bills/Bill?ObjectName=2025-SB-0762 and https://legislature.mi.gov/Bills/Bill?ObjectName=2025-SB-0763"
+  },
+  {
+    "id": "mi-sb1046-1051",
+    "verdict": "partly-verified",
+    "source_type": "official",
+    "source_url": "https://senatedems.com/camilleri/2026/06/18/democratic-legislators-aim-to-hold-large-scale-data-centers-accountable-protect-michiganders-and-environment/",
+    "source_title": "Democratic Legislators Aim to Hold Large-Scale Data Centers Accountable, Protect Michiganders and Environment",
+    "source_date": "2026-06-18",
+    "exact_quote": "",
+    "corrections": [],
+    "not_confirmed": [
+      "Every numeric threshold and exception against operative bill text.",
+      "The meaning of anomalous September 10 history entries listing Veronica Klinefelt on SB 1048 and SB 1050."
+    ],
+    "notes": "The official announcement supports the package’s substance, and all six bill histories retain Energy and Environment referrals without passage recorded."
+  },
+  {
+    "id": "mi-hb6135-6142",
+    "verdict": "partly-verified",
+    "source_type": "official",
+    "source_url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6135",
+    "source_title": "House Bill 6135 of 2026",
+    "source_date": "2026-06-25",
+    "exact_quote": "referred to Committee on Government Operations",
+    "corrections": [
+      {
+        "field": "authors",
+        "correct": "The eight bills have separate authors: Andrews, Wooden, Grant, Jason Morgan, Scott, Foreman, Farhat and Rheingans.",
+        "evidence": "The individual official histories identify those introducers for HB 6135 through HB 6142, respectively."
+      }
+    ],
+    "not_confirmed": [
+      "Every described cooling, noise, labor, agreement and financial-assurance provision against full bill text."
+    ],
+    "notes": "All eight official histories confirm June 25 introduction and Government Operations referral, with no subsequent passage recorded."
+  },
+  {
+    "id": "ct-2025-sb1295",
+    "verdict": "not-found",
+    "source_type": "official",
+    "source_url": "https://www.cga.ct.gov/2025/act/Pa/pdf/2025PA-00113-R00SB-01295-PA.PDF",
+    "source_title": "Public Act 25-113 — SB 1295",
+    "source_date": null,
+    "exact_quote": "",
+    "corrections": [],
+    "not_confirmed": [
+      "The signing date, author list and current statutory provisions.",
+      "Which provisions take effect July 1, 2026.",
+      "The precise automated-decision, profiling-assessment and disclosure changes."
+    ],
+    "notes": "Both the supplied host and the alternative official enacted-text URL failed to provide readable content."
+  },
+  {
+    "id": "ct-2026-sb4",
+    "verdict": "partly-verified",
+    "source_type": "official",
+    "source_url": "https://portal.ct.gov/ag/press-releases/2026-press-releases/rights-and-requirements-related-to-new-and-updated-privacy-laws",
+    "source_title": "Rights and Requirements Related to New and Updated Privacy Laws",
+    "source_date": null,
+    "exact_quote": "Connecticut enacted Public Act 26-64 (“SB4”) in May of this year",
+    "corrections": [],
+    "not_confirmed": [
+      "The complete sponsor list.",
+      "Every restriction, exception and commencement date against enacted statutory text."
+    ],
+    "notes": "The Attorney General confirms expanded privacy rights beginning October 1, and the Governor’s notification confirms the May 27 signature: https://portal.ct.gov/governor/-/media/office-of-the-governor/bill-notifications/2026/bill-notification-2026-11.pdf?rev=ad8315ea7f1a4afda0d85c5c1f828d33"
+  },
+  {
+    "id": "ct-2026-hb5312",
+    "verdict": "partly-verified",
+    "source_type": "official",
+    "source_url": "https://portal.ct.gov/governor/-/media/office-of-the-governor/bill-notifications/2026/bill-notification-2026-10.pdf",
+    "source_title": "Governor’s Bill Notification 2026-10",
+    "source_date": "2026-05-26",
+    "exact_quote": "Governor Lamont signed the following legislation of the 2026 Regular Session on May 26:",
+    "corrections": [],
+    "not_confirmed": [
+      "The civil remedy, 48-hour removal procedure, penalties and effective date against enacted text.",
+      "The full sponsor list."
+    ],
+    "notes": "The official notification lists HB 5312 as Public Act 26-55, but both enacted-text hosts failed to open."
+  },
+  {
+    "id": "ct-2026-hb5469",
+    "verdict": "not-found",
+    "source_type": "official",
+    "source_url": "https://www.cga.ct.gov/2026/JFR/H/PDF/2026HB-05469-R00ET-JFR.PDF",
+    "source_title": "Energy and Technology Committee report on HB 5469",
+    "source_date": null,
+    "exact_quote": "",
+    "corrections": [],
+    "not_confirmed": [
+      "March 19 committee approval and final failure date.",
+      "The 50 MW threshold.",
+      "Colocated or off-grid supply requirements.",
+      "The April 1, 2027 tariff-filing deadline."
+    ],
+    "notes": "Repeated attempts to open the committee report and official bill-history PDF failed."
+  },
+  {
+    "id": "ca-2026-sb1119",
+    "verdict": "partly-verified",
+    "source_type": "official",
+    "source_url": "https://www.gov.ca.gov/2026/09/10/governor-newsom-signs-the-strongest-child-safety-chatbot-and-social-media-laws-in-the-nation/",
+    "source_title": "Governor Newsom signs the strongest child safety chatbot and social media laws in the nation",
+    "source_date": "2026-09-10",
+    "exact_quote": "independent child safety audits and annual risk assessments",
+    "corrections": [],
+    "not_confirmed": [
+      "The private right of action’s exact scope.",
+      "The complete author and coauthor list."
+    ],
+    "notes": "The official signing release confirms Adam’s Law, crisis protocols, parental controls and notifications when children disable safeguards."
+  },
+  {
+    "id": "ca-2025-ab316",
+    "verdict": "partly-verified",
+    "source_type": "official",
+    "source_url": "https://krell.asmdc.org/press-releases/20251013-governor-signs-bill-will-help-ensure-accountability-ai-harm",
+    "source_title": "Governor signs bill that will help ensure accountability for AI harm",
+    "source_date": "2025-10-13",
+    "exact_quote": "from asserting as a defense that the artificial intelligence autonomously caused harm to the plaintiff",
+    "corrections": [],
+    "not_confirmed": [
+      "January 1, 2026 commencement against the enacted statutory text."
+    ],
+    "notes": "Krell’s official announcement confirms her authorship, signature and the prohibition on the specified autonomous-AI defense."
+  },
+  {
+    "id": "ca-2025-ab621",
+    "verdict": "partly-verified",
+    "source_type": "official",
+    "source_url": "https://www.gov.ca.gov/2025/10/13/governor-newsom-signs-bills-to-further-strengthen-californias-leadership-in-protecting-children-online",
+    "source_title": "Governor Newsom signs bills to further strengthen California’s leadership in protecting children online",
+    "source_date": "2025-10-13",
+    "exact_quote": "",
+    "corrections": [],
+    "not_confirmed": [
+      "The exact knowledge and recklessness standards.",
+      "The scope of claims for minors and against service providers."
+    ],
+    "notes": "The official signing announcement confirms the child-protection package and expanded deepfake accountability, while full statutory liability conditions remain unverified."
+  },
+  {
+    "id": "ca-2025-sb524",
+    "verdict": "partly-verified",
+    "source_type": "official",
+    "source_url": "https://sd07.senate.ca.gov/news/governor-signs-bill-requiring-law-enforcement-disclose-use-ai-police-reports",
+    "source_title": "Governor Signs Bill Requiring Law Enforcement to Disclose Use of AI in Police Reports",
+    "source_date": "2025-10-13",
+    "exact_quote": "requiring law enforcement agencies to disclose when Artificial Intelligence (AI) is used",
+    "corrections": [
+      {
+        "field": "author’s party",
+        "correct": "Jesse Arreguín, Democrat.",
+        "evidence": "His official announcement identifies him as D-Oakland."
+      }
+    ],
+    "not_confirmed": [
+      "The each-page and draft-report wording against enacted text.",
+      "January 1 commencement against enacted text."
+    ],
+    "notes": "The announcement confirms signing, AI-use disclosure and retention of the first draft for as long as the final report."
+  },
+  {
+    "id": "ca-2025-ab93",
+    "verdict": "verified",
+    "source_type": "official",
+    "source_url": "https://www.gov.ca.gov/2025/10/11/governor-newsom-issues-legislative-update-10-11-25/",
+    "source_title": "Governor Newsom issues legislative update 10.11.25",
+    "source_date": "2025-10-11",
+    "exact_quote": "AB 93 by Assemblymember Diane Papan (D-San Mateo) – Water resources: data centers.",
+    "corrections": [
+      {
+        "field": "date distinction",
+        "correct": "October 11 was the veto date; October 14 was Papan’s response publication.",
+        "evidence": "The Governor’s October 11 veto list and Papan’s October 14 statement establish the distinction."
+      }
+    ],
+    "not_confirmed": [],
+    "notes": "Papan’s opened statement confirms the proposed water-use reporting and discusses the Governor’s objection: https://papan.asmdc.org/press-releases/20251014-governor-vetoes-papan-bill-track-data-center-water-use"
+  },
+  {
+    "id": "us-s3062-guard-act",
+    "verdict": "partly-verified",
+    "source_type": "official",
+    "source_url": "https://www.hawley.senate.gov/senator-hawleys-guard-act-to-protect-kids-from-ai-chatbots-passes-committee-unanimously/",
+    "source_title": "Senator Hawley’s GUARD Act to Protect Kids from AI Chatbots Passes Committee Unanimously",
+    "source_date": "2026-04-30",
+    "exact_quote": "Ban AI companies from providing AI companions that simulate interpersonal relationships or emotional interactions to minors",
+    "corrections": [],
+    "not_confirmed": [
+      "Current floor status as of November 26.",
+      "Every criminal-liability element against the reported bill text."
+    ],
+    "notes": "Hawley’s official announcement confirms unanimous committee approval and the age-verification, disclosure and child-protection approach."
+  },
+  {
+    "id": "us-s4591-no-fakes-act",
+    "verdict": "partly-verified",
+    "source_type": "official",
+    "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119s4591rs/pdf/BILLS-119s4591rs.pdf",
+    "source_title": "S. 4591 — NO FAKES Act of 2026, reported Senate text",
+    "source_date": "2026-06-24",
+    "exact_quote": "NO FAKES Act of 2026",
+    "corrections": [
+      {
+        "field": "formal reporting date",
+        "correct": "The reported-text cover is dated June 24, 2026.",
+        "evidence": "The primary bill distinguishes its May 20 introduction from the June 24 reported version; a June 18 committee vote could precede formal reporting."
+      }
+    ],
+    "not_confirmed": [
+      "The June 18 committee vote and unanimity.",
+      "H.R. 8915’s sponsors and companion relationship.",
+      "Cruz’s October objection and latest floor status."
+    ],
+    "notes": "The reported primary text confirms a federal digital-replica rights proposal, while the procedural assertions require separate records."
+  },
+  {
+    "id": "us-hr9925-frontier-act",
+    "verdict": "partly-verified",
+    "source_type": "official",
+    "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9925ih/pdf/BILLS-119hr9925ih.pdf",
+    "source_title": "H.R. 9925 — FRONTIER Act, introduced House text",
+    "source_date": "2026-07-23",
+    "exact_quote": "JULY 23, 2026",
+    "corrections": [
+      {
+        "field": "introduction date",
+        "correct": "July 23, 2026.",
+        "evidence": "The primary introduced-text cover resolves the conflicting September summary."
+      }
+    ],
+    "not_confirmed": [
+      "Current committee status as of November 26.",
+      "Every tier, audit condition and national-preemption provision against the complete proposal."
+    ],
+    "notes": "The primary text and Obernolte’s official announcement confirm the bipartisan frontier-AI transparency and oversight proposal."
+  },
+  {
+    "id": "us-s4213",
+    "verdict": "partly-verified",
+    "source_type": "official",
+    "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119s4213is/pdf/BILLS-119s4213is.pdf",
+    "source_title": "S. 4213 — Data Center Water and Energy Transparency Act of 2026",
+    "source_date": "2026-03-25",
+    "exact_quote": "REPORT TO STATE",
+    "corrections": [],
+    "not_confirmed": [
+      "Current committee status as of November 26.",
+      "All enforcement conditions and agency responsibilities against the complete text."
+    ],
+    "notes": "The introduced primary text and Durbin’s official announcement confirm March 25 introduction and the proposed energy-and-water reporting framework."
+  }
+]

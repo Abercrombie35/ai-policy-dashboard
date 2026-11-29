@@ -3634,7 +3634,7 @@
         "url": "https://capitol.texas.gov/tlodocs/89R/analysis/html/SB00006F.htm"
       },
       "publishedDate": null,
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-11-29",
       "confidence": "medium",
       "coding": {
         "regulatoryOrientation": "balanced",
@@ -3656,14 +3656,20 @@
           "url": "https://www.multistate.us/insider/2026/10/13/state-lawmakers-look-to-behind-the-meter-policies-for-data-centers"
         }
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-26",
           "note": "Found through the IAPP, NCSL and MultiState trackers (or reports citing them) by web search on 2026-11-26 and checked against the legislature's own record where a search result showed it; the pages themselves could not be opened from the build environment. Summary written by the project. Coding and categories by an AI model, not reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 14): confirmed, Medium confidence. Confirmed on the enrolled bill analysis and Texas Legislature Online: Sen. Phil King's SB 6 sets large-load interconnection and emergency-curtailment rules and was signed June 20, 2025, effective immediately. No line was quoted, so Medium."
         }
-      ]
+      ],
+      "statusNote": "Signed June 20, 2025; effective immediately."
     },
     {
       "id": "tx-89r-sb1964",
@@ -3697,8 +3703,8 @@
         "url": "https://capitol.texas.gov/tlodocs/89R/analysis/html/SB01964F.htm"
       },
       "publishedDate": null,
-      "lastVerified": "2026-11-26",
-      "confidence": "medium",
+      "lastVerified": "2026-11-29",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
@@ -3723,14 +3729,20 @@
           "url": "https://www.ncsl.org/technology-and-communication/artificial-intelligence-2025-legislation"
         }
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-26",
           "note": "Found through the IAPP, NCSL and MultiState trackers (or reports citing them) by web search on 2026-11-26 and checked against the legislature's own record where a search result showed it; the pages themselves could not be opened from the build environment. Summary written by the project. Coding and categories by an AI model, not reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 14): confirmed, High confidence. Confirmed on the enrolled bill analysis (\"Requires DIR to establish and administer a program to support eligible entities\") and the bill history: Sen. Tan Parker's SB 1964 was signed June 20, 2025, effective Sept. 1, 2025."
         }
-      ]
+      ],
+      "statusNote": "Signed June 20, 2025; effective Sept. 1, 2025."
     },
     {
       "id": "tx-89r-sb20",
@@ -3754,11 +3766,11 @@
       "summary": "Creates criminal offenses for possessing, promoting or viewing obscene visual material, including AI-generated or computer-generated images, that appears to depict a child.",
       "labelType": "source-summary",
       "source": {
-        "title": "Texas Legislature: SB 20 enrolled text",
-        "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB00020F.HTM"
+        "title": "Texas Legislature Online: SB 20 history",
+        "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB20"
       },
       "publishedDate": null,
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-11-29",
       "confidence": "medium",
       "coding": {
         "regulatoryOrientation": "precautionary",
@@ -3782,14 +3794,20 @@
           "url": "https://www.ncsl.org/technology-and-communication/artificial-intelligence-2025-legislation"
         }
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-26",
           "note": "Found through the IAPP, NCSL and MultiState trackers (or reports citing them) by web search on 2026-11-26 and checked against the legislature's own record where a search result showed it; the pages themselves could not be opened from the build environment. Summary written by the project. Coding and categories by an AI model, not reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 14): confirmed, Medium confidence. Confirmed on Texas Legislature Online: Sen. Pete Flores's SB 20 was signed June 20, 2025, \"Effective on 9/1/25\". The enrolled text would not open, so the offense definitions and short title were not checked (Medium)."
         }
-      ]
+      ],
+      "statusNote": "Signed June 20, 2025; effective Sept. 1, 2025."
     },
     {
       "id": "tx-89r-hb581",
@@ -3819,8 +3837,8 @@
         "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/HB00581F.htm"
       },
       "publishedDate": null,
-      "lastVerified": "2026-11-26",
-      "confidence": "medium",
+      "lastVerified": "2026-11-29",
+      "confidence": "low",
       "coding": {
         "regulatoryOrientation": "precautionary",
         "levelOfGovernment": [
@@ -3844,12 +3862,17 @@
           "url": "https://www.ncsl.org/technology-and-communication/artificial-intelligence-2025-legislation"
         }
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-26",
           "note": "Found through the IAPP, NCSL and MultiState trackers (or reports citing them) by web search on 2026-11-26 and checked against the legislature's own record where a search result showed it; the pages themselves could not be opened from the build environment. Summary written by the project. Coding and categories by an AI model, not reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 14): partly confirmed, Low confidence. Partly confirmed: the enacted text confirms liability for AI tools used to create sexual material harmful to minors, effective Sept. 1, 2025, with definitions and conditions. Rep. Mary González's sponsorship and the June 20 signing were not checked on the bill history."
         }
       ]
     },
@@ -3879,8 +3902,8 @@
         "url": "https://capitol.texas.gov/tlodocs/89R/analysis/html/SB00441F.htm"
       },
       "publishedDate": null,
-      "lastVerified": "2026-11-26",
-      "confidence": "medium",
+      "lastVerified": "2026-11-29",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "precautionary",
         "levelOfGovernment": [
@@ -3903,14 +3926,20 @@
           "url": "https://www.ncsl.org/technology-and-communication/artificial-intelligence-2025-legislation"
         }
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-26",
           "note": "Found through the IAPP, NCSL and MultiState trackers (or reports citing them) by web search on 2026-11-26 and checked against the legislature's own record where a search result showed it; the pages themselves could not be opened from the build environment. Summary written by the project. Coding and categories by an AI model, not reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 14): confirmed, High confidence. Confirmed on the enrolled bill analysis (\"without the effective consent of the person appearing to be depicted\") and the bill history: Sen. Juan \"Chuy\" Hinojosa's SB 441 was signed June 20, 2025, effective Sept. 1, 2025."
         }
-      ]
+      ],
+      "statusNote": "Signed June 20, 2025; effective Sept. 1, 2025."
     },
     {
       "id": "tx-90r-sb338",
@@ -3940,8 +3969,8 @@
         "url": "https://capitol.texas.gov/tlodocs/90R/billtext/pdf/SB00338I.pdf"
       },
       "publishedDate": null,
-      "lastVerified": "2026-11-26",
-      "confidence": "medium",
+      "lastVerified": "2026-11-29",
+      "confidence": "low",
       "coding": {
         "regulatoryOrientation": "precautionary",
         "levelOfGovernment": [
@@ -3957,12 +3986,17 @@
         "reviewed": false
       },
       "trackers": [],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-26",
           "note": "Found through the IAPP, NCSL and MultiState trackers (or reports citing them) by web search on 2026-11-26 and checked against the legislature's own record where a search result showed it; the pages themselves could not be opened from the build environment. Summary written by the project. Coding and categories by an AI model, not reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 14): partly confirmed, Low confidence. Partly confirmed: the introduced text (\"relating to data centers\") contains the cooling and tax-incentive provisions. The Nov. 12 filing date, status and every condition in the long bill were not checked; the bill history gave no usable content."
         }
       ]
     },
@@ -3982,18 +4016,18 @@
       ],
       "status": "in-committee",
       "statusDate": "2026-03-19",
-      "statusNote": "In committee; one record suggests it moved to the Rules committee in May 2026 (to verify).",
+      "statusNote": "Introduced June 24, 2025; re-referred to the Committee on Communications and Technology on Mar. 19, 2026; no later action.",
       "categories": [
         "ai-frontier-safety"
       ],
       "summary": "Would require large AI developers to adopt and publish safety protocols, run risk assessments and third-party audits, and protect whistleblowers, with civil penalties for violations.",
       "labelType": "source-summary",
       "source": {
-        "title": "Michigan Legislature: HB 4668 as introduced",
-        "url": "https://capitol.legislature.mi.gov/documents/2025-2026/billintroduced/House/htm/2025-HIB-4668.htm"
+        "title": "Michigan Legislature: House Bill 4668 of 2025",
+        "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-4668"
       },
       "publishedDate": null,
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-11-29",
       "confidence": "medium",
       "coding": {
         "regulatoryOrientation": "precautionary",
@@ -4022,12 +4056,17 @@
           "url": "https://www.ncsl.org/technology-and-communication/artificial-intelligence-2025-legislation"
         }
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-26",
           "note": "Found through the IAPP, NCSL and MultiState trackers (or reports citing them) by web search on 2026-11-26 and checked against the legislature's own record where a search result showed it; the pages themselves could not be opened from the build environment. Summary written by the project. Coding and categories by an AI model, not reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 14): corrected, Medium confidence. Corrected on the legislature's record: Rep. Sarah Lightner introduced HB 4668 on June 24, 2025, and its last action is re-referral to the Committee on Communications and Technology on Mar. 19, 2026; there was no May referral to Rules. The safety-protocol, audit and whistleblower provisions were not checked against the full text (Medium)."
         }
       ]
     },
@@ -4046,19 +4085,19 @@
         }
       ],
       "status": "in-committee",
-      "statusDate": "2026-05",
-      "statusNote": "In committee; sources differ on how far it has moved.",
+      "statusDate": "2026-05-19",
+      "statusNote": "Introduced Apr. 23, 2026; referred to the Committee on Rules on May 19, 2026.",
       "categories": [
         "ai-innovation"
       ],
       "summary": "Would have the Department of Technology, Management and Budget run a generative AI pilot program for state agencies, overseen by a three-member board, with limits on entering confidential data and human review of AI outputs.",
       "labelType": "source-summary",
       "source": {
-        "title": "MichiganVotes: 2026 House Bill 5899",
-        "url": "https://www.michiganvotes.org/legislation/2026/house/bill-5899"
+        "title": "Michigan Legislature: House Bill 5899 of 2026",
+        "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-5899"
       },
       "publishedDate": null,
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-11-29",
       "confidence": "medium",
       "coding": {
         "regulatoryOrientation": "balanced",
@@ -4077,12 +4116,17 @@
         "reviewed": false
       },
       "trackers": [],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-26",
           "note": "Found through the IAPP, NCSL and MultiState trackers (or reports citing them) by web search on 2026-11-26 and checked against the legislature's own record where a search result showed it; the pages themselves could not be opened from the build environment. Summary written by the project. Coding and categories by an AI model, not reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 14): corrected, Medium confidence. Corrected on the legislature's record: Rep. Jaime Greene introduced HB 5899 on Apr. 23, 2026; it was reported with a recommendation for referral to the Committee on Rules, and the House concurred on May 19, 2026. The board and the confidentiality and human-review conditions were not checked against the full text (Medium)."
         }
       ]
     },
@@ -4108,11 +4152,11 @@
       "summary": "Would bar health insurers from denying, modifying or delaying claims based on a review using artificial intelligence; companion HB 4537 applies similar limits to the state health department and its contracted health plans.",
       "labelType": "source-summary",
       "source": {
-        "title": "Michigan Legislature: HB 4536 as introduced",
-        "url": "https://capitol.legislature.mi.gov/documents/2025-2026/billintroduced/House/htm/2025-HIB-4536.htm"
+        "title": "Michigan Legislature: House Bill 4536 of 2025",
+        "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-4536"
       },
       "publishedDate": null,
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-11-29",
       "confidence": "medium",
       "coding": {
         "regulatoryOrientation": "precautionary",
@@ -4132,14 +4176,20 @@
         "reviewed": false
       },
       "trackers": [],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-26",
           "note": "Found through the IAPP, NCSL and MultiState trackers (or reports citing them) by web search on 2026-11-26 and checked against the legislature's own record where a search result showed it; the pages themselves could not be opened from the build environment. Summary written by the project. Coding and categories by an AI model, not reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 14): confirmed, Medium confidence. Confirmed on the legislature's record for HB 4536: Rep. Carrie Rheingans's bill was re-referred to the Committee on Communications and Technology on Mar. 19, 2026. HB 4537's status and both bills' exact restrictions were not checked (Medium)."
         }
-      ]
+      ],
+      "statusNote": "HB 4536 re-referred to the Committee on Communications and Technology on Mar. 19, 2026."
     },
     {
       "id": "mi-sb761-763",
@@ -4177,11 +4227,11 @@
       "summary": "Would deny water withdrawal permits to users consuming 2 million gallons a day or more (SB 761), require annual state reports on data center energy and water use (SB 762), and bar water utilities from passing data center infrastructure costs to residential customers (SB 763).",
       "labelType": "source-summary",
       "source": {
-        "title": "MichiganVotes: 2025 Senate Bill 761",
-        "url": "https://www.michiganvotes.org/legislation/2025/senate/bill-761"
+        "title": "Michigan Legislature: Senate Bill 761 of 2025",
+        "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-SB-0761"
       },
       "publishedDate": null,
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-11-29",
       "confidence": "medium",
       "coding": {
         "regulatoryOrientation": "precautionary",
@@ -4200,14 +4250,20 @@
         "reviewed": false
       },
       "trackers": [],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-26",
           "note": "Found through the IAPP, NCSL and MultiState trackers (or reports citing them) by web search on 2026-11-26 and checked against the legislature's own record where a search result showed it; the pages themselves could not be opened from the build environment. Summary written by the project. Coding and categories by an AI model, not reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 14): confirmed, Medium confidence. Confirmed on the legislature's records: SB 761 (Bayer), SB 762 (Shink) and SB 763 (Geiss) were introduced Dec. 18, 2025 and referred to the Committee on Energy and Environment. The 2-million-gallon threshold and the reporting and cost provisions were not checked against the text (Medium)."
         }
-      ]
+      ],
+      "statusNote": "Introduced Dec. 18, 2025 and referred to the Committee on Energy and Environment."
     },
     {
       "id": "mi-sb1046-1051",
@@ -4257,7 +4313,7 @@
         "url": "https://senatedems.com/camilleri/?p=2070"
       },
       "publishedDate": null,
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-11-29",
       "confidence": "medium",
       "coding": {
         "regulatoryOrientation": "precautionary",
@@ -4281,14 +4337,20 @@
           "url": "https://www.multistate.us/insider/2026/7/15/michigan-data-center-legislation-targets-energy-use-and-community-benefits"
         }
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-26",
           "note": "Found through the IAPP, NCSL and MultiState trackers (or reports citing them) by web search on 2026-11-26 and checked against the legislature's own record where a search result showed it; the pages themselves could not be opened from the build environment. Summary written by the project. Coding and categories by an AI model, not reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 14): confirmed, Medium confidence. Confirmed in the Senate Democrats' June 18, 2026 announcement, and all six bill histories show them referred to the Committee on Energy and Environment with no passage. The numeric thresholds were not checked against the text, and odd Sept. 10 entries list Sen. Veronica Klinefelt on SB 1048 and SB 1050 (Medium)."
         }
-      ]
+      ],
+      "statusNote": "Referred to the Committee on Energy and Environment; no passage recorded."
     },
     {
       "id": "mi-hb6135-6142",
@@ -4300,11 +4362,23 @@
         {
           "name": "Joey Andrews",
           "party": "Democratic",
-          "role": "package lead",
+          "role": "HB 6135",
+          "linkedCandidateId": null
+        },
+        {
+          "name": "Jason Morgan",
+          "party": "Democratic",
+          "role": "HB 6138",
+          "linkedCandidateId": null
+        },
+        {
+          "name": "Carrie Rheingans",
+          "party": "Democratic",
+          "role": "HB 6142",
           "linkedCandidateId": null
         }
       ],
-      "sponsorsNote": "Package led by Rep. Joey Andrews; other sponsors to add.",
+      "sponsorsNote": "HB 6136, 6137 and 6139-6141 are by Reps. Wooden, Grant, Scott, Foreman and Farhat (first names not shown in the record checked).",
       "status": "in-committee",
       "statusDate": "2026-06-25",
       "categories": [
@@ -4317,11 +4391,11 @@
       "summary": "Would create a large-load rate class for data centers (HB 6135), require closed-loop cooling or municipal water (HB 6138, 'Data Center Water Regulation Act'), require community benefit agreements (HB 6137), noise reports (HB 6139), limits on NDAs (HB 6140), labor standards (HB 6141) and decommissioning plans with financial assurance (HB 6142).",
       "labelType": "source-summary",
       "source": {
-        "title": "Michigan Advance: Michigan House Democrats pitch transparency, community benefit requirements for data centers (June 26, 2026)",
-        "url": "https://michiganadvance.com/2026/06/26/michigan-house-democrats-pitch-transparency-community-benefit-requirements-for-data-centers/"
+        "title": "Michigan Legislature: House Bill 6135 of 2026",
+        "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6135"
       },
       "publishedDate": null,
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-11-29",
       "confidence": "medium",
       "coding": {
         "regulatoryOrientation": "precautionary",
@@ -4345,14 +4419,20 @@
           "url": "https://www.multistate.us/insider/2026/7/15/michigan-data-center-legislation-targets-energy-use-and-community-benefits"
         }
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-26",
           "note": "Found through the IAPP, NCSL and MultiState trackers (or reports citing them) by web search on 2026-11-26 and checked against the legislature's own record where a search result showed it; the pages themselves could not be opened from the build environment. Summary written by the project. Coding and categories by an AI model, not reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 14): corrected, Medium confidence. Corrected on the legislature's records: all eight bills were introduced June 25, 2026 and referred to the Committee on Government Operations, each with its own author (Andrews, Wooden, Grant, Jason Morgan, Scott, Foreman, Farhat and Rheingans for HB 6135-6142). The provisions were not checked against the text (Medium)."
         }
-      ]
+      ],
+      "statusNote": "Introduced June 25, 2026 and referred to the Committee on Government Operations; no later action."
     },
     {
       "id": "ct-2025-sb1295",
@@ -4375,8 +4455,8 @@
         "url": "https://prdext3.cga.ct.gov/2025/act/Pa/pdf/2025PA-00113-R00SB-01295-PA.PDF"
       },
       "publishedDate": null,
-      "lastVerified": "2026-11-26",
-      "confidence": "medium",
+      "lastVerified": "2026-11-29",
+      "confidence": "low",
       "coding": {
         "regulatoryOrientation": "precautionary",
         "levelOfGovernment": [
@@ -4401,12 +4481,17 @@
           "url": "https://iapp.org/news/a/a-view-from-dc-double-toil-and-trouble-in-connecticut-s-privacy-amendment"
         }
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-26",
           "note": "Found through the IAPP, NCSL and MultiState trackers (or reports citing them) by web search on 2026-11-26 and checked against the legislature's own record where a search result showed it; the pages themselves could not be opened from the build environment. Summary written by the project. Coding and categories by an AI model, not reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 14): not confirmed, Low confidence. Not confirmed: neither official copy of Public Act 25-113 would open, so the signing date, sponsors and provisions are unchecked."
         }
       ]
     },
@@ -4455,7 +4540,7 @@
         "url": "https://www.cga.ct.gov/2026/cbs/S/pdf/SB-0004.pdf"
       },
       "publishedDate": null,
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-11-29",
       "confidence": "medium",
       "coding": {
         "regulatoryOrientation": "precautionary",
@@ -4480,12 +4565,17 @@
           "url": "https://iapp.org/news/a/notable-ai-privacy-bills-hit-finish-line-in-illinois-connecticut-and-new-york"
         }
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-26",
           "note": "Found through the IAPP, NCSL and MultiState trackers (or reports citing them) by web search on 2026-11-26 and checked against the legislature's own record where a search result showed it; the pages themselves could not be opened from the build environment. Summary written by the project. Coding and categories by an AI model, not reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 14): confirmed, Medium confidence. Confirmed by the Attorney General (\"Connecticut enacted Public Act 26-64 ('SB4') in May of this year\"), with expanded privacy rights from Oct. 1, and the governor's bill notification confirms the May 27 signature. The full sponsor list and every provision were not checked against the enacted text (Medium)."
         }
       ]
     },
@@ -4499,18 +4589,18 @@
       "sponsorsNote": "Reported by the Judiciary Committee; backed by Attorney General William Tong. Sponsors not shown in the sources found.",
       "status": "enacted",
       "statusDate": "2026-05-26",
-      "statusNote": "Public Act 26-55; effective Oct. 1, 2026.",
+      "statusNote": "Public Act 26-55, signed May 26, 2026.",
       "categories": [
         "ai-deepfakes"
       ],
       "summary": "Lets a person harmed by the dissemination of an AI-generated (synthetically created) intimate image sue in Superior Court, requires covered platforms to remove such images within 48 hours of a valid request, and lets the attorney general seek civil penalties from noncompliant platforms; effective Oct. 1, 2026.",
       "labelType": "source-summary",
       "source": {
-        "title": "Public Act 26-55 (HB 5312), Connecticut General Assembly",
-        "url": "https://prdext3.cga.ct.gov/2026/act/pa/pdf/2026PA-00055-R00HB-05312-PA.pdf"
+        "title": "State of Connecticut: Governor's 2026 bill notification (May 26 signings)",
+        "url": "https://portal.ct.gov/governor/-/media/office-of-the-governor/bill-notifications/2026/bill-notification-2026-10.pdf"
       },
       "publishedDate": null,
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-11-29",
       "confidence": "medium",
       "coding": {
         "regulatoryOrientation": "precautionary",
@@ -4529,12 +4619,17 @@
         "reviewed": false
       },
       "trackers": [],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-26",
           "note": "Found through the IAPP, NCSL and MultiState trackers (or reports citing them) by web search on 2026-11-26 and checked against the legislature's own record where a search result showed it; the pages themselves could not be opened from the build environment. Summary written by the project. Coding and categories by an AI model, not reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 14): confirmed, Medium confidence. Confirmed in the governor's bill notification: HB 5312 was signed May 26, 2026 as Public Act 26-55. The civil remedy, 48-hour removal, penalties, effective date and sponsors were not checked against the enacted text, which would not open (Medium)."
         }
       ]
     },
@@ -4559,8 +4654,8 @@
         "url": "https://www.cga.ct.gov/2026/JFR/H/PDF/2026HB-05469-R00ET-JFR.PDF"
       },
       "publishedDate": null,
-      "lastVerified": "2026-11-26",
-      "confidence": "medium",
+      "lastVerified": "2026-11-29",
+      "confidence": "low",
       "coding": {
         "regulatoryOrientation": "precautionary",
         "levelOfGovernment": [
@@ -4581,12 +4676,17 @@
           "url": "https://www.multistate.us/insider/2026/10/13/state-lawmakers-look-to-behind-the-meter-policies-for-data-centers"
         }
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-26",
           "note": "Found through the IAPP, NCSL and MultiState trackers (or reports citing them) by web search on 2026-11-26 and checked against the legislature's own record where a search result showed it; the pages themselves could not be opened from the build environment. Summary written by the project. Coding and categories by an AI model, not reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 14): not confirmed, Low confidence. Not confirmed: the committee report and bill history would not open, so the committee vote, the 50 MW threshold, the supply requirement, the tariff deadline and the date it died are unchecked."
         }
       ]
     },
@@ -4629,7 +4729,7 @@
         "url": "https://www.gov.ca.gov/2026/09/10/governor-newsom-signs-the-strongest-child-safety-chatbot-and-social-media-laws-in-the-nation/"
       },
       "publishedDate": null,
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-11-29",
       "confidence": "medium",
       "coding": {
         "regulatoryOrientation": "precautionary",
@@ -4654,12 +4754,17 @@
           "url": "https://www.ncsl.org/technology-and-communication/social-media-and-children-2026-legislation"
         }
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-26",
           "note": "Found through the IAPP, NCSL and MultiState trackers (or reports citing them) by web search on 2026-11-26 and checked against the legislature's own record where a search result showed it; the pages themselves could not be opened from the build environment. Summary written by the project. Coding and categories by an AI model, not reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 14): confirmed, Medium confidence. Confirmed in the governor's Sept. 10, 2026 signing release: Adam's Law with \"independent child safety audits and annual risk assessments\", crisis protocols, parental controls and alerts when a child turns off safeguards. The private right of action's scope and the full author list were not checked (Medium)."
         }
       ]
     },
@@ -4686,11 +4791,11 @@
       "summary": "Bars a defendant that developed, modified or used an AI system from arguing in a civil suit that the AI acted autonomously to cause the plaintiff's harm; effective Jan. 1, 2026.",
       "labelType": "source-summary",
       "source": {
-        "title": "Asm. Krell: Governor signs bill that will help ensure accountability for AI harm (Oct. 13, 2025)",
+        "title": "Assemblymember Maggy Krell: Governor signs bill that will help ensure accountability for AI harm (Oct. 13, 2025)",
         "url": "https://krell.asmdc.org/press-releases/20251013-governor-signs-bill-will-help-ensure-accountability-ai-harm"
       },
       "publishedDate": null,
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-11-29",
       "confidence": "medium",
       "coding": {
         "regulatoryOrientation": "precautionary",
@@ -4718,12 +4823,17 @@
           "url": "https://www.ncsl.org/technology-and-communication/artificial-intelligence-2025-legislation"
         }
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-26",
           "note": "Found through the IAPP, NCSL and MultiState trackers (or reports citing them) by web search on 2026-11-26 and checked against the legislature's own record where a search result showed it; the pages themselves could not be opened from the build environment. Summary written by the project. Coding and categories by an AI model, not reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 14): confirmed, Medium confidence. Confirmed in Assemblymember Maggy Krell's Oct. 13, 2025 release: the law bars defendants \"from asserting as a defense that the artificial intelligence autonomously caused harm to the plaintiff\". The Jan. 1, 2026 start date was not checked (Medium)."
         }
       ]
     },
@@ -4754,7 +4864,7 @@
         "url": "https://www.gov.ca.gov/2025/10/13/governor-newsom-signs-bills-to-further-strengthen-californias-leadership-in-protecting-children-online"
       },
       "publishedDate": null,
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-11-29",
       "confidence": "medium",
       "coding": {
         "regulatoryOrientation": "precautionary",
@@ -4779,12 +4889,17 @@
           "url": "https://www.multistate.ai/nonconsensual-deepfake-laws"
         }
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-26",
           "note": "Found through the IAPP, NCSL and MultiState trackers (or reports citing them) by web search on 2026-11-26 and checked against the legislature's own record where a search result showed it; the pages themselves could not be opened from the build environment. Summary written by the project. Coding and categories by an AI model, not reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 14): confirmed, Medium confidence. Confirmed in the governor's Oct. 13, 2025 signing release, which lists the expanded deepfake accountability among its child-protection bills. The exact knowledge and recklessness standards and the claims for minors and against service providers were not checked against the text (Medium)."
         }
       ]
     },
@@ -4794,22 +4909,28 @@
       "session": "2025-2026",
       "billNumber": "SB 524",
       "title": "Police must disclose reports written with AI",
-      "sponsors": [],
-      "sponsorsNote": "Author: Sen. Jesse Arreguín (party not shown in the sources found).",
+      "sponsors": [
+        {
+          "name": "Jesse Arreguín",
+          "party": "Democratic",
+          "role": "author",
+          "linkedCandidateId": null
+        }
+      ],
       "status": "enacted",
-      "statusDate": "2025-10",
-      "statusNote": "Signed Oct. 2025; effective Jan. 1, 2026.",
+      "statusDate": "2025-10-13",
+      "statusNote": "Signed Oct. 13, 2025.",
       "categories": [
         "ai-privacy-surveillance"
       ],
-      "summary": "Requires law enforcement agencies to disclose on each page of an official report, including drafts, when the report was fully or partly written with AI; effective Jan. 1, 2026.",
+      "summary": "Requires law enforcement agencies to disclose when an official report was written fully or partly with AI, and to keep the first draft as long as the final report.",
       "labelType": "source-summary",
       "source": {
-        "title": "California Lawyers Association: Signed and vetoed California AI, privacy and technology-related bills",
-        "url": "https://calawyers.org/privacy-law/signed-and-vetoed-california-ai-privacy-and-technology-related-bills/"
+        "title": "Sen. Jesse Arreguín: Governor signs bill requiring law enforcement to disclose use of AI in police reports (Oct. 13, 2025)",
+        "url": "https://sd07.senate.ca.gov/news/governor-signs-bill-requiring-law-enforcement-disclose-use-ai-police-reports"
       },
       "publishedDate": null,
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-11-29",
       "confidence": "medium",
       "coding": {
         "regulatoryOrientation": "balanced",
@@ -4837,12 +4958,17 @@
           "url": "https://www.ncsl.org/technology-and-communication/artificial-intelligence-2025-legislation"
         }
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-26",
           "note": "Found through the IAPP, NCSL and MultiState trackers (or reports citing them) by web search on 2026-11-26 and checked against the legislature's own record where a search result showed it; the pages themselves could not be opened from the build environment. Summary written by the project. Coding and categories by an AI model, not reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 14): corrected, Medium confidence. Confirmed in Sen. Jesse Arreguín's Oct. 13, 2025 release: the law requires agencies \"to disclose when Artificial Intelligence (AI) is used\" in police reports and to keep the first draft as long as the final report. Corrected: his party (Democratic) is now confirmed. The each-page wording and Jan. 1 start date were not checked (Medium)."
         }
       ]
     },
@@ -4862,7 +4988,7 @@
       ],
       "status": "vetoed",
       "statusDate": "2025-10-11",
-      "statusNote": "Vetoed in Oct. 2025 (dates reported: Oct. 11 and Oct. 14); the governor did not want rigid reporting rules without knowing the impact.",
+      "statusNote": "Vetoed Oct. 11, 2025; the governor did not want rigid reporting rules without knowing the impact.",
       "categories": [
         "dc-water-environment",
         "dc-transparency"
@@ -4870,12 +4996,12 @@
       "summary": "Would have required data centers to estimate expected water use before applying for a business license and certify actual annual water use at renewal; Newsom vetoed it, saying he did not want to impose rigid reporting rules without knowing the impact on businesses and consumers.",
       "labelType": "source-summary",
       "source": {
-        "title": "Asm. Papan: Governor vetoes Papan bill to track data center water use",
-        "url": "https://papan.asmdc.org/press-releases/20251014-governor-vetoes-papan-bill-track-data-center-water-use"
+        "title": "Office of the Governor of California: Legislative update 10.11.25",
+        "url": "https://www.gov.ca.gov/2025/10/11/governor-newsom-issues-legislative-update-10-11-25/"
       },
       "publishedDate": null,
-      "lastVerified": "2026-11-26",
-      "confidence": "medium",
+      "lastVerified": "2026-11-29",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "precautionary",
         "levelOfGovernment": [
@@ -4898,12 +5024,17 @@
           "url": "https://www.multistate.us/insider/2026/3/3/state-data-center-water-usage-legislation-gains-momentum"
         }
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-26",
           "note": "Found through the IAPP, NCSL and MultiState trackers (or reports citing them) by web search on 2026-11-26 and checked against the legislature's own record where a search result showed it; the pages themselves could not be opened from the build environment. Summary written by the project. Coding and categories by an AI model, not reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 14): corrected, High confidence. Confirmed in the governor's legislative update of Oct. 11, 2025 (\"AB 93 by Assemblymember Diane Papan (D-San Mateo) - Water resources: data centers\"). Corrected the date: Oct. 11 was the veto; Oct. 14 was Papan's statement, which confirms the water-use reporting the bill proposed."
         }
       ]
     },
@@ -4940,7 +5071,7 @@
         "url": "https://www.hawley.senate.gov/senator-hawleys-guard-act-to-protect-kids-from-ai-chatbots-passes-committee-unanimously/"
       },
       "publishedDate": null,
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-11-29",
       "confidence": "medium",
       "coding": {
         "regulatoryOrientation": "precautionary",
@@ -4964,12 +5095,17 @@
           "url": "https://iapp.org/news/a/us-senate-judiciary-tees-up-ai-chatbot-companion-safety-debate"
         }
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-26",
           "note": "Found through the IAPP, NCSL and MultiState trackers (or reports citing them) by web search on 2026-11-26 and checked against the legislature's own record where a search result showed it; the pages themselves could not be opened from the build environment. Summary written by the project. Coding and categories by an AI model, not reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 14): confirmed, Medium confidence. Confirmed in Sen. Josh Hawley's Apr. 30, 2026 release: the GUARD Act passed the Judiciary Committee unanimously and would \"Ban AI companies from providing AI companions ... to minors\", with age verification and disclosure. Its floor status and criminal provisions were not checked (Medium)."
         }
       ]
     },
@@ -5006,20 +5142,20 @@
         }
       ],
       "status": "in-committee",
-      "statusDate": "2026-06-18",
-      "statusNote": "Reported unanimously by the Senate Judiciary Committee on June 18, 2026; a request to pass it by unanimous consent was blocked in Oct. 2026.",
+      "statusDate": "2026-06-24",
+      "statusNote": "Introduced May 20, 2026; reported by the Senate Judiciary Committee (reported text dated June 24, 2026). A request to pass it by unanimous consent was reported blocked in October 2026.",
       "categories": [
         "ai-deepfakes",
         "ai-copyright"
       ],
-      "summary": "Would create a federal right to sue over unauthorized AI digital replicas of a person's voice or likeness; Senate Judiciary reported the Senate bill unanimously on June 18, 2026, but a unanimous-consent request to pass it was blocked by Sen. Cruz in October 2026.",
+      "summary": "Would create a federal right to sue over unauthorized AI digital replicas of a person's voice or likeness; the Senate Judiciary Committee reported it in June 2026, and a unanimous-consent request to pass it was reported blocked in October.",
       "labelType": "source-summary",
       "source": {
-        "title": "GovInfo: S. 4591, reported in Senate (Calendar No. 446)",
-        "url": "https://govinfo.gov/content/pkg/BILLS-119s4591rs/xhtml/BILLS-119s4591rs.html"
+        "title": "GovInfo: S. 4591, NO FAKES Act of 2026 (reported in the Senate, June 24, 2026)",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4591rs/pdf/BILLS-119s4591rs.pdf"
       },
       "publishedDate": null,
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-11-29",
       "confidence": "medium",
       "coding": {
         "regulatoryOrientation": "balanced",
@@ -5043,12 +5179,17 @@
           "url": "https://iapp.org/news/a/us-sen-blackburn-proposes-ai-framework-to-protect-children-copyrights"
         }
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-26",
           "note": "Found through the IAPP, NCSL and MultiState trackers (or reports citing them) by web search on 2026-11-26 and checked against the legislature's own record where a search result showed it; the pages themselves could not be opened from the build environment. Summary written by the project. Coding and categories by an AI model, not reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 14): corrected, Medium confidence. Confirmed on the reported Senate text: the NO FAKES Act of 2026 creates a federal right over digital replicas. Corrected the date: the reported text is dated June 24, 2026 (introduced May 20). The June 18 committee vote, the House companion's sponsors and the October objection rest on news reports (Medium)."
         }
       ]
     },
@@ -5074,18 +5215,18 @@
       ],
       "status": "in-committee",
       "statusDate": "2026-07-23",
-      "statusNote": "Introduced July 23, 2026 (one summary says September); with House Energy and Commerce.",
+      "statusNote": "Introduced July 23, 2026.",
       "categories": [
         "ai-frontier-safety"
       ],
       "summary": "Would set tiered federal transparency and safety rules for frontier AI developers, scaled to company size, including model cards, risk-management frameworks, independent audits and incident reporting, as a uniform national standard; it sits with House Energy and Commerce.",
       "labelType": "source-summary",
       "source": {
-        "title": "LegiScan: US HB9925, 119th Congress",
-        "url": "https://legiscan.com/US/bill/HB9925/"
+        "title": "GovInfo: H.R. 9925, FRONTIER Act (introduced July 23, 2026)",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9925ih/pdf/BILLS-119hr9925ih.pdf"
       },
       "publishedDate": null,
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-11-29",
       "confidence": "medium",
       "coding": {
         "regulatoryOrientation": "balanced",
@@ -5110,12 +5251,17 @@
           "url": "https://iapp.org/news/a/congressional-stalemates-take-wind-out-of-us-digital-policy-sails"
         }
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-26",
           "note": "Found through the IAPP, NCSL and MultiState trackers (or reports citing them) by web search on 2026-11-26 and checked against the legislature's own record where a search result showed it; the pages themselves could not be opened from the build environment. Summary written by the project. Coding and categories by an AI model, not reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 14): corrected, Medium confidence. Confirmed on the introduced text and Rep. Jay Obernolte's announcement: the bipartisan FRONTIER Act sets transparency and oversight rules for frontier AI developers. Corrected the date to July 23, 2026 (not September). Its committee status, tiers, audits and preemption were not checked against the full text (Medium)."
         }
       ]
     },
@@ -5143,11 +5289,11 @@
       "summary": "Would require data centers to report energy and water use to their states (and planned facilities to estimate five years of use), with states sending aggregated data to EPA, DOE and USDA for regional reports and the agencies able to fine noncompliant operators.",
       "labelType": "source-summary",
       "source": {
-        "title": "GovInfo: S. 4213 (IS), Data Center Water and Energy Transparency Act of 2026",
-        "url": "https://www.govinfo.gov/app/details/BILLS-119s4213is"
+        "title": "GovInfo: S. 4213, Data Center Water and Energy Transparency Act of 2026 (introduced Mar. 25, 2026)",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4213is/pdf/BILLS-119s4213is.pdf"
       },
       "publishedDate": null,
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-11-29",
       "confidence": "medium",
       "coding": {
         "regulatoryOrientation": "precautionary",
@@ -5166,12 +5312,17 @@
         "reviewed": false
       },
       "trackers": [],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-26",
           "note": "Found through the IAPP, NCSL and MultiState trackers (or reports citing them) by web search on 2026-11-26 and checked against the legislature's own record where a search result showed it; the pages themselves could not be opened from the build environment. Summary written by the project. Coding and categories by an AI model, not reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 14): confirmed, Medium confidence. Confirmed on the introduced text and Sen. Dick Durbin's announcement: introduced Mar. 25, 2026, with energy and water reporting to states. Its committee status and enforcement provisions were not checked (Medium)."
         }
       ]
     },

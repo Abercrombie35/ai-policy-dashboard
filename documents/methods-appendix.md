@@ -1,6 +1,6 @@
 # Methods appendix
 
-Generated from the dashboard's data on 2026-11-29 (site version 2026-11-29.1, codebook 1.0-rc1) by `npm run appendix`. The Methodology page on the site is the readable version of the same definitions; this appendix adds the current counts, the reliability results (when available) and the limitations.
+Generated from the dashboard's data on 2026-11-29 (site version 2026-11-29.2, codebook 1.0-rc1) by `npm run appendix`. The Methodology page on the site is the readable version of the same definitions; this appendix adds the current counts, the reliability results (when available) and the limitations.
 
 ## 1. Scope and sample
 
@@ -87,24 +87,24 @@ Coding status: 98 of 98 candidate records carry AI-drafted coding not yet review
 
 Each claim was searched on the web and compared with what reliable sources (official legislature and government sites, established news outlets, law-firm and policy analyses) report, in two rounds on 2026-11-24: a first pass over every claim, then a second pass over every claim not yet searched or only partly confirmed. The source pages themselves could not be opened from the build environment, so checks rest on search results and their summaries: confirmed claims are raised to Medium confidence, never High, which needs the primary source to be read. Claims are then checked against their primary source by the project owner using ChatGPT with web browsing, batch by batch, and relayed here with the source, a verbatim quote and the date: verified from a primary source with a confirmed date is High confidence; verified without a confirmed date, or only from news reports, is Medium.
 
-Primary-source checks: the build environment cannot open most source sites, so the project owner checks claims against the primary source with ChatGPT (web browsing) and relays the results, which are imported claim by claim with recorded decisions (documents/chatgpt-verification). Relays so far: 01 (12 claims, 2026-11-26); 02 (12 claims, 2026-11-27); 03 (12 claims, 2026-11-27); 04 (12 claims, 2026-11-27); 05 (12 claims, 2026-11-27); 06 (12 claims, 2026-11-27); 07 (12 claims, 2026-11-27); 08 (12 claims, 2026-11-27); 09 (12 claims, 2026-11-27); 10 (12 claims, 2026-11-27); 11 (12 claims, 2026-11-27); 12 (6 claims, 2026-11-27); 13 (21 claims, 2026-11-29).
+Primary-source checks: the build environment cannot open most source sites, so the project owner checks claims against the primary source with ChatGPT (web browsing) and relays the results, which are imported claim by claim with recorded decisions (documents/chatgpt-verification). Relays so far: 01 (12 claims, 2026-11-26); 02 (12 claims, 2026-11-27); 03 (12 claims, 2026-11-27); 04 (12 claims, 2026-11-27); 05 (12 claims, 2026-11-27); 06 (12 claims, 2026-11-27); 07 (12 claims, 2026-11-27); 08 (12 claims, 2026-11-27); 09 (12 claims, 2026-11-27); 10 (12 claims, 2026-11-27); 11 (12 claims, 2026-11-27); 12 (6 claims, 2026-11-27); 13 (21 claims, 2026-11-29); 14 (25 claims, 2026-11-29).
 
 | Check result | Claims |
 |---|---|
-| confirmed | 166 |
-| corrected | 58 |
-| not-confirmed | 27 |
-| partly-confirmed | 24 |
+| confirmed | 155 |
+| corrected | 65 |
+| not-confirmed | 29 |
+| partly-confirmed | 26 |
 | not-checked | 17 |
 | not-checkable | 14 |
 | contradicted | 3 |
 
 | Method of the latest check | Claims |
 |---|---|
-| primary source (relayed) | 159 |
-| web search, other reports | 150 |
+| primary source (relayed) | 184 |
+| web search, other reports | 125 |
 
-Of 295 checkable claims, 224 (76%) are confirmed or corrected, and 76 (26%) are at High confidence (wording and date checked against the primary source).
+Of 295 checkable claims, 220 (75%) are confirmed or corrected, and 79 (27%) are at High confidence (wording and date checked against the primary source).
 
 ## 5. Election results and certification
 
@@ -151,7 +151,7 @@ Pending (AIPD-202, AIPD-203). A person reviews every AI-drafted code (documents/
 ## 10. Limitations
 
 - Sample size: 15 races and 36 candidates; findings describe these races, not all 2026 contests.
-- Search-based checks: 150 claims were last checked by comparing other published reports on the web, not the primary source; these are at most Medium confidence.
+- Search-based checks: 125 claims were last checked by comparing other published reports on the web, not the primary source; these are at most Medium confidence.
 - Relayed primary-source checks: primary sources were opened by the project owner through ChatGPT, not directly by the build environment; each relay and decision is kept in documents/chatgpt-verification so it can be audited.
 - Coding: 98 of 98 records have AI-drafted coding not yet reviewed by a person, and inter-coder reliability has not yet been measured.
 - Election results: 14 of 14 results still show unofficial figures until certified figures are entered.
