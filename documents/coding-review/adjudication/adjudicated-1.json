@@ -1,0 +1,802 @@
+[
+ {
+  "id": "cr-mi-sen-elsayed-1",
+  "final": {
+   "instruments": [
+    "liability",
+    "bans"
+   ],
+   "evidenceType": "direct-quote"
+  },
+  "reasons": {
+   "instruments": "Penalties if promised jobs do not appear = liability; backing moratoriums = bans.",
+   "evidenceType": "Source is the candidate's own campaign site: direct-quote."
+  }
+ },
+ {
+  "id": "cr-mi-sen-elsayed-2",
+  "final": {
+   "evidenceType": "direct-quote"
+  },
+  "reasons": {
+   "evidenceType": "Source is the candidate's own campaign platform: direct-quote."
+  }
+ },
+ {
+  "id": "cr-mi-sen-rogers-1",
+  "final": {
+   "levelOfGovernment": [
+    "federal",
+    "state",
+    "preemption"
+   ],
+   "instruments": [
+    "licensing"
+   ],
+   "issueAreas": [
+    "innovation-competitiveness",
+    "energy-data-centers",
+    "labor",
+    "safety",
+    "privacy"
+   ],
+   "evidenceType": "direct-quote",
+   "categories": [
+    "ai-preemption",
+    "ai-innovation",
+    "dc-permitting",
+    "dc-ratepayer"
+   ]
+  },
+  "reasons": {
+   "levelOfGovernment": "National framework (federal, preemption) plus Michigan setting its own framework (state).",
+   "instruments": "Explicitly argues about permits (faster permits): licensing covers permits and approvals.",
+   "issueAreas": "Text names innovation, electric bills, jobs, safety framework and data privacy.",
+   "evidenceType": "Source is his own campaign release: direct-quote.",
+   "categories": "Preemption, innovation support, faster permits, and shielding electric bills (electricity costs and grid)."
+  }
+ },
+ {
+  "id": "cr-mi-sen-rogers-2",
+  "final": {
+   "regulatoryOrientation": "precautionary",
+   "levelOfGovernment": [
+    "state",
+    "federal"
+   ],
+   "instruments": [
+    "bans",
+    "licensing"
+   ]
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 1: moratorium on new data centers is precautionary.",
+   "levelOfGovernment": "Michigan moratorium (state) and position on a federal ban (federal).",
+   "instruments": "Moratorium = bans; proposed approval process before building = licensing (government approval)."
+  }
+ },
+ {
+  "id": "cr-tx-sen-talarico-1",
+  "final": {
+   "issueAreas": [
+    "safety",
+    "labor",
+    "privacy"
+   ],
+   "evidenceType": "direct-quote",
+   "categories": [
+    "ai-comprehensive",
+    "ai-workers",
+    "ai-copyright",
+    "ai-privacy-surveillance"
+   ],
+   "stances": {
+    "safety-rules": "broad-binding",
+    "workers": "active-protections"
+   }
+  },
+  "reasons": {
+   "issueAreas": "Accountability rules for AI companies = broad governance (safety); workers; workplace surveillance (privacy).",
+   "evidenceType": "Source is the candidate's own campaign platform: direct-quote.",
+   "categories": "Broad regulation of AI companies, protecting workers, copyright, workplace surveillance limits: each supported.",
+   "stances": "Holding AI companies accountable = liability across developers (broad-binding); surveillance limits = active-protections."
+  }
+ },
+ {
+  "id": "cr-tx-sen-talarico-2",
+  "final": {
+   "issueAreas": [
+    "labor",
+    "innovation-competitiveness"
+   ],
+   "evidenceType": "direct-quote",
+   "categories": [
+    "ai-workers",
+    "ai-innovation"
+   ]
+  },
+  "reasons": {
+   "issueAreas": "Dividends share AI gains (labor); grants for entrepreneurs are investment (innovation-competitiveness).",
+   "evidenceType": "Source is the candidate's own campaign platform: direct-quote.",
+   "categories": "Sharing AI gains (ai-workers) and public grants for entrepreneurs (ai-innovation)."
+  }
+ },
+ {
+  "id": "cr-tx-sen-talarico-3",
+  "final": {
+   "levelOfGovernment": [
+    "federal"
+   ]
+  },
+  "reasons": {
+   "levelOfGovernment": "Level must be non-empty; U.S. Senate candidate's call implies federal level."
+  }
+ },
+ {
+  "id": "cr-tx-sen-paxton-1",
+  "final": {
+   "issueAreas": [
+    "child-safety",
+    "safety"
+   ],
+   "evidenceType": "bill",
+   "categories": [
+    "ai-consumer-protection",
+    "ai-child-safety"
+   ],
+   "stances": {
+    "harmful-content": "supports-rules",
+    "safety-rules": "targeted-binding"
+   }
+  },
+  "reasons": {
+   "issueAreas": "Chatbot services misleading children (source); misleading AI mental-health claims; nothing on privacy.",
+   "evidenceType": "Attorney General office release about an official act: bill.",
+   "categories": "Consumer-protection enforcement against AI chatbots marketed to children.",
+   "stances": "AG enforcement against harms to children: supports-rules; enforcement against specific harm: targeted-binding."
+  }
+ },
+ {
+  "id": "cr-tx-sen-paxton-2",
+  "final": {
+   "levelOfGovernment": [
+    "federal",
+    "state"
+   ]
+  },
+  "reasons": {
+   "levelOfGovernment": "Calls for federal legislation and backs Gov. Abbott's state-level plan."
+  }
+ },
+ {
+  "id": "cr-mi-gov-benson-1",
+  "final": {
+   "regulatoryOrientation": "unclear",
+   "levelOfGovernment": [
+    "federal"
+   ],
+   "instruments": [],
+   "specificity": "general-rhetoric",
+   "stances": {}
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 7: warning only, no policy direction; neither precautionary nor balanced definition met.",
+   "levelOfGovernment": "Testimony directed at the U.S. Senate Rules Committee: federal.",
+   "instruments": "No tool proposed or argued about; leave empty.",
+   "specificity": "Broad concern about AI disinformation with no stated policy principle.",
+   "stances": "Record takes no position on rules; code positions only when taken."
+  }
+ },
+ {
+  "id": "cr-mi-gov-james-1",
+  "final": {
+   "issueAreas": [
+    "safety",
+    "energy-data-centers"
+   ],
+   "categories": [
+    "ai-preemption"
+   ]
+  },
+  "reasons": {
+   "issueAreas": "Moratorium on state AI regulation = broad AI governance; reach to data center rules.",
+   "categories": "Site rule: a record sits in the policy area of its positions (or, with none, of its issue areas); categories must match."
+  }
+ },
+ {
+  "id": "cr-mi-gov-james-2",
+  "final": {
+   "regulatoryOrientation": "precautionary",
+   "categories": [
+    "dc-moratorium",
+    "dc-local-control",
+    "dc-water-environment",
+    "dc-ratepayer"
+   ]
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 1: supports moratorium on new data centers: precautionary.",
+   "categories": "Moratorium, local control, water and pollution, electricity bills all named in text."
+  }
+ },
+ {
+  "id": "cr-mi-gov-james-3",
+  "final": {
+   "instruments": [
+    "bans"
+   ],
+   "evidenceType": "reported",
+   "categories": [
+    "dc-local-control",
+    "dc-moratorium"
+   ]
+  },
+  "reasons": {
+   "instruments": "Explicitly argues about a (local-led) moratorium: bans includes moratoriums.",
+   "evidenceType": "News fact-check of whole debate; main point not his quotation: reported.",
+   "categories": "dc-moratorium for any moratorium discussed; communities deciding = local control."
+  }
+ },
+ {
+  "id": "cr-mi-gov-james-4",
+  "final": {
+   "regulatoryOrientation": "precautionary",
+   "evidenceType": "direct-quote",
+   "categories": [
+    "dc-moratorium",
+    "dc-local-control",
+    "dc-water-environment",
+    "dc-ratepayer"
+   ]
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 1: \"No new data centers until\" a plan is a pause: precautionary.",
+   "evidenceType": "News report whose main point is his own quotation: direct-quote.",
+   "categories": "Pause, local control/siting, water and pollution, electricity bills all named."
+  }
+ },
+ {
+  "id": "cr-tx-gov-hinojosa-1",
+  "final": {
+   "categories": [
+    "dc-moratorium",
+    "dc-tax-incentives",
+    "dc-local-control",
+    "dc-economy-jobs",
+    "dc-transparency",
+    "dc-ratepayer",
+    "dc-water-environment"
+   ]
+  },
+  "reasons": {
+   "categories": "Text names moratorium, subsidies, local say, union jobs, no NDAs, paying own way, water."
+  }
+ },
+ {
+  "id": "cr-tx-gov-hinojosa-2",
+  "final": {
+   "instruments": [
+    "bans"
+   ],
+   "specificity": "concrete-proposal",
+   "evidenceType": "direct-quote"
+  },
+  "reasons": {
+   "instruments": "Calls to stop new data center projects until protections: a pause = bans.",
+   "specificity": "Call for a pause on new data centers is a call for a moratorium.",
+   "evidenceType": "Reuters report whose main point is her quotation: direct-quote."
+  }
+ },
+ {
+  "id": "cr-tx-gov-abbott-1",
+  "final": {
+   "issueAreas": [
+    "safety",
+    "child-safety"
+   ]
+  },
+  "reasons": {
+   "issueAreas": "TRAIGA is broad AI governance (safety); bans AI CSAM (child-safety); no bias mentioned."
+  }
+ },
+ {
+  "id": "cr-tx-gov-abbott-2",
+  "final": {
+   "regulatoryOrientation": "precautionary",
+   "instruments": [
+    "bans",
+    "audits",
+    "licensing"
+   ],
+   "evidenceType": "bill",
+   "categories": [
+    "dc-moratorium",
+    "dc-ratepayer",
+    "dc-water-environment",
+    "dc-transparency"
+   ]
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 1: halt on new data center grid connections: precautionary.",
+   "instruments": "Pause on connections = bans; audits of use = audits; grid-connection approval = licensing.",
+   "evidenceType": "Official letter from the Governor's office: bill.",
+   "categories": "Pause, grid connections and own power, water use, verification of electricity and water use."
+  }
+ },
+ {
+  "id": "cr-tx-gov-abbott-3",
+  "final": {
+   "regulatoryOrientation": "precautionary",
+   "instruments": [
+    "bans",
+    "licensing",
+    "funding"
+   ],
+   "categories": [
+    "dc-local-control",
+    "dc-moratorium",
+    "dc-tax-incentives"
+   ],
+   "stances": {
+    "data-centers": "pause"
+   }
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 1 applied first: directive to halt data center permits is precautionary.",
+   "instruments": "Halt = bans; permits = licensing; eliminating incentives = funding (repealing tax incentives).",
+   "categories": "Local authority over siting, permit halt (moratorium), eliminating incentives (tax breaks).",
+   "stances": "Halt on new data center permits until restrictions are law: pause."
+  }
+ },
+ {
+  "id": "cr-ct-gov-lamont-1",
+  "final": {
+   "issueAreas": [
+    "safety"
+   ]
+  },
+  "reasons": {
+   "issueAreas": "Comprehensive AI bill is broad AI governance (safety); text states no growth rationale."
+  }
+ },
+ {
+  "id": "cr-ct-gov-lamont-2",
+  "final": {
+   "regulatoryOrientation": "innovation-first",
+   "levelOfGovernment": [
+    "state",
+    "federal",
+    "preemption"
+   ],
+   "issueAreas": [
+    "safety"
+   ],
+   "categories": [
+    "ai-preemption",
+    "ai-comprehensive"
+   ]
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 7 bars unclear (policy direction given); supports preemption of state regulation: innovation-first.",
+   "levelOfGovernment": "Directed at state SB 2 and federal bodies; preemption position added alongside.",
+   "issueAreas": "Who regulates AI generally = broad AI governance (safety); no growth framing.",
+   "categories": "Federal vs state authority, in context of Connecticut's comprehensive SB 2."
+  }
+ },
+ {
+  "id": "cr-ct-gov-lamont-3",
+  "final": {
+   "evidenceType": "direct-quote"
+  },
+  "reasons": {
+   "evidenceType": "Transcript of him speaking (State of the State address): direct-quote."
+  }
+ },
+ {
+  "id": "cr-ct-gov-lamont-4",
+  "final": {
+   "instruments": [
+    "disclosure"
+   ],
+   "issueAreas": [
+    "safety",
+    "labor",
+    "child-safety",
+    "deepfakes-elections"
+   ],
+   "evidenceType": "reported",
+   "categories": [
+    "ai-comprehensive",
+    "ai-frontier-safety",
+    "ai-child-safety",
+    "ai-deepfakes",
+    "ai-workers"
+   ],
+   "stances": {
+    "safety-rules": "targeted-binding",
+    "harmful-content": "supports-rules"
+   }
+  },
+  "reasons": {
+   "instruments": "Content provenance = disclosure; text names no penalties or enforcement.",
+   "issueAreas": "Frontier models, hiring decisions (employment), minors/chatbots, content provenance (synthetic media); no bias stated.",
+   "evidenceType": "Law-firm summary is a third-party report, not an official document: reported.",
+   "categories": "Broad law covering frontier models, minors/chatbots, content provenance and automated hiring.",
+   "stances": "Text names disclosure and specific protections, no testing/audits/liability/licensing: targeted-binding."
+  }
+ },
+ {
+  "id": "cr-ct-gov-lamont-5",
+  "final": {
+   "instruments": [
+    "licensing"
+   ],
+   "categories": [
+    "dc-ratepayer",
+    "dc-water-environment",
+    "dc-local-control"
+   ],
+   "stances": {
+    "data-centers": "conditional"
+   }
+  },
+  "reasons": {
+   "instruments": "Case-by-case PURA review before approval = licensing; no ban or moratorium named.",
+   "categories": "Electric rates, own water and electricity, towns deciding.",
+   "stances": "Allowed case by case if own water/power and local approval: conditional."
+  }
+ },
+ {
+  "id": "cr-ct-gov-fazio-1",
+  "final": {
+   "levelOfGovernment": [
+    "state",
+    "federal",
+    "preemption"
+   ],
+   "issueAreas": [
+    "safety"
+   ],
+   "stances": {
+    "preemption": "supports-preemption"
+   }
+  },
+  "reasons": {
+   "levelOfGovernment": "State Senate vote on state law, urging federal handling; preemption added alongside.",
+   "issueAreas": "Broad AI law is broad AI governance (safety); no growth framing in text.",
+   "stances": "Text names no voluntary approach; only federal-over-state position."
+  }
+ },
+ {
+  "id": "cr-ct-house04-himes-1",
+  "final": {
+   "instruments": [
+    "licensing"
+   ],
+   "issueAreas": [
+    "national-security-china",
+    "innovation-competitiveness"
+   ],
+   "evidenceType": "direct-quote"
+  },
+  "reasons": {
+   "instruments": "Explicitly argues for chip export restrictions; licensing includes export licences.",
+   "issueAreas": "China competition plus prolonging America's frontier AI lead (\"winning the AI race\").",
+   "evidenceType": "Brookings event transcript of him speaking: direct-quote."
+  }
+ },
+ {
+  "id": "cr-ct-house04-himes-2",
+  "final": {
+   "levelOfGovernment": [
+    "international"
+   ],
+   "evidenceType": "direct-quote"
+  },
+  "reasons": {
+   "levelOfGovernment": "About China stoking U.S. opposition: relations with other countries; no national-government policy named.",
+   "evidenceType": "Brookings event transcript of him speaking: direct-quote."
+  }
+ },
+ {
+  "id": "cr-ct-house04-himes-3",
+  "final": {
+   "instruments": []
+  },
+  "reasons": {
+   "instruments": "Questions Commerce's effort; names no specific tool such as licences."
+  }
+ },
+ {
+  "id": "cr-ct-house04-goldstein-1",
+  "final": {
+   "evidenceType": "direct-quote"
+  },
+  "reasons": {
+   "evidenceType": "His own campaign email/post: direct-quote."
+  }
+ },
+ {
+  "id": "cr-ct-house04-goldstein-2",
+  "final": {
+   "regulatoryOrientation": "balanced",
+   "instruments": [
+    "funding",
+    "disclosure"
+   ]
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 7 bars unclear; rule 6: workforce programme paired with public protection (disclosure): balanced.",
+   "instruments": "Trade-school expansion = funding; required salary disclosure = disclosure."
+  }
+ },
+ {
+  "id": "cr-ca-gov-becerra-1",
+  "final": {
+   "regulatoryOrientation": "balanced",
+   "instruments": [
+    "funding",
+    "audits",
+    "liability",
+    "procurement"
+   ],
+   "evidenceType": "direct-quote",
+   "categories": [
+    "ai-innovation",
+    "ai-frontier-safety",
+    "ai-child-safety",
+    "ai-workers"
+   ],
+   "stances": {
+    "safety-rules": "broad-binding",
+    "harmful-content": "supports-rules"
+   }
+  },
+  "reasons": {
+   "regulatoryOrientation": "Pro-development CalCompute funding excludes rule 3; rule 6 funding plus protections: balanced.",
+   "instruments": "CalCompute funding; audits; stronger enforcement (liability); audits of state-agency AI use (procurement).",
+   "evidenceType": "Source is the candidate's own campaign site: direct-quote.",
+   "categories": "Public compute, audits/safety-law enforcement, child protection, jobs tracking; no comprehensive law proposed.",
+   "stances": "Tracking job effects is not active protections; no workers position taken."
+  }
+ },
+ {
+  "id": "cr-ca-gov-becerra-2",
+  "final": {
+   "instruments": [
+    "disclosure"
+   ],
+   "evidenceType": "direct-quote",
+   "categories": [
+    "dc-ratepayer",
+    "dc-water-environment",
+    "dc-transparency"
+   ]
+  },
+  "reasons": {
+   "instruments": "Environmental disclosure requirements for data centers = disclosure.",
+   "evidenceType": "Source is the candidate's own campaign site: direct-quote.",
+   "categories": "Own energy costs, clean energy/environment, disclosure requirements (reporting duties)."
+  }
+ },
+ {
+  "id": "cr-ca-gov-hilton-1",
+  "final": {
+   "issueAreas": [
+    "safety",
+    "child-safety"
+   ],
+   "categories": [
+    "ai-comprehensive",
+    "ai-child-safety",
+    "ai-consumer-protection",
+    "ai-copyright"
+   ],
+   "stances": {
+    "safety-rules": "targeted-binding",
+    "harmful-content": "supports-rules"
+   }
+  },
+  "reasons": {
+   "issueAreas": "Opposing sweeping AI regulation = broad AI governance; children's safety named; no growth framing.",
+   "categories": "Sweeping regulation, children's safety, fraud prevention (consumer protection), intellectual property.",
+   "stances": "Limits new rules to specific harms (children, fraud, IP): targeted-binding; voluntary not stated."
+  }
+ },
+ {
+  "id": "cr-ca-gov-hilton-2",
+  "final": {
+   "instruments": [
+    "licensing"
+   ],
+   "issueAreas": [
+    "energy-data-centers"
+   ],
+   "specificity": "stated-principle"
+  },
+  "reasons": {
+   "instruments": "Explicitly about easing data center permits: licensing covers permits.",
+   "issueAreas": "Electricity generation and data center siting; growth or competitiveness not stated.",
+   "specificity": "Positions on generation and siting without a specific mechanism."
+  }
+ },
+ {
+  "id": "cr-ca-gov-hilton-3",
+  "final": {
+   "regulatoryOrientation": "balanced",
+   "instruments": [
+    "bans",
+    "audits"
+   ],
+   "evidenceType": "direct-quote",
+   "stances": {
+    "harmful-content": "supports-rules",
+    "safety-rules": "targeted-binding"
+   }
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 4: AI in a single setting (classroom): balanced.",
+   "instruments": "Pause on classroom AI = bans; thoughtful evaluation = audits (evaluations).",
+   "evidenceType": "CNN debate transcript of him speaking: direct-quote.",
+   "stances": "Limits against harm to children: supports-rules; specific prohibition: targeted-binding."
+  }
+ },
+ {
+  "id": "cr-fr-bardella-1",
+  "final": {
+   "levelOfGovernment": [
+    "federal"
+   ],
+   "instruments": [],
+   "issueAreas": [
+    "national-security-china"
+   ],
+   "evidenceType": "reported"
+  },
+  "reasons": {
+   "levelOfGovernment": "National sovereignty concerns the French state: federal.",
+   "instruments": "General rhetoric with no tool: leave empty.",
+   "issueAreas": "Sovereignty framing is security/independence from foreign powers; no growth framing.",
+   "evidenceType": "AFP report on wider topic; incidental quote: reported."
+  }
+ },
+ {
+  "id": "cr-fr-philippe-1",
+  "final": {
+   "levelOfGovernment": [
+    "federal",
+    "international"
+   ],
+   "issueAreas": [
+    "innovation-competitiveness",
+    "labor"
+   ],
+   "evidenceType": "direct-quote",
+   "categories": [
+    "ai-sovereignty",
+    "ai-innovation",
+    "ai-workers"
+   ],
+   "stances": {
+    "workers": "retraining-led"
+   }
+  },
+  "reasons": {
+   "levelOfGovernment": "French national training and retraining right (federal) plus EU joint purchasing (international).",
+   "issueAreas": "Compute, engineers, retraining; text names no data centers, energy or grid.",
+   "evidenceType": "Source is the candidate's own campaign plan: direct-quote.",
+   "categories": "No permitting in text; sovereignty, investment and retraining supported.",
+   "stances": "No permitting or incentives for data centers stated; retraining right = retraining-led."
+  }
+ },
+ {
+  "id": "cr-fr-philippe-2",
+  "final": {
+   "regulatoryOrientation": "innovation-first",
+   "specificity": "stated-principle"
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 7 bars unclear; goal of sovereign digital power is competitiveness-first.",
+   "specificity": "A position on what policy should achieve, without a mechanism."
+  }
+ },
+ {
+  "id": "cr-fr-attal-1",
+  "final": {
+   "regulatoryOrientation": "innovation-first",
+   "levelOfGovernment": [
+    "federal"
+   ],
+   "evidenceType": "direct-quote"
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 7 bars unclear; rule 6 training and value-chain control framed around competitiveness.",
+   "levelOfGovernment": "France controlling its AI value chain: French state, federal.",
+   "evidenceType": "Source is the candidate's own campaign programme page: direct-quote."
+  }
+ },
+ {
+  "id": "cr-fr-retailleau-1",
+  "final": {
+   "levelOfGovernment": [
+    "federal"
+   ],
+   "instruments": [
+    "funding",
+    "procurement"
+   ],
+   "issueAreas": [
+    "innovation-competitiveness",
+    "labor"
+   ],
+   "evidenceType": "direct-quote",
+   "categories": [
+    "ai-innovation",
+    "ai-sovereignty",
+    "ai-workers"
+   ]
+  },
+  "reasons": {
+   "levelOfGovernment": "French national investment and public administration plan: federal.",
+   "instruments": "AI investment = funding; AI assistants in public administration = procurement.",
+   "issueAreas": "Site rule: a record sits in the policy area of its positions (or, with none, of its issue areas); categories must match.",
+   "evidenceType": "Party's own published plan: direct-quote.",
+   "categories": "Site rule: a record sits in the policy area of its positions (or, with none, of its issue areas); categories must match."
+  }
+ },
+ {
+  "id": "cr-fr-melenchon-1",
+  "final": {
+   "levelOfGovernment": [
+    "federal",
+    "international"
+   ],
+   "issueAreas": [
+    "energy-data-centers",
+    "national-security-china",
+    "safety"
+   ],
+   "evidenceType": "direct-quote",
+   "categories": [
+    "dc-moratorium",
+    "dc-security",
+    "ai-sovereignty",
+    "ai-frontier-safety"
+   ],
+   "stances": {
+    "data-centers": "pause",
+    "safety-rules": "pause-or-public-control"
+   }
+  },
+  "reasons": {
+   "levelOfGovernment": "National bill (federal) and foreign companies under U.S. law (international).",
+   "issueAreas": "Data centers, foreign-law exposure, and a moratorium/slowdown of AI (safety).",
+   "evidenceType": "Interview transcript of him speaking, published on his own site: direct-quote.",
+   "categories": "Data center moratorium, foreign technology, sovereignty, and AI slowdown (freezes).",
+   "stances": "Backs data center moratorium (pause) and a moratorium on AI (freeze)."
+  }
+ },
+ {
+  "id": "cr-fr-melenchon-2",
+  "final": {
+   "levelOfGovernment": [
+    "federal"
+   ],
+   "issueAreas": [
+    "energy-data-centers",
+    "national-security-china",
+    "innovation-competitiveness"
+   ],
+   "evidenceType": "direct-quote",
+   "stances": {
+    "safety-rules": "pause-or-public-control"
+   }
+  },
+  "reasons": {
+   "levelOfGovernment": "French public hub and public cloud: French state, federal.",
+   "issueAreas": "Public data centers, strategic infrastructure security, and public digital investment.",
+   "evidenceType": "His movement's own release and own programme, not third-party report: direct-quote.",
+   "stances": "Public hub and public cloud put AI infrastructure under public ownership."
+  }
+ }
+]

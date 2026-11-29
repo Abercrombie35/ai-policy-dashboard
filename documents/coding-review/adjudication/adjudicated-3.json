@@ -1,0 +1,557 @@
+[
+ {
+  "id": "cr-ia-sen-hinson-1",
+  "final": {
+   "levelOfGovernment": [
+    "federal",
+    "international"
+   ],
+   "instruments": [
+    "licensing"
+   ],
+   "evidenceType": "direct-quote",
+   "categories": [
+    "ai-chips-china"
+   ]
+  },
+  "reasons": {
+   "levelOfGovernment": "Congress decisions plus export controls on China: relations with other countries are international.",
+   "instruments": "Explicitly argues about export controls; licensing includes export licences.",
+   "evidenceType": "Op-ed on her own campaign site: her own words carry the claim.",
+   "categories": "Chip export controls go under Chips and China; no defense or cybersecurity content."
+  }
+ },
+ {
+  "id": "cr-ak-sen-sullivan-1",
+  "final": {
+   "levelOfGovernment": [
+    "federal",
+    "international"
+   ]
+  },
+  "reasons": {
+   "levelOfGovernment": "Federal bill restricting U.S. investment in China concerns relations with other countries: international."
+  }
+ },
+ {
+  "id": "cr-ak-sen-sullivan-2",
+  "final": {
+   "regulatoryOrientation": "balanced",
+   "levelOfGovernment": [
+    "federal",
+    "international"
+   ]
+  },
+  "reasons": {
+   "regulatoryOrientation": "Security concern about investment in Chinese AI (rule 5); not purely factual, so not unclear.",
+   "levelOfGovernment": "Senate hearing (federal) about U.S. investment in China, a relation with another country."
+  }
+ },
+ {
+  "id": "cr-ak-sen-sullivan-3",
+  "final": {
+   "regulatoryOrientation": "balanced",
+   "levelOfGovernment": [
+    "federal",
+    "state",
+    "preemption"
+   ],
+   "issueAreas": [
+    "safety"
+   ],
+   "stances": {
+    "preemption": "opposes-preemption"
+   }
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 2: vote against a moratorium on state AI laws is balanced; no broad binding rules.",
+   "levelOfGovernment": "Senate vote acts federally and is directed at state AI laws; preemption position added.",
+   "issueAreas": "State AI regulation is broad AI governance (safety); no growth or competitiveness framing in text.",
+   "stances": "Recorded vote to remove the moratorium keeps states' power to regulate AI."
+  }
+ },
+ {
+  "id": "cr-ak-sen-sullivan-4",
+  "final": {
+   "issueAreas": [
+    "energy-data-centers",
+    "innovation-competitiveness"
+   ],
+   "specificity": "concrete-proposal",
+   "categories": [
+    "dc-economy-jobs"
+   ]
+  },
+  "reasons": {
+   "issueAreas": "Data centers presented as investment to attract; base siting alone states no defence or China issue.",
+   "specificity": "Petitioned to bring data centers onto military installations: a specific proposal, not an official act.",
+   "categories": "Data centers as economic development; no security rules or foreign-technology limits for dc-security."
+  }
+ },
+ {
+  "id": "cr-ak-sen-sullivan-5",
+  "final": {
+   "stances": {
+    "data-centers": "conditional"
+   }
+  },
+  "reasons": {
+   "stances": "Authored provision allowing base data centers with a strategy to reduce local community impacts."
+  }
+ },
+ {
+  "id": "tx-89r-hb149",
+  "final": {
+   "instruments": [
+    "bans",
+    "disclosure",
+    "procurement"
+   ],
+   "issueAreas": [
+    "safety",
+    "child-safety"
+   ]
+  },
+  "reasons": {
+   "instruments": "Bans listed uses; agency AI disclosure and social-scoring ban are rules for government use of AI.",
+   "issueAreas": "Broad AI governance (safety) and CSAM (child-safety); text does not mention bias or discrimination."
+  }
+ },
+ {
+  "id": "us-hr9442",
+  "final": {
+   "issueAreas": [
+    "energy-data-centers"
+   ]
+  },
+  "reasons": {
+   "issueAreas": "Data center moratorium; text names no AI-system risk, so safety is unsupported."
+  }
+ },
+ {
+  "id": "us-s5653",
+  "final": {
+   "regulatoryOrientation": "balanced",
+   "instruments": [
+    "licensing"
+   ]
+  },
+  "reasons": {
+   "regulatoryOrientation": "Permitting package supporting buildout plus data centers paying own costs: balanced per rule 1 example.",
+   "instruments": "Explicitly a permitting package (permits, approvals); no public money, so funding does not apply."
+  }
+ },
+ {
+  "id": "us-ratepayer-protection-act",
+  "final": {
+   "instruments": []
+  },
+  "reasons": {
+   "instruments": "Rate standards for data center costs involve no public money; no listed tool fits."
+  }
+ },
+ {
+  "id": "us-grid-savings-act",
+  "final": {
+   "regulatoryOrientation": "balanced",
+   "instruments": []
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 1: data centers paying their own grid upgrade costs is balanced.",
+   "instruments": "Cost allocation to data centers is not public money; no listed instrument applies."
+  }
+ },
+ {
+  "id": "mi-2026-house-moratorium",
+  "final": {
+   "categories": [
+    "dc-moratorium"
+   ]
+  },
+  "reasons": {
+   "categories": "Halting utility contract approvals is part of the pause, not a rule making data centers pay."
+  }
+ },
+ {
+  "id": "mi-hb5396",
+  "final": {
+   "regulatoryOrientation": "balanced"
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 1: ending tax breaks for data centers is balanced."
+  }
+ },
+ {
+  "id": "tx-90r-sb296",
+  "final": {
+   "instruments": [
+    "bans",
+    "licensing"
+   ]
+  },
+  "reasons": {
+   "instruments": "Pause is a ban; local-vote approval before energizing is licensing; resident payments are not public money."
+  }
+ },
+ {
+  "id": "tx-90r-sb293",
+  "final": {
+   "regulatoryOrientation": "balanced"
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 1: ending data center tax breaks is balanced."
+  }
+ },
+ {
+  "id": "tx-90r-sb33",
+  "final": {
+   "regulatoryOrientation": "balanced",
+   "categories": [
+    "dc-ratepayer",
+    "dc-transparency",
+    "dc-water-environment",
+    "dc-tax-incentives"
+   ]
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 1: cost protections and conditioned incentives allow buildout on conditions: balanced.",
+   "categories": "SB 35 information sharing is a reporting duty (dc-transparency), plus cost, water and incentive categories."
+  }
+ },
+ {
+  "id": "us-take-it-down-act",
+  "final": {
+   "instruments": [
+    "liability"
+   ],
+   "issueAreas": [
+    "deepfakes-elections",
+    "privacy"
+   ],
+   "categories": [
+    "ai-deepfakes"
+   ]
+  },
+  "reasons": {
+   "instruments": "Guide lists criminal offences under liability; text names no ban or moratorium.",
+   "issueAreas": "AI intimate images are synthetic media; use of a person's image is privacy; no minors mentioned.",
+   "categories": "AI-generated intimate images fall under ai-deepfakes; text does not mention minors."
+  }
+ },
+ {
+  "id": "us-states-right-to-regulate-ai",
+  "final": {
+   "regulatoryOrientation": "balanced",
+   "levelOfGovernment": [
+    "federal",
+    "state",
+    "preemption"
+   ]
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 2: defending states' power to regulate is balanced; no call for broad binding rules.",
+   "levelOfGovernment": "Federal bill blocking a federal executive order, directed at state AI laws; preemption added."
+  }
+ },
+ {
+  "id": "us-hr3447",
+  "final": {
+   "instruments": []
+  },
+  "reasons": {
+   "instruments": "Location-verification mechanisms are not labelling or reporting duties in the text; no listed tool applies."
+  }
+ },
+ {
+  "id": "us-hr6875",
+  "final": {
+   "instruments": [
+    "disclosure",
+    "licensing"
+   ]
+  },
+  "reasons": {
+   "instruments": "Notice to Congress is a reporting duty; congressional review of export approvals is licensing."
+  }
+ },
+ {
+  "id": "us-hr8170",
+  "final": {
+   "instruments": [
+    "licensing"
+   ]
+  },
+  "reasons": {
+   "instruments": "Export controls on chipmaking equipment; licensing covers export licences."
+  }
+ },
+ {
+  "id": "mi-sb757-760",
+  "final": {
+   "regulatoryOrientation": "balanced"
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 4: rules against one specific harm (child safety, chatbots) are balanced."
+  }
+ },
+ {
+  "id": "mi-hb4047-4048",
+  "final": {
+   "regulatoryOrientation": "balanced",
+   "instruments": [
+    "liability"
+   ],
+   "issueAreas": [
+    "deepfakes-elections",
+    "privacy"
+   ]
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 4: rules against intimate deepfakes, one narrow harm, are balanced.",
+   "instruments": "Civil cause of action and criminal penalties are liability; text names no ban.",
+   "issueAreas": "Deepfakes are synthetic media; intimate images use a person's likeness (privacy); no minors mentioned."
+  }
+ },
+ {
+  "id": "mi-2023-election-deepfakes",
+  "final": {
+   "instruments": [
+    "disclosure",
+    "liability"
+   ]
+  },
+  "reasons": {
+   "instruments": "AI ad labels are disclosure; penalties for deceptive election media are liability."
+  }
+ },
+ {
+  "id": "ct-2026-sb5",
+  "final": {
+   "issueAreas": [
+    "safety",
+    "discrimination",
+    "child-safety",
+    "deepfakes-elections"
+   ],
+   "categories": [
+    "ai-comprehensive",
+    "ai-frontier-safety",
+    "ai-child-safety"
+   ]
+  },
+  "reasons": {
+   "issueAreas": "Content provenance concerns synthetic media (deepfakes-elections), alongside discrimination, minors and frontier safety.",
+   "categories": "ai-deepfakes covers election deepfakes and intimate images; content provenance alone fits neither."
+  }
+ },
+ {
+  "id": "ct-2025-sb2",
+  "final": {
+   "instruments": [],
+   "categories": [
+    "ai-comprehensive"
+   ]
+  },
+  "reasons": {
+   "instruments": "Text names only unspecified duties; no audits or disclosure mentioned, so nothing beyond text.",
+   "categories": "Comprehensive AI bill; text says nothing about privacy or surveillance."
+  }
+ },
+ {
+  "id": "ct-2024-sb2",
+  "final": {
+   "instruments": [],
+   "issueAreas": [
+    "safety"
+   ],
+   "categories": [
+    "ai-comprehensive"
+   ]
+  },
+  "reasons": {
+   "instruments": "Text names no specific tool; audits and disclosure would rely on outside knowledge.",
+   "issueAreas": "Comprehensive standards bill is broad AI governance; text does not mention discrimination.",
+   "categories": "Comprehensive AI bill; no privacy or surveillance content in text."
+  }
+ },
+ {
+  "id": "ct-2026-sb245",
+  "final": {
+   "regulatoryOrientation": "balanced"
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 1: ending new data center tax-incentive applications is balanced."
+  }
+ },
+ {
+  "id": "ct-2026-hb5926",
+  "final": {
+   "regulatoryOrientation": "balanced",
+   "instruments": []
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 1: making data centers pay their power costs via a surcharge is balanced.",
+   "instruments": "A surcharge on data centers is not public money, grants or tax incentives."
+  }
+ },
+ {
+  "id": "ct-2027-duff-moratorium",
+  "final": {
+   "specificity": "concrete-proposal",
+   "evidenceType": "reported"
+  },
+  "reasons": {
+   "specificity": "Announced proposal with no bill is coded by content: a named moratorium is concrete-proposal.",
+   "evidenceType": "Source is a WFSB news report, not bill text or an official government document."
+  }
+ },
+ {
+  "id": "us-s3852-grid-act",
+  "final": {
+   "regulatoryOrientation": "balanced",
+   "instruments": [
+    "bans",
+    "licensing",
+    "disclosure"
+   ]
+  },
+  "reasons": {
+   "regulatoryOrientation": "Bring-your-own-power condition allows buildout with own power (rule 1 conditions); not a pause.",
+   "instruments": "Grid-use bar (bans), federal certificate to stay connected (licensing), utility-use estimates (disclosure)."
+  }
+ },
+ {
+  "id": "ca-2025-sb53",
+  "final": {
+   "instruments": [
+    "disclosure",
+    "funding"
+   ],
+   "issueAreas": [
+    "safety",
+    "innovation-competitiveness"
+   ]
+  },
+  "reasons": {
+   "instruments": "Transparency and incident reporting are disclosure; CalCompute public cluster is public investment (funding).",
+   "issueAreas": "Frontier transparency is safety; public AI compute cluster is research and investment."
+  }
+ },
+ {
+  "id": "ca-2025-sb243",
+  "final": {
+   "regulatoryOrientation": "balanced"
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 4: chatbot safeguards for minors address one narrow harm: balanced."
+  }
+ },
+ {
+  "id": "ca-2025-ab1064",
+  "final": {
+   "regulatoryOrientation": "balanced"
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 4: restricting companion chatbots for children is one narrow harm: balanced."
+  }
+ },
+ {
+  "id": "ca-2025-sb7",
+  "final": {
+   "regulatoryOrientation": "balanced",
+   "instruments": [
+    "bans"
+   ],
+   "issueAreas": [
+    "labor"
+   ]
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 4: AI in a single setting (employment decisions) is balanced.",
+   "instruments": "Limits a specific employer use of AI; text names no disclosure duty.",
+   "issueAreas": "Employment decisions are labor; text does not mention bias or discrimination."
+  }
+ },
+ {
+  "id": "ca-2026-sb947",
+  "final": {
+   "regulatoryOrientation": "balanced",
+   "instruments": [
+    "bans"
+   ]
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 4: AI in a single setting (firing and discipline) is balanced.",
+   "instruments": "Bars sole reliance on AI to fire or discipline: prohibited conduct; no disclosure named."
+  }
+ },
+ {
+  "id": "ca-2026-ab1331",
+  "final": {
+   "regulatoryOrientation": "balanced"
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 4: limits on AI workplace surveillance, a single setting, are balanced."
+  }
+ },
+ {
+  "id": "ca-2026-ab1883",
+  "final": {
+   "regulatoryOrientation": "balanced"
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 4: limits on collecting worker data, one narrow harm, are balanced."
+  }
+ },
+ {
+  "id": "ca-2026-sb886",
+  "final": {
+   "regulatoryOrientation": "balanced",
+   "instruments": []
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 1: data centers paying their own grid and power costs is balanced.",
+   "instruments": "Tariffs on data centers are not public money; no listed instrument applies."
+  }
+ },
+ {
+  "id": "ca-2026-ab2383",
+  "final": {
+   "regulatoryOrientation": "balanced",
+   "instruments": []
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 1: data centers paying their own costs through tariffs is balanced.",
+   "instruments": "Tariffs on data centers are not public money; no listed instrument applies."
+  }
+ },
+ {
+  "id": "ca-2026-sb1168",
+  "final": {
+   "regulatoryOrientation": "balanced",
+   "instruments": [
+    "disclosure"
+   ],
+   "categories": [
+    "dc-ratepayer",
+    "dc-transparency"
+   ]
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 1 direction: addresses data center rate impacts on households; no pause or broad binding regime.",
+   "instruments": "Required PUC assessment is a government study (disclosure); no public money involved.",
+   "categories": "Rate-structure study covers power costs (dc-ratepayer) and studies data center impacts (dc-transparency)."
+  }
+ },
+ {
+  "id": "ca-2026-ab1577",
+  "final": {
+   "categories": [
+    "dc-transparency"
+   ]
+  },
+  "reasons": {
+   "categories": "Energy reporting is dc-transparency; nothing about local votes, local approval or siting."
+  }
+ }
+]

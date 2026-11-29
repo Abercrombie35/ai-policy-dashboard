@@ -1,0 +1,375 @@
+id,field,draft_code,final_code,reason
+cr-mi-sen-elsayed-1,instruments,bans,liability;bans,Penalties if promised jobs do not appear = liability; backing moratoriums = bans.
+cr-mi-sen-elsayed-1,evidenceType,reported,direct-quote,Source is the candidate's own campaign site: direct-quote.
+cr-mi-sen-elsayed-2,evidenceType,reported,direct-quote,Source is the candidate's own campaign platform: direct-quote.
+cr-mi-sen-rogers-1,levelOfGovernment,federal;preemption,federal;state;preemption,"National framework (federal, preemption) plus Michigan setting its own framework (state)."
+cr-mi-sen-rogers-1,instruments,none,licensing,Explicitly argues about permits (faster permits): licensing covers permits and approvals.
+cr-mi-sen-rogers-1,issueAreas,energy-data-centers;innovation-competitiveness,innovation-competitiveness;energy-data-centers;labor;safety;privacy,"Text names innovation, electric bills, jobs, safety framework and data privacy."
+cr-mi-sen-rogers-1,evidenceType,reported,direct-quote,Source is his own campaign release: direct-quote.
+cr-mi-sen-rogers-1,categories,dc-permitting;dc-economy-jobs;ai-preemption,ai-preemption;ai-innovation;dc-permitting;dc-ratepayer,"Preemption, innovation support, faster permits, and shielding electric bills (electricity costs and grid)."
+cr-mi-sen-rogers-2,regulatoryOrientation,balanced,precautionary,Rule 1: moratorium on new data centers is precautionary.
+cr-mi-sen-rogers-2,levelOfGovernment,state,state;federal,Michigan moratorium (state) and position on a federal ban (federal).
+cr-mi-sen-rogers-2,instruments,bans,bans;licensing,Moratorium = bans; proposed approval process before building = licensing (government approval).
+cr-tx-sen-talarico-1,issueAreas,labor;privacy,safety;labor;privacy,Accountability rules for AI companies = broad governance (safety); workers; workplace surveillance (privacy).
+cr-tx-sen-talarico-1,evidenceType,reported,direct-quote,Source is the candidate's own campaign platform: direct-quote.
+cr-tx-sen-talarico-1,categories,ai-comprehensive;ai-copyright;ai-privacy-surveillance,ai-comprehensive;ai-workers;ai-copyright;ai-privacy-surveillance,"Broad regulation of AI companies, protecting workers, copyright, workplace surveillance limits: each supported."
+cr-tx-sen-talarico-2,issueAreas,labor,labor;innovation-competitiveness,Dividends share AI gains (labor); grants for entrepreneurs are investment (innovation-competitiveness).
+cr-tx-sen-talarico-2,evidenceType,reported,direct-quote,Source is the candidate's own campaign platform: direct-quote.
+cr-tx-sen-talarico-2,categories,ai-workers,ai-workers;ai-innovation,Sharing AI gains (ai-workers) and public grants for entrepreneurs (ai-innovation).
+cr-tx-sen-talarico-3,levelOfGovernment,none,federal,Level must be non-empty; U.S. Senate candidate's call implies federal level.
+cr-tx-sen-paxton-1,issueAreas,privacy,child-safety;safety,Chatbot services misleading children (source); misleading AI mental-health claims; nothing on privacy.
+cr-tx-sen-paxton-1,evidenceType,reported,bill,Attorney General office release about an official act: bill.
+cr-tx-sen-paxton-1,categories,ai-consumer-protection,ai-consumer-protection;ai-child-safety,Consumer-protection enforcement against AI chatbots marketed to children.
+cr-tx-sen-paxton-1,stances,safety-rules=targeted-binding,harmful-content=supports-rules; safety-rules=targeted-binding,AG enforcement against harms to children: supports-rules; enforcement against specific harm: targeted-binding.
+cr-tx-sen-paxton-2,levelOfGovernment,federal,federal;state,Calls for federal legislation and backs Gov. Abbott's state-level plan.
+cr-mi-gov-benson-1,regulatoryOrientation,precautionary,unclear,"Rule 7: warning only, no policy direction; neither precautionary nor balanced definition met."
+cr-mi-gov-benson-1,levelOfGovernment,federal;state,federal,Testimony directed at the U.S. Senate Rules Committee: federal.
+cr-mi-gov-benson-1,instruments,disclosure,none,No tool proposed or argued about; leave empty.
+cr-mi-gov-benson-1,specificity,stated-principle,general-rhetoric,Broad concern about AI disinformation with no stated policy principle.
+cr-mi-gov-benson-1,stances,harmful-content=supports-rules,none,Record takes no position on rules; code positions only when taken.
+cr-mi-gov-james-1,issueAreas,energy-data-centers,safety;energy-data-centers,Moratorium on state AI regulation = broad AI governance; reach to data center rules.
+cr-mi-gov-james-2,regulatoryOrientation,balanced,precautionary,Rule 1: supports moratorium on new data centers: precautionary.
+cr-mi-gov-james-2,categories,dc-moratorium;dc-local-control,dc-moratorium;dc-local-control;dc-water-environment;dc-ratepayer,"Moratorium, local control, water and pollution, electricity bills all named in text."
+cr-mi-gov-james-3,instruments,none,bans,Explicitly argues about a (local-led) moratorium: bans includes moratoriums.
+cr-mi-gov-james-3,categories,dc-local-control,dc-local-control;dc-moratorium,dc-moratorium for any moratorium discussed; communities deciding = local control.
+cr-mi-gov-james-4,regulatoryOrientation,balanced,precautionary,"Rule 1: ""No new data centers until"" a plan is a pause: precautionary."
+cr-mi-gov-james-4,evidenceType,reported,direct-quote,News report whose main point is his own quotation: direct-quote.
+cr-mi-gov-james-4,categories,dc-moratorium;dc-local-control,dc-moratorium;dc-local-control;dc-water-environment;dc-ratepayer,"Pause, local control/siting, water and pollution, electricity bills all named."
+cr-tx-gov-hinojosa-1,categories,dc-moratorium;dc-tax-incentives;dc-local-control;dc-economy-jobs,dc-moratorium;dc-tax-incentives;dc-local-control;dc-economy-jobs;dc-transparency;dc-ratepayer;dc-water-environment,"Text names moratorium, subsidies, local say, union jobs, no NDAs, paying own way, water."
+cr-tx-gov-hinojosa-2,instruments,none,bans,Calls to stop new data center projects until protections: a pause = bans.
+cr-tx-gov-hinojosa-2,specificity,stated-principle,concrete-proposal,Call for a pause on new data centers is a call for a moratorium.
+cr-tx-gov-hinojosa-2,evidenceType,reported,direct-quote,Reuters report whose main point is her quotation: direct-quote.
+cr-tx-gov-abbott-1,issueAreas,child-safety;discrimination,safety;child-safety,TRAIGA is broad AI governance (safety); bans AI CSAM (child-safety); no bias mentioned.
+cr-tx-gov-abbott-2,regulatoryOrientation,balanced,precautionary,Rule 1: halt on new data center grid connections: precautionary.
+cr-tx-gov-abbott-2,instruments,bans,bans;audits;licensing,Pause on connections = bans; audits of use = audits; grid-connection approval = licensing.
+cr-tx-gov-abbott-2,evidenceType,reported,bill,Official letter from the Governor's office: bill.
+cr-tx-gov-abbott-2,categories,dc-moratorium;dc-ratepayer,dc-moratorium;dc-ratepayer;dc-water-environment;dc-transparency,"Pause, grid connections and own power, water use, verification of electricity and water use."
+cr-tx-gov-abbott-3,regulatoryOrientation,balanced,precautionary,Rule 1 applied first: directive to halt data center permits is precautionary.
+cr-tx-gov-abbott-3,instruments,none,bans;licensing;funding,Halt = bans; permits = licensing; eliminating incentives = funding (repealing tax incentives).
+cr-tx-gov-abbott-3,categories,dc-local-control,dc-local-control;dc-moratorium;dc-tax-incentives,"Local authority over siting, permit halt (moratorium), eliminating incentives (tax breaks)."
+cr-tx-gov-abbott-3,stances,data-centers=conditional,data-centers=pause,Halt on new data center permits until restrictions are law: pause.
+cr-ct-gov-lamont-1,issueAreas,innovation-competitiveness,safety,Comprehensive AI bill is broad AI governance (safety); text states no growth rationale.
+cr-ct-gov-lamont-2,levelOfGovernment,federal;preemption,state;federal;preemption,Directed at state SB 2 and federal bodies; preemption position added alongside.
+cr-ct-gov-lamont-2,issueAreas,innovation-competitiveness,safety,Who regulates AI generally = broad AI governance (safety); no growth framing.
+cr-ct-gov-lamont-2,categories,ai-preemption,ai-preemption;ai-comprehensive,"Federal vs state authority, in context of Connecticut's comprehensive SB 2."
+cr-ct-gov-lamont-3,evidenceType,reported,direct-quote,Transcript of him speaking (State of the State address): direct-quote.
+cr-ct-gov-lamont-4,instruments,disclosure;liability,disclosure,Content provenance = disclosure; text names no penalties or enforcement.
+cr-ct-gov-lamont-4,issueAreas,discrimination;child-safety;safety,safety;labor;child-safety;deepfakes-elections,"Frontier models, hiring decisions (employment), minors/chatbots, content provenance (synthetic media); no bias stated."
+cr-ct-gov-lamont-4,evidenceType,bill,reported,"Law-firm summary is a third-party report, not an official document: reported."
+cr-ct-gov-lamont-4,categories,ai-comprehensive;ai-frontier-safety;ai-child-safety,ai-comprehensive;ai-frontier-safety;ai-child-safety;ai-deepfakes;ai-workers,"Broad law covering frontier models, minors/chatbots, content provenance and automated hiring."
+cr-ct-gov-lamont-5,instruments,bans,licensing,Case-by-case PURA review before approval = licensing; no ban or moratorium named.
+cr-ct-gov-lamont-5,categories,dc-moratorium;dc-ratepayer,dc-ratepayer;dc-water-environment;dc-local-control,"Electric rates, own water and electricity, towns deciding."
+cr-ct-gov-lamont-5,stances,data-centers=pause,data-centers=conditional,Allowed case by case if own water/power and local approval: conditional.
+cr-ct-gov-fazio-1,levelOfGovernment,federal;preemption,state;federal;preemption,"State Senate vote on state law, urging federal handling; preemption added alongside."
+cr-ct-gov-fazio-1,issueAreas,innovation-competitiveness,safety,Broad AI law is broad AI governance (safety); no growth framing in text.
+cr-ct-gov-fazio-1,stances,safety-rules=voluntary; preemption=supports-preemption,preemption=supports-preemption,Text names no voluntary approach; only federal-over-state position.
+cr-ct-house04-himes-1,instruments,none,licensing,Explicitly argues for chip export restrictions; licensing includes export licences.
+cr-ct-house04-himes-1,issueAreas,national-security-china,national-security-china;innovation-competitiveness,"China competition plus prolonging America's frontier AI lead (""winning the AI race"")."
+cr-ct-house04-himes-1,evidenceType,reported,direct-quote,Brookings event transcript of him speaking: direct-quote.
+cr-ct-house04-himes-2,levelOfGovernment,federal,international,About China stoking U.S. opposition: relations with other countries; no national-government policy named.
+cr-ct-house04-himes-2,evidenceType,reported,direct-quote,Brookings event transcript of him speaking: direct-quote.
+cr-ct-house04-goldstein-1,evidenceType,reported,direct-quote,His own campaign email/post: direct-quote.
+cr-ct-house04-goldstein-2,instruments,funding,funding;disclosure,Trade-school expansion = funding; required salary disclosure = disclosure.
+cr-ca-gov-becerra-1,regulatoryOrientation,precautionary,balanced,Pro-development CalCompute funding excludes rule 3; rule 6 funding plus protections: balanced.
+cr-ca-gov-becerra-1,instruments,audits;funding,funding;audits;liability;procurement,CalCompute funding; audits; stronger enforcement (liability); audits of state-agency AI use (procurement).
+cr-ca-gov-becerra-1,evidenceType,reported,direct-quote,Source is the candidate's own campaign site: direct-quote.
+cr-ca-gov-becerra-1,categories,ai-comprehensive;ai-frontier-safety;ai-innovation;ai-child-safety;ai-workers,ai-innovation;ai-frontier-safety;ai-child-safety;ai-workers,"Public compute, audits/safety-law enforcement, child protection, jobs tracking; no comprehensive law proposed."
+cr-ca-gov-becerra-1,stances,safety-rules=broad-binding; harmful-content=supports-rules; workers=active-protections,safety-rules=broad-binding; harmful-content=supports-rules,Tracking job effects is not active protections; no workers position taken.
+cr-ca-gov-becerra-2,instruments,none,disclosure,Environmental disclosure requirements for data centers = disclosure.
+cr-ca-gov-becerra-2,evidenceType,reported,direct-quote,Source is the candidate's own campaign site: direct-quote.
+cr-ca-gov-becerra-2,categories,dc-ratepayer;dc-water-environment,dc-ratepayer;dc-water-environment;dc-transparency,"Own energy costs, clean energy/environment, disclosure requirements (reporting duties)."
+cr-ca-gov-hilton-1,issueAreas,innovation-competitiveness;child-safety,safety;child-safety,Opposing sweeping AI regulation = broad AI governance; children's safety named; no growth framing.
+cr-ca-gov-hilton-1,categories,ai-comprehensive;ai-child-safety;ai-copyright,ai-comprehensive;ai-child-safety;ai-consumer-protection;ai-copyright,"Sweeping regulation, children's safety, fraud prevention (consumer protection), intellectual property."
+cr-ca-gov-hilton-1,stances,safety-rules=voluntary; harmful-content=supports-rules,safety-rules=targeted-binding; harmful-content=supports-rules,"Limits new rules to specific harms (children, fraud, IP): targeted-binding; voluntary not stated."
+cr-ca-gov-hilton-2,instruments,none,licensing,Explicitly about easing data center permits: licensing covers permits.
+cr-ca-gov-hilton-2,issueAreas,energy-data-centers;innovation-competitiveness,energy-data-centers,Electricity generation and data center siting; growth or competitiveness not stated.
+cr-ca-gov-hilton-2,specificity,concrete-proposal,stated-principle,Positions on generation and siting without a specific mechanism.
+cr-ca-gov-hilton-3,regulatoryOrientation,precautionary,balanced,Rule 4: AI in a single setting (classroom): balanced.
+cr-ca-gov-hilton-3,instruments,bans,bans;audits,Pause on classroom AI = bans; thoughtful evaluation = audits (evaluations).
+cr-ca-gov-hilton-3,evidenceType,reported,direct-quote,CNN debate transcript of him speaking: direct-quote.
+cr-ca-gov-hilton-3,stances,harmful-content=supports-rules,harmful-content=supports-rules; safety-rules=targeted-binding,Limits against harm to children: supports-rules; specific prohibition: targeted-binding.
+cr-fr-bardella-1,levelOfGovernment,international,federal,National sovereignty concerns the French state: federal.
+cr-fr-bardella-1,instruments,funding,none,General rhetoric with no tool: leave empty.
+cr-fr-bardella-1,issueAreas,innovation-competitiveness,national-security-china,Sovereignty framing is security/independence from foreign powers; no growth framing.
+cr-fr-philippe-1,levelOfGovernment,international,federal;international,French national training and retraining right (federal) plus EU joint purchasing (international).
+cr-fr-philippe-1,issueAreas,innovation-competitiveness;labor;energy-data-centers,innovation-competitiveness;labor,"Compute, engineers, retraining; text names no data centers, energy or grid."
+cr-fr-philippe-1,evidenceType,reported,direct-quote,Source is the candidate's own campaign plan: direct-quote.
+cr-fr-philippe-1,categories,dc-permitting;ai-sovereignty;ai-innovation;ai-workers,ai-sovereignty;ai-innovation;ai-workers,"No permitting in text; sovereignty, investment and retraining supported."
+cr-fr-philippe-1,stances,data-centers=accelerate; workers=retraining-led,workers=retraining-led,No permitting or incentives for data centers stated; retraining right = retraining-led.
+cr-fr-philippe-2,specificity,general-rhetoric,stated-principle,"A position on what policy should achieve, without a mechanism."
+cr-fr-attal-1,levelOfGovernment,international,federal,"France controlling its AI value chain: French state, federal."
+cr-fr-attal-1,evidenceType,reported,direct-quote,Source is the candidate's own campaign programme page: direct-quote.
+cr-fr-retailleau-1,levelOfGovernment,international,federal,French national investment and public administration plan: federal.
+cr-fr-retailleau-1,instruments,funding,funding;procurement,AI investment = funding; AI assistants in public administration = procurement.
+cr-fr-retailleau-1,issueAreas,innovation-competitiveness,innovation-competitiveness;labor,"Site rule: a record sits in the policy area of its positions (or, with none, of its issue areas); categories must match."
+cr-fr-retailleau-1,evidenceType,reported,direct-quote,Party's own published plan: direct-quote.
+cr-fr-retailleau-1,categories,ai-sovereignty;ai-innovation,ai-innovation;ai-sovereignty;ai-workers,"Site rule: a record sits in the policy area of its positions (or, with none, of its issue areas); categories must match."
+cr-fr-melenchon-1,levelOfGovernment,international,federal;international,National bill (federal) and foreign companies under U.S. law (international).
+cr-fr-melenchon-1,issueAreas,energy-data-centers;national-security-china,energy-data-centers;national-security-china;safety,"Data centers, foreign-law exposure, and a moratorium/slowdown of AI (safety)."
+cr-fr-melenchon-1,evidenceType,reported,direct-quote,"Interview transcript of him speaking, published on his own site: direct-quote."
+cr-fr-melenchon-1,categories,dc-moratorium;dc-security,dc-moratorium;dc-security;ai-sovereignty;ai-frontier-safety,"Data center moratorium, foreign technology, sovereignty, and AI slowdown (freezes)."
+cr-fr-melenchon-1,stances,data-centers=pause,data-centers=pause; safety-rules=pause-or-public-control,Backs data center moratorium (pause) and a moratorium on AI (freeze).
+cr-fr-melenchon-2,levelOfGovernment,international,federal,"French public hub and public cloud: French state, federal."
+cr-fr-melenchon-2,issueAreas,innovation-competitiveness,energy-data-centers;national-security-china;innovation-competitiveness,"Public data centers, strategic infrastructure security, and public digital investment."
+cr-fr-melenchon-2,evidenceType,reported,direct-quote,"His movement's own release and own programme, not third-party report: direct-quote."
+cr-fr-melenchon-2,stances,none,safety-rules=pause-or-public-control,Public hub and public cloud put AI infrastructure under public ownership.
+cr-fr-tondelier-1,levelOfGovernment,international,federal;state,French national planning plus 'by territory' (sub-national); no EU or international element in text.
+cr-fr-tondelier-1,instruments,disclosure,audits,"'Assessing the impact' is an impact assessment, listed under audits."
+cr-fr-tondelier-1,evidenceType,reported,direct-quote,"Source is her party's own programme, a campaign document, not a news or third-party report."
+cr-fr-tondelier-2,levelOfGovernment,international,federal,French national policy is federal; text names no EU or international element.
+cr-fr-tondelier-2,issueAreas,innovation-competitiveness,safety,"Concern about giant opaque systems is broad AI governance/reliability (safety), not growth."
+cr-fr-tondelier-2,evidenceType,reported,direct-quote,"Source is her party's own policy paper, quoted directly; not a third-party report."
+cr-fr-tondelier-2,categories,ai-sovereignty,ai-frontier-safety,Inspectability of powerful systems fits frontier/high-risk safety; text mentions no sovereignty or European champions.
+cr-fr-ruffin-1,levelOfGovernment,international,federal,National Assembly resolution acts at French national level (federal).
+cr-fr-ruffin-1,instruments,bans,bans;funding,Moratorium is bans; attacking the reduced electricity tax argues about a tax incentive (funding).
+cr-fr-ruffin-1,issueAreas,energy-data-centers,energy-data-centers;national-security-china,Targets foreign developers/end users: foreign-technology and infrastructure security concerns.
+cr-fr-ruffin-1,specificity,concrete-proposal,legislative-action,Filing a resolution in the National Assembly is an official act by an officeholder.
+cr-fr-ruffin-1,evidenceType,reported,bill,Source is the Assemblée nationale document itself: official legislative text.
+cr-fr-ruffin-1,categories,dc-moratorium;dc-tax-incentives,dc-moratorium;dc-tax-incentives;dc-security,"Moratorium, tax break, and limits on foreign developers (dc-security: limits on foreign technology)."
+cr-fl-gov-donalds-1,levelOfGovernment,state,state;preemption,Says Florida should lead AI regulation: a position on state vs national authority; add preemption.
+cr-fl-gov-donalds-2,issueAreas,innovation-competitiveness,safety,Who regulates AI is broad AI governance (safety); no growth or competitiveness framing in text.
+cr-fl-gov-donalds-3,regulatoryOrientation,precautionary,balanced,"'Common-sense guardrails' protecting children and families; no licensing/testing regime: rule 4, balanced."
+cr-fl-gov-donalds-3,instruments,disclosure,none,No tool named; disclosure is not in the text.
+cr-fl-gov-donalds-3,categories,ai-child-safety;ai-consumer-protection,ai-child-safety;ai-comprehensive,An AI bill of rights with general guardrails is a broad AI law; no consumer-protection enforcement mentioned.
+cr-fl-gov-donalds-5,instruments,none,bans,He explicitly argues about (opposes) a statewide moratorium; instruments include tools explicitly argued about.
+cr-fl-gov-jolly-1,instruments,bans,bans;disclosure,Moratorium (bans) imposed to study effects; government studies fall under disclosure.
+cr-fl-gov-jolly-1,issueAreas,energy-data-centers,energy-data-centers;labor;privacy,Text cites labor protections and privacy concerns alongside data centers.
+cr-fl-gov-jolly-1,evidenceType,reported,direct-quote,"Source is his own campaign release: own campaign site, post or release."
+cr-fl-gov-jolly-1,categories,dc-moratorium,dc-moratorium;dc-transparency;dc-water-environment,"Moratorium, study of impacts (dc-transparency), and environmental effects (dc-water-environment) all in text."
+cr-fl-gov-jolly-2,specificity,general-rhetoric,stated-principle,Says a complete ban should be 'on the table': a policy position without a mechanism.
+cr-fl-gov-jolly-2,evidenceType,reported,direct-quote,Headline and main point of the report is his own quoted statement.
+cr-fl-gov-jolly-4,regulatoryOrientation,precautionary,balanced,"Child protection and AI in one setting (schools): rule 4, balanced; no binding limits proposed."
+cr-fl-sen-moody-1,regulatoryOrientation,precautionary,balanced,"Targets one narrow harm (AI child sexual abuse material): rule 4, balanced."
+cr-fl-sen-moody-1,levelOfGovernment,federal;state,federal,Letter is directed at Congress to expand federal law; policy acts federally.
+cr-fl-sen-moody-1,specificity,concrete-proposal,legislative-action,An official attorney-general letter is listed as legislative-action.
+cr-fl-sen-moody-1,evidenceType,reported,bill,Release from the Attorney General's office about an official act: bill.
+cr-fl-sen-moody-2,levelOfGovernment,federal;preemption,federal;state;preemption,Federal Senate vote preserving state AI laws; preemption position added alongside both levels.
+cr-fl-sen-moody-2,issueAreas,innovation-competitiveness,safety,Who may regulate AI is broad AI governance (safety); no growth framing in text.
+cr-fl-sen-moody-2,stances,none,preemption=opposes-preemption,Guide rule 2: votes against a moratorium on state AI laws defend state power.
+cr-fl-sen-nixon-1,evidenceType,reported,direct-quote,Her quotes to the outlet ('There needs to be a moratorium') carry the claim.
+cr-fl-sen-nixon-2,regulatoryOrientation,precautionary,balanced,Not opposed to AI/innovation but wants targeted guardrails: balanced definition.
+cr-fl-sen-nixon-2,issueAreas,privacy;labor,privacy;labor;energy-data-centers,"Text names guardrails on data center construction, so energy-data-centers applies."
+cr-fl-sen-nixon-2,categories,ai-privacy-surveillance;ai-workers,ai-privacy-surveillance;ai-workers;dc-local-control,"Item covers AI and data centers, so takes both; construction guardrails fit siting/local control."
+cr-fl-sen-nixon-2,stances,workers=active-protections,data-centers=conditional; workers=active-protections,Guardrails on construction means buildout allowed on conditions: conditional.
+cr-ks-sen-marshall-2,instruments,none,funding,Explicitly argues against tax incentives; funding covers granting or repealing them.
+cr-ks-sen-marshall-2,issueAreas,energy-data-centers,energy-data-centers;labor,Cites the small number of permanent jobs: labor includes data center job promises.
+cr-ks-sen-marshall-2,categories,dc-tax-incentives;dc-water-environment,dc-tax-incentives;dc-water-environment;dc-economy-jobs,"Tax incentives, water strain, and jobs from data centers (dc-economy-jobs) are all in text."
+cr-ks-sen-marshall-3,specificity,general-rhetoric,stated-principle,Calls for guardrails on facilities and staying ahead of China: a position without mechanism.
+cr-ks-sen-marshall-3,categories,dc-security;dc-local-control,dc-local-control,"Site rule: a record sits in the policy area of its positions (or, with none, of its issue areas); categories must match."
+cr-ks-sen-marshall-5,levelOfGovernment,federal,federal;state,Federal bill directs state utility regulators; policy acts at both levels.
+cr-ks-sen-marshall-5,instruments,none,voluntary-standards,"Regulators only 'consider standards' (non-binding); fits voluntary-standards, not empty."
+cr-ks-sen-marshall-6,levelOfGovernment,federal;preemption,federal;state;preemption,Federal Senate vote preserving state AI laws; preemption position added alongside both levels.
+cr-ks-sen-marshall-6,issueAreas,innovation-competitiveness,safety,Who may regulate AI is broad AI governance (safety); no growth framing in text.
+cr-ks-sen-marshall-6,stances,none,preemption=opposes-preemption,Guide rule 2: votes against a moratorium on state AI laws defend state power.
+cr-ks-sen-hamilton-1,evidenceType,reported,direct-quote,His quoted words ('that ought to be the local community') carry the claim.
+cr-ks-sen-hamilton-2,levelOfGovernment,state,federal,U.S. Senate candidate; text names no state or local level for the commitment.
+cr-ks-sen-hamilton-2,specificity,concrete-proposal,stated-principle,'Pay their own energy' matches the guide's stated-principle example; no mechanism given.
+cr-ks-sen-hamilton-2,evidenceType,reported,questionnaire,Text says the statement was a voter-guide answer: a questionnaire response.
+cr-me-sen-collins-1,issueAreas,innovation-competitiveness,safety,Who may regulate AI is broad AI governance (safety); no growth framing in text.
+cr-me-sen-collins-2,levelOfGovernment,federal,federal;state,Federal bill directs state utility regulators; policy acts at both levels.
+cr-me-sen-collins-2,instruments,none,voluntary-standards,"Regulators only 'consider standards' (non-binding); fits voluntary-standards, not empty."
+cr-me-sen-collins-3,levelOfGovernment,state,federal;state,Cites the federal Ratepayer Protection Act and stresses local agreements: both levels.
+cr-me-sen-collins-4,stances,none,harmful-content=supports-rules,"She cites her bipartisan work on deceptive AI in elections, backing limits on election deepfakes."
+cr-me-sen-collins-5,regulatoryOrientation,precautionary,balanced,Rule 4: a rule against one narrow harm (election deepfakes) is balanced.
+cr-me-sen-jackson-1,instruments,none,bans,He says he would have signed the LD 307 moratorium: explicitly argues for a ban.
+cr-me-sen-jackson-1,categories,dc-ratepayer,dc-ratepayer;dc-water-environment;dc-moratorium,"Pay-for-power, water supply, and support for a moratorium (dc-moratorium for any moratorium)."
+cr-me-sen-jackson-1,stances,data-centers=conditional,data-centers=pause,"Backing the vetoed moratorium is a pause position, consistent with the agreed precautionary orientation."
+cr-me-sen-jackson-2,regulatoryOrientation,precautionary,balanced,Targeted rules against one harm (AI layoffs) plus government transparency; no broad regime: balanced.
+cr-me-sen-jackson-2,instruments,procurement;disclosure,procurement;funding;disclosure,"State contracts (procurement), stripping tax breaks (funding: repealing incentives), transparency (disclosure)."
+cr-me-sen-jackson-3,regulatoryOrientation,precautionary,balanced,"Rule 1: buildout allowed on conditions (rates, water, union jobs) is balanced."
+cr-me-sen-jackson-3,levelOfGovernment,state,federal,U.S. Senate debate; text names no state or local body acting.
+cr-me-sen-jackson-3,issueAreas,energy-data-centers,energy-data-centers;labor,Stresses union construction and maintenance jobs: labor.
+cr-me-sen-jackson-3,evidenceType,reported,direct-quote,"His quoted call for 'real parameters, real guidelines' carries the conditional position."
+cr-me-sen-jackson-4,specificity,general-rhetoric,stated-principle,'The AI race needs to slow down or stop' states a policy position without a mechanism.
+cr-me-sen-jackson-5,specificity,general-rhetoric,stated-principle,Criticizing the moratorium veto takes a position that the moratorium should be law.
+cr-me-sen-jackson-5,evidenceType,reported,direct-quote,His quoted words carry the criticism in a report on Maine's data center moratorium.
+cr-oh-sen-husted-1,levelOfGovernment,federal,federal;state,Federal bill directs state utility regulators; policy acts at both levels.
+cr-oh-sen-husted-1,instruments,none,voluntary-standards,"Regulators only 'consider standards' (non-binding); fits voluntary-standards, not empty."
+cr-oh-sen-husted-2,levelOfGovernment,federal,federal;state,Federal bill directs state utility regulators; policy acts at both levels.
+cr-oh-sen-husted-2,instruments,none,voluntary-standards,"Regulators only 'consider standards' (non-binding); fits voluntary-standards, not empty."
+cr-oh-sen-husted-3,levelOfGovernment,state,federal;state,Local siting decisions (state) plus a Senate candidate's ratepayer-protection position (federal).
+cr-oh-sen-husted-3,evidenceType,reported,direct-quote,His own quoted words state the ratepayer-protection position.
+cr-oh-sen-husted-4,instruments,none,funding,Ending a tax break is repealing a tax incentive: funding.
+cr-oh-sen-husted-4,specificity,stated-principle,concrete-proposal,Calls to end a specific named programme (Ohio's sales and use tax break).
+cr-oh-sen-husted-5,regulatoryOrientation,precautionary,balanced,Rule 4: rules against one narrow harm (child safety with chatbots) are balanced.
+cr-oh-sen-husted-6,regulatoryOrientation,precautionary,balanced,Rule 4: rules against one narrow harm (minors and chatbots) are balanced.
+cr-oh-sen-husted-6,levelOfGovernment,federal,federal;state,Federal standards enforced also by state attorneys general.
+cr-oh-sen-husted-6,instruments,disclosure;bans,disclosure;liability,Notification (disclosure) and FTC/state AG enforcement (liability); text names no prohibition.
+cr-oh-sen-husted-6,categories,ai-child-safety,ai-child-safety;ai-consumer-protection,FTC and attorney-general enforcement against AI companies is consumer-protection enforcement.
+cr-oh-sen-husted-7,levelOfGovernment,federal;preemption,federal;state;preemption,Federal Senate vote preserving state AI laws; preemption position added alongside both levels.
+cr-oh-sen-husted-7,issueAreas,innovation-competitiveness,safety,Who may regulate AI is broad AI governance (safety); no growth framing in text.
+cr-oh-sen-husted-7,stances,none,preemption=opposes-preemption,Guide rule 2: votes against a moratorium on state AI laws defend state power.
+cr-oh-sen-brown-1,regulatoryOrientation,precautionary,balanced,"Attacks tax deals, fast-tracking and bills; no pause sought: rule 1 balanced."
+cr-oh-sen-brown-1,instruments,none,funding;licensing,Explicitly argues about tax deals (funding) and fast-tracked approvals (licensing).
+cr-oh-sen-brown-1,evidenceType,reported,direct-quote,Claim rests on quoted words from his own campaign ads.
+cr-oh-sen-brown-1,categories,dc-tax-incentives;dc-ratepayer,dc-tax-incentives;dc-permitting;dc-ratepayer,"Tax deals, fast-tracked approvals (dc-permitting) and electricity bills are all in text."
+cr-oh-sen-brown-1,stances,data-centers=conditional,none,Attack ad (agreed general-rhetoric) states no position of its own on data centers.
+cr-oh-sen-brown-2,regulatoryOrientation,precautionary,balanced,Rule 1: ending tax breaks and local say over siting is balanced.
+cr-oh-sen-brown-2,instruments,none,funding,Ending tax breaks is repealing tax incentives: funding.
+cr-oh-sen-brown-3,regulatoryOrientation,precautionary,balanced,Rule 1: data centers paying their own power costs is balanced.
+cr-oh-sen-brown-3,levelOfGovernment,state;federal,federal,U.S. Senate candidate; text names no state or local level.
+cr-oh-sen-brown-3,specificity,concrete-proposal,stated-principle,Matches the guide's 'pay their own way' stated-principle example; no mechanism.
+cr-ia-sen-hinson-1,levelOfGovernment,federal,federal;international,Congress decisions plus export controls on China: relations with other countries are international.
+cr-ia-sen-hinson-1,instruments,none,licensing,Explicitly argues about export controls; licensing includes export licences.
+cr-ia-sen-hinson-1,evidenceType,reported,direct-quote,Op-ed on her own campaign site: her own words carry the claim.
+cr-ia-sen-hinson-1,categories,ai-chips-china;ai-national-security,ai-chips-china,Chip export controls go under Chips and China; no defense or cybersecurity content.
+cr-ak-sen-sullivan-1,levelOfGovernment,federal,federal;international,Federal bill restricting U.S. investment in China concerns relations with other countries: international.
+cr-ak-sen-sullivan-2,regulatoryOrientation,unclear,balanced,"Security concern about investment in Chinese AI (rule 5); not purely factual, so not unclear."
+cr-ak-sen-sullivan-2,levelOfGovernment,federal,federal;international,"Senate hearing (federal) about U.S. investment in China, a relation with another country."
+cr-ak-sen-sullivan-3,regulatoryOrientation,unclear,balanced,Rule 2: vote against a moratorium on state AI laws is balanced; no broad binding rules.
+cr-ak-sen-sullivan-3,levelOfGovernment,federal;preemption,federal;state;preemption,Senate vote acts federally and is directed at state AI laws; preemption position added.
+cr-ak-sen-sullivan-3,issueAreas,innovation-competitiveness,safety,State AI regulation is broad AI governance (safety); no growth or competitiveness framing in text.
+cr-ak-sen-sullivan-3,stances,none,preemption=opposes-preemption,Recorded vote to remove the moratorium keeps states' power to regulate AI.
+cr-ak-sen-sullivan-4,issueAreas,energy-data-centers;national-security-china,energy-data-centers;innovation-competitiveness,Data centers presented as investment to attract; base siting alone states no defence or China issue.
+cr-ak-sen-sullivan-4,specificity,stated-principle,concrete-proposal,"Petitioned to bring data centers onto military installations: a specific proposal, not an official act."
+cr-ak-sen-sullivan-4,categories,dc-economy-jobs;dc-security,dc-economy-jobs,Data centers as economic development; no security rules or foreign-technology limits for dc-security.
+cr-ak-sen-sullivan-5,stances,none,data-centers=conditional,Authored provision allowing base data centers with a strategy to reduce local community impacts.
+tx-89r-hb149,instruments,disclosure;bans,bans;disclosure;procurement,Bans listed uses; agency AI disclosure and social-scoring ban are rules for government use of AI.
+tx-89r-hb149,issueAreas,child-safety;discrimination,safety;child-safety,Broad AI governance (safety) and CSAM (child-safety); text does not mention bias or discrimination.
+us-hr9442,issueAreas,energy-data-centers;safety,energy-data-centers,"Data center moratorium; text names no AI-system risk, so safety is unsupported."
+us-s5653,regulatoryOrientation,innovation-first,balanced,Permitting package supporting buildout plus data centers paying own costs: balanced per rule 1 example.
+us-s5653,instruments,funding,licensing,"Explicitly a permitting package (permits, approvals); no public money, so funding does not apply."
+us-ratepayer-protection-act,instruments,funding,none,Rate standards for data center costs involve no public money; no listed tool fits.
+us-grid-savings-act,regulatoryOrientation,precautionary,balanced,Rule 1: data centers paying their own grid upgrade costs is balanced.
+us-grid-savings-act,instruments,funding,none,Cost allocation to data centers is not public money; no listed instrument applies.
+mi-2026-house-moratorium,categories,dc-moratorium;dc-ratepayer,dc-moratorium,"Halting utility contract approvals is part of the pause, not a rule making data centers pay."
+mi-hb5396,regulatoryOrientation,precautionary,balanced,Rule 1: ending tax breaks for data centers is balanced.
+tx-90r-sb296,instruments,bans;funding,bans;licensing,Pause is a ban; local-vote approval before energizing is licensing; resident payments are not public money.
+tx-90r-sb293,regulatoryOrientation,precautionary,balanced,Rule 1: ending data center tax breaks is balanced.
+tx-90r-sb33,regulatoryOrientation,precautionary,balanced,Rule 1: cost protections and conditioned incentives allow buildout on conditions: balanced.
+tx-90r-sb33,categories,dc-ratepayer;dc-water-environment;dc-tax-incentives,dc-ratepayer;dc-transparency;dc-water-environment;dc-tax-incentives,"SB 35 information sharing is a reporting duty (dc-transparency), plus cost, water and incentive categories."
+us-take-it-down-act,instruments,bans,liability,Guide lists criminal offences under liability; text names no ban or moratorium.
+us-take-it-down-act,issueAreas,child-safety;privacy,deepfakes-elections;privacy,AI intimate images are synthetic media; use of a person's image is privacy; no minors mentioned.
+us-take-it-down-act,categories,ai-deepfakes;ai-child-safety,ai-deepfakes,AI-generated intimate images fall under ai-deepfakes; text does not mention minors.
+us-states-right-to-regulate-ai,regulatoryOrientation,precautionary,balanced,Rule 2: defending states' power to regulate is balanced; no call for broad binding rules.
+us-states-right-to-regulate-ai,levelOfGovernment,state;preemption,federal;state;preemption,"Federal bill blocking a federal executive order, directed at state AI laws; preemption added."
+us-hr3447,instruments,disclosure,none,Location-verification mechanisms are not labelling or reporting duties in the text; no listed tool applies.
+us-hr6875,instruments,none,disclosure;licensing,Notice to Congress is a reporting duty; congressional review of export approvals is licensing.
+us-hr8170,instruments,none,licensing,Export controls on chipmaking equipment; licensing covers export licences.
+mi-sb757-760,regulatoryOrientation,precautionary,balanced,"Rule 4: rules against one specific harm (child safety, chatbots) are balanced."
+mi-hb4047-4048,regulatoryOrientation,precautionary,balanced,"Rule 4: rules against intimate deepfakes, one narrow harm, are balanced."
+mi-hb4047-4048,instruments,bans;liability,liability,Civil cause of action and criminal penalties are liability; text names no ban.
+mi-hb4047-4048,issueAreas,privacy;child-safety,deepfakes-elections;privacy,Deepfakes are synthetic media; intimate images use a person's likeness (privacy); no minors mentioned.
+mi-2023-election-deepfakes,instruments,disclosure,disclosure;liability,AI ad labels are disclosure; penalties for deceptive election media are liability.
+ct-2026-sb5,issueAreas,discrimination;child-safety;safety,safety;discrimination;child-safety;deepfakes-elections,"Content provenance concerns synthetic media (deepfakes-elections), alongside discrimination, minors and frontier safety."
+ct-2025-sb2,instruments,audits;disclosure,none,"Text names only unspecified duties; no audits or disclosure mentioned, so nothing beyond text."
+ct-2025-sb2,categories,ai-comprehensive;ai-privacy-surveillance,ai-comprehensive,Comprehensive AI bill; text says nothing about privacy or surveillance.
+ct-2024-sb2,instruments,audits;disclosure,none,Text names no specific tool; audits and disclosure would rely on outside knowledge.
+ct-2024-sb2,issueAreas,discrimination;safety,safety,Comprehensive standards bill is broad AI governance; text does not mention discrimination.
+ct-2024-sb2,categories,ai-comprehensive;ai-privacy-surveillance,ai-comprehensive,Comprehensive AI bill; no privacy or surveillance content in text.
+ct-2026-sb245,regulatoryOrientation,precautionary,balanced,Rule 1: ending new data center tax-incentive applications is balanced.
+ct-2026-hb5926,regulatoryOrientation,precautionary,balanced,Rule 1: making data centers pay their power costs via a surcharge is balanced.
+ct-2026-hb5926,instruments,funding,none,"A surcharge on data centers is not public money, grants or tax incentives."
+ct-2027-duff-moratorium,specificity,legislative-action,concrete-proposal,Announced proposal with no bill is coded by content: a named moratorium is concrete-proposal.
+ct-2027-duff-moratorium,evidenceType,bill,reported,"Source is a WFSB news report, not bill text or an official government document."
+us-s3852-grid-act,regulatoryOrientation,precautionary,balanced,Bring-your-own-power condition allows buildout with own power (rule 1 conditions); not a pause.
+us-s3852-grid-act,instruments,bans;disclosure,bans;licensing;disclosure,"Grid-use bar (bans), federal certificate to stay connected (licensing), utility-use estimates (disclosure)."
+ca-2025-sb53,instruments,disclosure,disclosure;funding,Transparency and incident reporting are disclosure; CalCompute public cluster is public investment (funding).
+ca-2025-sb53,issueAreas,safety,safety;innovation-competitiveness,Frontier transparency is safety; public AI compute cluster is research and investment.
+ca-2025-sb243,regulatoryOrientation,precautionary,balanced,Rule 4: chatbot safeguards for minors address one narrow harm: balanced.
+ca-2025-ab1064,regulatoryOrientation,precautionary,balanced,Rule 4: restricting companion chatbots for children is one narrow harm: balanced.
+ca-2025-sb7,regulatoryOrientation,precautionary,balanced,Rule 4: AI in a single setting (employment decisions) is balanced.
+ca-2025-sb7,instruments,disclosure,bans,Limits a specific employer use of AI; text names no disclosure duty.
+ca-2025-sb7,issueAreas,labor;discrimination,labor,Employment decisions are labor; text does not mention bias or discrimination.
+ca-2026-sb947,regulatoryOrientation,precautionary,balanced,Rule 4: AI in a single setting (firing and discipline) is balanced.
+ca-2026-sb947,instruments,disclosure,bans,Bars sole reliance on AI to fire or discipline: prohibited conduct; no disclosure named.
+ca-2026-ab1331,regulatoryOrientation,precautionary,balanced,"Rule 4: limits on AI workplace surveillance, a single setting, are balanced."
+ca-2026-ab1883,regulatoryOrientation,precautionary,balanced,"Rule 4: limits on collecting worker data, one narrow harm, are balanced."
+ca-2026-sb886,regulatoryOrientation,precautionary,balanced,Rule 1: data centers paying their own grid and power costs is balanced.
+ca-2026-sb886,instruments,funding,none,Tariffs on data centers are not public money; no listed instrument applies.
+ca-2026-ab2383,regulatoryOrientation,precautionary,balanced,Rule 1: data centers paying their own costs through tariffs is balanced.
+ca-2026-ab2383,instruments,funding,none,Tariffs on data centers are not public money; no listed instrument applies.
+ca-2026-sb1168,regulatoryOrientation,precautionary,balanced,Rule 1 direction: addresses data center rate impacts on households; no pause or broad binding regime.
+ca-2026-sb1168,instruments,funding,disclosure,Required PUC assessment is a government study (disclosure); no public money involved.
+ca-2026-sb1168,categories,dc-ratepayer,dc-ratepayer;dc-transparency,Rate-structure study covers power costs (dc-ratepayer) and studies data center impacts (dc-transparency).
+ca-2026-ab1577,categories,dc-transparency;dc-local-control,dc-transparency,"Energy reporting is dc-transparency; nothing about local votes, local approval or siting."
+ca-2026-sb887,regulatoryOrientation,precautionary,balanced,"Rule 1: buildout allowed on conditions (environmental review, water disclosure, pay water upgrades), no pause."
+ca-2026-sb887,instruments,disclosure,audits;disclosure,Mandated environmental review is an impact assessment (audits); water-use disclosure (disclosure).
+ca-2026-sb887,categories,dc-water-environment;dc-local-control,dc-water-environment;dc-transparency,Water use (dc-water-environment) and disclosure duty (dc-transparency); nothing on local votes or siting.
+eu-ai-act,regulatoryOrientation,balanced,precautionary,Rule 3 names comprehensive risk-based laws such as the EU AI Act: precautionary.
+eu-ai-act,instruments,bans;disclosure;audits,bans,"Text names bans on certain uses; duties are unspecified, so no disclosure or audits coded."
+eu-ai-act,issueAreas,safety;discrimination,safety,Broad AI governance is safety; text does not mention bias or discrimination.
+eu-digital-omnibus-ai,regulatoryOrientation,innovation-first,balanced,"Simplification paired with bans on specific harms (intimate images, CSAM): rule 4 and balanced definition."
+eu-digital-omnibus-ai,instruments,bans,bans;disclosure,Bans on NCII/CSAM generators; synthetic-content labelling duty is disclosure.
+eu-digital-omnibus-ai,issueAreas,safety;child-safety,safety;child-safety;deepfakes-elections;innovation-competitiveness,"High-risk duties (safety), CSAM (child-safety), synthetic content/intimate images (deepfakes), easing rules for smaller firms."
+eu-digital-omnibus-ai,categories,ai-comprehensive;ai-child-safety,ai-comprehensive;ai-deepfakes;ai-child-safety,Amends AI Act; AI-generated intimate images are ai-deepfakes; CSAM ban is ai-child-safety.
+fr-ppl-centres-donnees,levelOfGovernment,state,federal;state,French national law is federal; strengthens local elected officials' planning role (local = state).
+fr-ppl-centres-donnees,instruments,none,licensing,Changes government approval of data centers (decree designation speeds approval): licensing.
+fr-pjl-simplification,regulatoryOrientation,innovation-first,balanced,"Faster buildout paired with permit refusal in water-stressed areas: buildout plus targeted safeguard, balanced."
+fr-pjl-simplification,levelOfGovernment,state,federal,Guide: French national law and the French state are federal.
+fr-pjl-simplification,instruments,none,licensing,Permits and grid-connection approval are licensing.
+fr-pjl-simplification,categories,dc-permitting,dc-permitting;dc-water-environment,Fast-track (dc-permitting) and water-stress permit refusal (dc-water-environment).
+fr-nuclear-ai-pledge,levelOfGovernment,state,federal;international,French state is federal; France-UAE AI campus is relations with another country (international).
+fr-nuclear-ai-pledge,instruments,funding,none,"No public money, grant or subsidy stated; pledge of power only."
+fr-nuclear-ai-pledge,issueAreas,energy-data-centers,energy-data-centers;innovation-competitiveness,"Nuclear power for data centers, and growing France's computing capacity (growth)."
+fr-nuclear-ai-pledge,specificity,legislative-action,concrete-proposal,"Announced pledge with no bill is coded by content: specific gigawatt pledge, concrete-proposal."
+fr-nuclear-ai-pledge,evidenceType,bill,reported,Source is TechRadar; claims are 'reported' by third parties.
+tx-89r-sb6,instruments,none,licensing,PUC interconnection standards: guide lists approval of grid connections under licensing.
+tx-89r-sb1964,instruments,disclosure;audits,procurement,Rules for how government uses AI are procurement; no disclosure or assessment named.
+tx-89r-sb1964,issueAreas,safety;discrimination,safety;innovation-competitiveness,Higher-risk government AI rules (safety); public-sector AI sandbox (innovation); no bias mentioned.
+tx-89r-sb1964,categories,ai-comprehensive,ai-comprehensive;ai-innovation,Agreed ai-comprehensive; public-sector AI sandbox supports AI development (ai-innovation).
+tx-89r-sb20,regulatoryOrientation,precautionary,balanced,Rule 4: rules against one narrow harm (child sexual material): balanced.
+tx-89r-sb20,instruments,bans,liability,Guide lists criminal offences under liability.
+tx-89r-sb20,issueAreas,child-safety,child-safety;deepfakes-elections,Child sexual abuse material (child-safety); AI-generated images are synthetic media (deepfakes).
+tx-89r-sb20,categories,ai-child-safety,ai-child-safety;ai-deepfakes,Minors (ai-child-safety) and AI-generated sexual imagery (ai-deepfakes).
+tx-89r-hb581,regulatoryOrientation,precautionary,balanced,Rule 4: liability for one narrow harm (AI sexual material of minors): balanced.
+tx-89r-sb441,regulatoryOrientation,precautionary,balanced,Rule 4: rules against one narrow harm (sexual deepfakes): balanced.
+tx-90r-sb338,regulatoryOrientation,precautionary,balanced,Rule 1: water limits and conditioning tax breaks allow buildout on conditions: balanced.
+tx-90r-sb338,instruments,none,disclosure;liability;funding,"Water reporting (disclosure), disconnection penalty (liability), conditions on tax incentives (funding)."
+tx-90r-sb338,categories,dc-water-environment;dc-tax-incentives,dc-water-environment;dc-transparency;dc-tax-incentives,"Cooling/water rules, water-reporting duty, and limits on tax incentive agreements."
+mi-hb4668,instruments,disclosure;audits,disclosure;audits;liability,"Published protocols (disclosure), risk assessments and audits (audits), civil penalties (liability)."
+mi-hb5899,issueAreas,innovation-competitiveness,innovation-competitiveness;safety;privacy,"Pilot program (innovation), human review of outputs (reliability/safety), confidential-data limits (privacy)."
+mi-hb5899,categories,ai-innovation,ai-innovation;ai-privacy-surveillance,AI pilot program (ai-innovation) and limits on entering confidential data (ai-privacy-surveillance).
+mi-hb4536-4537,regulatoryOrientation,precautionary,balanced,Rule 4 names AI in a single setting such as insurance claims: balanced.
+mi-hb4536-4537,issueAreas,safety;discrimination,safety,Text does not mention bias or discrimination; safety only.
+mi-sb761-763,regulatoryOrientation,precautionary,balanced,"Rule 1: water limits and cost protection are conditions on buildout, not a pause: balanced."
+mi-sb761-763,instruments,disclosure,licensing;bans;disclosure,"Water withdrawal permits (licensing), barred permits and cost pass-through (bans), state reports (disclosure)."
+mi-sb761-763,categories,dc-water-environment;dc-ratepayer;dc-transparency,dc-water-environment;dc-transparency,"Water use and state reports; dc-ratepayer covers power and grid costs, not water costs."
+mi-sb1046-1051,regulatoryOrientation,precautionary,balanced,"Rule 1: own power costs, water permits, local benefits are conditions on buildout: balanced."
+mi-sb1046-1051,instruments,disclosure,licensing;disclosure,Water-use permits and approval conditions (licensing); limits on NDAs (disclosure).
+mi-sb1046-1051,issueAreas,energy-data-centers,energy-data-centers;labor,Labor standards are labor; data centers and power costs are energy-data-centers.
+mi-hb6135-6142,regulatoryOrientation,precautionary,balanced,"Rule 1: rate class, cooling rules, community benefits are conditions on buildout: balanced."
+mi-hb6135-6142,issueAreas,energy-data-centers,energy-data-centers;labor,Labor standards (HB 6141) are labor.
+ct-2025-sb1295,regulatoryOrientation,precautionary,balanced,"Targeted privacy safeguards (opt-outs, profiling assessments), not a broad regime across AI developers: balanced."
+ct-2025-sb1295,issueAreas,privacy;discrimination,privacy,Personal data and profiling are privacy; text names no bias or discrimination.
+ct-2026-sb4,regulatoryOrientation,precautionary,balanced,"Targeted privacy rules (data brokers, geolocation, facial recognition), not a broad AI regime: balanced."
+ct-2026-hb5312,regulatoryOrientation,precautionary,balanced,Rule 4: rules against one narrow harm (deepfake intimate images): balanced.
+ct-2026-hb5469,regulatoryOrientation,precautionary,balanced,Rule 1: data centers supplying their own power is a condition on buildout: balanced.
+ca-2026-sb1119,regulatoryOrientation,precautionary,balanced,Rule 4: rules against one narrow harm (child safety with companion chatbots): balanced.
+ca-2025-ab621,regulatoryOrientation,precautionary,balanced,Rule 4: rules against one narrow harm (sexual deepfakes): balanced.
+ca-2025-ab621,categories,ai-deepfakes,ai-deepfakes;ai-child-safety,Sexual deepfakes (ai-deepfakes) plus claims for depicted minors (ai-child-safety).
+ca-2025-sb524,instruments,disclosure,disclosure;procurement,Disclosure of AI-written reports; rules for how police agencies use AI (procurement).
+ca-2025-sb524,issueAreas,privacy,safety,Reliability of AI-written reports is safety; no personal data or surveillance in text.
+ca-2025-ab93,regulatoryOrientation,precautionary,balanced,"Rule 1: water-use reporting is a condition on buildout, not a pause: balanced."
+us-s3062-guard-act,regulatoryOrientation,precautionary,balanced,Rule 4: rules against one narrow harm (minors and AI companions): balanced.
+us-s3062-guard-act,instruments,bans,bans;disclosure;liability,"Bars AI companions for minors (bans), not-human disclosure (disclosure), new crime (liability)."
+us-s4591-no-fakes-act,issueAreas,deepfakes-elections,privacy;deepfakes-elections,Guide puts use of a person's likeness under privacy; digital replicas are synthetic media.
+us-s4591-no-fakes-act,categories,ai-deepfakes;ai-copyright,ai-deepfakes;ai-privacy-surveillance,"Likeness right fits privacy; text mentions no copyright, training data or creators."
+us-hr9925-frontier-act,levelOfGovernment,federal,federal;preemption,'Uniform national standard' takes a position on national rules displacing state laws: add preemption.
+us-hr9925-frontier-act,categories,ai-frontier-safety,ai-frontier-safety;ai-preemption,Uniform national standard concerns federal versus state authority: ai-preemption added.
+us-s4213,regulatoryOrientation,precautionary,balanced,"Rule 1: reporting duties are conditions on buildout, no pause: balanced."
+us-s4213,levelOfGovernment,federal,federal;state,Federal bill directing states to collect and forward data: federal and state.
+us-s4213,instruments,disclosure,disclosure;liability,Energy and water reporting (disclosure); agency fines (liability penalties).
+fl-2026-sb1118,instruments,none,disclosure,Explicitly changes public disclosure (records exemption); guide counts tools argued about.
+fl-2026-sb1118,categories,dc-transparency,dc-transparency;dc-local-control,Public records on data centers (dc-transparency); plans to locate in counties/municipalities (siting).
+fl-2025-hb7031,instruments,none,funding,"Guide: tax incentives, granted or repealed, are funding."
+fl-2026-sb482,regulatoryOrientation,precautionary,balanced,Rule 4: rules against one narrow harm (chatbots and minors): balanced; bill takes no preemption stance.
+fl-2026-sb482,issueAreas,child-safety;safety,child-safety,Text names only chatbot and minors rules (child-safety covers chatbots).
+fl-2026-sb482,categories,ai-child-safety;ai-consumer-protection,ai-child-safety,ai-child-safety covers minors and chatbot rules; no consumer-protection enforcement in text.
+fl-2026-proclamation-ai-special-session,regulatoryOrientation,precautionary,balanced,"Targeted protections (AI Bill of Rights, investigation records), no broad binding regime: balanced."
+fl-2026-proclamation-ai-special-session,instruments,none,disclosure;liability,Public records exemptions (disclosure); investigations of alleged AI harms (liability).
+fl-2026-proclamation-ai-special-session,issueAreas,child-safety;safety,safety,General AI harms are safety; text does not mention children.
+fl-2026-proclamation-ai-special-session,evidenceType,reported,bill,"Source is the official proclamation, an official government document: bill."
+fl-2026-proclamation-ai-special-session,categories,ai-child-safety;ai-consumer-protection,ai-consumer-protection,Protection from AI harms and investigations fit consumer protection; children not mentioned.
+fl-2026d-sb2d,regulatoryOrientation,precautionary,balanced,Rule 4: targeted chatbot and consumer protections: balanced.
+fl-2026d-sb2d,instruments,disclosure;bans,disclosure;liability,Text names no ban; AI-related investigations are liability; disclosure agreed by both.
+fl-2025-desantis-ai-proposal,regulatoryOrientation,precautionary,balanced,Rule 1 first: ratepayer protection and local say are conditions on buildout: balanced.
+fl-2025-desantis-ai-proposal,evidenceType,reported,direct-quote,"Governor's own release on a proposal, not an official act; not third-party: direct-quote."
+fl-2025-desantis-ai-proposal,categories,ai-child-safety;ai-deepfakes;ai-consumer-protection,ai-deepfakes;ai-child-safety;ai-privacy-surveillance;ai-consumer-protection,"Site rule: a record sits in the policy area of its positions (or, with none, of its issue areas); categories must match. Its data center half is recorded separately as SB 484."
+fl-2025-desantis-preemption-statement,levelOfGovernment,state;preemption,state;federal;preemption,"Defends Florida laws and is directed at federal EO and Congress's power: state, federal, preemption."
+fl-2025-desantis-preemption-statement,issueAreas,innovation-competitiveness,safety,Who regulates AI is broad AI governance (safety); no growth framing in text.
+fl-2025-hb1161,regulatoryOrientation,precautionary,balanced,Rule 4: rules against one narrow harm (sexual deepfakes): balanced.
+fl-2025-hb1161,issueAreas,deepfakes-elections;privacy,deepfakes-elections,"Altered sexual depictions are deepfakes; intimate deepfakes coded deepfakes, not likeness/privacy."
+fl-2026-hb527,regulatoryOrientation,precautionary,balanced,Rule 4 names AI in a single setting such as insurance claims: balanced.
+fl-2026-hb527,instruments,disclosure,bans;disclosure,Bars AI as sole basis for denial (bans); documenting AI use (disclosure).
+fl-2026-hb281,regulatoryOrientation,precautionary,balanced,Rule 4 names AI in a single setting such as therapy: balanced.

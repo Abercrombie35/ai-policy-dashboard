@@ -1,0 +1,695 @@
+[
+ {
+  "id": "cr-fr-tondelier-1",
+  "final": {
+   "levelOfGovernment": [
+    "federal",
+    "state"
+   ],
+   "instruments": [
+    "audits"
+   ],
+   "evidenceType": "direct-quote",
+   "categories": [
+    "dc-water-environment",
+    "dc-transparency"
+   ]
+  },
+  "reasons": {
+   "levelOfGovernment": "French national planning plus 'by territory' (sub-national); no EU or international element in text.",
+   "instruments": "'Assessing the impact' is an impact assessment, listed under audits.",
+   "evidenceType": "Source is her party's own programme, a campaign document, not a news or third-party report.",
+   "categories": "Impact assessment (dc-transparency) and drinking water/land (dc-water-environment); no cost-paying or siting rule stated."
+  }
+ },
+ {
+  "id": "cr-fr-tondelier-2",
+  "final": {
+   "levelOfGovernment": [
+    "federal"
+   ],
+   "instruments": [],
+   "issueAreas": [
+    "safety"
+   ],
+   "evidenceType": "direct-quote",
+   "categories": [
+    "ai-frontier-safety"
+   ]
+  },
+  "reasons": {
+   "levelOfGovernment": "French national policy is federal; text names no EU or international element.",
+   "instruments": "A preference for inspectable models; no tool proposed or argued about.",
+   "issueAreas": "Concern about giant opaque systems is broad AI governance/reliability (safety), not growth.",
+   "evidenceType": "Source is her party's own policy paper, quoted directly; not a third-party report.",
+   "categories": "Inspectability of powerful systems fits frontier/high-risk safety; text mentions no sovereignty or European champions."
+  }
+ },
+ {
+  "id": "cr-fr-ruffin-1",
+  "final": {
+   "levelOfGovernment": [
+    "federal"
+   ],
+   "instruments": [
+    "bans",
+    "funding"
+   ],
+   "issueAreas": [
+    "energy-data-centers",
+    "national-security-china"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "dc-moratorium",
+    "dc-tax-incentives",
+    "dc-security"
+   ]
+  },
+  "reasons": {
+   "levelOfGovernment": "National Assembly resolution acts at French national level (federal).",
+   "instruments": "Moratorium is bans; attacking the reduced electricity tax argues about a tax incentive (funding).",
+   "issueAreas": "Targets foreign developers/end users: foreign-technology and infrastructure security concerns.",
+   "specificity": "Filing a resolution in the National Assembly is an official act by an officeholder.",
+   "evidenceType": "Source is the Assemblée nationale document itself: official legislative text.",
+   "categories": "Moratorium, tax break, and limits on foreign developers (dc-security: limits on foreign technology)."
+  }
+ },
+ {
+  "id": "cr-fl-gov-donalds-1",
+  "final": {
+   "levelOfGovernment": [
+    "state",
+    "preemption"
+   ]
+  },
+  "reasons": {
+   "levelOfGovernment": "Says Florida should lead AI regulation: a position on state vs national authority; add preemption."
+  }
+ },
+ {
+  "id": "cr-fl-gov-donalds-2",
+  "final": {
+   "levelOfGovernment": [
+    "federal",
+    "preemption"
+   ],
+   "issueAreas": [
+    "safety"
+   ]
+  },
+  "reasons": {
+   "levelOfGovernment": "Text places AI regulation with the federal government; preemption added alongside.",
+   "issueAreas": "Who regulates AI is broad AI governance (safety); no growth or competitiveness framing in text."
+  }
+ },
+ {
+  "id": "cr-fl-gov-donalds-3",
+  "final": {
+   "regulatoryOrientation": "balanced",
+   "instruments": [],
+   "categories": [
+    "ai-child-safety",
+    "ai-comprehensive"
+   ]
+  },
+  "reasons": {
+   "regulatoryOrientation": "'Common-sense guardrails' protecting children and families; no licensing/testing regime: rule 4, balanced.",
+   "instruments": "No tool named; disclosure is not in the text.",
+   "categories": "An AI bill of rights with general guardrails is a broad AI law; no consumer-protection enforcement mentioned."
+  }
+ },
+ {
+  "id": "cr-fl-gov-donalds-5",
+  "final": {
+   "instruments": [
+    "bans"
+   ]
+  },
+  "reasons": {
+   "instruments": "He explicitly argues about (opposes) a statewide moratorium; instruments include tools explicitly argued about."
+  }
+ },
+ {
+  "id": "cr-fl-gov-jolly-1",
+  "final": {
+   "instruments": [
+    "bans",
+    "disclosure"
+   ],
+   "issueAreas": [
+    "energy-data-centers",
+    "labor",
+    "privacy"
+   ],
+   "evidenceType": "direct-quote",
+   "categories": [
+    "dc-moratorium",
+    "dc-transparency",
+    "dc-water-environment"
+   ]
+  },
+  "reasons": {
+   "instruments": "Moratorium (bans) imposed to study effects; government studies fall under disclosure.",
+   "issueAreas": "Text cites labor protections and privacy concerns alongside data centers.",
+   "evidenceType": "Source is his own campaign release: own campaign site, post or release.",
+   "categories": "Moratorium, study of impacts (dc-transparency), and environmental effects (dc-water-environment) all in text."
+  }
+ },
+ {
+  "id": "cr-fl-gov-jolly-2",
+  "final": {
+   "specificity": "stated-principle",
+   "evidenceType": "direct-quote"
+  },
+  "reasons": {
+   "specificity": "Says a complete ban should be 'on the table': a policy position without a mechanism.",
+   "evidenceType": "Headline and main point of the report is his own quoted statement."
+  }
+ },
+ {
+  "id": "cr-fl-gov-jolly-3",
+  "final": {
+   "evidenceType": "reported"
+  },
+  "reasons": {
+   "evidenceType": "Quote is incidental in a report about data center moratoriums; chatbot concerns rest on 'reports say'."
+  }
+ },
+ {
+  "id": "cr-fl-gov-jolly-4",
+  "final": {
+   "regulatoryOrientation": "balanced",
+   "specificity": "stated-principle",
+   "stances": {
+    "workers": "active-protections"
+   }
+  },
+  "reasons": {
+   "regulatoryOrientation": "Child protection and AI in one setting (schools): rule 4, balanced; no binding limits proposed.",
+   "specificity": "'AI should not replace teachers' is a position on policy without a mechanism.",
+   "stances": "Opposing AI replacing teachers is a job protection: workers active-protections."
+  }
+ },
+ {
+  "id": "cr-fl-sen-moody-1",
+  "final": {
+   "regulatoryOrientation": "balanced",
+   "levelOfGovernment": [
+    "federal"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill"
+  },
+  "reasons": {
+   "regulatoryOrientation": "Targets one narrow harm (AI child sexual abuse material): rule 4, balanced.",
+   "levelOfGovernment": "Letter is directed at Congress to expand federal law; policy acts federally.",
+   "specificity": "An official attorney-general letter is listed as legislative-action.",
+   "evidenceType": "Release from the Attorney General's office about an official act: bill."
+  }
+ },
+ {
+  "id": "cr-fl-sen-moody-2",
+  "final": {
+   "levelOfGovernment": [
+    "federal",
+    "state",
+    "preemption"
+   ],
+   "issueAreas": [
+    "safety"
+   ],
+   "stances": {
+    "preemption": "opposes-preemption"
+   }
+  },
+  "reasons": {
+   "levelOfGovernment": "Federal Senate vote preserving state AI laws; preemption position added alongside both levels.",
+   "issueAreas": "Who may regulate AI is broad AI governance (safety); no growth framing in text.",
+   "stances": "Guide rule 2: votes against a moratorium on state AI laws defend state power."
+  }
+ },
+ {
+  "id": "cr-fl-sen-nixon-1",
+  "final": {
+   "evidenceType": "direct-quote"
+  },
+  "reasons": {
+   "evidenceType": "Her quotes to the outlet ('There needs to be a moratorium') carry the claim."
+  }
+ },
+ {
+  "id": "cr-fl-sen-nixon-2",
+  "final": {
+   "regulatoryOrientation": "balanced",
+   "issueAreas": [
+    "privacy",
+    "labor",
+    "energy-data-centers"
+   ],
+   "categories": [
+    "ai-privacy-surveillance",
+    "ai-workers",
+    "dc-local-control"
+   ],
+   "stances": {
+    "data-centers": "conditional",
+    "workers": "active-protections"
+   }
+  },
+  "reasons": {
+   "regulatoryOrientation": "Not opposed to AI/innovation but wants targeted guardrails: balanced definition.",
+   "issueAreas": "Text names guardrails on data center construction, so energy-data-centers applies.",
+   "categories": "Item covers AI and data centers, so takes both; construction guardrails fit siting/local control.",
+   "stances": "Guardrails on construction means buildout allowed on conditions: conditional."
+  }
+ },
+ {
+  "id": "cr-ks-sen-marshall-1",
+  "final": {
+   "levelOfGovernment": [
+    "state"
+   ],
+   "issueAreas": [
+    "energy-data-centers"
+   ],
+   "categories": [
+    "dc-moratorium",
+    "dc-local-control"
+   ]
+  },
+  "reasons": {
+   "levelOfGovernment": "Backs county moratoriums and local decisions; merely leaving congressional action open is no federal policy.",
+   "issueAreas": "No security position taken; only a non-committal mention of possible congressional action.",
+   "categories": "Local moratoriums and local decision-making; no data center security rule proposed."
+  }
+ },
+ {
+  "id": "cr-ks-sen-marshall-2",
+  "final": {
+   "instruments": [
+    "funding"
+   ],
+   "issueAreas": [
+    "energy-data-centers",
+    "labor"
+   ],
+   "categories": [
+    "dc-tax-incentives",
+    "dc-water-environment",
+    "dc-economy-jobs"
+   ]
+  },
+  "reasons": {
+   "instruments": "Explicitly argues against tax incentives; funding covers granting or repealing them.",
+   "issueAreas": "Cites the small number of permanent jobs: labor includes data center job promises.",
+   "categories": "Tax incentives, water strain, and jobs from data centers (dc-economy-jobs) are all in text."
+  }
+ },
+ {
+  "id": "cr-ks-sen-marshall-3",
+  "final": {
+   "specificity": "stated-principle",
+   "categories": [
+    "dc-local-control"
+   ]
+  },
+  "reasons": {
+   "specificity": "Calls for guardrails on facilities and staying ahead of China: a position without mechanism.",
+   "categories": "Site rule: a record sits in the policy area of its positions (or, with none, of its issue areas); categories must match."
+  }
+ },
+ {
+  "id": "cr-ks-sen-marshall-5",
+  "final": {
+   "levelOfGovernment": [
+    "federal",
+    "state"
+   ],
+   "instruments": [
+    "voluntary-standards"
+   ]
+  },
+  "reasons": {
+   "levelOfGovernment": "Federal bill directs state utility regulators; policy acts at both levels.",
+   "instruments": "Regulators only 'consider standards' (non-binding); fits voluntary-standards, not empty."
+  }
+ },
+ {
+  "id": "cr-ks-sen-marshall-6",
+  "final": {
+   "levelOfGovernment": [
+    "federal",
+    "state",
+    "preemption"
+   ],
+   "issueAreas": [
+    "safety"
+   ],
+   "stances": {
+    "preemption": "opposes-preemption"
+   }
+  },
+  "reasons": {
+   "levelOfGovernment": "Federal Senate vote preserving state AI laws; preemption position added alongside both levels.",
+   "issueAreas": "Who may regulate AI is broad AI governance (safety); no growth framing in text.",
+   "stances": "Guide rule 2: votes against a moratorium on state AI laws defend state power."
+  }
+ },
+ {
+  "id": "cr-ks-sen-hamilton-1",
+  "final": {
+   "regulatoryOrientation": "balanced",
+   "evidenceType": "direct-quote"
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 1: buildout with local say over siting is balanced; not purely procedural.",
+   "evidenceType": "His quoted words ('that ought to be the local community') carry the claim."
+  }
+ },
+ {
+  "id": "cr-ks-sen-hamilton-2",
+  "final": {
+   "levelOfGovernment": [
+    "federal"
+   ],
+   "specificity": "stated-principle",
+   "evidenceType": "questionnaire"
+  },
+  "reasons": {
+   "levelOfGovernment": "U.S. Senate candidate; text names no state or local level for the commitment.",
+   "specificity": "'Pay their own energy' matches the guide's stated-principle example; no mechanism given.",
+   "evidenceType": "Text says the statement was a voter-guide answer: a questionnaire response."
+  }
+ },
+ {
+  "id": "cr-me-sen-collins-1",
+  "final": {
+   "regulatoryOrientation": "balanced",
+   "issueAreas": [
+    "safety"
+   ]
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 2: opposing preemption, including votes against a state-law moratorium, is balanced.",
+   "issueAreas": "Who may regulate AI is broad AI governance (safety); no growth framing in text."
+  }
+ },
+ {
+  "id": "cr-me-sen-collins-2",
+  "final": {
+   "levelOfGovernment": [
+    "federal",
+    "state"
+   ],
+   "instruments": [
+    "voluntary-standards"
+   ]
+  },
+  "reasons": {
+   "levelOfGovernment": "Federal bill directs state utility regulators; policy acts at both levels.",
+   "instruments": "Regulators only 'consider standards' (non-binding); fits voluntary-standards, not empty."
+  }
+ },
+ {
+  "id": "cr-me-sen-collins-3",
+  "final": {
+   "levelOfGovernment": [
+    "federal",
+    "state"
+   ]
+  },
+  "reasons": {
+   "levelOfGovernment": "Cites the federal Ratepayer Protection Act and stresses local agreements: both levels."
+  }
+ },
+ {
+  "id": "cr-me-sen-collins-4",
+  "final": {
+   "categories": [
+    "ai-national-security",
+    "ai-deepfakes"
+   ],
+   "stances": {
+    "harmful-content": "supports-rules"
+   }
+  },
+  "reasons": {
+   "categories": "AI scams are not enforcement against AI companies under consumer-protection law; keep security and deepfakes.",
+   "stances": "She cites her bipartisan work on deceptive AI in elections, backing limits on election deepfakes."
+  }
+ },
+ {
+  "id": "cr-me-sen-collins-5",
+  "final": {
+   "regulatoryOrientation": "balanced"
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 4: a rule against one narrow harm (election deepfakes) is balanced."
+  }
+ },
+ {
+  "id": "cr-me-sen-jackson-1",
+  "final": {
+   "instruments": [
+    "bans"
+   ],
+   "categories": [
+    "dc-ratepayer",
+    "dc-water-environment",
+    "dc-moratorium"
+   ],
+   "stances": {
+    "data-centers": "pause"
+   }
+  },
+  "reasons": {
+   "instruments": "He says he would have signed the LD 307 moratorium: explicitly argues for a ban.",
+   "categories": "Pay-for-power, water supply, and support for a moratorium (dc-moratorium for any moratorium).",
+   "stances": "Backing the vetoed moratorium is a pause position, consistent with the agreed precautionary orientation."
+  }
+ },
+ {
+  "id": "cr-me-sen-jackson-2",
+  "final": {
+   "regulatoryOrientation": "balanced",
+   "instruments": [
+    "procurement",
+    "funding",
+    "disclosure"
+   ]
+  },
+  "reasons": {
+   "regulatoryOrientation": "Targeted rules against one harm (AI layoffs) plus government transparency; no broad regime: balanced.",
+   "instruments": "State contracts (procurement), stripping tax breaks (funding: repealing incentives), transparency (disclosure)."
+  }
+ },
+ {
+  "id": "cr-me-sen-jackson-3",
+  "final": {
+   "regulatoryOrientation": "balanced",
+   "levelOfGovernment": [
+    "federal"
+   ],
+   "issueAreas": [
+    "energy-data-centers",
+    "labor"
+   ],
+   "evidenceType": "direct-quote"
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 1: buildout allowed on conditions (rates, water, union jobs) is balanced.",
+   "levelOfGovernment": "U.S. Senate debate; text names no state or local body acting.",
+   "issueAreas": "Stresses union construction and maintenance jobs: labor.",
+   "evidenceType": "His quoted call for 'real parameters, real guidelines' carries the conditional position."
+  }
+ },
+ {
+  "id": "cr-me-sen-jackson-4",
+  "final": {
+   "specificity": "stated-principle"
+  },
+  "reasons": {
+   "specificity": "'The AI race needs to slow down or stop' states a policy position without a mechanism."
+  }
+ },
+ {
+  "id": "cr-me-sen-jackson-5",
+  "final": {
+   "specificity": "stated-principle",
+   "evidenceType": "direct-quote"
+  },
+  "reasons": {
+   "specificity": "Criticizing the moratorium veto takes a position that the moratorium should be law.",
+   "evidenceType": "His quoted words carry the criticism in a report on Maine's data center moratorium."
+  }
+ },
+ {
+  "id": "cr-oh-sen-husted-1",
+  "final": {
+   "levelOfGovernment": [
+    "federal",
+    "state"
+   ],
+   "instruments": [
+    "voluntary-standards"
+   ]
+  },
+  "reasons": {
+   "levelOfGovernment": "Federal bill directs state utility regulators; policy acts at both levels.",
+   "instruments": "Regulators only 'consider standards' (non-binding); fits voluntary-standards, not empty."
+  }
+ },
+ {
+  "id": "cr-oh-sen-husted-2",
+  "final": {
+   "levelOfGovernment": [
+    "federal",
+    "state"
+   ],
+   "instruments": [
+    "voluntary-standards"
+   ]
+  },
+  "reasons": {
+   "levelOfGovernment": "Federal bill directs state utility regulators; policy acts at both levels.",
+   "instruments": "Regulators only 'consider standards' (non-binding); fits voluntary-standards, not empty."
+  }
+ },
+ {
+  "id": "cr-oh-sen-husted-3",
+  "final": {
+   "levelOfGovernment": [
+    "federal",
+    "state"
+   ],
+   "evidenceType": "direct-quote"
+  },
+  "reasons": {
+   "levelOfGovernment": "Local siting decisions (state) plus a Senate candidate's ratepayer-protection position (federal).",
+   "evidenceType": "His own quoted words state the ratepayer-protection position."
+  }
+ },
+ {
+  "id": "cr-oh-sen-husted-4",
+  "final": {
+   "instruments": [
+    "funding"
+   ],
+   "specificity": "concrete-proposal"
+  },
+  "reasons": {
+   "instruments": "Ending a tax break is repealing a tax incentive: funding.",
+   "specificity": "Calls to end a specific named programme (Ohio's sales and use tax break)."
+  }
+ },
+ {
+  "id": "cr-oh-sen-husted-5",
+  "final": {
+   "regulatoryOrientation": "balanced"
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 4: rules against one narrow harm (child safety with chatbots) are balanced."
+  }
+ },
+ {
+  "id": "cr-oh-sen-husted-6",
+  "final": {
+   "regulatoryOrientation": "balanced",
+   "levelOfGovernment": [
+    "federal",
+    "state"
+   ],
+   "instruments": [
+    "disclosure",
+    "liability"
+   ],
+   "categories": [
+    "ai-child-safety",
+    "ai-consumer-protection"
+   ]
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 4: rules against one narrow harm (minors and chatbots) are balanced.",
+   "levelOfGovernment": "Federal standards enforced also by state attorneys general.",
+   "instruments": "Notification (disclosure) and FTC/state AG enforcement (liability); text names no prohibition.",
+   "categories": "FTC and attorney-general enforcement against AI companies is consumer-protection enforcement."
+  }
+ },
+ {
+  "id": "cr-oh-sen-husted-7",
+  "final": {
+   "levelOfGovernment": [
+    "federal",
+    "state",
+    "preemption"
+   ],
+   "issueAreas": [
+    "safety"
+   ],
+   "stances": {
+    "preemption": "opposes-preemption"
+   }
+  },
+  "reasons": {
+   "levelOfGovernment": "Federal Senate vote preserving state AI laws; preemption position added alongside both levels.",
+   "issueAreas": "Who may regulate AI is broad AI governance (safety); no growth framing in text.",
+   "stances": "Guide rule 2: votes against a moratorium on state AI laws defend state power."
+  }
+ },
+ {
+  "id": "cr-oh-sen-brown-1",
+  "final": {
+   "regulatoryOrientation": "balanced",
+   "instruments": [
+    "funding",
+    "licensing"
+   ],
+   "evidenceType": "direct-quote",
+   "categories": [
+    "dc-tax-incentives",
+    "dc-permitting",
+    "dc-ratepayer"
+   ],
+   "stances": {}
+  },
+  "reasons": {
+   "regulatoryOrientation": "Attacks tax deals, fast-tracking and bills; no pause sought: rule 1 balanced.",
+   "instruments": "Explicitly argues about tax deals (funding) and fast-tracked approvals (licensing).",
+   "evidenceType": "Claim rests on quoted words from his own campaign ads.",
+   "categories": "Tax deals, fast-tracked approvals (dc-permitting) and electricity bills are all in text.",
+   "stances": "Attack ad (agreed general-rhetoric) states no position of its own on data centers."
+  }
+ },
+ {
+  "id": "cr-oh-sen-brown-2",
+  "final": {
+   "regulatoryOrientation": "balanced",
+   "instruments": [
+    "funding"
+   ]
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 1: ending tax breaks and local say over siting is balanced.",
+   "instruments": "Ending tax breaks is repealing tax incentives: funding."
+  }
+ },
+ {
+  "id": "cr-oh-sen-brown-3",
+  "final": {
+   "regulatoryOrientation": "balanced",
+   "levelOfGovernment": [
+    "federal"
+   ],
+   "specificity": "stated-principle",
+   "evidenceType": "reported"
+  },
+  "reasons": {
+   "regulatoryOrientation": "Rule 1: data centers paying their own power costs is balanced.",
+   "levelOfGovernment": "U.S. Senate candidate; text names no state or local level.",
+   "specificity": "Matches the guide's 'pay their own way' stated-principle example; no mechanism.",
+   "evidenceType": "Newsweek paraphrase of the ad with no quotation: a news summary."
+  }
+ }
+]

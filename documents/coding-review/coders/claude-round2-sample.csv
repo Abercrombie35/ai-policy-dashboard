@@ -1,0 +1,38 @@
+id,text,source_url,regulatoryOrientation,levelOfGovernment,instruments,issueAreas,specificity,evidenceType,categories,stances,coder_initials
+ca-2025-ab621,,,balanced,state,liability,deepfakes-elections;child-safety,legislative-action,bill,ai-deepfakes;ai-child-safety,,CLAUDE-ROUND2
+ca-2026-ab1331,,,balanced,state,bans,privacy;labor,legislative-action,bill,ai-privacy-surveillance;ai-workers,,CLAUDE-ROUND2
+ca-2026-sb1168,,,balanced,state,disclosure,energy-data-centers,legislative-action,bill,dc-ratepayer;dc-transparency,,CLAUDE-ROUND2
+ca-2026-sb887,,,balanced,state,audits;disclosure,energy-data-centers,legislative-action,bill,dc-water-environment;dc-transparency,,CLAUDE-ROUND2
+cr-ak-sen-peltola-1,,,balanced,state,,energy-data-centers,stated-principle,reported,dc-local-control;dc-ratepayer,data-centers=conditional,CLAUDE-ROUND2
+cr-ca-gov-hilton-1,,,innovation-first,state,,safety;child-safety,stated-principle,reported,ai-comprehensive;ai-child-safety;ai-copyright,safety-rules=targeted-binding; harmful-content=supports-rules,CLAUDE-ROUND2
+cr-ct-gov-lamont-5,,,balanced,state,licensing,energy-data-centers,stated-principle,direct-quote,dc-ratepayer;dc-local-control;dc-water-environment,data-centers=conditional,CLAUDE-ROUND2
+cr-ct-house04-goldstein-1,,,unclear,federal,,energy-data-centers,general-rhetoric,direct-quote,dc-ratepayer,,CLAUDE-ROUND2
+cr-fl-gov-donalds-1,,,balanced,state;preemption,,child-safety,stated-principle,reported,ai-child-safety;ai-preemption,preemption=opposes-preemption; harmful-content=supports-rules,CLAUDE-ROUND2
+cr-fl-gov-jolly-3,,,precautionary,state,,child-safety,stated-principle,direct-quote,ai-child-safety,harmful-content=supports-rules,CLAUDE-ROUND2
+cr-fl-sen-nixon-1,,,precautionary,federal,bans,energy-data-centers,concrete-proposal,direct-quote,dc-moratorium;dc-economy-jobs,data-centers=pause,CLAUDE-ROUND2
+cr-fr-melenchon-2,,,precautionary,federal,funding,energy-data-centers;innovation-competitiveness,concrete-proposal,direct-quote,ai-sovereignty,,CLAUDE-ROUND2
+cr-fr-philippe-2,,,innovation-first,international,,innovation-competitiveness,stated-principle,reported,ai-sovereignty,,CLAUDE-ROUND2
+cr-ia-sen-hinson-1,,,balanced,federal,licensing,national-security-china;safety;labor,stated-principle,direct-quote,ai-chips-china;ai-workers,chip-sales-china=restrict-sales,CLAUDE-ROUND2
+cr-ks-sen-marshall-1,,,precautionary,state;federal,bans,energy-data-centers;national-security-china,stated-principle,reported,dc-moratorium;dc-local-control;dc-security,data-centers=pause,CLAUDE-ROUND2
+cr-ks-sen-marshall-3,,,balanced,federal,,energy-data-centers;national-security-china;innovation-competitiveness,stated-principle,reported,ai-innovation,data-centers=conditional,CLAUDE-ROUND2
+cr-me-sen-jackson-1,,,precautionary,state,bans,energy-data-centers,concrete-proposal,reported,dc-moratorium;dc-ratepayer;dc-water-environment,data-centers=pause,CLAUDE-ROUND2
+cr-me-sen-jackson-2,,,balanced,state,procurement;funding;disclosure,labor,concrete-proposal,reported,ai-workers,workers=active-protections,CLAUDE-ROUND2
+cr-mi-gov-james-4,,,precautionary,state,bans,energy-data-centers,concrete-proposal,direct-quote,dc-moratorium;dc-local-control;dc-water-environment;dc-ratepayer,data-centers=pause,CLAUDE-ROUND2
+cr-mi-sen-rogers-2,,,precautionary,state;federal,bans,energy-data-centers,concrete-proposal,reported,dc-moratorium;dc-local-control,data-centers=pause,CLAUDE-ROUND2
+cr-oh-sen-brown-2,,,balanced,state,funding,energy-data-centers,concrete-proposal,reported,dc-tax-incentives;dc-local-control,data-centers=conditional,CLAUDE-ROUND2
+cr-oh-sen-husted-8,,,innovation-first,federal,,innovation-competitiveness,general-rhetoric,reported,ai-innovation,,CLAUDE-ROUND2
+cr-tx-gov-abbott-3,,,precautionary,state,bans;funding,energy-data-centers,concrete-proposal,reported,dc-moratorium;dc-local-control;dc-tax-incentives,data-centers=pause,CLAUDE-ROUND2
+cr-tx-sen-paxton-1,,,balanced,state,liability,child-safety,legislative-action,bill,ai-consumer-protection;ai-child-safety,safety-rules=targeted-binding; harmful-content=supports-rules,CLAUDE-ROUND2
+ct-2026-hb5312,,,balanced,state,liability,deepfakes-elections,legislative-action,bill,ai-deepfakes,,CLAUDE-ROUND2
+ct-2027-duff-moratorium,,,precautionary,state,bans,energy-data-centers,concrete-proposal,reported,dc-moratorium;dc-ratepayer;dc-water-environment,,CLAUDE-ROUND2
+eu-digital-omnibus-ai,,,balanced,international,bans;disclosure,safety;deepfakes-elections;child-safety;innovation-competitiveness,legislative-action,bill,ai-comprehensive;ai-deepfakes;ai-child-safety,,CLAUDE-ROUND2
+fl-2026-sb482,,,balanced,state,bans;disclosure,child-safety,legislative-action,bill,ai-child-safety,,CLAUDE-ROUND2
+fl-2026-sb484,,,balanced,state,disclosure,energy-data-centers,legislative-action,bill,dc-ratepayer;dc-local-control;dc-water-environment;dc-transparency,,CLAUDE-ROUND2
+fr-ppl-centres-donnees,,,balanced,federal;state,licensing,energy-data-centers,legislative-action,bill,dc-permitting;dc-local-control,,CLAUDE-ROUND2
+mi-hb5899,,,balanced,state,procurement,safety;privacy,legislative-action,bill,ai-innovation;ai-privacy-surveillance,,CLAUDE-ROUND2
+mi-sb1046-1051,,,balanced,state,licensing;disclosure,energy-data-centers;labor,legislative-action,bill,dc-water-environment;dc-ratepayer;dc-economy-jobs;dc-transparency,,CLAUDE-ROUND2
+tx-89r-sb20,,,balanced,state,liability,child-safety;deepfakes-elections,legislative-action,bill,ai-child-safety;ai-deepfakes,,CLAUDE-ROUND2
+tx-90r-sb296,,,precautionary,state,bans;licensing,energy-data-centers,legislative-action,bill,dc-moratorium;dc-local-control,,CLAUDE-ROUND2
+us-grid-savings-act,,,balanced,federal,,energy-data-centers,legislative-action,bill,dc-ratepayer,,CLAUDE-ROUND2
+us-hr3447,,,balanced,federal,,national-security-china,legislative-action,bill,ai-chips-china,,CLAUDE-ROUND2
+us-hr6875,,,balanced,federal,licensing;disclosure,national-security-china,legislative-action,bill,ai-chips-china,,CLAUDE-ROUND2

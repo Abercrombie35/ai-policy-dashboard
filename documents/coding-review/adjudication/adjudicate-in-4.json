@@ -1,0 +1,2079 @@
+[
+ {
+  "item": {
+   "id": "ca-2026-sb887",
+   "kind": "bill or official action",
+   "place": "CA",
+   "number": "SB 887",
+   "title": "No exemption from environmental review for data centers",
+   "session": "2025-2026 session",
+   "sponsors": "Steve Padilla (Democratic)",
+   "status": "enacted",
+   "statusNote": "Passed the Senate 30-8 and the Assembly 59-11; signed Sept. 21, 2026.",
+   "text": "Prevents data centers from skipping the state-mandated environmental review for new projects. The package also requires developers to disclose projected water use and pay for water supply upgrades.",
+   "source": "Sen. Steve Padilla: Nation-leading data center regulations signed into law (Sept. 21, 2026)"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation",
+   "instruments",
+   "categories"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "precautionary",
+   "instruments": [
+    "disclosure"
+   ],
+   "categories": [
+    "dc-water-environment",
+    "dc-local-control"
+   ]
+  },
+  "coding_2": {
+   "regulatoryOrientation": "balanced",
+   "instruments": [
+    "audits",
+    "disclosure"
+   ],
+   "categories": [
+    "dc-water-environment",
+    "dc-transparency"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "state"
+   ],
+   "issueAreas": [
+    "energy-data-centers"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "stances": {}
+  },
+  "machine_pointers": []
+ },
+ {
+  "item": {
+   "id": "eu-ai-act",
+   "kind": "bill or official action",
+   "place": "EU",
+   "number": "Regulation (EU) 2024/1689",
+   "title": "EU Artificial Intelligence Act",
+   "session": "European Union",
+   "sponsors": "Adopted by the European Parliament and the Council.",
+   "status": "enacted",
+   "statusNote": "In force since Aug. 1, 2024; obligations apply in phases, and a 2026 amendment moved the dates for high-risk systems.",
+   "text": "Risk-based rules for AI across the EU: bans on certain uses, duties for high-risk systems and for general-purpose AI models, applied in phases. Member states such as France implement and enforce it rather than deciding whether to regulate.",
+   "source": "EUR-Lex: Regulation (EU) 2024/1689 (Artificial Intelligence Act)"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation",
+   "instruments",
+   "issueAreas",
+   "categories"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "balanced",
+   "instruments": [
+    "bans",
+    "disclosure",
+    "audits"
+   ],
+   "issueAreas": [
+    "safety",
+    "discrimination"
+   ],
+   "categories": [
+    "ai-comprehensive",
+    "ai-frontier-safety"
+   ]
+  },
+  "coding_2": {
+   "regulatoryOrientation": "precautionary",
+   "instruments": [
+    "bans"
+   ],
+   "issueAreas": [
+    "safety"
+   ],
+   "categories": [
+    "ai-comprehensive"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "international"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "stances": {}
+  },
+  "machine_pointers": []
+ },
+ {
+  "item": {
+   "id": "eu-digital-omnibus-ai",
+   "kind": "bill or official action",
+   "place": "EU",
+   "number": "Regulation (EU) 2026/1744",
+   "title": "Digital Omnibus on AI",
+   "session": "European Union",
+   "sponsors": "Adopted by the European Parliament and the Council.",
+   "status": "enacted",
+   "statusNote": "Final Council approval June 29, 2026; regulation dated July 8; in force July 27, 2026.",
+   "text": "Delays high-risk AI Act duties (stand-alone systems to Dec. 2, 2027; AI in regulated products to Aug. 2, 2028), bans AI systems that generate non-consensual intimate images or child sexual abuse material (from Dec. 2, 2026), and simplifies rules for smaller firms. Systems generating synthetic content that were on the market before Aug. 2, 2026 get until Dec. 2, 2026 to meet the labelling duty; the timetable for general-purpose AI models is unchanged.",
+   "source": "EUR-Lex: Regulation (EU) 2026/1744 (Digital Omnibus on AI)"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation",
+   "instruments",
+   "issueAreas",
+   "categories"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "innovation-first",
+   "instruments": [
+    "bans"
+   ],
+   "issueAreas": [
+    "safety",
+    "child-safety"
+   ],
+   "categories": [
+    "ai-comprehensive",
+    "ai-child-safety"
+   ]
+  },
+  "coding_2": {
+   "regulatoryOrientation": "balanced",
+   "instruments": [
+    "bans",
+    "disclosure"
+   ],
+   "issueAreas": [
+    "safety",
+    "child-safety",
+    "deepfakes-elections",
+    "innovation-competitiveness"
+   ],
+   "categories": [
+    "ai-comprehensive",
+    "ai-deepfakes",
+    "ai-child-safety"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "international"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "stances": {}
+  },
+  "machine_pointers": [
+   "text was corrected by a source check after it was coded: do the codes still fit?"
+  ]
+ },
+ {
+  "item": {
+   "id": "fr-ppl-centres-donnees",
+   "kind": "bill or official action",
+   "place": "FR",
+   "number": "Proposition de loi (Senate)",
+   "title": "Bill to regulate where data centers are built",
+   "session": "Senate, 2025-2026",
+   "sponsors": "David Ros (Socialist (PS))",
+   "status": "passed-one-chamber",
+   "statusNote": "Adopted by the Senate Mar. 25, 2026; filed in the National Assembly Mar. 26 (text no. 2584) and referred to its Economic Affairs Committee, with no later examination. Its \"major national interest\" article mirrors the May 26, 2026 simplification law, which already lets qualifying data centers get that status.",
+   "text": "Lets large data centers be designated \"projects of major national interest\" by decree, which speeds up their approval, and strengthens local elected officials' role through territorial planning (SCoT). A lighter version was adopted after redundant articles were cut.",
+   "source": "Assemblée nationale: Proposition de loi visant à encadrer l'implantation des centres de données (dossier)"
+  },
+  "fields_to_decide": [
+   "levelOfGovernment",
+   "instruments"
+  ],
+  "coding_1": {
+   "levelOfGovernment": [
+    "state"
+   ],
+   "instruments": []
+  },
+  "coding_2": {
+   "levelOfGovernment": [
+    "federal",
+    "state"
+   ],
+   "instruments": [
+    "licensing"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "balanced",
+   "issueAreas": [
+    "energy-data-centers"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "dc-permitting",
+    "dc-local-control"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": []
+ },
+ {
+  "item": {
+   "id": "fr-pjl-simplification",
+   "kind": "bill or official action",
+   "place": "FR",
+   "number": "Law no. 2026-403 of May 26, 2026",
+   "title": "Law simplifying economic life (includes fast-track for data centers)",
+   "session": "Parliament, 2024-2026",
+   "sponsors": "Government bill.",
+   "status": "enacted",
+   "statusNote": "Promulgated May 26, 2026 and published in the Journal officiel May 27, after the Constitutional Council struck out about 25 unrelated articles on May 21.",
+   "text": "Among many simplification measures, lets data centers that meet set conditions be designated projects of major national interest by decree, which speeds up siting and grid connection (Article 35), while allowing permits to be refused in water-stressed areas.",
+   "source": "Sénat: Simplification de la vie économique, dossier législatif"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation",
+   "levelOfGovernment",
+   "instruments",
+   "categories"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "innovation-first",
+   "levelOfGovernment": [
+    "state"
+   ],
+   "instruments": [],
+   "categories": [
+    "dc-permitting"
+   ]
+  },
+  "coding_2": {
+   "regulatoryOrientation": "balanced",
+   "levelOfGovernment": [
+    "federal"
+   ],
+   "instruments": [
+    "licensing"
+   ],
+   "categories": [
+    "dc-permitting",
+    "dc-water-environment"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "issueAreas": [
+    "energy-data-centers"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "stances": {}
+  },
+  "machine_pointers": []
+ },
+ {
+  "item": {
+   "id": "fr-nuclear-ai-pledge",
+   "kind": "bill or official action",
+   "place": "FR",
+   "number": "Government announcement",
+   "title": "Nuclear power for AI data centers",
+   "session": "Government",
+   "sponsors": "Emmanuel Macron (Renaissance)",
+   "status": "announced",
+   "statusNote": "Government policy, not a bill.",
+   "text": "Before the February 2025 AI Action Summit, France was reported to be pledging a gigawatt of nuclear power for AI computing (TechRadar); the Élysée's summit document lists a France-UAE AI campus of up to one gigawatt. In March 2026 President Macron reportedly said France's nuclear plants let it open data centers and grow its computing capacity.",
+   "source": "TechRadar: France set to pledge one gigawatt of nuclear power for AI"
+  },
+  "fields_to_decide": [
+   "levelOfGovernment",
+   "instruments",
+   "issueAreas",
+   "specificity",
+   "evidenceType",
+   "categories"
+  ],
+  "coding_1": {
+   "levelOfGovernment": [
+    "state"
+   ],
+   "instruments": [
+    "funding"
+   ],
+   "issueAreas": [
+    "energy-data-centers"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "dc-economy-jobs"
+   ]
+  },
+  "coding_2": {
+   "levelOfGovernment": [
+    "federal",
+    "international"
+   ],
+   "instruments": [],
+   "issueAreas": [
+    "energy-data-centers",
+    "innovation-competitiveness"
+   ],
+   "specificity": "concrete-proposal",
+   "evidenceType": "reported",
+   "categories": [
+    "dc-economy-jobs",
+    "ai-innovation"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "innovation-first",
+   "stances": {}
+  },
+  "machine_pointers": [
+   "Low-confidence claim: code only what the source supports"
+  ]
+ },
+ {
+  "item": {
+   "id": "tx-89r-sb6",
+   "kind": "bill or official action",
+   "place": "TX",
+   "number": "SB 6",
+   "title": "Large electricity users (including data centers): grid connection, costs and curtailment",
+   "session": "89th Legislature, Regular Session (2025)",
+   "sponsors": "Phil King (Republican)",
+   "status": "enacted",
+   "statusNote": "Signed June 20, 2025; effective immediately.",
+   "text": "Requires the Public Utility Commission to set interconnection standards and fees for large electricity users of 75 MW or more, such as data centers, and lets ERCOT curtail or disconnect them during grid emergencies.",
+   "source": "Texas Legislature: SB 6 enrolled bill analysis"
+  },
+  "fields_to_decide": [
+   "instruments"
+  ],
+  "coding_1": {
+   "instruments": []
+  },
+  "coding_2": {
+   "instruments": [
+    "licensing"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "balanced",
+   "levelOfGovernment": [
+    "state"
+   ],
+   "issueAreas": [
+    "energy-data-centers"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "dc-ratepayer"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": []
+ },
+ {
+  "item": {
+   "id": "tx-89r-sb1964",
+   "kind": "bill or official action",
+   "place": "TX",
+   "number": "SB 1964",
+   "title": "Use of AI by state agencies and local governments",
+   "session": "89th Legislature, Regular Session (2025)",
+   "sponsors": "Tan Parker (Republican), Giovanni Capriglione (Republican)",
+   "status": "enacted",
+   "statusNote": "Signed June 20, 2025; effective Sept. 1, 2025.",
+   "text": "Sets an AI code of ethics and minimum standards for state agencies and local governments that use AI in decisions affecting people's rights or benefits, and directs the Department of Information Resources to run a public-sector AI sandbox and write rules for higher-risk government AI.",
+   "source": "Texas Legislature: SB 1964 enrolled bill analysis"
+  },
+  "fields_to_decide": [
+   "instruments",
+   "issueAreas",
+   "categories"
+  ],
+  "coding_1": {
+   "instruments": [
+    "disclosure",
+    "audits"
+   ],
+   "issueAreas": [
+    "safety",
+    "discrimination"
+   ],
+   "categories": [
+    "ai-comprehensive"
+   ]
+  },
+  "coding_2": {
+   "instruments": [
+    "procurement"
+   ],
+   "issueAreas": [
+    "safety",
+    "innovation-competitiveness"
+   ],
+   "categories": [
+    "ai-comprehensive",
+    "ai-innovation"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "balanced",
+   "levelOfGovernment": [
+    "state"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "stances": {}
+  },
+  "machine_pointers": []
+ },
+ {
+  "item": {
+   "id": "tx-89r-sb20",
+   "kind": "bill or official action",
+   "place": "TX",
+   "number": "SB 20",
+   "title": "Stopping AI-Generated Child Pornography Act",
+   "session": "89th Legislature, Regular Session (2025)",
+   "sponsors": "Pete Flores (Republican)",
+   "status": "enacted",
+   "statusNote": "Signed June 20, 2025; effective Sept. 1, 2025.",
+   "text": "Creates criminal offenses for possessing, promoting or viewing obscene visual material, including AI-generated or computer-generated images, that appears to depict a child.",
+   "source": "Texas Legislature Online: SB 20 history"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation",
+   "instruments",
+   "issueAreas",
+   "categories"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "precautionary",
+   "instruments": [
+    "bans"
+   ],
+   "issueAreas": [
+    "child-safety"
+   ],
+   "categories": [
+    "ai-child-safety"
+   ]
+  },
+  "coding_2": {
+   "regulatoryOrientation": "balanced",
+   "instruments": [
+    "liability"
+   ],
+   "issueAreas": [
+    "child-safety",
+    "deepfakes-elections"
+   ],
+   "categories": [
+    "ai-child-safety",
+    "ai-deepfakes"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "state"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "stances": {}
+  },
+  "machine_pointers": [
+   "instrument \"bans\" but the text names no ban, moratorium or halt"
+  ]
+ },
+ {
+  "item": {
+   "id": "tx-89r-hb581",
+   "kind": "bill or official action",
+   "place": "TX",
+   "number": "HB 581",
+   "title": "Liability for AI 'nudify' apps that create sexual material of minors",
+   "session": "89th Legislature, Regular Session (2025)",
+   "sponsors": "Mary González (Democratic)",
+   "status": "enacted",
+   "statusNote": null,
+   "text": "Makes operators of websites and apps that use AI to create or alter sexual images liable when their tools are used to produce 'artificial sexual material harmful to minors' (computer-generated sexual material made with AI).",
+   "source": "Texas Legislature: HB 581 enrolled text"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "precautionary"
+  },
+  "coding_2": {
+   "regulatoryOrientation": "balanced"
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "state"
+   ],
+   "instruments": [
+    "liability"
+   ],
+   "issueAreas": [
+    "child-safety",
+    "deepfakes-elections"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "ai-child-safety",
+    "ai-deepfakes"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": [
+   "Low-confidence claim: code only what the source supports"
+  ]
+ },
+ {
+  "item": {
+   "id": "tx-89r-sb441",
+   "kind": "bill or official action",
+   "place": "TX",
+   "number": "SB 441",
+   "title": "Artificial intimate visual material (sexual deepfakes) liability",
+   "session": "89th Legislature, Regular Session (2025)",
+   "sponsors": "Juan \"Chuy\" Hinojosa (Democratic)",
+   "status": "enacted",
+   "statusNote": "Signed June 20, 2025; effective Sept. 1, 2025.",
+   "text": "Expands civil and criminal liability for creating or sharing nonconsensual sexually explicit images made with AI (deepfakes).",
+   "source": "Texas Legislature: SB 441 enrolled bill analysis"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "precautionary"
+  },
+  "coding_2": {
+   "regulatoryOrientation": "balanced"
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "state"
+   ],
+   "instruments": [
+    "liability"
+   ],
+   "issueAreas": [
+    "deepfakes-elections"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "ai-deepfakes"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": []
+ },
+ {
+  "item": {
+   "id": "tx-90r-sb338",
+   "kind": "bill or official action",
+   "place": "TX",
+   "number": "SB 338",
+   "title": "Data center cooling and water rules, and conditions on data center tax incentives",
+   "session": "90th Legislature (2027), prefiled",
+   "sponsors": "Charles Perry (Republican)",
+   "status": "introduced",
+   "statusNote": "Prefiled Nov. 12, 2026 for the session starting Jan. 12, 2027.",
+   "text": "Would set cooling and water-reporting requirements for large data centers on the ERCOT grid, with disconnection as a penalty, and would attach cooling, environmental cleanup and property-tax-abatement conditions to data center tax incentive agreements.",
+   "source": "Texas Legislature: SB 338 introduced text (90R)"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation",
+   "instruments",
+   "categories"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "precautionary",
+   "instruments": [],
+   "categories": [
+    "dc-water-environment",
+    "dc-tax-incentives"
+   ]
+  },
+  "coding_2": {
+   "regulatoryOrientation": "balanced",
+   "instruments": [
+    "disclosure",
+    "liability",
+    "funding"
+   ],
+   "categories": [
+    "dc-water-environment",
+    "dc-transparency",
+    "dc-tax-incentives"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "state"
+   ],
+   "issueAreas": [
+    "energy-data-centers"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "stances": {}
+  },
+  "machine_pointers": [
+   "Low-confidence claim: code only what the source supports"
+  ]
+ },
+ {
+  "item": {
+   "id": "mi-hb4668",
+   "kind": "bill or official action",
+   "place": "MI",
+   "number": "HB 4668",
+   "title": "Artificial Intelligence Safety and Security Transparency Act (frontier AI developers)",
+   "session": "2025-2026 session",
+   "sponsors": "Sarah Lightner (Republican)",
+   "status": "in-committee",
+   "statusNote": "Introduced June 24, 2025; re-referred to the Committee on Communications and Technology on Mar. 19, 2026; no later action.",
+   "text": "Would require large AI developers to adopt and publish safety protocols, run risk assessments and third-party audits, and protect whistleblowers, with civil penalties for violations.",
+   "source": "Michigan Legislature: House Bill 4668 of 2025"
+  },
+  "fields_to_decide": [
+   "instruments"
+  ],
+  "coding_1": {
+   "instruments": [
+    "disclosure",
+    "audits"
+   ]
+  },
+  "coding_2": {
+   "instruments": [
+    "disclosure",
+    "audits",
+    "liability"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "precautionary",
+   "levelOfGovernment": [
+    "state"
+   ],
+   "issueAreas": [
+    "safety"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "ai-frontier-safety"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": [
+   "text was corrected by a source check after it was coded: do the codes still fit?"
+  ]
+ },
+ {
+  "item": {
+   "id": "mi-hb5899",
+   "kind": "bill or official action",
+   "place": "MI",
+   "number": "HB 5899",
+   "title": "Generative AI pilot program and governing board for state agencies",
+   "session": "2025-2026 session",
+   "sponsors": "Jaime Greene (Republican)",
+   "status": "in-committee",
+   "statusNote": "Introduced Apr. 23, 2026; referred to the Committee on Rules on May 19, 2026.",
+   "text": "Would have the Department of Technology, Management and Budget run a generative AI pilot program for state agencies, overseen by a three-member board, with limits on entering confidential data and human review of AI outputs.",
+   "source": "Michigan Legislature: House Bill 5899 of 2026"
+  },
+  "fields_to_decide": [
+   "issueAreas",
+   "categories"
+  ],
+  "coding_1": {
+   "issueAreas": [
+    "innovation-competitiveness"
+   ],
+   "categories": [
+    "ai-innovation"
+   ]
+  },
+  "coding_2": {
+   "issueAreas": [
+    "safety",
+    "privacy"
+   ],
+   "categories": [
+    "ai-innovation",
+    "ai-privacy-surveillance"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "balanced",
+   "levelOfGovernment": [
+    "state"
+   ],
+   "instruments": [
+    "procurement"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "stances": {}
+  },
+  "machine_pointers": [
+   "text was corrected by a source check after it was coded: do the codes still fit?"
+  ]
+ },
+ {
+  "item": {
+   "id": "mi-hb4536-4537",
+   "kind": "bill or official action",
+   "place": "MI",
+   "number": "HB 4536 (with HB 4537)",
+   "title": "Ban on health insurers using AI to deny, modify or delay claims",
+   "session": "2025-2026 session",
+   "sponsors": "Carrie Rheingans (Democratic)",
+   "status": "in-committee",
+   "statusNote": "HB 4536 re-referred to the Committee on Communications and Technology on Mar. 19, 2026.",
+   "text": "Would bar health insurers from denying, modifying or delaying claims based on a review using artificial intelligence; companion HB 4537 applies similar limits to the state health department and its contracted health plans.",
+   "source": "Michigan Legislature: House Bill 4536 of 2025"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation",
+   "issueAreas"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "precautionary",
+   "issueAreas": [
+    "safety",
+    "discrimination"
+   ]
+  },
+  "coding_2": {
+   "regulatoryOrientation": "balanced",
+   "issueAreas": [
+    "safety"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "state"
+   ],
+   "instruments": [
+    "bans"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "ai-consumer-protection"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": [
+   "instrument \"bans\" but the text names no ban, moratorium or halt"
+  ]
+ },
+ {
+  "item": {
+   "id": "mi-sb761-763",
+   "kind": "bill or official action",
+   "place": "MI",
+   "number": "SB 761-763",
+   "title": "Data center water use, reporting and water-cost protection bills",
+   "session": "2025-2026 session",
+   "sponsors": "Rosemary Bayer (Democratic), Sue Shink (Democratic), Erika Geiss (Democratic)",
+   "status": "in-committee",
+   "statusNote": "Introduced Dec. 18, 2025 and referred to the Committee on Energy and Environment.",
+   "text": "Would deny water withdrawal permits to users consuming 2 million gallons a day or more (SB 761), require annual state reports on data center energy and water use (SB 762), and bar water utilities from passing data center infrastructure costs to residential customers (SB 763).",
+   "source": "Michigan Legislature: Senate Bill 761 of 2025"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation",
+   "instruments",
+   "categories"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "precautionary",
+   "instruments": [
+    "disclosure"
+   ],
+   "categories": [
+    "dc-water-environment",
+    "dc-ratepayer",
+    "dc-transparency"
+   ]
+  },
+  "coding_2": {
+   "regulatoryOrientation": "balanced",
+   "instruments": [
+    "licensing",
+    "bans",
+    "disclosure"
+   ],
+   "categories": [
+    "dc-water-environment",
+    "dc-transparency"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "state"
+   ],
+   "issueAreas": [
+    "energy-data-centers"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "stances": {}
+  },
+  "machine_pointers": []
+ },
+ {
+  "item": {
+   "id": "mi-sb1046-1051",
+   "kind": "bill or official action",
+   "place": "MI",
+   "number": "SB 1046-1051",
+   "title": "Senate Democratic data center package: water permits, ratepayer protection, labor, NDAs, community benefits",
+   "session": "2025-2026 session",
+   "sponsors": "Rosemary Bayer (Democratic), Mallory McMorrow (Democratic), Kevin Hertel (Democratic), Darrin Camilleri (Democratic)",
+   "status": "in-committee",
+   "statusNote": "Referred to the Committee on Energy and Environment; no passage recorded.",
+   "text": "Would require permits and hearings for users of more than 550,000 gallons of water a day, create a separate utility rate class so data centers pay their own power costs, set labor standards, limit officials' nondisclosure agreements with data centers, and require community benefit agreements before approval.",
+   "source": "Michigan Senate Democrats: Legislation would shield Michigan workers, consumers, and natural resources from impact of data center projects"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation",
+   "instruments",
+   "issueAreas"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "precautionary",
+   "instruments": [
+    "disclosure"
+   ],
+   "issueAreas": [
+    "energy-data-centers"
+   ]
+  },
+  "coding_2": {
+   "regulatoryOrientation": "balanced",
+   "instruments": [
+    "licensing",
+    "disclosure"
+   ],
+   "issueAreas": [
+    "energy-data-centers",
+    "labor"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "state"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "dc-water-environment",
+    "dc-ratepayer",
+    "dc-local-control",
+    "dc-transparency",
+    "dc-economy-jobs"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": []
+ },
+ {
+  "item": {
+   "id": "mi-hb6135-6142",
+   "kind": "bill or official action",
+   "place": "MI",
+   "number": "HB 6135-6142",
+   "title": "House Democratic 'Data Center Guardrail' package (rate class, closed-loop cooling, community benefits, NDAs, decommissioning)",
+   "session": "2025-2026 session",
+   "sponsors": "Joey Andrews (Democratic), Jason Morgan (Democratic), Carrie Rheingans (Democratic)",
+   "status": "in-committee",
+   "statusNote": "Introduced June 25, 2026 and referred to the Committee on Government Operations; no later action.",
+   "text": "Would create a large-load rate class for data centers (HB 6135), require closed-loop cooling or municipal water (HB 6138, 'Data Center Water Regulation Act'), require community benefit agreements (HB 6137), noise reports (HB 6139), limits on NDAs (HB 6140), labor standards (HB 6141) and decommissioning plans with financial assurance (HB 6142).",
+   "source": "Michigan Legislature: House Bill 6135 of 2026"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation",
+   "issueAreas"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "precautionary",
+   "issueAreas": [
+    "energy-data-centers"
+   ]
+  },
+  "coding_2": {
+   "regulatoryOrientation": "balanced",
+   "issueAreas": [
+    "energy-data-centers",
+    "labor"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "state"
+   ],
+   "instruments": [
+    "disclosure"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "dc-ratepayer",
+    "dc-water-environment",
+    "dc-local-control",
+    "dc-transparency",
+    "dc-economy-jobs"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": [
+   "text was corrected by a source check after it was coded: do the codes still fit?"
+  ]
+ },
+ {
+  "item": {
+   "id": "ct-2025-sb1295",
+   "kind": "bill or official action",
+   "place": "CT",
+   "number": "SB 1295 (Public Act 25-113)",
+   "title": "Data privacy amendments: opt-out of automated decisions, profiling impact assessments",
+   "session": "2025",
+   "sponsors": "Committee bill; Sen. James Maroney (D) is named as sponsor in one source.",
+   "status": "enacted",
+   "statusNote": "Public Act 25-113, signed June 2025; effective July 1, 2026.",
+   "text": "Amends the Connecticut Data Privacy Act to cover more businesses, let consumers opt out of automated decisions and profiling that have significant effects, require impact assessments for profiling (including minors' data) and add AI-related disclosure duties, effective July 1, 2026.",
+   "source": "Public Act 25-113 (SB 1295), Connecticut General Assembly"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation",
+   "issueAreas"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "precautionary",
+   "issueAreas": [
+    "privacy",
+    "discrimination"
+   ]
+  },
+  "coding_2": {
+   "regulatoryOrientation": "balanced",
+   "issueAreas": [
+    "privacy"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "state"
+   ],
+   "instruments": [
+    "disclosure",
+    "audits"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "ai-privacy-surveillance"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": [
+   "Low-confidence claim: code only what the source supports"
+  ]
+ },
+ {
+  "item": {
+   "id": "ct-2026-sb4",
+   "kind": "bill or official action",
+   "place": "CT",
+   "number": "SB 4 (Public Act 26-64)",
+   "title": "Consumer privacy: data broker registry, facial recognition limits, automated profiling",
+   "session": "2026",
+   "sponsors": "Martin Looney (Democratic), Bob Duff (Democratic), Saud Anwar (Democratic), James Maroney (Democratic)",
+   "status": "enacted",
+   "statusNote": "Public Act 26-64; most provisions take effect Oct. 1, 2026.",
+   "text": "Creates a data broker registry with a single state deletion portal, bans sales of precise geolocation data, restricts facial recognition and expands consumer rights over automated profiling and automated decision-making; most provisions take effect Oct. 1, 2026.",
+   "source": "SB 4 bill status/text, Connecticut General Assembly"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "precautionary"
+  },
+  "coding_2": {
+   "regulatoryOrientation": "balanced"
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "state"
+   ],
+   "instruments": [
+    "disclosure",
+    "bans"
+   ],
+   "issueAreas": [
+    "privacy"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "ai-privacy-surveillance"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": []
+ },
+ {
+  "item": {
+   "id": "ct-2026-hb5312",
+   "kind": "bill or official action",
+   "place": "CT",
+   "number": "HB 5312 (Public Act 26-55)",
+   "title": "Civil remedies and 48-hour takedown for deepfake intimate images",
+   "session": "2026",
+   "sponsors": "Reported by the Judiciary Committee; backed by Attorney General William Tong. Sponsors not shown in the sources found.",
+   "status": "enacted",
+   "statusNote": "Public Act 26-55, signed May 26, 2026.",
+   "text": "Lets a person harmed by the dissemination of an AI-generated (synthetically created) intimate image sue in Superior Court, requires covered platforms to remove such images within 48 hours of a valid request, and lets the attorney general seek civil penalties from noncompliant platforms; effective Oct. 1, 2026.",
+   "source": "State of Connecticut: Governor's 2026 bill notification (May 26 signings)"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "precautionary"
+  },
+  "coding_2": {
+   "regulatoryOrientation": "balanced"
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "state"
+   ],
+   "instruments": [
+    "liability"
+   ],
+   "issueAreas": [
+    "deepfakes-elections"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "ai-deepfakes"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": []
+ },
+ {
+  "item": {
+   "id": "ct-2026-hb5469",
+   "kind": "bill or official action",
+   "place": "CT",
+   "number": "HB 5469",
+   "title": "\"Bring your own power\" for data centers and other large electricity users",
+   "session": "2026",
+   "sponsors": "Energy and Technology Committee bill.",
+   "status": "failed",
+   "statusNote": "Cleared the Energy and Technology Committee on Mar. 19, 2026; died when the session ended (BillTrack50, CT Public).",
+   "text": "Would have required new customers of 50 MW or more, such as data centers, to get their power from a colocated or off-grid supplier and required utilities to file large-load tariff proposals with PURA by April 1, 2027; it cleared the Energy and Technology Committee on March 19, 2026 but died when the session ended.",
+   "source": "HB 5469 Joint Favorable Report (Energy and Technology), Connecticut General Assembly"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "precautionary"
+  },
+  "coding_2": {
+   "regulatoryOrientation": "balanced"
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "state"
+   ],
+   "instruments": [],
+   "issueAreas": [
+    "energy-data-centers"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "dc-ratepayer"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": [
+   "Low-confidence claim: code only what the source supports"
+  ]
+ },
+ {
+  "item": {
+   "id": "ca-2026-sb1119",
+   "kind": "bill or official action",
+   "place": "CA",
+   "number": "SB 1119",
+   "title": "Adam's Law: companion chatbots and children's safety",
+   "session": "2025-2026",
+   "sponsors": "Steve Padilla (Democratic), Buffy Wicks (Democratic), Rebecca Bauer-Kahan (Democratic)",
+   "status": "enacted",
+   "statusNote": "Signed Sept. 10, 2026.",
+   "text": "Requires companion chatbot operators to assess child-safety risks every year, build in crisis protocols for suicidal ideation, offer parental controls and alerts if a child turns off safety settings, and submit to independent audits, with a private right of action for children harmed by violations.",
+   "source": "Governor Newsom signs the strongest child safety chatbot and social media laws in the nation (Sept. 10, 2026)"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "precautionary"
+  },
+  "coding_2": {
+   "regulatoryOrientation": "balanced"
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "state"
+   ],
+   "instruments": [
+    "audits",
+    "liability"
+   ],
+   "issueAreas": [
+    "child-safety"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "ai-child-safety"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": []
+ },
+ {
+  "item": {
+   "id": "ca-2025-ab316",
+   "kind": "bill or official action",
+   "place": "CA",
+   "number": "AB 316",
+   "title": "No \"the AI acted on its own\" defense in civil suits",
+   "session": "2025-2026",
+   "sponsors": "Maggy Krell (Democratic)",
+   "status": "enacted",
+   "statusNote": "Signed Oct. 13, 2025; effective Jan. 1, 2026.",
+   "text": "Bars a defendant that developed, modified or used an AI system from arguing in a civil suit that the AI acted autonomously to cause the plaintiff's harm; effective Jan. 1, 2026.",
+   "source": "Assemblymember Maggy Krell: Governor signs bill that will help ensure accountability for AI harm (Oct. 13, 2025)"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "precautionary"
+  },
+  "coding_2": {
+   "regulatoryOrientation": "balanced"
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "state"
+   ],
+   "instruments": [
+    "liability"
+   ],
+   "issueAreas": [
+    "safety"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "ai-consumer-protection"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": []
+ },
+ {
+  "item": {
+   "id": "ca-2025-ab621",
+   "kind": "bill or official action",
+   "place": "CA",
+   "number": "AB 621",
+   "title": "Deepfake pornography: wider civil liability",
+   "session": "2025-2026",
+   "sponsors": "Rebecca Bauer-Kahan (Democratic)",
+   "status": "enacted",
+   "statusNote": "Signed Oct. 13, 2025.",
+   "text": "Expands California's civil remedies for nonconsensual sexually explicit deepfakes, including claims for depicted minors and against those who knowingly facilitate or recklessly aid the conduct, such as services that keep deepfake pornography sites running.",
+   "source": "Governor Newsom signs bills to further strengthen California's leadership in protecting children online (Oct. 13, 2025)"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation",
+   "categories"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "precautionary",
+   "categories": [
+    "ai-deepfakes"
+   ]
+  },
+  "coding_2": {
+   "regulatoryOrientation": "balanced",
+   "categories": [
+    "ai-deepfakes",
+    "ai-child-safety"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "state"
+   ],
+   "instruments": [
+    "liability"
+   ],
+   "issueAreas": [
+    "deepfakes-elections",
+    "child-safety"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "stances": {}
+  },
+  "machine_pointers": []
+ },
+ {
+  "item": {
+   "id": "ca-2025-sb524",
+   "kind": "bill or official action",
+   "place": "CA",
+   "number": "SB 524",
+   "title": "Police must disclose reports written with AI",
+   "session": "2025-2026",
+   "sponsors": "Jesse Arreguín (Democratic)",
+   "status": "enacted",
+   "statusNote": "Signed Oct. 13, 2025.",
+   "text": "Requires law enforcement agencies to disclose when an official report was written fully or partly with AI, and to keep the first draft as long as the final report.",
+   "source": "Sen. Jesse Arreguín: Governor signs bill requiring law enforcement to disclose use of AI in police reports (Oct. 13, 2025)"
+  },
+  "fields_to_decide": [
+   "instruments",
+   "issueAreas"
+  ],
+  "coding_1": {
+   "instruments": [
+    "disclosure"
+   ],
+   "issueAreas": [
+    "privacy"
+   ]
+  },
+  "coding_2": {
+   "instruments": [
+    "disclosure",
+    "procurement"
+   ],
+   "issueAreas": [
+    "safety"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "balanced",
+   "levelOfGovernment": [
+    "state"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "ai-privacy-surveillance"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": [
+   "text was corrected by a source check after it was coded: do the codes still fit?"
+  ]
+ },
+ {
+  "item": {
+   "id": "ca-2025-ab93",
+   "kind": "bill or official action",
+   "place": "CA",
+   "number": "AB 93",
+   "title": "Data center water-use estimates and reporting",
+   "session": "2025-2026",
+   "sponsors": "Diane Papan (Democratic)",
+   "status": "vetoed",
+   "statusNote": "Vetoed Oct. 11, 2025; the governor did not want rigid reporting rules without knowing the impact.",
+   "text": "Would have required data centers to estimate expected water use before applying for a business license and certify actual annual water use at renewal; Newsom vetoed it, saying he did not want to impose rigid reporting rules without knowing the impact on businesses and consumers.",
+   "source": "Office of the Governor of California: Legislative update 10.11.25"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "precautionary"
+  },
+  "coding_2": {
+   "regulatoryOrientation": "balanced"
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "state"
+   ],
+   "instruments": [
+    "disclosure"
+   ],
+   "issueAreas": [
+    "energy-data-centers"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "dc-water-environment",
+    "dc-transparency"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": [
+   "text was corrected by a source check after it was coded: do the codes still fit?"
+  ]
+ },
+ {
+  "item": {
+   "id": "us-s3062-guard-act",
+   "kind": "bill or official action",
+   "place": "US",
+   "number": "S. 3062",
+   "title": "GUARD Act: AI companion chatbots and minors",
+   "session": "119th Congress (2025-2026)",
+   "sponsors": "Josh Hawley (Republican), Richard Blumenthal (Democratic)",
+   "status": "in-committee",
+   "statusNote": "Reported 22-0 by the Senate Judiciary Committee on Apr. 30, 2026; no floor vote found.",
+   "text": "Would bar AI companions for users under 18, require age verification and disclosure that chatbots are not human, and make it a crime to knowingly offer chatbots that engage minors in sexual content or encourage suicide; Senate Judiciary reported it 22-0 on Apr. 30, 2026 and it awaits a Senate floor vote.",
+   "source": "Sen. Hawley: GUARD Act to protect kids from AI chatbots passes committee unanimously"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation",
+   "instruments"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "precautionary",
+   "instruments": [
+    "bans"
+   ]
+  },
+  "coding_2": {
+   "regulatoryOrientation": "balanced",
+   "instruments": [
+    "bans",
+    "disclosure",
+    "liability"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "federal"
+   ],
+   "issueAreas": [
+    "child-safety"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "ai-child-safety"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": [
+   "instrument \"bans\" but the text names no ban, moratorium or halt"
+  ]
+ },
+ {
+  "item": {
+   "id": "us-s4591-no-fakes-act",
+   "kind": "bill or official action",
+   "place": "US",
+   "number": "S. 4591 / H.R. 8915",
+   "title": "NO FAKES Act of 2026: AI copies of voice and likeness",
+   "session": "119th Congress (2025-2026)",
+   "sponsors": "Marsha Blackburn (Republican), Chris Coons (Democratic), Maria Elvira Salazar (Republican), Madeleine Dean (Democratic)",
+   "status": "in-committee",
+   "statusNote": "Introduced May 20, 2026; reported by the Senate Judiciary Committee (reported text dated June 24, 2026). A request to pass it by unanimous consent was reported blocked in October 2026.",
+   "text": "Would create a federal right to sue over unauthorized AI digital replicas of a person's voice or likeness; the Senate Judiciary Committee reported it in June 2026, and a unanimous-consent request to pass it was reported blocked in October.",
+   "source": "GovInfo: S. 4591, NO FAKES Act of 2026 (reported in the Senate, June 24, 2026)"
+  },
+  "fields_to_decide": [
+   "issueAreas",
+   "categories"
+  ],
+  "coding_1": {
+   "issueAreas": [
+    "deepfakes-elections"
+   ],
+   "categories": [
+    "ai-deepfakes",
+    "ai-copyright"
+   ]
+  },
+  "coding_2": {
+   "issueAreas": [
+    "privacy",
+    "deepfakes-elections"
+   ],
+   "categories": [
+    "ai-deepfakes",
+    "ai-privacy-surveillance"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "balanced",
+   "levelOfGovernment": [
+    "federal"
+   ],
+   "instruments": [
+    "liability"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "stances": {}
+  },
+  "machine_pointers": [
+   "text was corrected by a source check after it was coded: do the codes still fit?"
+  ]
+ },
+ {
+  "item": {
+   "id": "us-hr9925-frontier-act",
+   "kind": "bill or official action",
+   "place": "US",
+   "number": "H.R. 9925",
+   "title": "FRONTIER Act: transparency and safety rules for frontier AI developers",
+   "session": "119th Congress (2025-2026)",
+   "sponsors": "Jay Obernolte (Republican), Lori Trahan (Democratic)",
+   "status": "in-committee",
+   "statusNote": "Introduced July 23, 2026.",
+   "text": "Would set tiered federal transparency and safety rules for frontier AI developers, scaled to company size, including model cards, risk-management frameworks, independent audits and incident reporting, as a uniform national standard; it sits with House Energy and Commerce.",
+   "source": "GovInfo: H.R. 9925, FRONTIER Act (introduced July 23, 2026)"
+  },
+  "fields_to_decide": [
+   "levelOfGovernment",
+   "categories"
+  ],
+  "coding_1": {
+   "levelOfGovernment": [
+    "federal"
+   ],
+   "categories": [
+    "ai-frontier-safety"
+   ]
+  },
+  "coding_2": {
+   "levelOfGovernment": [
+    "federal",
+    "preemption"
+   ],
+   "categories": [
+    "ai-frontier-safety",
+    "ai-preemption"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "balanced",
+   "instruments": [
+    "disclosure",
+    "audits"
+   ],
+   "issueAreas": [
+    "safety"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "stances": {}
+  },
+  "machine_pointers": [
+   "text was corrected by a source check after it was coded: do the codes still fit?"
+  ]
+ },
+ {
+  "item": {
+   "id": "us-s4213",
+   "kind": "bill or official action",
+   "place": "US",
+   "number": "S. 4213",
+   "title": "Data Center Water and Energy Transparency Act of 2026",
+   "session": "119th Congress (2025-2026)",
+   "sponsors": "Dick Durbin (Democratic)",
+   "status": "in-committee",
+   "statusNote": "Introduced Mar. 25, 2026; in committee.",
+   "text": "Would require data centers to report energy and water use to their states (and planned facilities to estimate five years of use), with states sending aggregated data to EPA, DOE and USDA for regional reports and the agencies able to fine noncompliant operators.",
+   "source": "GovInfo: S. 4213, Data Center Water and Energy Transparency Act of 2026 (introduced Mar. 25, 2026)"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation",
+   "levelOfGovernment",
+   "instruments"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "precautionary",
+   "levelOfGovernment": [
+    "federal"
+   ],
+   "instruments": [
+    "disclosure"
+   ]
+  },
+  "coding_2": {
+   "regulatoryOrientation": "balanced",
+   "levelOfGovernment": [
+    "federal",
+    "state"
+   ],
+   "instruments": [
+    "disclosure",
+    "liability"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "issueAreas": [
+    "energy-data-centers"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "dc-transparency",
+    "dc-water-environment"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": []
+ },
+ {
+  "item": {
+   "id": "fl-2026-sb1118",
+   "kind": "bill or official action",
+   "place": "FL",
+   "number": "SB 1118",
+   "title": "Public Records/Data Centers (CS/SB 1118)",
+   "session": "2026 session",
+   "sponsors": "Bryan Ávila (Republican)",
+   "status": "failed",
+   "statusNote": "The committee substitute from Community Affairs died on the Senate calendar when the regular session ended March 13, 2026; the House tracker cross-references the enacted SB 484.",
+   "text": "Would have created a temporary public records exemption for information about a person's plans or interest in locating a data center in a county or municipality, tied to the effective date of SB 484 and subject to future legislative review and repeal.",
+   "source": "Florida Senate: CS/SB 1118 - Public Records/Data Centers (2026)"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation",
+   "instruments",
+   "categories"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "innovation-first",
+   "instruments": [],
+   "categories": [
+    "dc-transparency"
+   ]
+  },
+  "coding_2": {
+   "regulatoryOrientation": "unclear",
+   "instruments": [
+    "disclosure"
+   ],
+   "categories": [
+    "dc-transparency",
+    "dc-local-control"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "state"
+   ],
+   "issueAreas": [
+    "energy-data-centers"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "stances": {}
+  },
+  "machine_pointers": []
+ },
+ {
+  "item": {
+   "id": "fl-2025-hb7031",
+   "kind": "bill or official action",
+   "place": "FL",
+   "number": "HB 7031",
+   "title": "2025 tax package (data center sales tax exemption changes)",
+   "session": "2025 session",
+   "sponsors": "Committee bill (House Ways and Means Committee).",
+   "status": "enacted",
+   "statusNote": "Gov. DeSantis signed the $1.6 billion tax package on June 30, 2025; the data center change took effect Aug. 1, 2025.",
+   "text": "Among other tax changes, limited the state sales tax exemption for data centers to facilities with at least 100 MW of critical IT load, with no grandfathering for smaller existing centers, and extended the deadline for exemption certificates from June 30, 2027 to June 30, 2037.",
+   "source": "Florida Senate: Bill summary, HB 7031 (2025)"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation",
+   "instruments"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "balanced",
+   "instruments": []
+  },
+  "coding_2": {
+   "regulatoryOrientation": "innovation-first",
+   "instruments": [
+    "funding"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "state"
+   ],
+   "issueAreas": [
+    "energy-data-centers"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "dc-tax-incentives"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": []
+ },
+ {
+  "item": {
+   "id": "fl-2026-sb482",
+   "kind": "bill or official action",
+   "place": "FL",
+   "number": "SB 482",
+   "title": "Artificial Intelligence Bill of Rights (CS/SB 482)",
+   "session": "2026 session",
+   "sponsors": "Tom Leek (Republican), Alex Rizo (Republican)",
+   "status": "failed",
+   "statusNote": "The Senate passed it 35-2 on March 4, 2026, but the House never heard it and it died in messages on March 13, 2026; House companion HB 1395 died in the Information Technology Budget & Policy Subcommittee the same day.",
+   "text": "Would have created a state 'Artificial Intelligence Bill of Rights,' including rules barring companion chatbots from interacting with minors without parental consent and requiring chatbots to disclose that they are not human. It was the legislative vehicle for Gov. DeSantis's AI proposal; House Speaker Daniel Perez said AI should be handled at the federal level.",
+   "source": "Florida Senate: CS/SB 482 - Artificial Intelligence Bill of Rights (2026)"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation",
+   "issueAreas",
+   "categories"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "precautionary",
+   "issueAreas": [
+    "child-safety",
+    "safety"
+   ],
+   "categories": [
+    "ai-child-safety",
+    "ai-consumer-protection"
+   ]
+  },
+  "coding_2": {
+   "regulatoryOrientation": "balanced",
+   "issueAreas": [
+    "child-safety"
+   ],
+   "categories": [
+    "ai-child-safety"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "state"
+   ],
+   "instruments": [
+    "disclosure",
+    "bans"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "stances": {}
+  },
+  "machine_pointers": [
+   "instrument \"bans\" but the text names no ban, moratorium or halt"
+  ]
+ },
+ {
+  "item": {
+   "id": "fl-2026-proclamation-ai-special-session",
+   "kind": "bill or official action",
+   "place": "FL",
+   "number": "Amended proclamation (executive action)",
+   "title": "Gov. DeSantis's amended special session proclamation adding artificial intelligence to the call",
+   "session": "2026 special session (April 28-May 1)",
+   "sponsors": "Ron DeSantis (Republican)",
+   "status": "announced",
+   "statusNote": "Filed April 15, 2026, it moved the redistricting special session to April 28-May 1 and added AI and vaccine items; on April 28 Speaker Perez said the House would take up only redistricting.",
+   "text": "Expanded the congressional redistricting special session to include protecting Floridians from AI harms, including an AI Bill of Rights, and public records exemptions for investigations of alleged AI harms.",
+   "source": "Florida Office of Economic and Demographic Research: Amended April special session proclamation, filed April 15, 2026 (PDF)"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation",
+   "instruments",
+   "issueAreas",
+   "evidenceType",
+   "categories"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "precautionary",
+   "instruments": [],
+   "issueAreas": [
+    "child-safety",
+    "safety"
+   ],
+   "evidenceType": "reported",
+   "categories": [
+    "ai-child-safety",
+    "ai-consumer-protection"
+   ]
+  },
+  "coding_2": {
+   "regulatoryOrientation": "balanced",
+   "instruments": [
+    "disclosure",
+    "liability"
+   ],
+   "issueAreas": [
+    "safety"
+   ],
+   "evidenceType": "bill",
+   "categories": [
+    "ai-consumer-protection"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "state"
+   ],
+   "specificity": "legislative-action",
+   "stances": {}
+  },
+  "machine_pointers": []
+ },
+ {
+  "item": {
+   "id": "fl-2026d-sb2d",
+   "kind": "bill or official action",
+   "place": "FL",
+   "number": "SB 2-D",
+   "title": "Artificial Intelligence Bill of Rights",
+   "session": "2026 Special Session D",
+   "sponsors": "Sponsor to verify (reported as Sen. Jason Brodeur, R).",
+   "status": "passed-one-chamber",
+   "statusNote": "Filed April 24, 2026, it passed the Senate 37-1 during the April special session (Sen. Erin Grall voting no), but the House declined to consider AI legislation and the bill did not become law.",
+   "text": "A refiled version of the regular-session AI Bill of Rights (SB 482) covering chatbot and consumer protections; a companion, SB 4-D, creating public records exemptions for AI-related investigations passed the Senate 33-4.",
+   "source": "Florida Senate: SB 2-D - Artificial Intelligence Bill of Rights (2026 Special Session D)"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation",
+   "instruments"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "precautionary",
+   "instruments": [
+    "disclosure",
+    "bans"
+   ]
+  },
+  "coding_2": {
+   "regulatoryOrientation": "balanced",
+   "instruments": [
+    "disclosure",
+    "liability"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "state"
+   ],
+   "issueAreas": [
+    "child-safety",
+    "safety"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "ai-child-safety",
+    "ai-consumer-protection"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": [
+   "instrument \"bans\" but the text names no ban, moratorium or halt"
+  ]
+ },
+ {
+  "item": {
+   "id": "fl-2025-desantis-ai-proposal",
+   "kind": "bill or official action",
+   "place": "FL",
+   "number": "Governor's proposal (no bill number)",
+   "title": "Citizen Bill of Rights for Artificial Intelligence and hyperscale data center proposal",
+   "session": "2026 session (pre-session proposal)",
+   "sponsors": "Ron DeSantis (Republican)",
+   "status": "announced",
+   "statusNote": "Announced at a news conference in The Villages on Dec. 4, 2025; the proposals were later carried by SB 482 (AI) and SB 484 (data centers).",
+   "text": "Paired an AI consumer-protection package (deepfake and explicit-content protections, parental controls, limits on AI use of name, image and likeness, and a ban on \"licensed\" AI therapy) with a proposal to keep utility customers from paying for hyperscale AI data centers and let local governments reject them; the data center half became SB 484.",
+   "source": "Office of the Governor: Governor Ron DeSantis announces proposal for Citizen Bill of Rights for Artificial Intelligence (Dec. 2025)"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation",
+   "issueAreas",
+   "evidenceType",
+   "categories"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "precautionary",
+   "issueAreas": [
+    "child-safety",
+    "deepfakes-elections",
+    "privacy"
+   ],
+   "evidenceType": "reported",
+   "categories": [
+    "ai-child-safety",
+    "ai-deepfakes",
+    "ai-consumer-protection"
+   ]
+  },
+  "coding_2": {
+   "regulatoryOrientation": "balanced",
+   "issueAreas": [
+    "deepfakes-elections",
+    "child-safety",
+    "privacy",
+    "energy-data-centers"
+   ],
+   "evidenceType": "bill",
+   "categories": [
+    "ai-deepfakes",
+    "ai-child-safety",
+    "ai-privacy-surveillance",
+    "ai-consumer-protection",
+    "dc-ratepayer",
+    "dc-local-control"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "state"
+   ],
+   "instruments": [
+    "bans"
+   ],
+   "specificity": "concrete-proposal",
+   "stances": {}
+  },
+  "machine_pointers": []
+ },
+ {
+  "item": {
+   "id": "fl-2025-desantis-preemption-statement",
+   "kind": "bill or official action",
+   "place": "FL",
+   "number": "Governor's statement (no bill number)",
+   "title": "DeSantis says Trump's AI executive order cannot preempt Florida AI laws",
+   "session": "2026 session (pre-session statement)",
+   "sponsors": "Ron DeSantis (Republican)",
+   "status": "announced",
+   "statusNote": "Speaking Dec. 15, 2025, days after President Trump's Dec. 11, 2025 order on a national AI policy framework, DeSantis said Florida would proceed with its AI Bill of Rights.",
+   "text": "DeSantis said an executive order cannot preempt state AI laws and that only Congress can do so through legislation, and argued the order's language aligns with policies Florida is pursuing, such as child safety and data center rules.",
+   "source": "WUSF: DeSantis says his AI bill of rights will move forward despite Trump's executive order (Dec. 15, 2025)"
+  },
+  "fields_to_decide": [
+   "levelOfGovernment",
+   "issueAreas"
+  ],
+  "coding_1": {
+   "levelOfGovernment": [
+    "state",
+    "preemption"
+   ],
+   "issueAreas": [
+    "innovation-competitiveness"
+   ]
+  },
+  "coding_2": {
+   "levelOfGovernment": [
+    "state",
+    "federal",
+    "preemption"
+   ],
+   "issueAreas": [
+    "safety"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "regulatoryOrientation": "balanced",
+   "instruments": [],
+   "specificity": "stated-principle",
+   "evidenceType": "reported",
+   "categories": [
+    "ai-preemption"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": [
+   "a bill or official action coded as words (stated-principle)"
+  ]
+ },
+ {
+  "item": {
+   "id": "fl-2025-hb1161",
+   "kind": "bill or official action",
+   "place": "FL",
+   "number": "HB 1161",
+   "title": "Removal of Altered Sexual Depictions Posted Without Consent (\"Brooke's Law\")",
+   "session": "2025 session",
+   "sponsors": "Wyman Duggan (Republican)",
+   "status": "enacted",
+   "statusNote": "Passed the House April 16 and the Senate April 23, 2025; signed by Gov. DeSantis in Jacksonville on June 10, 2025 as Chapter 2025-133.",
+   "text": "Requires platforms that host user-generated content to set up a process, by Dec. 31, 2025, for people to request removal of nonconsensual altered sexual depictions (deepfakes) of themselves and to remove them within 48 hours of a valid request, with platforms facing lawsuits for noncompliance.",
+   "source": "Florida Senate: CS/CS/HB 1161 - Removal of Altered Sexual Depictions Posted Without Consent (2025)"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation",
+   "issueAreas"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "precautionary",
+   "issueAreas": [
+    "deepfakes-elections",
+    "privacy"
+   ]
+  },
+  "coding_2": {
+   "regulatoryOrientation": "balanced",
+   "issueAreas": [
+    "deepfakes-elections"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "state"
+   ],
+   "instruments": [
+    "liability"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "ai-deepfakes"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": []
+ },
+ {
+  "item": {
+   "id": "fl-2026-hb527",
+   "kind": "bill or official action",
+   "place": "FL",
+   "number": "HB 527",
+   "title": "Mandatory Human Reviews of Insurance Claim Denials (CS/CS/HB 527)",
+   "session": "2026 session",
+   "sponsors": "Hillary Cassel (Republican)",
+   "status": "failed",
+   "statusNote": "The House passed it unanimously (reported as March 5, 2026), but it died in the Senate when the session ended March 13, 2026; Senate companion SB 202 also died.",
+   "text": "Would have required a qualified human professional to make insurance claim denial or reduction decisions, barred AI output from being the sole basis for a denial, and required insurers to document AI use in claims-handling manuals.",
+   "source": "Florida Senate: CS/CS/HB 527 - Mandatory Human Reviews of Insurance Claim Denials (2026)"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation",
+   "instruments"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "precautionary",
+   "instruments": [
+    "disclosure"
+   ]
+  },
+  "coding_2": {
+   "regulatoryOrientation": "balanced",
+   "instruments": [
+    "bans",
+    "disclosure"
+   ]
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "state"
+   ],
+   "issueAreas": [
+    "safety"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "ai-consumer-protection"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": []
+ },
+ {
+  "item": {
+   "id": "fl-2026-hb281",
+   "kind": "bill or official action",
+   "place": "FL",
+   "number": "HB 281",
+   "title": "Use of Artificial Intelligence in Psychological, Clinical, Counseling, and Therapy Services",
+   "session": "2026 session",
+   "sponsors": "Christine Hunschofsky (Democratic)",
+   "status": "failed",
+   "statusNote": "Died in the House Health Professions & Programs Subcommittee on March 13, 2026; Senate companion SB 344 died in Health Policy the same day.",
+   "text": "Would have barred licensed psychologists, clinical social workers, marriage and family therapists and mental health counselors from using AI to provide core therapy services, with some exceptions.",
+   "source": "Florida Senate: HB 281 - Use of Artificial Intelligence in Psychological, Clinical, Counseling, and Therapy Services (2026)"
+  },
+  "fields_to_decide": [
+   "regulatoryOrientation"
+  ],
+  "coding_1": {
+   "regulatoryOrientation": "precautionary"
+  },
+  "coding_2": {
+   "regulatoryOrientation": "balanced"
+  },
+  "agreed_codes_for_context": {
+   "levelOfGovernment": [
+    "state"
+   ],
+   "instruments": [
+    "bans"
+   ],
+   "issueAreas": [
+    "safety"
+   ],
+   "specificity": "legislative-action",
+   "evidenceType": "bill",
+   "categories": [
+    "ai-consumer-protection"
+   ],
+   "stances": {}
+  },
+  "machine_pointers": [
+   "instrument \"bans\" but the text names no ban, moratorium or halt"
+  ]
+ }
+]

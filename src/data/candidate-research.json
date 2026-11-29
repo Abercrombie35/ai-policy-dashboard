@@ -22,6 +22,7 @@
           "state"
         ],
         "instruments": [
+          "liability",
           "bans"
         ],
         "issueAreas": [
@@ -29,9 +30,14 @@
           "labor"
         ],
         "specificity": "concrete-proposal",
-        "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "evidenceType": "direct-quote",
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 2
+        }
       },
       "stances": {
         "data-centers": "pause"
@@ -42,7 +48,7 @@
         "dc-water-environment",
         "dc-economy-jobs"
       ],
-      "version": 6,
+      "version": 7,
       "history": [
         {
           "version": 1,
@@ -73,6 +79,11 @@
           "version": 6,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 04): corrected, Medium confidence. Corrected: his Jan. 8, 2026 \"terms of engagement\" (campaign page) require data centers to pay for their own energy, use closed-loop cooling and face penalties if promised local jobs do not appear; the call for federal standards and backing for local and state moratoriums came later (FOX 2 interview, Sept. 15; WCMU, Oct. 1), from news reports, so Medium."
+        },
+        {
+          "version": 7,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: instruments: bans -> liability;bans; evidenceType: reported -> direct-quote."
         }
       ],
       "dateNote": "Platform of Jan. 8, 2026; federal standards and moratoriums from Sept.-Oct. 2026"
@@ -102,9 +113,14 @@
           "labor"
         ],
         "specificity": "concrete-proposal",
-        "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "evidenceType": "direct-quote",
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 1
+        }
       },
       "stances": {
         "safety-rules": "pause-or-public-control",
@@ -114,7 +130,7 @@
         "ai-comprehensive",
         "ai-workers"
       ],
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -135,6 +151,11 @@
           "version": 4,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 07): confirmed, High confidence. Confirmed on the campaign's announcement of June 29, 2026: \"AI Under Democracy\" contains 22 policy proposals built on democratic ownership and governance of AI, public control and protecting workers."
+        },
+        {
+          "version": 5,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: evidenceType: reported -> direct-quote."
         }
       ]
     },
@@ -166,8 +187,13 @@
         ],
         "specificity": "concrete-proposal",
         "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 0
+        }
       },
       "stances": {
         "data-centers": "pause",
@@ -177,7 +203,7 @@
         "dc-moratorium",
         "ai-frontier-safety"
       ],
-      "version": 5,
+      "version": 6,
       "history": [
         {
           "version": 1,
@@ -203,6 +229,11 @@
           "version": 5,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 07): not confirmed, Low confidence. Not confirmed: The Washington Post page opened without readable text and no campaign platform setting out the October proposal was found, so the freeze's scope and conditions are unchecked."
+        },
+        {
+          "version": 6,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. The draft codes were kept."
         }
       ]
     },
@@ -225,28 +256,40 @@
         "regulatoryOrientation": "innovation-first",
         "levelOfGovernment": [
           "federal",
+          "state",
           "preemption"
         ],
-        "instruments": [],
+        "instruments": [
+          "licensing"
+        ],
         "issueAreas": [
+          "innovation-competitiveness",
           "energy-data-centers",
-          "innovation-competitiveness"
+          "labor",
+          "safety",
+          "privacy"
         ],
         "specificity": "stated-principle",
-        "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "evidenceType": "direct-quote",
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 5
+        }
       },
       "stances": {
         "data-centers": "accelerate",
         "preemption": "supports-preemption"
       },
       "categories": [
+        "ai-preemption",
+        "ai-innovation",
         "dc-permitting",
-        "dc-economy-jobs",
-        "ai-preemption"
+        "dc-ratepayer"
       ],
-      "version": 5,
+      "version": 6,
       "history": [
         {
           "version": 1,
@@ -272,6 +315,11 @@
           "version": 5,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 02): corrected, Medium confidence. Corrected to two documented statements: his campaign's Mar. 20, 2026 endorsement of the White House AI framework, and a Mar. 27 statement to Michigan Advance with the full \"competitive for new AI-supported jobs\" quotation. Faster permits are Michigan Advance's description, not his words, and \"for months\" is removed."
+        },
+        {
+          "version": 6,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: levelOfGovernment: federal;preemption -> federal;state;preemption; instruments: none -> licensing; issueAreas: energy-data-centers;innovation-competitiveness -> innovation-competitiveness;energy-data-centers;labor;safety;privacy; evidenceType: reported -> direct-quote; categories: dc-permitting;dc-economy-jobs;ai-preemption -> ai-preemption;ai-innovation;dc-permitting;dc-ratepayer."
         }
       ]
     },
@@ -290,20 +338,27 @@
       "lastVerified": "2026-11-27",
       "confidence": "medium",
       "coding": {
-        "regulatoryOrientation": "balanced",
+        "regulatoryOrientation": "precautionary",
         "levelOfGovernment": [
-          "state"
+          "state",
+          "federal"
         ],
         "instruments": [
-          "bans"
+          "bans",
+          "licensing"
         ],
         "issueAreas": [
           "energy-data-centers"
         ],
         "specificity": "concrete-proposal",
         "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 3
+        }
       },
       "stances": {
         "data-centers": "pause"
@@ -312,7 +367,7 @@
         "dc-moratorium",
         "dc-local-control"
       ],
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -333,6 +388,11 @@
           "version": 4,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 07): confirmed, Medium confidence. Confirmed in E&E News, which quotes his call for a one-year Michigan pause \"until we establish a fair, transparent approval process that puts local communities first\" and his opposition to a national ban; his campaign's later Fox & Friends post confirms his support for a moratorium and local control. The Aug. 20 date rests on news reports, so Medium. The Hill would not open; E&E News is now the source."
+        },
+        {
+          "version": 5,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: balanced -> precautionary; levelOfGovernment: state -> state;federal; instruments: bans -> bans;licensing."
         }
       ]
     },
@@ -361,13 +421,19 @@
           "liability"
         ],
         "issueAreas": [
+          "safety",
           "labor",
           "privacy"
         ],
         "specificity": "stated-principle",
-        "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "evidenceType": "direct-quote",
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 3
+        }
       },
       "stances": {
         "safety-rules": "broad-binding",
@@ -375,10 +441,11 @@
       },
       "categories": [
         "ai-comprehensive",
+        "ai-workers",
         "ai-copyright",
         "ai-privacy-surveillance"
       ],
-      "version": 5,
+      "version": 6,
       "history": [
         {
           "version": 1,
@@ -404,6 +471,11 @@
           "version": 5,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 08): confirmed, Medium confidence. Confirmed on his campaign platform (\"Protect workers from invasive AI surveillance in the workplace\"), which also calls for corporate accountability, worker participation, human review of major employment decisions and applying ordinary copyright law to AI companies. The page is undated, so Medium."
+        },
+        {
+          "version": 6,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: issueAreas: labor;privacy -> safety;labor;privacy; evidenceType: reported -> direct-quote; categories: ai-comprehensive;ai-copyright;ai-privacy-surveillance -> ai-comprehensive;ai-workers;ai-copyright;ai-privacy-surveillance."
         }
       ]
     },
@@ -432,20 +504,27 @@
           "funding"
         ],
         "issueAreas": [
-          "labor"
+          "labor",
+          "innovation-competitiveness"
         ],
         "specificity": "concrete-proposal",
-        "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "evidenceType": "direct-quote",
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 3
+        }
       },
       "stances": {
         "workers": "active-protections"
       },
       "categories": [
-        "ai-workers"
+        "ai-workers",
+        "ai-innovation"
       ],
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -466,6 +545,11 @@
           "version": 4,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 08): corrected, Medium confidence. Corrected: his campaign platform (\"Establish an AI Dividend\") does give details: a tax on AI-attributable profits funding annual dividends to Americans and grants for entrepreneurs. The tax rate and eligibility rules are not given, and whether these details were in his first statement is unknown. The platform is undated, so Medium; it is now the source."
+        },
+        {
+          "version": 5,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: issueAreas: labor -> labor;innovation-competitiveness; evidenceType: reported -> direct-quote; categories: ai-workers -> ai-workers;ai-innovation."
         }
       ]
     },
@@ -485,7 +569,9 @@
       "confidence": "medium",
       "coding": {
         "regulatoryOrientation": "balanced",
-        "levelOfGovernment": [],
+        "levelOfGovernment": [
+          "federal"
+        ],
         "instruments": [],
         "issueAreas": [
           "energy-data-centers",
@@ -493,8 +579,13 @@
         ],
         "specificity": "stated-principle",
         "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 1
+        }
       },
       "stances": {
         "data-centers": "conditional"
@@ -502,7 +593,7 @@
       "categories": [
         "dc-economy-jobs"
       ],
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -523,6 +614,11 @@
           "version": 4,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 04): confirmed, Medium confidence. Confirmed in the Texas Tribune's direct quotation from his July 22, 2026 Austin news conference (federal minimum standards, local approval, developers paying grid costs); the video would not open, so Medium."
+        },
+        {
+          "version": 5,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: levelOfGovernment: none -> federal."
         }
       ]
     },
@@ -549,20 +645,28 @@
           "liability"
         ],
         "issueAreas": [
-          "privacy"
+          "child-safety",
+          "safety"
         ],
         "specificity": "legislative-action",
-        "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "evidenceType": "bill",
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 4
+        }
       },
       "stances": {
+        "harmful-content": "supports-rules",
         "safety-rules": "targeted-binding"
       },
       "categories": [
-        "ai-consumer-protection"
+        "ai-consumer-protection",
+        "ai-child-safety"
       ],
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -583,6 +687,11 @@
           "version": 4,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 08): confirmed, High confidence. Confirmed in the attorney general's releases: the Aug. 18, 2025 investigation of Meta AI Studio and Character.AI for possible deceptive trade practices and misleadingly marketing themselves as mental health tools, and the Sept. 18, 2024 settlement with Pieces Technologies over allegedly misleading health care AI claims. The releases are now the source; the companies are named."
+        },
+        {
+          "version": 5,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: issueAreas: privacy -> child-safety;safety; evidenceType: reported -> bill; categories: ai-consumer-protection -> ai-consumer-protection;ai-child-safety; stances: safety-rules=targeted-binding -> harmful-content=supports-rules; safety-rules=targeted-binding."
         }
       ]
     },
@@ -603,7 +712,8 @@
       "coding": {
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
-          "federal"
+          "federal",
+          "state"
         ],
         "instruments": [
           "liability",
@@ -616,8 +726,13 @@
         ],
         "specificity": "concrete-proposal",
         "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 1
+        }
       },
       "stances": {
         "data-centers": "conditional",
@@ -628,7 +743,7 @@
         "dc-security",
         "ai-child-safety"
       ],
-      "version": 5,
+      "version": 6,
       "history": [
         {
           "version": 1,
@@ -654,6 +769,11 @@
           "version": 5,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 04): corrected, Medium confidence. Corrected the date to Aug. 24, 2026, when the Texas Tribune reported the plan (Aug. 25 was a later report). The plan's content is confirmed in contemporaneous reporting; his own post would not open, so Medium."
+        },
+        {
+          "version": 6,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: levelOfGovernment: federal -> federal;state."
         }
       ]
     },
@@ -672,29 +792,28 @@
       "lastVerified": "2026-11-27",
       "confidence": "high",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "unclear",
         "levelOfGovernment": [
-          "federal",
-          "state"
+          "federal"
         ],
-        "instruments": [
-          "disclosure"
-        ],
+        "instruments": [],
         "issueAreas": [
           "deepfakes-elections"
         ],
-        "specificity": "stated-principle",
+        "specificity": "general-rhetoric",
         "evidenceType": "direct-quote",
-        "coder": "model-draft",
-        "reviewed": false
-      },
-      "stances": {
-        "harmful-content": "supports-rules"
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 5
+        }
       },
       "categories": [
         "ai-deepfakes"
       ],
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -715,6 +834,11 @@
           "version": 4,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 04): confirmed, High confidence. Confirmed in her written testimony to the Senate Rules Committee (Mar. 12, 2024): AI would \"amplify and expand exponentially\" election disinformation tactics."
+        },
+        {
+          "version": 5,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> unclear; levelOfGovernment: federal;state -> federal; instruments: disclosure -> none; specificity: stated-principle -> general-rhetoric; stances: harmful-content=supports-rules -> none."
         }
       ]
     },
@@ -746,8 +870,13 @@
         ],
         "specificity": "concrete-proposal",
         "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 0
+        }
       },
       "stances": {
         "data-centers": "pause"
@@ -757,7 +886,7 @@
         "dc-tax-incentives",
         "dc-ratepayer"
       ],
-      "version": 5,
+      "version": 6,
       "history": [
         {
           "version": 1,
@@ -783,6 +912,11 @@
           "version": 5,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 07): partly confirmed, Low confidence. Partly confirmed: her campaign's news page carries the announcement \"Jocelyn Benson Calls for Moratorium on Data Centers in New 'Michigan First' Ad\", but not its text. The Sept. 13 launch, the ad's wording on tax breaks and electric bills, and whether it set a duration rest on news reports that were not reopened."
+        },
+        {
+          "version": 6,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. The draft codes were kept."
         }
       ]
     },
@@ -809,12 +943,18 @@
         ],
         "instruments": [],
         "issueAreas": [
+          "safety",
           "energy-data-centers"
         ],
         "specificity": "legislative-action",
         "evidenceType": "voting-record",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 1
+        }
       },
       "stances": {
         "preemption": "supports-preemption"
@@ -822,7 +962,7 @@
       "categories": [
         "ai-preemption"
       ],
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -843,6 +983,11 @@
           "version": 4,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 07): corrected, Medium confidence. Corrected: the House Clerk records him voting yes on H.R. 1 on May 22, 2025. The bill's 10-year moratorium barred state and local enforcement of AI regulations; whether it reached data center rules is Michigan Advance's reading, and the moratorium was removed before the bill became law. The bill text would not open, so the moratorium's content rests on the news report (Medium)."
+        },
+        {
+          "version": 5,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: issueAreas: energy-data-centers -> safety;energy-data-centers."
         }
       ]
     },
@@ -861,7 +1006,7 @@
       "lastVerified": "2026-11-27",
       "confidence": "low",
       "coding": {
-        "regulatoryOrientation": "balanced",
+        "regulatoryOrientation": "precautionary",
         "levelOfGovernment": [
           "state"
         ],
@@ -873,17 +1018,24 @@
         ],
         "specificity": "concrete-proposal",
         "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 2
+        }
       },
       "stances": {
         "data-centers": "pause"
       },
       "categories": [
         "dc-moratorium",
-        "dc-local-control"
+        "dc-local-control",
+        "dc-water-environment",
+        "dc-ratepayer"
       ],
-      "version": 5,
+      "version": 6,
       "history": [
         {
           "version": 1,
@@ -909,6 +1061,11 @@
           "version": 5,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 07): partly confirmed, Low confidence. Partly confirmed: on Face the Nation (Aug. 30, 2026, CBS transcript) he backed local control and protections for communities: \"Our electricity bills can't go up. We must protect our water. We have to prevent pollution.\" His campaign's Aug. 1 statement backing a moratorium (Detroit News) would not open."
+        },
+        {
+          "version": 6,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: balanced -> precautionary; categories: dc-moratorium;dc-local-control -> dc-moratorium;dc-local-control;dc-water-environment;dc-ratepayer."
         }
       ],
       "dateNote": "Campaign statement of Aug. 1, 2026; interview of Aug. 30"
@@ -932,22 +1089,30 @@
         "levelOfGovernment": [
           "state"
         ],
-        "instruments": [],
+        "instruments": [
+          "bans"
+        ],
         "issueAreas": [
           "energy-data-centers"
         ],
         "specificity": "stated-principle",
         "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 2
+        }
       },
       "stances": {
         "data-centers": "conditional"
       },
       "categories": [
-        "dc-local-control"
+        "dc-local-control",
+        "dc-moratorium"
       ],
-      "version": 5,
+      "version": 6,
       "history": [
         {
           "version": 1,
@@ -973,6 +1138,11 @@
           "version": 5,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 04): corrected, Medium confidence. Corrected attribution: in the Oct. 6 debate he said \"My moratorium is local led, not Lansing led\" (WDIV); \"The moratorium should be imposed on Lansing, not the people\" was said to reporters afterwards (Bridge Michigan). Both rest on news reports, so Medium."
+        },
+        {
+          "version": 6,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: instruments: none -> bans; categories: dc-local-control -> dc-local-control;dc-moratorium."
         }
       ]
     },
@@ -991,7 +1161,7 @@
       "lastVerified": "2026-11-27",
       "confidence": "medium",
       "coding": {
-        "regulatoryOrientation": "balanced",
+        "regulatoryOrientation": "precautionary",
         "levelOfGovernment": [
           "state"
         ],
@@ -1002,18 +1172,25 @@
           "energy-data-centers"
         ],
         "specificity": "concrete-proposal",
-        "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "evidenceType": "direct-quote",
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 3
+        }
       },
       "stances": {
         "data-centers": "pause"
       },
       "categories": [
         "dc-moratorium",
-        "dc-local-control"
+        "dc-local-control",
+        "dc-water-environment",
+        "dc-ratepayer"
       ],
-      "version": 5,
+      "version": 6,
       "history": [
         {
           "version": 1,
@@ -1039,6 +1216,11 @@
           "version": 5,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 02): corrected, Medium confidence. Corrected: he spoke on Oct. 29, 2026 in Bay County (WNEM interview), naming five concerns: local control, water, electricity bills, pollution, and building on brownfields rather than farmland. The phrase \"five-part moratorium\" was not found and is removed. The quote is confirmed in a news interview, so Medium."
+        },
+        {
+          "version": 6,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: balanced -> precautionary; evidenceType: reported -> direct-quote; categories: dc-moratorium;dc-local-control -> dc-moratorium;dc-local-control;dc-water-environment;dc-ratepayer."
         }
       ]
     },
@@ -1074,8 +1256,13 @@
         ],
         "specificity": "concrete-proposal",
         "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 1
+        }
       },
       "stances": {
         "data-centers": "pause"
@@ -1084,9 +1271,12 @@
         "dc-moratorium",
         "dc-tax-incentives",
         "dc-local-control",
-        "dc-economy-jobs"
+        "dc-economy-jobs",
+        "dc-transparency",
+        "dc-ratepayer",
+        "dc-water-environment"
       ],
-      "version": 6,
+      "version": 7,
       "history": [
         {
           "version": 1,
@@ -1117,6 +1307,11 @@
           "version": 6,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 08): confirmed, Medium confidence. Confirmed on her campaign's July 2026 release: an immediate moratorium until a legislative session puts protections in place, union jobs, local participation, ending subsidies, protecting residents' water and electricity costs and stopping data center companies from using NDAs. \"Just words\" rests on FOX 4's report and is now attributed to it, so Medium."
+        },
+        {
+          "version": 7,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: categories: dc-moratorium;dc-tax-incentives;dc-local-control;dc-economy-jobs -> dc-moratorium;dc-tax-incentives;dc-local-control;dc-economy-jobs;dc-transparency;dc-ratepayer;dc-water-environment."
         }
       ]
     },
@@ -1139,14 +1334,21 @@
         "levelOfGovernment": [
           "state"
         ],
-        "instruments": [],
+        "instruments": [
+          "bans"
+        ],
         "issueAreas": [
           "energy-data-centers"
         ],
-        "specificity": "stated-principle",
-        "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "specificity": "concrete-proposal",
+        "evidenceType": "direct-quote",
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 3
+        }
       },
       "stances": {
         "data-centers": "pause"
@@ -1154,7 +1356,7 @@
       "categories": [
         "dc-moratorium"
       ],
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -1175,6 +1377,11 @@
           "version": 4,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 08): corrected, Medium confidence. Corrected the quote: Reuters' report of her Nov. 5, 2026 CNN interview has her saying \"We will have laws to protect Texans, and we need to stop what we are doing with data centers until we have those protections.\" The line \"It is not that I hate data centers\" could not be confirmed from the opened report or a recording and was removed. Rests on a news report, so Medium."
+        },
+        {
+          "version": 5,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: instruments: none -> bans; specificity: stated-principle -> concrete-proposal; evidenceType: reported -> direct-quote."
         }
       ]
     },
@@ -1202,13 +1409,18 @@
           "disclosure"
         ],
         "issueAreas": [
-          "child-safety",
-          "discrimination"
+          "safety",
+          "child-safety"
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 1
+        }
       },
       "stances": {
         "safety-rules": "targeted-binding",
@@ -1218,7 +1430,7 @@
         "ai-comprehensive",
         "ai-child-safety"
       ],
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -1239,6 +1451,11 @@
           "version": 4,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 07): confirmed, High confidence. Confirmed on Texas Legislature Online: signed June 22, 2025, effective Jan. 1, 2026. The enrolled text sets out the prohibited AI uses, the limits on government social scoring and state agencies' duty to disclose AI use."
+        },
+        {
+          "version": 5,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: issueAreas: child-safety;discrimination -> safety;child-safety."
         }
       ]
     },
@@ -1257,29 +1474,38 @@
       "lastVerified": "2026-11-27",
       "confidence": "high",
       "coding": {
-        "regulatoryOrientation": "balanced",
+        "regulatoryOrientation": "precautionary",
         "levelOfGovernment": [
           "state"
         ],
         "instruments": [
-          "bans"
+          "bans",
+          "audits",
+          "licensing"
         ],
         "issueAreas": [
           "energy-data-centers"
         ],
         "specificity": "legislative-action",
-        "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "evidenceType": "bill",
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 4
+        }
       },
       "stances": {
         "data-centers": "pause"
       },
       "categories": [
         "dc-moratorium",
-        "dc-ratepayer"
+        "dc-ratepayer",
+        "dc-water-environment",
+        "dc-transparency"
       ],
-      "version": 5,
+      "version": 6,
       "history": [
         {
           "version": 1,
@@ -1305,6 +1531,11 @@
           "version": 5,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 04): corrected, High confidence. Confirmed in his Aug. 3, 2026 letter to the Public Utility Commission and ERCOT. Corrected the criticism: Public Citizen said the pause had no deadline and that projects generating their own power could bypass it; no source said it left out mid-size projects."
+        },
+        {
+          "version": 6,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: balanced -> precautionary; instruments: bans -> bans;audits;licensing; evidenceType: reported -> bill; categories: dc-moratorium;dc-ratepayer -> dc-moratorium;dc-ratepayer;dc-water-environment;dc-transparency."
         }
       ]
     },
@@ -1323,26 +1554,37 @@
       "lastVerified": "2026-11-27",
       "confidence": "low",
       "coding": {
-        "regulatoryOrientation": "balanced",
+        "regulatoryOrientation": "precautionary",
         "levelOfGovernment": [
           "state"
         ],
-        "instruments": [],
+        "instruments": [
+          "bans",
+          "licensing",
+          "funding"
+        ],
         "issueAreas": [
           "energy-data-centers"
         ],
         "specificity": "concrete-proposal",
         "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 4
+        }
       },
       "stances": {
-        "data-centers": "conditional"
+        "data-centers": "pause"
       },
       "categories": [
-        "dc-local-control"
+        "dc-local-control",
+        "dc-moratorium",
+        "dc-tax-incentives"
       ],
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -1363,6 +1605,11 @@
           "version": 4,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 08): partly confirmed, Low confidence. Partly confirmed: his Sept. 21, 2026 release directing the TCEQ to halt data center permits says he will work with the Legislature next session to eliminate financial incentives for data centers (added). The Oct. 14 interview, the call to write every restriction into law and more local say over siting rest on the Texarkana Gazette, which would not open."
+        },
+        {
+          "version": 5,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: balanced -> precautionary; instruments: none -> bans;licensing;funding; categories: dc-local-control -> dc-local-control;dc-moratorium;dc-tax-incentives; stances: data-centers=conditional -> data-centers=pause."
         }
       ],
       "dateNote": "Interview reported Oct. 14, 2026; release of Sept. 21"
@@ -1388,18 +1635,22 @@
         ],
         "instruments": [],
         "issueAreas": [
-          "innovation-competitiveness"
+          "safety"
         ],
         "specificity": "stated-principle",
         "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 1
+        }
       },
-      "stances": {},
       "categories": [
         "ai-comprehensive"
       ],
-      "version": 3,
+      "version": 4,
       "history": [
         {
           "version": 1,
@@ -1415,6 +1666,11 @@
           "version": 3,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 06): partly confirmed, Low confidence. Partly confirmed: CT Mirror's report of Apr. 24, 2024 confirms the 24-12 party-line Senate vote and Lamont's objections. His veto threat in his own words and the bill's end in the House could not be checked on the official record (the 2024 bill history would not open)."
+        },
+        {
+          "version": 4,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: issueAreas: innovation-competitiveness -> safety."
         }
       ]
     },
@@ -1435,25 +1691,32 @@
       "coding": {
         "regulatoryOrientation": "innovation-first",
         "levelOfGovernment": [
+          "state",
           "federal",
           "preemption"
         ],
         "instruments": [],
         "issueAreas": [
-          "innovation-competitiveness"
+          "safety"
         ],
         "specificity": "stated-principle",
         "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 3
+        }
       },
       "stances": {
         "preemption": "supports-preemption"
       },
       "categories": [
-        "ai-preemption"
+        "ai-preemption",
+        "ai-comprehensive"
       ],
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -1474,6 +1737,11 @@
           "version": 4,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 06): not confirmed, Low confidence. Not confirmed: the CT News Junkie article would not open on repeated attempts, and no statement of his was found saying AI regulation belongs to Congress and the Federal Trade Commission."
+        },
+        {
+          "version": 5,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: levelOfGovernment: federal;preemption -> state;federal;preemption; issueAreas: innovation-competitiveness -> safety; categories: ai-preemption -> ai-preemption;ai-comprehensive."
         }
       ]
     },
@@ -1501,9 +1769,14 @@
           "energy-data-centers"
         ],
         "specificity": "stated-principle",
-        "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "evidenceType": "direct-quote",
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 1
+        }
       },
       "stances": {
         "data-centers": "conditional"
@@ -1511,7 +1784,7 @@
       "categories": [
         "dc-ratepayer"
       ],
-      "version": 3,
+      "version": 4,
       "history": [
         {
           "version": 1,
@@ -1527,6 +1800,11 @@
           "version": 3,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 06): confirmed, High confidence. Confirmed in the governor's official transcript of his 2026 State of the State address: \"We extended our Millstone nuclear agreement and said slow down new data centers, unless they add more generation as well.\" The address opens the session, which the state constitution convenes in February in even years. The transcript is now the source."
+        },
+        {
+          "version": 4,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: evidenceType: reported -> direct-quote."
         }
       ]
     },
@@ -1550,18 +1828,23 @@
           "state"
         ],
         "instruments": [
-          "disclosure",
-          "liability"
+          "disclosure"
         ],
         "issueAreas": [
-          "discrimination",
+          "safety",
+          "labor",
           "child-safety",
-          "safety"
+          "deepfakes-elections"
         ],
         "specificity": "legislative-action",
-        "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "evidenceType": "reported",
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 4
+        }
       },
       "stances": {
         "safety-rules": "targeted-binding",
@@ -1570,9 +1853,11 @@
       "categories": [
         "ai-comprehensive",
         "ai-frontier-safety",
-        "ai-child-safety"
+        "ai-child-safety",
+        "ai-deepfakes",
+        "ai-workers"
       ],
-      "version": 5,
+      "version": 6,
       "history": [
         {
           "version": 1,
@@ -1598,6 +1883,11 @@
           "version": 5,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 06): confirmed, Medium confidence. Confirmed in the governor's official bill notification, which lists SB 5 as Public Act 26-15 among bills signed May 27, 2026. The enacted text would not open, so the law's provisions rest on the Ropes & Gray summary and confidence is Medium."
+        },
+        {
+          "version": 6,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: instruments: disclosure;liability -> disclosure; issueAreas: discrimination;child-safety;safety -> safety;labor;child-safety;deepfakes-elections; evidenceType: bill -> reported; categories: ai-comprehensive;ai-frontier-safety;ai-child-safety -> ai-comprehensive;ai-frontier-safety;ai-child-safety;ai-deepfakes;ai-workers."
         }
       ]
     },
@@ -1621,24 +1911,30 @@
           "state"
         ],
         "instruments": [
-          "bans"
+          "licensing"
         ],
         "issueAreas": [
           "energy-data-centers"
         ],
         "specificity": "stated-principle",
         "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 3
+        }
       },
       "stances": {
-        "data-centers": "pause"
+        "data-centers": "conditional"
       },
       "categories": [
-        "dc-moratorium",
-        "dc-ratepayer"
+        "dc-ratepayer",
+        "dc-water-environment",
+        "dc-local-control"
       ],
-      "version": 3,
+      "version": 4,
       "history": [
         {
           "version": 1,
@@ -1654,6 +1950,11 @@
           "version": 3,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 06): confirmed, Medium confidence. Confirmed in WSHU's Sept. 7, 2026 report, which adds that proposals bringing their own water and electricity could be considered case by case, with review by the Public Utilities Regulatory Authority and the final decision left to towns. No transcript was found, so Medium."
+        },
+        {
+          "version": 4,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: instruments: bans -> licensing; categories: dc-moratorium;dc-ratepayer -> dc-ratepayer;dc-water-environment;dc-local-control; stances: data-centers=pause -> data-centers=conditional."
         }
       ]
     },
@@ -1674,27 +1975,32 @@
       "coding": {
         "regulatoryOrientation": "innovation-first",
         "levelOfGovernment": [
+          "state",
           "federal",
           "preemption"
         ],
         "instruments": [],
         "issueAreas": [
-          "innovation-competitiveness"
+          "safety"
         ],
         "specificity": "legislative-action",
         "evidenceType": "voting-record",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 3
+        }
       },
       "stances": {
-        "safety-rules": "voluntary",
         "preemption": "supports-preemption"
       },
       "categories": [
         "ai-comprehensive",
         "ai-preemption"
       ],
-      "version": 3,
+      "version": 4,
       "history": [
         {
           "version": 1,
@@ -1710,6 +2016,11 @@
           "version": 3,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 03): confirmed, Medium confidence. His no vote on SB 5 on Apr. 21, 2026 (passed 32-4) is confirmed on the Senate roll call; his reason, that AI is better handled federally, is as reported by CT News Junkie, so Medium."
+        },
+        {
+          "version": 4,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: levelOfGovernment: federal;preemption -> state;federal;preemption; issueAreas: innovation-competitiveness -> safety; stances: safety-rules=voluntary; preemption=supports-preemption -> preemption=supports-preemption."
         }
       ]
     },
@@ -1740,8 +2051,13 @@
         ],
         "specificity": "concrete-proposal",
         "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 0
+        }
       },
       "stances": {
         "data-centers": "conditional"
@@ -1750,7 +2066,7 @@
         "dc-tax-incentives",
         "dc-ratepayer"
       ],
-      "version": 3,
+      "version": 4,
       "history": [
         {
           "version": 1,
@@ -1766,6 +2082,11 @@
           "version": 3,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 06): corrected, Medium confidence. Corrected to his words as WFSB quoted them on Sept. 3, 2026: data centers should \"bring their own power if they are to plug into the grid\"; \"or contract for\" was not in the report and was removed. WSHU (Sept. 7) reports his opposition to a ban. No campaign statement or transcript was found, so Medium."
+        },
+        {
+          "version": 4,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. The draft codes were kept."
         }
       ]
     },
@@ -1789,14 +2110,22 @@
           "federal",
           "international"
         ],
-        "instruments": [],
+        "instruments": [
+          "licensing"
+        ],
         "issueAreas": [
-          "national-security-china"
+          "national-security-china",
+          "innovation-competitiveness"
         ],
         "specificity": "stated-principle",
-        "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "evidenceType": "direct-quote",
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 3
+        }
       },
       "stances": {
         "chip-sales-china": "restrict-sales"
@@ -1804,7 +2133,7 @@
       "categories": [
         "ai-chips-china"
       ],
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -1825,6 +2154,11 @@
           "version": 4,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 03): confirmed, High confidence. Confirmed in the Brookings transcript of the Oct. 21, 2026 event (\"the one real lever we have there ... is just slowing the dispersion of advanced chips into China\"), which now serves as the source."
+        },
+        {
+          "version": 5,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: instruments: none -> licensing; issueAreas: national-security-china -> national-security-china;innovation-competitiveness; evidenceType: reported -> direct-quote."
         }
       ],
       "dateNote": "Said at a Brookings event on Oct. 21, 2026."
@@ -1846,7 +2180,7 @@
       "coding": {
         "regulatoryOrientation": "unclear",
         "levelOfGovernment": [
-          "federal"
+          "international"
         ],
         "instruments": [],
         "issueAreas": [
@@ -1854,15 +2188,19 @@
           "national-security-china"
         ],
         "specificity": "general-rhetoric",
-        "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "evidenceType": "direct-quote",
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 2
+        }
       },
-      "stances": {},
       "categories": [
         "dc-security"
       ],
-      "version": 5,
+      "version": 6,
       "history": [
         {
           "version": 1,
@@ -1888,6 +2226,11 @@
           "version": 5,
           "date": "2026-11-26",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-26 (batch 01): confirmed, High confidence. Confirmed in the Brookings transcript of the Oct. 21, 2026 event, which now serves as the source."
+        },
+        {
+          "version": 6,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: levelOfGovernment: federal -> international; evidenceType: reported -> direct-quote."
         }
       ],
       "dateNote": "Said at a Brookings event on Oct. 21, 2026."
@@ -1918,8 +2261,13 @@
         ],
         "specificity": "stated-principle",
         "evidenceType": "direct-quote",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 0
+        }
       },
       "stances": {
         "chip-sales-china": "restrict-sales"
@@ -1927,7 +2275,7 @@
       "categories": [
         "ai-chips-china"
       ],
-      "version": 5,
+      "version": 6,
       "history": [
         {
           "version": 1,
@@ -1953,6 +2301,11 @@
           "version": 5,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 07): confirmed, High confidence. Confirmed in the CBS transcript of Face the Nation (Nov. 15, 2026): \"Nvidia could sell them to Megaspeed, Megaspeed gives them to China.\" He presented the diversion as a possibility to investigate and questioned the Commerce Department's role in stopping it."
+        },
+        {
+          "version": 6,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. The draft codes were kept."
         }
       ]
     },
@@ -1980,15 +2333,19 @@
           "energy-data-centers"
         ],
         "specificity": "general-rhetoric",
-        "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "evidenceType": "direct-quote",
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 1
+        }
       },
-      "stances": {},
       "categories": [
         "dc-ratepayer"
       ],
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -2009,6 +2366,11 @@
           "version": 4,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 07): not confirmed, Low confidence. Not confirmed: the Political Emails archive page would not open and no original copy of the campaign email was found, so its contents and date have not been read. Earlier search results only showed the archive entry."
+        },
+        {
+          "version": 5,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: evidenceType: reported -> direct-quote."
         }
       ]
     },
@@ -2034,15 +2396,21 @@
           "federal"
         ],
         "instruments": [
-          "funding"
+          "funding",
+          "disclosure"
         ],
         "issueAreas": [
           "labor"
         ],
         "specificity": "concrete-proposal",
         "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 1
+        }
       },
       "stances": {
         "workers": "retraining-led"
@@ -2050,7 +2418,7 @@
       "categories": [
         "ai-workers"
       ],
-      "version": 3,
+      "version": 4,
       "history": [
         {
           "version": 1,
@@ -2066,6 +2434,11 @@
           "version": 3,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 07): partly confirmed, Low confidence. Partly confirmed: Connecticut Public's Oct. 27, 2026 profile opened, and campaign material supports expanding vocational training and college transparency, but the \"AI-proof\" wording and the requirement to disclose graduate salaries by degree were not found in an opened source."
+        },
+        {
+          "version": 4,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: instruments: funding -> funding;disclosure."
         }
       ]
     },
@@ -2084,13 +2457,15 @@
       "lastVerified": "2026-11-27",
       "confidence": "medium",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "state"
         ],
         "instruments": [
+          "funding",
           "audits",
-          "funding"
+          "liability",
+          "procurement"
         ],
         "issueAreas": [
           "safety",
@@ -2099,23 +2474,26 @@
           "innovation-competitiveness"
         ],
         "specificity": "concrete-proposal",
-        "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "evidenceType": "direct-quote",
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 5
+        }
       },
       "stances": {
         "safety-rules": "broad-binding",
-        "harmful-content": "supports-rules",
-        "workers": "active-protections"
+        "harmful-content": "supports-rules"
       },
       "categories": [
-        "ai-comprehensive",
-        "ai-frontier-safety",
         "ai-innovation",
+        "ai-frontier-safety",
         "ai-child-safety",
         "ai-workers"
       ],
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -2136,6 +2514,11 @@
           "version": 4,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 06): confirmed, Medium confidence. Confirmed on the campaign's AI page: eleven numbered proposals, including full funding for CalCompute, independent audits of every AI system a state agency deploys, enforcement, tracking AI's effects on jobs and protecting children. The page shows no date; the May 2026 release rests on news reports (Tech Times), so Medium."
+        },
+        {
+          "version": 5,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced; instruments: audits;funding -> funding;audits;liability;procurement; evidenceType: reported -> direct-quote; categories: ai-comprehensive;ai-frontier-safety;ai-innovation;ai-child-safety;ai-workers -> ai-innovation;ai-frontier-safety;ai-child-safety;ai-workers; stances: safety-rules=broad-binding; harmful-content=supports-rules; workers=active-protections -> safety-rules=broad-binding; harmful-content=supports-rules."
         }
       ],
       "dateNote": "Release month from news reports; the campaign page shows no date"
@@ -2158,23 +2541,31 @@
         "levelOfGovernment": [
           "state"
         ],
-        "instruments": [],
+        "instruments": [
+          "disclosure"
+        ],
         "issueAreas": [
           "energy-data-centers"
         ],
         "specificity": "stated-principle",
-        "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "evidenceType": "direct-quote",
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 3
+        }
       },
       "stances": {
         "data-centers": "conditional"
       },
       "categories": [
         "dc-ratepayer",
-        "dc-water-environment"
+        "dc-water-environment",
+        "dc-transparency"
       ],
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -2195,6 +2586,11 @@
           "version": 4,
           "date": "2026-11-26",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-26 (batch 01): confirmed, Medium confidence. Confirmed on his campaign's AI page, which now serves as the source: data centers powered with clean energy, covering their own energy costs and meeting environmental disclosure rules, in return for policy certainty. The page is undated, so the Aug. 15 date is not confirmed."
+        },
+        {
+          "version": 5,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: instruments: none -> disclosure; evidenceType: reported -> direct-quote; categories: dc-ratepayer;dc-water-environment -> dc-ratepayer;dc-water-environment;dc-transparency."
         }
       ],
       "dateNote": "Campaign AI plan (page undated; reported Aug. 15, 2026)",
@@ -2221,24 +2617,30 @@
         ],
         "instruments": [],
         "issueAreas": [
-          "innovation-competitiveness",
+          "safety",
           "child-safety"
         ],
         "specificity": "stated-principle",
         "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 3
+        }
       },
       "stances": {
-        "safety-rules": "voluntary",
+        "safety-rules": "targeted-binding",
         "harmful-content": "supports-rules"
       },
       "categories": [
         "ai-comprehensive",
         "ai-child-safety",
+        "ai-consumer-protection",
         "ai-copyright"
       ],
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -2259,6 +2661,11 @@
           "version": 4,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 06): not confirmed, Low confidence. Not confirmed: the Tech Times article returned an error (HTTP 403) and the campaign's policy page opened without readable text, so neither the quote nor the limits on new rules could be checked against his own plan."
+        },
+        {
+          "version": 5,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: issueAreas: innovation-competitiveness;child-safety -> safety;child-safety; categories: ai-comprehensive;ai-child-safety;ai-copyright -> ai-comprehensive;ai-child-safety;ai-consumer-protection;ai-copyright; stances: safety-rules=voluntary; harmful-content=supports-rules -> safety-rules=targeted-binding; harmful-content=supports-rules."
         }
       ]
     },
@@ -2281,15 +2688,21 @@
         "levelOfGovernment": [
           "state"
         ],
-        "instruments": [],
-        "issueAreas": [
-          "energy-data-centers",
-          "innovation-competitiveness"
+        "instruments": [
+          "licensing"
         ],
-        "specificity": "concrete-proposal",
+        "issueAreas": [
+          "energy-data-centers"
+        ],
+        "specificity": "stated-principle",
         "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 3
+        }
       },
       "stances": {
         "data-centers": "accelerate"
@@ -2298,7 +2711,7 @@
         "dc-permitting",
         "dc-local-control"
       ],
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -2319,6 +2732,11 @@
           "version": 4,
           "date": "2026-11-26",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-26 (batch 01): corrected, Medium confidence. Corrected: in interviews (PBS Political Breakdown, Sept. 4, 2026; KQED) Hilton backs more electricity generation so data center demand is \"less of an issue\" and siting data centers farther from homes; no statement giving localities the decision was found, so that is removed. Easier permits are attributed to him only by a policy analyst."
+        },
+        {
+          "version": 5,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: instruments: none -> licensing; issueAreas: energy-data-centers;innovation-competitiveness -> energy-data-centers; specificity: concrete-proposal -> stated-principle."
         }
       ]
     },
@@ -2337,28 +2755,35 @@
       "lastVerified": "2026-11-26",
       "confidence": "high",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "state"
         ],
         "instruments": [
-          "bans"
+          "bans",
+          "audits"
         ],
         "issueAreas": [
           "child-safety"
         ],
         "specificity": "concrete-proposal",
-        "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "evidenceType": "direct-quote",
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 4
+        }
       },
       "stances": {
-        "harmful-content": "supports-rules"
+        "harmful-content": "supports-rules",
+        "safety-rules": "targeted-binding"
       },
       "categories": [
         "ai-child-safety"
       ],
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -2379,6 +2804,11 @@
           "version": 4,
           "date": "2026-11-26",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-26 (batch 01): corrected, High confidence. Corrected to his words in the Sept. 30, 2026 CNN debate: \"an immediate pause on AI in the classroom\", citing \"cognitive stunting\", with a call for a thoughtful evaluation. A formal safety review as the condition, and opposition to a particular state AI tool, were not found and are removed."
+        },
+        {
+          "version": 5,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced; instruments: bans -> bans;audits; evidenceType: reported -> direct-quote; stances: harmful-content=supports-rules -> harmful-content=supports-rules; safety-rules=targeted-binding."
         }
       ]
     },
@@ -2398,24 +2828,26 @@
       "coding": {
         "regulatoryOrientation": "unclear",
         "levelOfGovernment": [
-          "international"
+          "federal"
         ],
-        "instruments": [
-          "funding"
-        ],
+        "instruments": [],
         "issueAreas": [
-          "innovation-competitiveness"
+          "national-security-china"
         ],
         "specificity": "general-rhetoric",
         "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 3
+        }
       },
-      "stances": {},
       "categories": [
         "ai-sovereignty"
       ],
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -2436,6 +2868,11 @@
           "version": 4,
           "date": "2026-11-26",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-26 (batch 01): corrected, Medium confidence. Corrected: only his description of AI as a major question of national sovereignty is kept, as reported by AFP; the claim that the RN has few AI measures focused on taxing Big Tech was not confirmed and is removed. Marine Le Pen, not Bardella, is the RN candidate; Bardella is her intended prime minister (RTL, Aug. 29, 2026)."
+        },
+        {
+          "version": 5,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: levelOfGovernment: international -> federal; instruments: funding -> none; issueAreas: innovation-competitiveness -> national-security-china."
         }
       ],
       "dateNote": "Reported by AFP during the 2026 campaign",
@@ -2457,6 +2894,7 @@
       "coding": {
         "regulatoryOrientation": "innovation-first",
         "levelOfGovernment": [
+          "federal",
           "international"
         ],
         "instruments": [
@@ -2465,25 +2903,27 @@
         ],
         "issueAreas": [
           "innovation-competitiveness",
-          "labor",
-          "energy-data-centers"
+          "labor"
         ],
         "specificity": "concrete-proposal",
-        "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "evidenceType": "direct-quote",
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 5
+        }
       },
       "stances": {
-        "data-centers": "accelerate",
         "workers": "retraining-led"
       },
       "categories": [
-        "dc-permitting",
         "ai-sovereignty",
         "ai-innovation",
         "ai-workers"
       ],
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -2504,6 +2944,11 @@
           "version": 4,
           "date": "2026-11-26",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-26 (batch 01): corrected, High confidence. Corrected to his campaign plan (archived Sept. 26, 2026): a sovereign European AI infrastructure doubling \"our\" computing capacity in five years, 40,000 to 100,000 engineers a year, a right to retraining for threatened occupations, and support for champions such as Mistral through a \"Buy European Tech Act\" and joint purchasing by EU member states. Purchasing by French local authorities was not found and is removed."
+        },
+        {
+          "version": 5,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: levelOfGovernment: international -> federal;international; issueAreas: innovation-competitiveness;labor;energy-data-centers -> innovation-competitiveness;labor; evidenceType: reported -> direct-quote; categories: dc-permitting;ai-sovereignty;ai-innovation;ai-workers -> ai-sovereignty;ai-innovation;ai-workers; stances: data-centers=accelerate; workers=retraining-led -> workers=retraining-led."
         }
       ],
       "dateNote": "In his campaign plan by Sept. 26, 2026 (archived copy)",
@@ -2532,16 +2977,20 @@
         "issueAreas": [
           "innovation-competitiveness"
         ],
-        "specificity": "general-rhetoric",
+        "specificity": "stated-principle",
         "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 1
+        }
       },
-      "stances": {},
       "categories": [
         "ai-sovereignty"
       ],
-      "version": 3,
+      "version": 4,
       "history": [
         {
           "version": 1,
@@ -2557,6 +3006,11 @@
           "version": 3,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 07): partly confirmed, Low confidence. Partly confirmed: his campaign programme makes European digital sovereignty, including in AI, a priority (\"Édouard Philippe veut faire de l'Europe une puissance souveraine du numérique\"). His June 2026 VivaTech appearance was not confirmed, and \"an early credibility test\" is Ecostylia's reading, which the outlet says lacked a full transcript; the text now attributes it."
+        },
+        {
+          "version": 4,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: specificity: general-rhetoric -> stated-principle."
         }
       ]
     },
@@ -2576,7 +3030,7 @@
       "coding": {
         "regulatoryOrientation": "innovation-first",
         "levelOfGovernment": [
-          "international"
+          "federal"
         ],
         "instruments": [],
         "issueAreas": [
@@ -2584,16 +3038,20 @@
           "labor"
         ],
         "specificity": "stated-principle",
-        "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "evidenceType": "direct-quote",
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 2
+        }
       },
-      "stances": {},
       "categories": [
         "ai-sovereignty",
         "ai-workers"
       ],
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -2614,6 +3072,11 @@
           "version": 4,
           "date": "2026-11-26",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-26 (batch 01): confirmed, Medium confidence. Confirmed on his campaign's AI programme page, which now serves as the source: mastery of the whole AI chain, AI training as \"a new form of literacy\", and AI among his four priorities. The page is undated, so the Oct. 5 date is not confirmed."
+        },
+        {
+          "version": 5,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: levelOfGovernment: international -> federal; evidenceType: reported -> direct-quote."
         }
       ],
       "dateNote": "Campaign programme page (undated; reported Oct. 5, 2026)",
@@ -2636,25 +3099,32 @@
       "coding": {
         "regulatoryOrientation": "innovation-first",
         "levelOfGovernment": [
-          "international"
+          "federal"
         ],
         "instruments": [
-          "funding"
+          "funding",
+          "procurement"
         ],
         "issueAreas": [
-          "innovation-competitiveness"
+          "innovation-competitiveness",
+          "labor"
         ],
         "specificity": "concrete-proposal",
-        "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "evidenceType": "direct-quote",
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 5
+        }
       },
-      "stances": {},
       "categories": [
+        "ai-innovation",
         "ai-sovereignty",
-        "ai-innovation"
+        "ai-workers"
       ],
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -2675,6 +3145,11 @@
           "version": 4,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 02): corrected, High confidence. Corrected from his party's 56-page plan (Les Républicains, July 2026): about €23 billion gross over five years in total, including about €11.6 billion of new AI investment; the €5 billion figure is the public-administration programme. He had estimated about €25 billion in a July 7 interview. The plan ties sovereign data center capacity to France's low-carbon nuclear fleet, so that link is now confirmed."
+        },
+        {
+          "version": 5,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: levelOfGovernment: international -> federal; instruments: funding -> funding;procurement; issueAreas: innovation-competitiveness -> innovation-competitiveness;labor; evidenceType: reported -> direct-quote; categories: ai-sovereignty;ai-innovation -> ai-innovation;ai-sovereignty;ai-workers."
         }
       ]
     },
@@ -2695,6 +3170,7 @@
       "coding": {
         "regulatoryOrientation": "precautionary",
         "levelOfGovernment": [
+          "federal",
           "international"
         ],
         "instruments": [
@@ -2702,21 +3178,30 @@
         ],
         "issueAreas": [
           "energy-data-centers",
-          "national-security-china"
+          "national-security-china",
+          "safety"
         ],
         "specificity": "concrete-proposal",
-        "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "evidenceType": "direct-quote",
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 5
+        }
       },
       "stances": {
-        "data-centers": "pause"
+        "data-centers": "pause",
+        "safety-rules": "pause-or-public-control"
       },
       "categories": [
         "dc-moratorium",
-        "dc-security"
+        "dc-security",
+        "ai-sovereignty",
+        "ai-frontier-safety"
       ],
-      "version": 3,
+      "version": 4,
       "history": [
         {
           "version": 1,
@@ -2732,6 +3217,11 @@
           "version": 3,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 07): confirmed, High confidence. Confirmed in the Reporterre interview as republished on his own site (July 22, 2026): asked about a moratorium and a slowdown, he answered \"Oui, avec plusieurs précautions inscrites dans la loi que nous préparons\" (yes, with several safeguards written into the bill we are preparing), and proposed a moratorium on data centers serving foreign private companies subject to U.S. law. His site is now the source."
+        },
+        {
+          "version": 4,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: levelOfGovernment: international -> federal;international; issueAreas: energy-data-centers;national-security-china -> energy-data-centers;national-security-china;safety; evidenceType: reported -> direct-quote; categories: dc-moratorium;dc-security -> dc-moratorium;dc-security;ai-sovereignty;ai-frontier-safety; stances: data-centers=pause -> data-centers=pause; safety-rules=pause-or-public-control."
         }
       ]
     },
@@ -2752,25 +3242,34 @@
       "coding": {
         "regulatoryOrientation": "precautionary",
         "levelOfGovernment": [
-          "international"
+          "federal"
         ],
         "instruments": [
           "funding"
         ],
         "issueAreas": [
+          "energy-data-centers",
+          "national-security-china",
           "innovation-competitiveness"
         ],
         "specificity": "concrete-proposal",
-        "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "evidenceType": "direct-quote",
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 4
+        }
       },
-      "stances": {},
+      "stances": {
+        "safety-rules": "pause-or-public-control"
+      },
       "categories": [
         "ai-sovereignty",
         "ai-innovation"
       ],
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -2791,6 +3290,11 @@
           "version": 4,
           "date": "2026-11-26",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-26 (batch 01): corrected, High confidence. Corrected attribution: the public digital and AI hub and the comparison with energy, transport and telecoms come from LFI's parliamentary groups (June 1, 2026); Mélenchon's own 2027 programme proposes a public cloud of interconnected public data centers."
+        },
+        {
+          "version": 5,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: levelOfGovernment: international -> federal; issueAreas: innovation-competitiveness -> energy-data-centers;national-security-china;innovation-competitiveness; evidenceType: reported -> direct-quote; stances: none -> safety-rules=pause-or-public-control."
         }
       ]
     },
@@ -2811,18 +3315,24 @@
       "coding": {
         "regulatoryOrientation": "precautionary",
         "levelOfGovernment": [
-          "international"
+          "federal",
+          "state"
         ],
         "instruments": [
-          "disclosure"
+          "audits"
         ],
         "issueAreas": [
           "energy-data-centers"
         ],
         "specificity": "concrete-proposal",
-        "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "evidenceType": "direct-quote",
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 3
+        }
       },
       "stances": {
         "data-centers": "conditional"
@@ -2831,7 +3341,7 @@
         "dc-water-environment",
         "dc-transparency"
       ],
-      "version": 3,
+      "version": 4,
       "history": [
         {
           "version": 1,
@@ -2847,6 +3357,11 @@
           "version": 3,
           "date": "2026-11-26",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-26 (batch 01): corrected, High confidence. Corrected attribution and date: the position comes from her party's 2027 programme (Les Écologistes, July 2026, p. 82), which calls for impact assessments of data centers and for planning their electricity use nationally and by territory, citing competing uses, drinking water and land. No personal statement by Tondelier on Oct. 5 was found."
+        },
+        {
+          "version": 4,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: levelOfGovernment: international -> federal;state; instruments: disclosure -> audits; evidenceType: reported -> direct-quote."
         }
       ]
     },
@@ -2867,22 +3382,26 @@
       "coding": {
         "regulatoryOrientation": "precautionary",
         "levelOfGovernment": [
-          "international"
+          "federal"
         ],
         "instruments": [],
         "issueAreas": [
-          "innovation-competitiveness"
+          "safety"
         ],
         "specificity": "stated-principle",
-        "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "evidenceType": "direct-quote",
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 4
+        }
       },
-      "stances": {},
       "categories": [
-        "ai-sovereignty"
+        "ai-frontier-safety"
       ],
-      "version": 3,
+      "version": 4,
       "history": [
         {
           "version": 1,
@@ -2898,6 +3417,11 @@
           "version": 3,
           "date": "2026-11-26",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-26 (batch 01): corrected, High confidence. Corrected wording and attribution: her party's digital policy paper (Les Écologistes, July 2026, p. 27) favors \"smaller, specialized models open to inspection\" rather than a handful of giant, opaque systems; it does not say \"open-source\"."
+        },
+        {
+          "version": 4,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: levelOfGovernment: international -> federal; issueAreas: innovation-competitiveness -> safety; evidenceType: reported -> direct-quote; categories: ai-sovereignty -> ai-frontier-safety."
         }
       ]
     },
@@ -2918,27 +3442,35 @@
       "coding": {
         "regulatoryOrientation": "precautionary",
         "levelOfGovernment": [
-          "international"
+          "federal"
         ],
         "instruments": [
-          "bans"
+          "bans",
+          "funding"
         ],
         "issueAreas": [
-          "energy-data-centers"
+          "energy-data-centers",
+          "national-security-china"
         ],
-        "specificity": "concrete-proposal",
-        "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "specificity": "legislative-action",
+        "evidenceType": "bill",
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 6
+        }
       },
       "stances": {
         "data-centers": "pause"
       },
       "categories": [
         "dc-moratorium",
-        "dc-tax-incentives"
+        "dc-tax-incentives",
+        "dc-security"
       ],
-      "version": 3,
+      "version": 4,
       "history": [
         {
           "version": 1,
@@ -2954,6 +3486,11 @@
           "version": 3,
           "date": "2026-11-27",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-27 (batch 04): corrected, High confidence. Corrected from the Assembly's record: the resolution (no. 3293) was registered on Oct. 13, 2026, not Oct. 8, and is co-signed by individual Ecologist and Communist deputies rather than endorsed by their groups as such. Ruffin withdrew from the presidential race on Nov. 22."
+        },
+        {
+          "version": 4,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: levelOfGovernment: international -> federal; instruments: bans -> bans;funding; issueAreas: energy-data-centers -> energy-data-centers;national-security-china; specificity: concrete-proposal -> legislative-action; evidenceType: reported -> bill; categories: dc-moratorium;dc-tax-incentives -> dc-moratorium;dc-tax-incentives;dc-security."
         }
       ]
     },
@@ -2974,7 +3511,8 @@
       "coding": {
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
-          "state"
+          "state",
+          "preemption"
         ],
         "instruments": [],
         "issueAreas": [
@@ -2982,8 +3520,13 @@
         ],
         "specificity": "stated-principle",
         "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 1
+        }
       },
       "stances": {
         "preemption": "opposes-preemption",
@@ -2993,12 +3536,17 @@
         "ai-child-safety",
         "ai-preemption"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (Latin Times). Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: levelOfGovernment: state -> state;preemption."
         }
       ]
     },
@@ -3024,12 +3572,17 @@
         ],
         "instruments": [],
         "issueAreas": [
-          "innovation-competitiveness"
+          "safety"
         ],
         "specificity": "stated-principle",
         "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 1
+        }
       },
       "stances": {
         "preemption": "supports-preemption"
@@ -3037,12 +3590,17 @@
       "categories": [
         "ai-preemption"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Only the cited source was found; not yet checked against other reports. Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: issueAreas: innovation-competitiveness -> safety."
         }
       ]
     },
@@ -3061,35 +3619,43 @@
       "lastVerified": "2026-11-27",
       "confidence": "medium",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "state"
         ],
-        "instruments": [
-          "disclosure"
-        ],
+        "instruments": [],
         "issueAreas": [
           "child-safety",
           "safety"
         ],
         "specificity": "concrete-proposal",
         "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 3
+        }
       },
       "stances": {
         "harmful-content": "supports-rules"
       },
       "categories": [
         "ai-child-safety",
-        "ai-consumer-protection"
+        "ai-comprehensive"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (WPTV). Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced; instruments: disclosure -> none; categories: ai-child-safety;ai-consumer-protection -> ai-child-safety;ai-comprehensive."
         }
       ]
     },
@@ -3118,8 +3684,13 @@
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 0
+        }
       },
       "stances": {
         "data-centers": "conditional"
@@ -3128,12 +3699,17 @@
         "dc-ratepayer",
         "dc-water-environment"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (WLRN (AP), WPTV). Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. The draft codes were kept."
         }
       ]
     },
@@ -3156,14 +3732,21 @@
         "levelOfGovernment": [
           "state"
         ],
-        "instruments": [],
+        "instruments": [
+          "bans"
+        ],
         "issueAreas": [
           "energy-data-centers"
         ],
         "specificity": "stated-principle",
         "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 1
+        }
       },
       "stances": {
         "data-centers": "conditional"
@@ -3174,12 +3757,17 @@
         "dc-water-environment",
         "dc-ratepayer"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (News4Jax, Florida Phoenix). Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: instruments: none -> bans."
         }
       ]
     },
@@ -3203,28 +3791,43 @@
           "state"
         ],
         "instruments": [
-          "bans"
+          "bans",
+          "disclosure"
         ],
         "issueAreas": [
-          "energy-data-centers"
+          "energy-data-centers",
+          "labor",
+          "privacy"
         ],
         "specificity": "concrete-proposal",
-        "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "evidenceType": "direct-quote",
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 4
+        }
       },
       "stances": {
         "data-centers": "pause"
       },
       "categories": [
-        "dc-moratorium"
+        "dc-moratorium",
+        "dc-transparency",
+        "dc-water-environment"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (E&E News, Floridian Press). Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: instruments: bans -> bans;disclosure; issueAreas: energy-data-centers -> energy-data-centers;labor;privacy; evidenceType: reported -> direct-quote; categories: dc-moratorium -> dc-moratorium;dc-transparency;dc-water-environment."
         }
       ]
     },
@@ -3253,10 +3856,15 @@
         "issueAreas": [
           "energy-data-centers"
         ],
-        "specificity": "general-rhetoric",
-        "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "specificity": "stated-principle",
+        "evidenceType": "direct-quote",
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 2
+        }
       },
       "stances": {
         "data-centers": "pause"
@@ -3264,12 +3872,17 @@
       "categories": [
         "dc-moratorium"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (Orlando Weekly). Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: specificity: general-rhetoric -> stated-principle; evidenceType: reported -> direct-quote."
         }
       ]
     },
@@ -3298,8 +3911,13 @@
         ],
         "specificity": "stated-principle",
         "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 0
+        }
       },
       "stances": {
         "harmful-content": "supports-rules"
@@ -3307,12 +3925,17 @@
       "categories": [
         "ai-child-safety"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Only the cited source was found; not yet checked against other reports. Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. The draft codes were kept."
         }
       ]
     },
@@ -3331,7 +3954,7 @@
       "lastVerified": "2026-11-27",
       "confidence": "low",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "state"
         ],
@@ -3342,8 +3965,13 @@
         ],
         "specificity": "stated-principle",
         "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 1
+        }
       },
       "stances": {
         "workers": "active-protections"
@@ -3352,12 +3980,17 @@
         "ai-workers",
         "ai-child-safety"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Only the cited source was found; not yet checked against other reports. Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced."
         }
       ]
     },
@@ -3376,10 +4009,9 @@
       "lastVerified": "2026-11-27",
       "confidence": "medium",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
-          "federal",
-          "state"
+          "federal"
         ],
         "instruments": [
           "liability"
@@ -3388,10 +4020,15 @@
           "child-safety",
           "deepfakes-elections"
         ],
-        "specificity": "concrete-proposal",
-        "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "specificity": "legislative-action",
+        "evidenceType": "bill",
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 4
+        }
       },
       "stances": {
         "harmful-content": "supports-rules"
@@ -3400,12 +4037,17 @@
         "ai-child-safety",
         "ai-deepfakes"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (Florida Daily, CBS12). Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced; levelOfGovernment: federal;state -> federal; specificity: concrete-proposal -> legislative-action; evidenceType: reported -> bill."
         }
       ]
     },
@@ -3427,27 +4069,40 @@
         "regulatoryOrientation": "unclear",
         "levelOfGovernment": [
           "federal",
+          "state",
           "preemption"
         ],
         "instruments": [],
         "issueAreas": [
-          "innovation-competitiveness"
+          "safety"
         ],
         "specificity": "legislative-action",
         "evidenceType": "voting-record",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 3
+        }
       },
-      "stances": {},
+      "stances": {
+        "preemption": "opposes-preemption"
+      },
       "categories": [
         "ai-preemption"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (Route Fifty, PBS NewsHour). Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: levelOfGovernment: federal;preemption -> federal;state;preemption; issueAreas: innovation-competitiveness -> safety; stances: none -> preemption=opposes-preemption."
         }
       ]
     },
@@ -3476,8 +4131,13 @@
         ],
         "specificity": "stated-principle",
         "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 0
+        }
       },
       "stances": {
         "data-centers": "conditional"
@@ -3487,12 +4147,17 @@
         "dc-local-control",
         "dc-water-environment"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (WPTV). Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. The draft codes were kept."
         }
       ]
     },
@@ -3522,9 +4187,14 @@
           "energy-data-centers"
         ],
         "specificity": "concrete-proposal",
-        "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "evidenceType": "direct-quote",
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 1
+        }
       },
       "stances": {
         "data-centers": "pause"
@@ -3533,12 +4203,17 @@
         "dc-moratorium",
         "dc-economy-jobs"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (Newsweek, Tampa Bay 28). Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: evidenceType: reported -> direct-quote."
         }
       ]
     },
@@ -3557,33 +4232,46 @@
       "lastVerified": "2026-11-27",
       "confidence": "low",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "federal"
         ],
         "instruments": [],
         "issueAreas": [
           "privacy",
-          "labor"
+          "labor",
+          "energy-data-centers"
         ],
         "specificity": "stated-principle",
         "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 4
+        }
       },
       "stances": {
+        "data-centers": "conditional",
         "workers": "active-protections"
       },
       "categories": [
         "ai-privacy-surveillance",
-        "ai-workers"
+        "ai-workers",
+        "dc-local-control"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Only the cited source was found; not yet checked against other reports. Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced; issueAreas: privacy;labor -> privacy;labor;energy-data-centers; categories: ai-privacy-surveillance;ai-workers -> ai-privacy-surveillance;ai-workers;dc-local-control; stances: workers=active-protections -> data-centers=conditional; workers=active-protections."
         }
       ]
     },
@@ -3614,8 +4302,13 @@
         ],
         "specificity": "stated-principle",
         "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 0
+        }
       },
       "stances": {
         "data-centers": "conditional"
@@ -3624,12 +4317,17 @@
         "dc-moratorium",
         "dc-local-control"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (Newsweek). Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. The draft codes were kept."
         }
       ]
     },
@@ -3652,28 +4350,42 @@
         "levelOfGovernment": [
           "state"
         ],
-        "instruments": [],
+        "instruments": [
+          "funding"
+        ],
         "issueAreas": [
-          "energy-data-centers"
+          "energy-data-centers",
+          "labor"
         ],
         "specificity": "stated-principle",
         "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 3
+        }
       },
       "stances": {
         "data-centers": "conditional"
       },
       "categories": [
         "dc-tax-incentives",
-        "dc-water-environment"
+        "dc-water-environment",
+        "dc-economy-jobs"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Only the cited source was found; not yet checked against other reports. Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: instruments: none -> funding; issueAreas: energy-data-centers -> energy-data-centers;labor; categories: dc-tax-incentives;dc-water-environment -> dc-tax-incentives;dc-water-environment;dc-economy-jobs."
         }
       ]
     },
@@ -3701,24 +4413,33 @@
           "energy-data-centers",
           "national-security-china"
         ],
-        "specificity": "general-rhetoric",
+        "specificity": "stated-principle",
         "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 2
+        }
       },
       "stances": {
         "data-centers": "conditional"
       },
       "categories": [
-        "dc-security",
         "dc-local-control"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (HPPR (same Kansas Reflector report)). Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: specificity: general-rhetoric -> stated-principle; categories: dc-security;dc-local-control -> dc-local-control."
         }
       ]
     },
@@ -3750,8 +4471,13 @@
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 0
+        }
       },
       "stances": {
         "workers": "retraining-led"
@@ -3759,12 +4485,17 @@
       "categories": [
         "ai-workers"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (StateScoop, Office of Sen. Blunt Rochester). Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. The draft codes were kept."
         }
       ]
     },
@@ -3785,16 +4516,24 @@
       "coding": {
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
-          "federal"
+          "federal",
+          "state"
         ],
-        "instruments": [],
+        "instruments": [
+          "voluntary-standards"
+        ],
         "issueAreas": [
           "energy-data-centers"
         ],
         "specificity": "legislative-action",
         "evidenceType": "voting-record",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 2
+        }
       },
       "stances": {
         "data-centers": "conditional"
@@ -3802,12 +4541,17 @@
       "categories": [
         "dc-ratepayer"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (Newsweek, DatacenterDynamics). Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: levelOfGovernment: federal -> federal;state; instruments: none -> voluntary-standards."
         }
       ]
     },
@@ -3829,27 +4573,40 @@
         "regulatoryOrientation": "unclear",
         "levelOfGovernment": [
           "federal",
+          "state",
           "preemption"
         ],
         "instruments": [],
         "issueAreas": [
-          "innovation-competitiveness"
+          "safety"
         ],
         "specificity": "legislative-action",
         "evidenceType": "voting-record",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 3
+        }
       },
-      "stances": {},
+      "stances": {
+        "preemption": "opposes-preemption"
+      },
       "categories": [
         "ai-preemption"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (PBS NewsHour, Route Fifty). Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: levelOfGovernment: federal;preemption -> federal;state;preemption; issueAreas: innovation-competitiveness -> safety; stances: none -> preemption=opposes-preemption."
         }
       ]
     },
@@ -3877,9 +4634,14 @@
           "energy-data-centers"
         ],
         "specificity": "stated-principle",
-        "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "evidenceType": "direct-quote",
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 1
+        }
       },
       "stances": {
         "data-centers": "conditional"
@@ -3887,12 +4649,17 @@
       "categories": [
         "dc-local-control"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (KSHB 41). Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: evidenceType: reported -> direct-quote."
         }
       ]
     },
@@ -3913,16 +4680,21 @@
       "coding": {
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
-          "state"
+          "federal"
         ],
         "instruments": [],
         "issueAreas": [
           "energy-data-centers"
         ],
-        "specificity": "concrete-proposal",
-        "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "specificity": "stated-principle",
+        "evidenceType": "questionnaire",
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 3
+        }
       },
       "stances": {
         "data-centers": "conditional"
@@ -3931,12 +4703,17 @@
         "dc-ratepayer",
         "dc-water-environment"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (KSHB 41). Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: levelOfGovernment: state -> federal; specificity: concrete-proposal -> stated-principle; evidenceType: reported -> questionnaire."
         }
       ]
     },
@@ -3963,12 +4740,17 @@
         ],
         "instruments": [],
         "issueAreas": [
-          "innovation-competitiveness"
+          "safety"
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 1
+        }
       },
       "stances": {
         "preemption": "opposes-preemption"
@@ -3976,12 +4758,17 @@
       "categories": [
         "ai-preemption"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (EPIC, PBS NewsHour). Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: issueAreas: innovation-competitiveness -> safety."
         }
       ]
     },
@@ -4002,16 +4789,24 @@
       "coding": {
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
-          "federal"
+          "federal",
+          "state"
         ],
-        "instruments": [],
+        "instruments": [
+          "voluntary-standards"
+        ],
         "issueAreas": [
           "energy-data-centers"
         ],
         "specificity": "legislative-action",
         "evidenceType": "voting-record",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 2
+        }
       },
       "stances": {
         "data-centers": "conditional"
@@ -4019,12 +4814,17 @@
       "categories": [
         "dc-ratepayer"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (The American Prospect, Roll Call). Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: levelOfGovernment: federal -> federal;state; instruments: none -> voluntary-standards."
         }
       ]
     },
@@ -4045,6 +4845,7 @@
       "coding": {
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
+          "federal",
           "state"
         ],
         "instruments": [],
@@ -4053,8 +4854,13 @@
         ],
         "specificity": "stated-principle",
         "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 1
+        }
       },
       "stances": {
         "data-centers": "conditional"
@@ -4064,12 +4870,17 @@
         "dc-water-environment",
         "dc-local-control"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (Bangor Daily News, The American Prospect). Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: levelOfGovernment: state -> federal;state."
         }
       ]
     },
@@ -4099,20 +4910,32 @@
         ],
         "specificity": "stated-principle",
         "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 1
+        }
       },
-      "stances": {},
+      "stances": {
+        "harmful-content": "supports-rules"
+      },
       "categories": [
         "ai-national-security",
         "ai-deepfakes"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Only the cited source was found; not yet checked against other reports. Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: stances: none -> harmful-content=supports-rules."
         }
       ]
     },
@@ -4131,7 +4954,7 @@
       "lastVerified": "2026-11-27",
       "confidence": "medium",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "federal"
         ],
@@ -4143,8 +4966,13 @@
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 1
+        }
       },
       "stances": {
         "harmful-content": "supports-rules"
@@ -4152,12 +4980,17 @@
       "categories": [
         "ai-deepfakes"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (Office of Sen. Klobuchar, Office of Sen. Hawley). Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced."
         }
       ]
     },
@@ -4180,27 +5013,41 @@
         "levelOfGovernment": [
           "state"
         ],
-        "instruments": [],
+        "instruments": [
+          "bans"
+        ],
         "issueAreas": [
           "energy-data-centers"
         ],
         "specificity": "concrete-proposal",
         "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 3
+        }
       },
       "stances": {
-        "data-centers": "conditional"
+        "data-centers": "pause"
       },
       "categories": [
-        "dc-ratepayer"
+        "dc-ratepayer",
+        "dc-water-environment",
+        "dc-moratorium"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (Bangor Daily News, States Newsroom (Maine Morning Star) report on Jackson's AI plan). Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: instruments: none -> bans; categories: dc-ratepayer -> dc-ratepayer;dc-water-environment;dc-moratorium; stances: data-centers=conditional -> data-centers=pause."
         }
       ]
     },
@@ -4219,12 +5066,13 @@
       "lastVerified": "2026-11-27",
       "confidence": "medium",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "state"
         ],
         "instruments": [
           "procurement",
+          "funding",
           "disclosure"
         ],
         "issueAreas": [
@@ -4232,8 +5080,13 @@
         ],
         "specificity": "concrete-proposal",
         "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 2
+        }
       },
       "stances": {
         "workers": "active-protections"
@@ -4241,12 +5094,17 @@
       "categories": [
         "ai-workers"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (States Newsroom (Maine Morning Star) report on Jackson's AI plan). Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced; instruments: procurement;disclosure -> procurement;funding;disclosure."
         }
       ]
     },
@@ -4265,18 +5123,24 @@
       "lastVerified": "2026-11-27",
       "confidence": "medium",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
-          "state"
+          "federal"
         ],
         "instruments": [],
         "issueAreas": [
-          "energy-data-centers"
+          "energy-data-centers",
+          "labor"
         ],
         "specificity": "stated-principle",
-        "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "evidenceType": "direct-quote",
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 4
+        }
       },
       "stances": {
         "data-centers": "conditional"
@@ -4286,12 +5150,17 @@
         "dc-water-environment",
         "dc-economy-jobs"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (The American Prospect). Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced; levelOfGovernment: state -> federal; issueAreas: energy-data-centers -> energy-data-centers;labor; evidenceType: reported -> direct-quote."
         }
       ]
     },
@@ -4318,10 +5187,15 @@
         "issueAreas": [
           "safety"
         ],
-        "specificity": "general-rhetoric",
+        "specificity": "stated-principle",
         "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 1
+        }
       },
       "stances": {
         "safety-rules": "pause-or-public-control"
@@ -4329,12 +5203,17 @@
       "categories": [
         "ai-frontier-safety"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Only the cited source was found; not yet checked against other reports. Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: specificity: general-rhetoric -> stated-principle."
         }
       ]
     },
@@ -4363,10 +5242,15 @@
         "issueAreas": [
           "energy-data-centers"
         ],
-        "specificity": "general-rhetoric",
-        "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "specificity": "stated-principle",
+        "evidenceType": "direct-quote",
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 2
+        }
       },
       "stances": {
         "data-centers": "pause"
@@ -4374,12 +5258,17 @@
       "categories": [
         "dc-moratorium"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (Spectrum News Maine). Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: specificity: general-rhetoric -> stated-principle; evidenceType: reported -> direct-quote."
         }
       ]
     },
@@ -4400,16 +5289,24 @@
       "coding": {
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
-          "federal"
+          "federal",
+          "state"
         ],
-        "instruments": [],
+        "instruments": [
+          "voluntary-standards"
+        ],
         "issueAreas": [
           "energy-data-centers"
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 2
+        }
       },
       "stances": {
         "data-centers": "conditional"
@@ -4417,12 +5314,17 @@
       "categories": [
         "dc-ratepayer"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (Spectrum News 1, Newsweek). Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: levelOfGovernment: federal -> federal;state; instruments: none -> voluntary-standards."
         }
       ]
     },
@@ -4443,16 +5345,24 @@
       "coding": {
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
-          "federal"
+          "federal",
+          "state"
         ],
-        "instruments": [],
+        "instruments": [
+          "voluntary-standards"
+        ],
         "issueAreas": [
           "energy-data-centers"
         ],
         "specificity": "legislative-action",
         "evidenceType": "voting-record",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 2
+        }
       },
       "stances": {
         "data-centers": "conditional"
@@ -4460,12 +5370,17 @@
       "categories": [
         "dc-ratepayer"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (Roll Call, Newsweek). Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: levelOfGovernment: federal -> federal;state; instruments: none -> voluntary-standards."
         }
       ]
     },
@@ -4486,6 +5401,7 @@
       "coding": {
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
+          "federal",
           "state"
         ],
         "instruments": [],
@@ -4493,9 +5409,14 @@
           "energy-data-centers"
         ],
         "specificity": "stated-principle",
-        "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "evidenceType": "direct-quote",
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 2
+        }
       },
       "stances": {
         "data-centers": "conditional"
@@ -4504,12 +5425,17 @@
         "dc-local-control",
         "dc-ratepayer"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (WYSU). Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: levelOfGovernment: state -> federal;state; evidenceType: reported -> direct-quote."
         }
       ]
     },
@@ -4532,14 +5458,21 @@
         "levelOfGovernment": [
           "state"
         ],
-        "instruments": [],
+        "instruments": [
+          "funding"
+        ],
         "issueAreas": [
           "energy-data-centers"
         ],
-        "specificity": "stated-principle",
+        "specificity": "concrete-proposal",
         "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 2
+        }
       },
       "stances": {
         "data-centers": "conditional"
@@ -4547,12 +5480,17 @@
       "categories": [
         "dc-tax-incentives"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (WOUB). Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: instruments: none -> funding; specificity: stated-principle -> concrete-proposal."
         }
       ]
     },
@@ -4571,7 +5509,7 @@
       "lastVerified": "2026-11-27",
       "confidence": "medium",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "federal"
         ],
@@ -4584,8 +5522,13 @@
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 1
+        }
       },
       "stances": {
         "harmful-content": "supports-rules"
@@ -4593,12 +5536,17 @@
       "categories": [
         "ai-child-safety"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (Congress.gov, Akin Gump). Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced."
         }
       ]
     },
@@ -4617,34 +5565,46 @@
       "lastVerified": "2026-11-27",
       "confidence": "medium",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
-          "federal"
+          "federal",
+          "state"
         ],
         "instruments": [
           "disclosure",
-          "bans"
+          "liability"
         ],
         "issueAreas": [
           "child-safety"
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 4
+        }
       },
       "stances": {
         "harmful-content": "supports-rules"
       },
       "categories": [
-        "ai-child-safety"
+        "ai-child-safety",
+        "ai-consumer-protection"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (News 12, WHIO). Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced; levelOfGovernment: federal -> federal;state; instruments: disclosure;bans -> disclosure;liability; categories: ai-child-safety -> ai-child-safety;ai-consumer-protection."
         }
       ]
     },
@@ -4666,27 +5626,40 @@
         "regulatoryOrientation": "unclear",
         "levelOfGovernment": [
           "federal",
+          "state",
           "preemption"
         ],
         "instruments": [],
         "issueAreas": [
-          "innovation-competitiveness"
+          "safety"
         ],
         "specificity": "legislative-action",
         "evidenceType": "voting-record",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 3
+        }
       },
-      "stances": {},
+      "stances": {
+        "preemption": "opposes-preemption"
+      },
       "categories": [
         "ai-preemption"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (PBS NewsHour, TechCrunch). Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: levelOfGovernment: federal;preemption -> federal;state;preemption; issueAreas: innovation-competitiveness -> safety; stances: none -> preemption=opposes-preemption."
         }
       ]
     },
@@ -4715,19 +5688,28 @@
         ],
         "specificity": "general-rhetoric",
         "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 0
+        }
       },
-      "stances": {},
       "categories": [
         "ai-innovation"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Only the cited source was found; not yet checked against other reports. Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. The draft codes were kept."
         }
       ]
     },
@@ -4746,32 +5728,43 @@
       "lastVerified": "2026-11-27",
       "confidence": "medium",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "state"
         ],
-        "instruments": [],
+        "instruments": [
+          "funding",
+          "licensing"
+        ],
         "issueAreas": [
           "energy-data-centers"
         ],
         "specificity": "general-rhetoric",
-        "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
-      },
-      "stances": {
-        "data-centers": "conditional"
+        "evidenceType": "direct-quote",
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 5
+        }
       },
       "categories": [
         "dc-tax-incentives",
+        "dc-permitting",
         "dc-ratepayer"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (Signal Cleveland, Newsweek). Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced; instruments: none -> funding;licensing; evidenceType: reported -> direct-quote; categories: dc-tax-incentives;dc-ratepayer -> dc-tax-incentives;dc-permitting;dc-ratepayer; stances: data-centers=conditional -> none."
         }
       ]
     },
@@ -4790,18 +5783,25 @@
       "lastVerified": "2026-11-27",
       "confidence": "medium",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "state"
         ],
-        "instruments": [],
+        "instruments": [
+          "funding"
+        ],
         "issueAreas": [
           "energy-data-centers"
         ],
         "specificity": "concrete-proposal",
         "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 2
+        }
       },
       "stances": {
         "data-centers": "conditional"
@@ -4810,12 +5810,17 @@
         "dc-tax-incentives",
         "dc-local-control"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (ABC6, WYSU). Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced; instruments: none -> funding."
         }
       ]
     },
@@ -4834,19 +5839,23 @@
       "lastVerified": "2026-11-27",
       "confidence": "medium",
       "coding": {
-        "regulatoryOrientation": "precautionary",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
-          "state",
           "federal"
         ],
         "instruments": [],
         "issueAreas": [
           "energy-data-centers"
         ],
-        "specificity": "concrete-proposal",
+        "specificity": "stated-principle",
         "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 3
+        }
       },
       "stances": {
         "data-centers": "conditional"
@@ -4854,12 +5863,17 @@
       "categories": [
         "dc-ratepayer"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (Fox News). Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced; levelOfGovernment: state;federal -> federal; specificity: concrete-proposal -> stated-principle."
         }
       ]
     },
@@ -4880,31 +5894,43 @@
       "coding": {
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
-          "federal"
+          "federal",
+          "international"
         ],
-        "instruments": [],
+        "instruments": [
+          "licensing"
+        ],
         "issueAreas": [
           "national-security-china",
           "safety"
         ],
         "specificity": "stated-principle",
-        "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "evidenceType": "direct-quote",
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 4
+        }
       },
       "stances": {
         "chip-sales-china": "restrict-sales"
       },
       "categories": [
-        "ai-chips-china",
-        "ai-national-security"
+        "ai-chips-china"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (Newsweek). Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: levelOfGovernment: federal -> federal;international; instruments: none -> licensing; evidenceType: reported -> direct-quote; categories: ai-chips-china;ai-national-security -> ai-chips-china."
         }
       ]
     },
@@ -4925,7 +5951,8 @@
       "coding": {
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
-          "federal"
+          "federal",
+          "international"
         ],
         "instruments": [
           "bans",
@@ -4936,20 +5963,29 @@
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 1
+        }
       },
-      "stances": {},
       "categories": [
         "ai-national-security",
         "ai-chips-china"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (Semafor, Steptoe). Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: levelOfGovernment: federal -> federal;international."
         }
       ]
     },
@@ -4968,9 +6004,10 @@
       "lastVerified": "2026-11-27",
       "confidence": "low",
       "coding": {
-        "regulatoryOrientation": "unclear",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
-          "federal"
+          "federal",
+          "international"
         ],
         "instruments": [],
         "issueAreas": [
@@ -4978,19 +6015,28 @@
         ],
         "specificity": "general-rhetoric",
         "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 2
+        }
       },
-      "stances": {},
       "categories": [
         "ai-national-security"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Only the cited source was found; not yet checked against other reports. Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: unclear -> balanced; levelOfGovernment: federal -> federal;international."
         }
       ]
     },
@@ -5009,30 +6055,43 @@
       "lastVerified": "2026-11-27",
       "confidence": "medium",
       "coding": {
-        "regulatoryOrientation": "unclear",
+        "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
           "federal",
+          "state",
           "preemption"
         ],
         "instruments": [],
         "issueAreas": [
-          "innovation-competitiveness"
+          "safety"
         ],
         "specificity": "legislative-action",
         "evidenceType": "voting-record",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 4
+        }
       },
-      "stances": {},
+      "stances": {
+        "preemption": "opposes-preemption"
+      },
       "categories": [
         "ai-preemption"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (TechCrunch, PBS NewsHour). Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: unclear -> balanced; levelOfGovernment: federal;preemption -> federal;state;preemption; issueAreas: innovation-competitiveness -> safety; stances: none -> preemption=opposes-preemption."
         }
       ]
     },
@@ -5059,26 +6118,35 @@
         "instruments": [],
         "issueAreas": [
           "energy-data-centers",
-          "national-security-china"
+          "innovation-competitiveness"
         ],
-        "specificity": "stated-principle",
+        "specificity": "concrete-proposal",
         "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 3
+        }
       },
       "stances": {
         "data-centers": "accelerate"
       },
       "categories": [
-        "dc-economy-jobs",
-        "dc-security"
+        "dc-economy-jobs"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (Newsweek, Newsweek). Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: issueAreas: energy-data-centers;national-security-china -> energy-data-centers;innovation-competitiveness; specificity: stated-principle -> concrete-proposal; categories: dc-economy-jobs;dc-security -> dc-economy-jobs."
         }
       ]
     },
@@ -5107,19 +6175,31 @@
         ],
         "specificity": "legislative-action",
         "evidenceType": "bill",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 1
+        }
       },
-      "stances": {},
+      "stances": {
+        "data-centers": "conditional"
+      },
       "categories": [
         "dc-local-control"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Only the cited source was found; not yet checked against other reports. Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: stances: none -> data-centers=conditional."
         }
       ]
     },
@@ -5148,8 +6228,13 @@
         ],
         "specificity": "stated-principle",
         "evidenceType": "reported",
-        "coder": "model-draft",
-        "reviewed": false
+        "coder": "model-draft; independent blind AI recode; AI adjudication",
+        "reviewed": false,
+        "check": {
+          "method": "ai-double-coded",
+          "date": "2026-11-29",
+          "changed": 0
+        }
       },
       "stances": {
         "data-centers": "conditional"
@@ -5158,12 +6243,17 @@
         "dc-ratepayer",
         "dc-local-control"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Only the cited source was found; not yet checked against other reports. Coding, stance and categories were assigned by an AI model and have not been reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-11-29",
+          "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. The draft codes were kept."
         }
       ]
     }
