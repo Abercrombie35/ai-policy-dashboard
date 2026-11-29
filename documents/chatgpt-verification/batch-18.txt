@@ -1,0 +1,126 @@
+You are fact-checking claims for a research dashboard on AI policy. Today is November 29, 2026. Use web browsing and open every page you rely on.
+
+For EACH claim below:
+1. Find the PRIMARY source: the official legislature or government page (bill text, bill status, roll call, press release), the politician's or campaign's own page or post, an official transcript or video, or the official election results page, or for polls the pollster's own release or topline. Use a news report only when no primary source exists, and say so.
+2. Open it and check every key fact: who, what, when (date), numbers, and for bills the CURRENT status as of today.
+3. Do not rely on search snippets, aggregators, AI summaries or Wikipedia. Only cite pages you actually opened. If a page is paywalled or will not open, say so. Never guess.
+
+Verdicts: "verified" (every key fact matches the primary source), "partly-verified" (main point matches, some detail does not or is missing), "contradicted" (a key fact is wrong; give the correct value), "not-found" (no source found).
+
+Reply with ONLY one JSON code block: an array with one object per claim, in the same order, exactly in this shape:
+{"id": "...", "verdict": "verified | partly-verified | contradicted | not-found", "source_type": "official | campaign | transcript | election-office | news | other", "source_url": "https://...", "source_title": "...", "source_date": "YYYY-MM-DD or null", "exact_quote": "up to 40 words copied verbatim from the source that support the verdict", "corrections": [{"field": "e.g. date, status, sponsors, text, vote share", "correct": "...", "evidence": "..."}], "not_confirmed": ["details you could not confirm"], "notes": "one sentence"}
+
+Claims:
+- id: fl-2025-desantis-ai-proposal
+  type: bill, law or official action
+  claim: Florida Governor's proposal (no bill number), "Citizen Bill of Rights for Artificial Intelligence and hyperscale data center proposal" (2026 session (pre-session proposal)). Sponsors: Ron DeSantis (Republican). Status: announced on 2025-12-04. Announced at a news conference in The Villages on Dec. 4, 2025; the proposals were later carried by SB 482 (AI) and SB 484 (data centers). What it does: Paired an AI consumer-protection package (deepfake and explicit-content protections, parental controls, limits on AI use of name, image and likeness, and a ban on "licensed" AI therapy) with a proposal to keep utility customers from paying for hyperscale AI data centers and let local governments reject them; the data center half became SB 484.
+  date given: 2025-12-04
+  source we cited (may be secondary): https://www.flgov.com/eog/news/press/2025/governor-ron-desantis-announces-proposal-citizen-bill-rights-artificial
+
+- id: fl-2025-desantis-preemption-statement
+  type: bill, law or official action
+  claim: Florida Governor's statement (no bill number), "DeSantis says Trump's AI executive order cannot preempt Florida AI laws" (2026 session (pre-session statement)). Sponsors: Ron DeSantis (Republican). Status: announced on 2025-12-15. Speaking Dec. 15, 2025, days after President Trump's Dec. 11, 2025 order on a national AI policy framework, DeSantis said Florida would proceed with its AI Bill of Rights. What it does: DeSantis said an executive order cannot preempt state AI laws and that only Congress can do so through legislation, and argued the order's language aligns with policies Florida is pursuing, such as child safety and data center rules.
+  date given: 2025-12-15
+  source we cited (may be secondary): https://www.wusf.org/politics-issues/2025-12-15/desantis-says-his-ai-bill-of-rights-will-move-forward-despite-trumps-executive-order
+
+- id: fl-2025-hb1161
+  type: bill, law or official action
+  claim: Florida HB 1161, "Removal of Altered Sexual Depictions Posted Without Consent ("Brooke's Law")" (2025 session). Sponsors: Wyman Duggan (Republican). Status: enacted on 2025-06-10. Passed the House April 16 and the Senate April 23, 2025; signed by Gov. DeSantis in Jacksonville on June 10, 2025 as Chapter 2025-133. What it does: Requires platforms that host user-generated content to set up a process, by Dec. 31, 2025, for people to request removal of nonconsensual altered sexual depictions (deepfakes) of themselves and to remove them within 48 hours of a valid request, with platforms facing lawsuits for noncompliance.
+  date given: 2025-06-10
+  source we cited (may be secondary): https://flsenate.gov/Session/Bill/2025/1161
+
+- id: fl-2025-hb7031
+  type: bill, law or official action
+  claim: Florida HB 7031, "2025 tax package (data center sales tax exemption changes)" (2025 session). Sponsors: Committee bill (House Ways and Means Committee).. Status: enacted on 2025-06-30. Gov. DeSantis signed the $1.6 billion tax package on June 30, 2025; the data center change took effect Aug. 1, 2025. What it does: Among other tax changes, limited the state sales tax exemption for data centers to facilities with at least 100 MW of critical IT load, with no grandfathering for smaller existing centers, and extended the deadline for exemption certificates from June 30, 2027 to June 30, 2037.
+  date given: 2025-06-30
+  source we cited (may be secondary): https://flsenate.gov/Committees/BillSummaries/2025/html/7031
+
+- id: fl-2026-hb281
+  type: bill, law or official action
+  claim: Florida HB 281, "Use of Artificial Intelligence in Psychological, Clinical, Counseling, and Therapy Services" (2026 session). Sponsors: Christine Hunschofsky (Democratic). Status: failed on 2026-03-13. Died in the House Health Professions & Programs Subcommittee on March 13, 2026; Senate companion SB 344 died in Health Policy the same day. What it does: Would have barred licensed psychologists, clinical social workers, marriage and family therapists and mental health counselors from using AI to provide core therapy services, with some exceptions.
+  date given: 2026-03-13
+  source we cited (may be secondary): https://flsenate.gov/Session/Bill/2026/281
+
+- id: fl-2026-hb527
+  type: bill, law or official action
+  claim: Florida HB 527, "Mandatory Human Reviews of Insurance Claim Denials (CS/CS/HB 527)" (2026 session). Sponsors: Hillary Cassel (Republican). Status: failed on 2026-03-13. The House passed it unanimously (reported as March 5, 2026), but it died in the Senate when the session ended March 13, 2026; Senate companion SB 202 also died. What it does: Would have required a qualified human professional to make insurance claim denial or reduction decisions, barred AI output from being the sole basis for a denial, and required insurers to document AI use in claims-handling manuals.
+  date given: 2026-03-13
+  source we cited (may be secondary): https://www.flsenate.gov/Session/Bill/2026/527
+
+- id: fl-2026-proclamation-ai-special-session
+  type: bill, law or official action
+  claim: Florida Amended proclamation (executive action), "Gov. DeSantis's amended special session proclamation adding artificial intelligence to the call" (2026 special session (April 28-May 1)). Sponsors: Ron DeSantis (Republican). Status: announced on 2026-04-15. Filed April 15, 2026, it moved the redistricting special session to April 28-May 1 and added AI and vaccine items; on April 28 Speaker Perez said the House would take up only redistricting. What it does: Expanded the congressional redistricting special session to include protecting Floridians from AI harms, including an AI Bill of Rights, and public records exemptions for investigations of alleged AI harms.
+  date given: 2026-04-15
+  source we cited (may be secondary): https://www.edr.state.fl.us/Content/redistricting/2026redistricting/AprilSpecialSessionProclamationAmendment_Filed_4.15.26.pdf
+
+- id: fl-2026-sb1118
+  type: bill, law or official action
+  claim: Florida SB 1118, "Public Records/Data Centers (CS/SB 1118)" (2026 session). Sponsors: Bryan Ávila (Republican). Status: failed on 2026-03-13. The committee substitute from Community Affairs died on the Senate calendar when the regular session ended March 13, 2026; the House tracker cross-references the enacted SB 484. What it does: Would have created a temporary public records exemption for information about a person's plans or interest in locating a data center in a county or municipality, tied to the effective date of SB 484 and subject to future legislative review and repeal.
+  date given: 2026-03-13
+  source we cited (may be secondary): https://flsenate.gov/Session/Bill/2026/1118
+
+- id: fl-2026-sb482
+  type: bill, law or official action
+  claim: Florida SB 482, "Artificial Intelligence Bill of Rights (CS/SB 482)" (2026 session). Sponsors: Tom Leek (Republican), Alex Rizo (Republican). Status: failed on 2026-03-13. The Senate passed it 35-2 on March 4, 2026, but the House never heard it and it died in messages on March 13, 2026; House companion HB 1395 died in the Information Technology Budget & Policy Subcommittee the same day. What it does: Would have created a state 'Artificial Intelligence Bill of Rights,' including rules barring companion chatbots from interacting with minors without parental consent and requiring chatbots to disclose that they are not human. It was the legislative vehicle for Gov. DeSantis's AI proposal; House Speaker Daniel Perez said AI should be handled at the federal level.
+  date given: 2026-03-13
+  source we cited (may be secondary): https://www.flsenate.gov/Session/Bill/2026/482
+
+- id: fl-2026-sb484
+  type: bill, law or official action
+  claim: Florida SB 484, "Data Centers (CS/CS/SB 484)" (2026 session). Sponsors: Bryan Ávila (Republican). Status: enacted on 2026-05-07. The Senate first passed the bill unanimously on Feb. 26, 2026; the House amended and passed it 92-16, the Senate concurred 31-6 on March 13, 2026, and Gov. DeSantis signed it May 7, 2026 as Chapter 2026-65, effective July 1, 2026. What it does: Regulates large-scale data centers and other large-load electricity customers (50 MW or more), barring utilities from shifting the costs of serving them onto other customers, preserving local governments' authority to reject such facilities, and letting water regulators require alternative water sources. It also directs OPPAGA to study data center construction and operation and report by July 1, 2027.
+  date given: 2026-05-07
+  source we cited (may be secondary): https://flsenate.gov/Session/Bill/2026/484
+
+- id: fl-2026d-sb2d
+  type: bill, law or official action
+  claim: Florida SB 2-D, "Artificial Intelligence Bill of Rights" (2026 Special Session D). Sponsors: Sponsor to verify (reported as Sen. Jason Brodeur, R).. Status: passed-one-chamber on 2026-04-28. Filed April 24, 2026, it passed the Senate 37-1 during the April special session (Sen. Erin Grall voting no), but the House declined to consider AI legislation and the bill did not become law. What it does: A refiled version of the regular-session AI Bill of Rights (SB 482) covering chatbot and consumer protections; a companion, SB 4-D, creating public records exemptions for AI-related investigations passed the Senate 33-4.
+  date given: 2026-04-28
+  source we cited (may be secondary): https://www.flsenate.gov/Session/Bill/2026D/2D
+
+- id: us-hr9777
+  type: bill, law or official action
+  claim: U.S. federal H.R. 9777, "Protecting Ratepayers Act" (119th Congress (2025-2026)). Sponsors: Byron Donalds (Republican). Status: introduced on 2026-07-20. Announced by Rep. Donalds, a 2026 candidate for Florida governor, on Monday, July 20, 2026; no further action found. What it does: Would require large-scale AI data centers to obtain all their electricity and water from private sources rather than the public power grid or public water systems, turning a voluntary Trump administration initiative into a federal requirement.
+  date given: 2026-07-20
+  source we cited (may be secondary): https://www.wptv.com/news/local-news/our-community/west-palm-beach/florida-rep-byron-donalds-pushes-bill-requiring-ai-data-centers-to-supply-their-own-power-water
+
+- id: result-ak-senate-2026
+  type: election result (Nov. 3, 2026)
+  claim: U.S. Senate, Alaska: Mary Peltola won. Called by AP on Nov. 17, 2026 (some outlets dated reports Nov. 18), after election officials confirmed Peltola held more than 50% of first-choice votes; no ranked-choice tabulation was needed. Unofficial shares: Mary Peltola (Democratic) 50.1%; Dan Sullivan (Republican) 45.8%; Gerald Heikes (Republican) 2.1%; Dan J. Sullivan (No Party Affiliation) 1.7%. Also check whether the result has been certified and, if so, the certified shares.
+  date given: 2026-11-03
+  source we cited (may be secondary): https://www.adn.com/politics/2026/11/17/democrat-mary-peltola-wins-us-senate-race-in-alaska-beating-incumbent-republican-dan-sullivan/
+
+- id: result-fl-governor-2026
+  type: election result (Nov. 3, 2026)
+  claim: Governor, Florida: Byron Donalds won. Called by the AP for Donalds at 9:09 p.m. ET on election night, Nov. 3, 2026; Jolly conceded that night. Unofficial shares: Byron Donalds (Republican) 50.1%; David Jolly (Democratic) 48.7%. Also check whether the result has been certified and, if so, the certified shares.
+  date given: 2026-11-03
+  source we cited (may be secondary): https://newsweek.com/byron-donalds-beats-david-jolly-becoming-floridas-first-black-governor-12657167
+
+- id: result-fl-senate-2026
+  type: election result (Nov. 3, 2026)
+  claim: U.S. Senate (special), Florida: Ashley Moody won. Called by the AP on election night, Nov. 3, 2026, shortly after 8:30 p.m. ET (one report gives 8:34 p.m.); Nixon conceded shortly before 9 p.m. Unofficial shares: Ashley Moody (Republican) 50.9%; Angie Nixon (Democratic) 48.0%. Also check whether the result has been certified and, if so, the certified shares.
+  date given: 2026-11-03
+  source we cited (may be secondary): https://news.ballotpedia.org/?p=52218
+
+- id: result-ia-senate-2026
+  type: election result (Nov. 3, 2026)
+  claim: U.S. Senate, Iowa: Josh Turek won. Called by AP on election night, Nov. 3, 2026 Unofficial shares: Josh Turek (Democratic) 50.8%; Ashley Hinson (Republican) 46.1%; Thomas Laehn (Libertarian) None%. Also check whether the result has been certified and, if so, the certified shares.
+  date given: 2026-11-03
+  source we cited (may be secondary): https://www.nhpr.org/2026-11-03/democrat-josh-turek-wins-the-senate-seat-in-iowa
+
+- id: result-ks-senate-2026
+  type: election result (Nov. 3, 2026)
+  claim: U.S. Senate, Kansas: Adam Hamilton won. Called by AP on election night, Nov. 3, 2026; one AP-syndicated account says the call came around 10:25 p.m. with about 90% of the vote counted. Unofficial shares: Adam Hamilton (Democratic) 51.18%; Roger Marshall (Republican) 45.79%; David Graham (Libertarian) None%. Also check whether the result has been certified and, if so, the certified shares.
+  date given: 2026-11-03
+  source we cited (may be secondary): https://www.kcur.org/politics-elections-and-government/2026-11-03/hamilton-wins-kansans-elect-democratic-senator-for-the-first-time-in-nearly-a-century
+
+- id: result-me-senate-2026
+  type: election result (Nov. 3, 2026)
+  claim: U.S. Senate, Maine: Troy Jackson won. Called by AP in the early hours of Nov. 4, 2026; Collins conceded later on Nov. 4. Unofficial shares: Troy Jackson (Democratic) 53.8%; Susan Collins (Republican) 46.1%. Also check whether the result has been certified and, if so, the certified shares.
+  date given: 2026-11-03
+  source we cited (may be secondary): https://fairvote.org/initial-results-from-maines-november-2026-rcv-elections/
+
+- id: result-oh-senate-2026
+  type: election result (Nov. 3, 2026)
+  claim: U.S. Senate (special), Ohio: Sherrod Brown won. Called by AP on election night, Nov. 3, 2026; one report puts the projection at 11:11 p.m. ET. Unofficial shares: Sherrod Brown (Democratic) 50.09%; Jon Husted (Republican) 45.07%; Bill Redpath (Libertarian) None%; Gregory Levy (Independent) None%. Also check whether the result has been certified and, if so, the certified shares.
+  date given: 2026-11-03
+  source we cited (may be secondary): https://www.news5cleveland.com/politics/america-votes/democrat-sherrod-brown-defeats-gops-jon-husted-in-ohio-senate-race

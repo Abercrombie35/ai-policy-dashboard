@@ -1,0 +1,114 @@
+You are fact-checking claims for a research dashboard on AI policy. Today is November 29, 2026. Use web browsing and open every page you rely on.
+
+For EACH claim below:
+1. Find the PRIMARY source: the official legislature or government page (bill text, bill status, roll call, press release), the politician's or campaign's own page or post, an official transcript or video, or the official election results page, or for polls the pollster's own release or topline. Use a news report only when no primary source exists, and say so.
+2. Open it and check every key fact: who, what, when (date), numbers, and for bills the CURRENT status as of today.
+3. Do not rely on search snippets, aggregators, AI summaries or Wikipedia. Only cite pages you actually opened. If a page is paywalled or will not open, say so. Never guess.
+
+Verdicts: "verified" (every key fact matches the primary source), "partly-verified" (main point matches, some detail does not or is missing), "contradicted" (a key fact is wrong; give the correct value), "not-found" (no source found).
+
+Reply with ONLY one JSON code block: an array with one object per claim, in the same order, exactly in this shape:
+{"id": "...", "verdict": "verified | partly-verified | contradicted | not-found", "source_type": "official | campaign | transcript | election-office | news | other", "source_url": "https://...", "source_title": "...", "source_date": "YYYY-MM-DD or null", "exact_quote": "up to 40 words copied verbatim from the source that support the verdict", "corrections": [{"field": "e.g. date, status, sponsors, text, vote share", "correct": "...", "evidence": "..."}], "not_confirmed": ["details you could not confirm"], "notes": "one sentence"}
+
+Claims:
+- id: cr-ak-sen-peltola-1
+  type: candidate statement or position
+  claim: Mary Peltola (Democratic), U.S. Senate candidate in Alaska: Newsweek reported that Peltola has emphasized that local communities should have a voice in decisions on data centers and that data centers should pay their own way.
+  date given: 2026-11
+  source we cited (may be secondary): https://newsweek.com/alaska-could-become-more-unwelcoming-data-centers-12741506
+
+- id: cr-ak-sen-sullivan-1
+  type: candidate statement or position
+  claim: Dan Sullivan (Republican), U.S. Senate candidate in Alaska: Sullivan joined Sen. John Cornyn and 11 other senators in introducing the FIGHT China Act, which would have Treasury prohibit or require notice of certain U.S. investments in Chinese technologies, including artificial intelligence and advanced semiconductors.
+  date given: 2025-03-13
+  source we cited (may be secondary): https://www.sullivan.senate.gov/newsroom/press-releases/sullivan-cornyn-and-colleagues-introduce-outbound-investment-legislation-to-counter-china
+
+- id: cr-ak-sen-sullivan-2
+  type: candidate statement or position
+  claim: Dan Sullivan (Republican), U.S. Senate candidate in Alaska: At a Senate Commerce Committee hearing titled 'Winning the AI Race,' Sullivan raised concerns that investment by American companies in Chinese AI could help make China's military more lethal.
+  date given: 2025-05-08
+  source we cited (may be secondary): https://www.tibercreekgroup.com/wp-content/uploads/sites/2/2025/07/5.8-Senate-Commerce_AI.pdf
+
+- id: cr-ak-sen-sullivan-3
+  type: candidate statement or position
+  claim: Dan Sullivan (Republican), U.S. Senate candidate in Alaska: The Senate voted 99-1 to adopt Sen. Marsha Blackburn's amendment removing a 10-year moratorium on state AI regulation from the reconciliation bill; Sen. Thom Tillis cast the only no vote, so Sullivan voted to remove the moratorium.
+  date given: 2025-07-01
+  source we cited (may be secondary): https://www.route-fifty.com/artificial-intelligence/2025/07/senate-overwhelmingly-passes-amendment-removing-state-ai-moratorium/406469
+
+- id: cr-ak-sen-sullivan-4
+  type: candidate statement or position
+  claim: Dan Sullivan (Republican), U.S. Senate candidate in Alaska: In his annual address to the Alaska Legislature, Sullivan listed Air Force data centers on Alaska bases, which would increase demand for natural gas, among recent progress, according to a Must Read Alaska summary. Newsweek separately reported that Sullivan petitioned to bring data centers onto Air Force and joint military installations and, with Gov. Mike Dunleavy, presented Alaska's cold climate and North Slope gas reserves as advantages for attracting AI data centers.
+  date given: 2026-02-18
+  source we cited (may be secondary): https://mustreadalaska.com/sullivan-touts-alaska-comeback-historic-opportunities-in-annual-address-to-legislature
+
+- id: cr-ak-sen-sullivan-5
+  type: candidate statement or position
+  claim: Dan Sullivan (Republican), U.S. Senate candidate in Alaska: Sullivan's office said he authored provisions in the Senate Armed Services Committee's FY2027 defense authorization bill, including one directing the Department of War to set up a strategy and roadmap to reduce local community impacts while private data centers are built on military installations. The committee approved the bill 18-9.
+  date given: 2026-06
+  source we cited (may be secondary): https://www.sullivan.senate.gov/newsroom/press-releases/sullivan-secures-56-provisions-historic-26-billion-for-alaska-in-fy-2027-defense-authorization
+
+- id: cr-fl-gov-donalds-1
+  type: candidate statement or position
+  claim: Byron Donalds (Republican), Governor candidate in Florida: In a Fox Business appearance, Donalds said parents and the state of Florida should lead decisions on regulating AI, and that protecting children and making sure parents know what their children are doing with AI tools is the top priority.
+  date given: 2026-02-17
+  source we cited (may be secondary): https://floridianpress.com/2026/02/byron-donalds-says-parents-florida-should-lead-regulation-of-ai/
+
+- id: cr-fl-gov-donalds-2
+  type: candidate statement or position
+  claim: Byron Donalds (Republican), Governor candidate in Florida: A Florida Phoenix explainer on the stalled state AI Bill of Rights reported that Donalds thinks AI regulation should be left to the federal government, in line with President Trump's executive order on state AI laws. This is the outlet's description, not his own words, and it differs from his remarks in February and the fall.
+  date given: 2026-04-20
+  source we cited (may be secondary): https://floridaphoenix.com/2026/04/20/floridas-ai-bill-of-rights-what-happened-whats-in-it-and-whats-next/
+
+- id: cr-fl-gov-donalds-3
+  type: candidate statement or position
+  claim: Byron Donalds (Republican), Governor candidate in Florida: During the general-election campaign, Donalds called for an AI bill of rights similar to the proposal Gov. Ron DeSantis introduced to protect children and families, and said there are common-sense guardrails around AI that Florida can lead on.
+  date given: 2026-09
+  source we cited (may be secondary): https://www.fox13news.com/news/florida-governor-candidates-clash-over-home-insurance-ai-data-centers
+
+- id: cr-fl-gov-donalds-4
+  type: candidate statement or position
+  claim: Byron Donalds (Republican), Governor candidate in Florida: As a U.S. House member, Donalds introduced H.R. 9777, the Protecting Ratepayers Act, which would require hyperscale AI data centers to supply their own power generation and water instead of relying on public utilities, so their costs do not raise utility bills.
+  date given: 2026-07-20
+  source we cited (may be secondary): https://www.govinfo.gov/app/details/BILLS-119hr9777ih
+
+- id: cr-fl-gov-donalds-5
+  type: candidate statement or position
+  claim: Byron Donalds (Republican), Governor candidate in Florida: Donalds said he opposes a statewide moratorium on data centers but favors slowing construction of new ones, and that decisions on where data centers are built belong to local governments, with safeguards for water supplies, electric customers and neighborhoods.
+  date given: 2026-07-24
+  source we cited (may be secondary): https://www.wusf.org/politics-issues/2026-07-24/byron-donalds-opposes-statewide-moratorium-data-centers
+
+- id: cr-fl-gov-jolly-1
+  type: candidate statement or position
+  claim: David Jolly (Democratic), Governor candidate in Florida: Jolly said that if elected he would impose a one-year moratorium on data center construction to study environmental, health and economic effects, citing a lack of environmental and labor protections and privacy and safety concerns.
+  date given: 2026-07-21
+  source we cited (may be secondary): https://davidjolly.com/david-jolly-calls-for-halt-on-construction-of-data-centers/
+
+- id: cr-fl-gov-jolly-2
+  type: candidate statement or position
+  claim: David Jolly (Democratic), Governor candidate in Florida: Jolly said a complete ban on data centers in Florida should be "on the table," and argued data centers depress nearby home values.
+  date given: 2026-09-18
+  source we cited (may be secondary): https://floridaphoenix.com/2026/09/18/david-jolly-a-complete-ban-on-data-centers-in-florida-should-be-on-the-table/
+
+- id: cr-fl-gov-jolly-3
+  type: candidate statement or position
+  claim: David Jolly (Democratic), Governor candidate in Florida: Jolly credited Gov. DeSantis for examining AI's effect on children, saying that until it is known AI cannot convince a young person to self-harm, "we need to pump the brakes." Reports say he has raised concerns about chatbots' effects on teenagers.
+  date given: 2026-07-22
+  source we cited (may be secondary): https://floridianpress.com/2026/07/david-jolly-details-moratorium-on-data-centers-attacks-donalds-on-issue/
+
+- id: cr-fl-gov-jolly-4
+  type: candidate statement or position
+  claim: David Jolly (Democratic), Governor candidate in Florida: In a sit-down interview on AI and data centers, Jolly focused on protecting families and children and said AI should not replace teachers; he did not detail what regulations he would pursue.
+  date given: 2026-10-06
+  source we cited (may be secondary): https://www.news4jax.com/news/politics/2026/10/06/jolly-vs-donalds-where-floridas-governor-candidates-stand-on-ai-data-centers-and-amendment-3/
+
+- id: cr-fl-sen-moody-1
+  type: candidate statement or position
+  claim: Ashley Moody (Republican), U.S. Senate (special) candidate in Florida: As Florida attorney general, Moody joined a bipartisan coalition of 54 state and territorial attorneys general in a Sept. 5, 2023 letter asking Congress to create an expert commission on AI-enabled child exploitation and to expand child sexual abuse material laws to cover AI-generated material, including deepfakes.
+  date given: 2023-09
+  source we cited (may be secondary): https://myfloridalegal.com/node/26608
+
+- id: cr-fl-sen-moody-2
+  type: candidate statement or position
+  claim: Ashley Moody (Republican), U.S. Senate (special) candidate in Florida: The Senate voted 99-1 to strip a proposed 10-year moratorium on state AI laws from the budget reconciliation bill; Sen. Thom Tillis was the only senator voting no, which means Moody voted to remove the moratorium.
+  date given: 2025-07-01
+  source we cited (may be secondary): https://www.time.com/7299044/senators-reject-10-year-ban-on-state-level-ai-regulation-in-blow-to-big-tech/

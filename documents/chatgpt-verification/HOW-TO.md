@@ -13,6 +13,11 @@ Files (in this folder):
   data centers, Gallup and Pew by party). For polls, the primary source is the pollster's own release or topline.
 - batch-14.txt: the 25 bills added on Nov. 26 from the IAPP, NCSL and MultiState trackers (Michigan, Texas,
   Connecticut, California and federal).
+- batch-15.txt ... batch-19.txt (written Nov. 29 by `python3 tools/make_chatgpt_batches.py .`): the 85 claims
+  added with Florida and the five new Senate races (Kansas, Maine, Ohio, Iowa, Alaska), none yet checked against a
+  primary source. 15-17: the 50 candidate records; 18: the 12 Florida and federal bills and actions with the 7 new
+  election results; 19: the 16 new polls. Re-run the script at any time to write the next batches for whatever is
+  still unchecked.
 
 Steps:
 1. In ChatGPT, use a model with web search turned on (Search, or Deep research for the hardest batches).
@@ -68,3 +73,8 @@ from the state election office only. Paste its JSON reply back to Claude; it is 
 Run it again after each state certifies: Michigan certified on Nov. 23, 2026; Connecticut completed its canvass on
 Nov. 25 (statement of vote early 2027); California certifies by Dec. 11; the Texas Legislature canvasses the
 governor's race in January 2027. The Methodology page shows where each race stands.
+| 15 | 17 | to send | Candidate records: Alaska and Florida |
+| 16 | 17 | to send | Candidate records: Florida, Iowa, Kansas, Maine |
+| 17 | 16 | to send | Candidate records: Maine and Ohio |
+| 18 | 19 | to send | Florida and federal bills and actions, and the seven new election results (with certification) |
+| 19 | 16 | to send | Polls in Florida, Iowa, Kansas, Maine and Ohio |

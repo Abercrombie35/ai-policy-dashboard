@@ -1,0 +1,114 @@
+You are fact-checking claims for a research dashboard on AI policy. Today is November 29, 2026. Use web browsing and open every page you rely on.
+
+For EACH claim below:
+1. Find the PRIMARY source: the official legislature or government page (bill text, bill status, roll call, press release), the politician's or campaign's own page or post, an official transcript or video, or the official election results page, or for polls the pollster's own release or topline. Use a news report only when no primary source exists, and say so.
+2. Open it and check every key fact: who, what, when (date), numbers, and for bills the CURRENT status as of today.
+3. Do not rely on search snippets, aggregators, AI summaries or Wikipedia. Only cite pages you actually opened. If a page is paywalled or will not open, say so. Never guess.
+
+Verdicts: "verified" (every key fact matches the primary source), "partly-verified" (main point matches, some detail does not or is missing), "contradicted" (a key fact is wrong; give the correct value), "not-found" (no source found).
+
+Reply with ONLY one JSON code block: an array with one object per claim, in the same order, exactly in this shape:
+{"id": "...", "verdict": "verified | partly-verified | contradicted | not-found", "source_type": "official | campaign | transcript | election-office | news | other", "source_url": "https://...", "source_title": "...", "source_date": "YYYY-MM-DD or null", "exact_quote": "up to 40 words copied verbatim from the source that support the verdict", "corrections": [{"field": "e.g. date, status, sponsors, text, vote share", "correct": "...", "evidence": "..."}], "not_confirmed": ["details you could not confirm"], "notes": "one sentence"}
+
+Claims:
+- id: cr-fl-sen-moody-3
+  type: candidate statement or position
+  claim: Ashley Moody (Republican), U.S. Senate (special) candidate in Florida: Moody has said consumers should not be left paying the costs associated with data centers, that environmental protections and local input are important, and that decisions about data centers belong to communities and states.
+  date given: 2026-10
+  source we cited (may be secondary): https://insideclimatenews.org/news/27102026/florida-senate-race-data-centers-power-bills-hurricanes/
+
+- id: cr-fl-sen-nixon-1
+  type: candidate statement or position
+  claim: Angie Nixon (Democratic), U.S. Senate (special) candidate in Florida: Nixon called for a moratorium on new data centers until more research is done and federal safeguards exist, telling Inside Climate News "There needs to be a moratorium" and "You cannot build any more data centers"; she also wants communities to receive economic benefits where data centers are built.
+  date given: 2026-10
+  source we cited (may be secondary): https://insideclimatenews.org/news/27102026/florida-senate-race-data-centers-power-bills-hurricanes/
+
+- id: cr-fl-sen-nixon-2
+  type: candidate statement or position
+  claim: Angie Nixon (Democratic), U.S. Senate (special) candidate in Florida: Nixon said she is not opposed to AI or technological innovation but wants tougher guardrails around privacy, employment and the construction of data centers.
+  date given: 2026-09
+  source we cited (may be secondary): https://www.newsweek.com/angie-nixon-ashley-moody-trump-florida-data-center-mar-a-lago-12490702
+
+- id: cr-ia-sen-hinson-1
+  type: candidate statement or position
+  claim: Ashley Hinson (Republican), U.S. Senate candidate in Iowa: In an op-ed, Hinson argued that Washington's AI decisions will shape the world children grow up in, said AI risks should be scrutinized as carefully as its benefits are celebrated, and questioned whether current export controls go far enough to keep advanced AI chips away from China. She called for smart policy, strong enforcement and a ready workforce.
+  date given: 2026-03-20
+  source we cited (may be secondary): https://ashleyhinson.com/op-ed-rep-ashley-hinson-congress-needs-to-ensure-that-the-ai-future-belongs-to-our-kids-not-to-beijing
+
+- id: cr-ks-sen-hamilton-1
+  type: candidate statement or position
+  claim: Adam Hamilton (Democratic), U.S. Senate candidate in Kansas: Hamilton said local communities, not the state, should decide on data centers: "the heart of the data center debate is who decides, and that ought to be the local community." He said he does not favor a statewide policy on data center siting or permitting in Kansas.
+  date given: 2026-10-16
+  source we cited (may be secondary): https://www.kcur.org/politics-elections-and-government/2026-10-16/marshall-hamilton-everyday-issues
+
+- id: cr-ks-sen-hamilton-2
+  type: candidate statement or position
+  claim: Adam Hamilton (Democratic), U.S. Senate candidate in Kansas: Hamilton committed to making data centers pay for their own energy. In a voter-guide answer he said a data center's water use cannot come at the expense of drinking water or farm irrigation, or show up as higher bills for neighbors.
+  date given: 2026-10-16
+  source we cited (may be secondary): https://www.kcur.org/politics-elections-and-government/2026-10-16/marshall-hamilton-everyday-issues
+
+- id: cr-ks-sen-marshall-1
+  type: candidate statement or position
+  claim: Roger Marshall (Republican), U.S. Senate candidate in Kansas: At a Semafor event, Marshall said he supports the local data center moratoriums adopted by several dozen Kansas counties and that such decisions belong at the local level. He did not endorse a statewide moratorium like New York's but left open congressional action on national-security aspects of AI infrastructure.
+  date given: 2026-07-22
+  source we cited (may be secondary): https://semafor.com/article/07/22/2026/republican-senator-roger-marshall-rails-against-ai-data-centers
+
+- id: cr-ks-sen-marshall-2
+  type: candidate statement or position
+  claim: Roger Marshall (Republican), U.S. Senate candidate in Kansas: Marshall said he opposes tax incentives for data centers, citing strain on local water and electricity supplies and the small number of permanent jobs they create.
+  date given: 2026-07-22
+  source we cited (may be secondary): https://semafor.com/article/07/22/2026/republican-senator-roger-marshall-rails-against-ai-data-centers
+
+- id: cr-ks-sen-marshall-3
+  type: candidate statement or position
+  claim: Roger Marshall (Republican), U.S. Senate candidate in Kansas: Marshall said Kansans are "on fire" over data centers and called for keeping the U.S. ahead of China on AI while setting guardrails on the facilities.
+  date given: 2026-10-16
+  source we cited (may be secondary): https://www.kcur.org/politics-elections-and-government/2026-10-16/marshall-hamilton-everyday-issues
+
+- id: cr-ks-sen-marshall-4
+  type: candidate statement or position
+  claim: Roger Marshall (Republican), U.S. Senate candidate in Kansas: Marshall and Sen. Lisa Blunt Rochester (D-Del.) introduced the RESULTS Act, which would fund state education and workforce data systems so states can track and respond to job shifts from AI and other technologies.
+  date given: 2026-07-29
+  source we cited (may be secondary): https://www.marshall.senate.gov/newsroom/press-releases/senator-marshall-introduces-bill-to-modernize-workforce-data
+
+- id: cr-ks-sen-marshall-5
+  type: candidate statement or position
+  claim: Roger Marshall (Republican), U.S. Senate candidate in Kansas: Marshall voted for cloture on the House-passed Ratepayer Protection Act (H.R. 9340), which would have state utility regulators consider standards making data centers and other large users pay for grid upgrades. The motion failed 57-43. His vote is inferred from the tally (all Republicans voted yes) rather than seen by name.
+  date given: 2026-09-30
+  source we cited (may be secondary): https://rollcall.com/2026/09/30/voluntary-ratepayer-protection-bill-blocked-in-senate-again/
+
+- id: cr-ks-sen-marshall-6
+  type: candidate statement or position
+  claim: Roger Marshall (Republican), U.S. Senate candidate in Kansas: Marshall voted for the Blackburn-Cantwell amendment that removed a 10-year moratorium on state AI laws from the budget reconciliation bill. The amendment passed 99-1, with Sen. Thom Tillis the only no vote.
+  date given: 2025-07-01
+  source we cited (may be secondary): https://www.commerce.senate.gov/2025/7/senate-strikes-ai-moratorium-from-budget-reconciliation-bill-in-overwhelming-99-1-vote/
+
+- id: cr-me-sen-collins-1
+  type: candidate statement or position
+  claim: Susan Collins (Republican), U.S. Senate candidate in Maine: Collins cosponsored, with Sens. Marsha Blackburn, Maria Cantwell and Ed Markey, the amendment that removed a 10-year moratorium on state AI laws from the budget reconciliation bill. It passed 99-1.
+  date given: 2025-07-01
+  source we cited (may be secondary): https://www.route-fifty.com/artificial-intelligence/2025/07/senate-overwhelmingly-passes-amendment-removing-state-ai-moratorium/406469
+
+- id: cr-me-sen-collins-2
+  type: candidate statement or position
+  claim: Susan Collins (Republican), U.S. Senate candidate in Maine: Collins voted for the Ratepayer Protection Act, which would have state utility regulators consider standards making data centers pay for grid upgrades; the Senate motion failed 57-43. The American Prospect reports she also cosponsored the Senate bill.
+  date given: 2026-09-30
+  source we cited (may be secondary): https://newsweek.com/susan-collins-vs-troy-jackson-on-ai-data-centers-amid-maine-voters-fears-12621762
+
+- id: cr-me-sen-collins-3
+  type: candidate statement or position
+  claim: Susan Collins (Republican), U.S. Senate candidate in Maine: In a debate Collins said Maine families and small businesses "are already paying some of the highest electricity costs in the nation" and cited the Ratepayer Protection Act. She has said data centers should be judged case by case, and at a forum she and Jackson agreed the facilities must not affect water use or raise electricity rates, with local agreements key.
+  date given: 2026-10
+  source we cited (may be secondary): https://newsweek.com/susan-collins-vs-troy-jackson-on-ai-data-centers-amid-maine-voters-fears-12621762
+
+- id: cr-me-sen-collins-4
+  type: candidate statement or position
+  claim: Susan Collins (Republican), U.S. Senate candidate in Maine: Collins backs efforts to keep the U.S. ahead of China on AI and points to bipartisan work on AI scams and deceptive AI in elections; her campaign said it had not used AI in her re-election bid.
+  date given: 2026-09-16
+  source we cited (may be secondary): https://www.bangordailynews.com/2026/09/16/politics/elections/maine-politicians-responding-to-ai-warnings-joam40zk0w/
+
+- id: cr-me-sen-collins-5
+  type: candidate statement or position
+  claim: Susan Collins (Republican), U.S. Senate candidate in Maine: Collins joined Sens. Amy Klobuchar, Josh Hawley and Chris Coons in introducing the Protect Elections from Deceptive AI Act, which would bar materially deceptive AI-generated content depicting federal candidates in political ads.
+  date given: 2023-09
+  source we cited (may be secondary): https://www.collins.senate.gov/newsroom/senator-collins-bipartisan-group-introduce-bill-to-ban-deceptive-ai-generated-content-in-elections
