@@ -1,16 +1,13 @@
 import React from 'react';
 import { senateSelection, raceById } from '../lib/data';
+import { Cite } from '../lib/references';
 
 const STATUS = { tracked: 'Tracked', next: 'Next to add', later: 'To add later' };
 const partyShort = (p) => (p ? p[0] : '');
 
 function Src({ source }) {
   if (!source?.url) return null;
-  return (
-    <a href={source.url} target="_blank" rel="noopener noreferrer" title={source.title}>
-      source
-    </a>
-  );
+  return <Cite source={source} />;
 }
 
 // The 2026 Senate sample (AIPD-102): the published criteria, the races they

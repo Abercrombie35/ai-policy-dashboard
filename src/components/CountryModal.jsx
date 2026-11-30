@@ -1,4 +1,5 @@
 import React, { useEffect, useRef } from 'react';
+import { ReferencesProvider, ReferenceList } from '../lib/references';
 import ErrorBoundary from './ErrorBoundary';
 import { countryName, europeGeo, electionsForCountry, internationalNextSteps, internationalNote, racesForCountry } from '../lib/data';
 import { RaceCard } from './StateView';
@@ -99,7 +100,10 @@ function CountryModal({ code, onClose }) {
       <div className="state-modal-content" role="dialog" aria-modal="true" aria-label={countryName(code)} tabIndex={-1} ref={ref} onClick={(e) => e.stopPropagation()}>
         <button type="button" className="modal-close" onClick={onClose} aria-label="Close">×</button>
         <ErrorBoundary resetKey={code}>
-          <CountryView code={code} onClose={onClose} />
+          <ReferencesProvider key={code} idPrefix={`ref-country-${code}`}>
+            <CountryView code={code} onClose={onClose} />
+            <ReferenceList />
+          </ReferencesProvider>
         </ErrorBoundary>
       </div>
     </div>

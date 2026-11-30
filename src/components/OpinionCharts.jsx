@@ -2,6 +2,7 @@ import React from 'react';
 import { pollsForRace, pollsForPlace, placeOf, publicOpinion, voterPriorities, races, isVerified } from '../lib/data';
 import { useDrafts } from '../lib/drafts';
 import { CheckNote, SourceList, makeSourceIndex } from './PolicyBox';
+import { Cite } from '../lib/references';
 import '../styles/OpinionCharts.css';
 
 // Charts follow one method: the job decides the form. Voter priorities are
@@ -91,7 +92,7 @@ export function IssueRankChart({ poll, refNum, refPrefix, compact = false }) {
       <figcaption>
         <span className="chart-title">
           What mattered most to voters{compact ? '' : `: ${place}`}
-          {refNum && <sup className="policy-ref"><a href={`#${refPrefix}-${refNum}`}>[{refNum}]</a></sup>}
+          <Cite record={poll} />
         </span>
         {!compact && <span className="chart-question">“{poll.question}”</span>}
         <span className="chart-meta">{pollMeta(poll)}</span>
@@ -140,7 +141,7 @@ function AiQuestionPolls({ polls, index, refPrefix }) {
           <figcaption>
             <span className="chart-question">
               “{p.question}”
-              <sup className="policy-ref"><a href={`#${refPrefix}-${index.numberOf(p)}`}>[{index.numberOf(p)}]</a></sup>
+              <Cite record={p} />
             </span>
             <span className="chart-meta">{pollMeta(p)}</span>
           </figcaption>
@@ -313,7 +314,7 @@ export function PartyOpinion() {
             <figcaption>
               <span className="chart-title">
                 {f.measure}
-                <sup className="policy-ref"><a href={`#${refPrefix}-${index.numberOf(f)}`}>[{index.numberOf(f)}]</a></sup>
+                <Cite record={f} />
               </span>
               <span className="chart-meta">
                 {f.org === 'Pew' ? 'Pew Research Center' : 'Gallup'}

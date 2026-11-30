@@ -1,4 +1,5 @@
 import React, { useCallback, useState } from 'react';
+import { ReferencesProvider, ReferenceList } from './lib/references';
 import USMap from './components/USMap';
 import StateModal from './components/StateModal';
 import RaceModal from './components/RaceModal';
@@ -222,7 +223,13 @@ function App() {
       )}
 
       <main>
-        <ErrorBoundary resetKey={`${page}/${params.join('/')}`}>{content}</ErrorBoundary>
+        <ErrorBoundary resetKey={`${page}/${params.join('/')}`}>
+          {/* One numbered reference list per page, at the bottom (pop-ups have their own). */}
+          <ReferencesProvider key={page === 'person' ? `person/${params[0]}` : page} idPrefix="ref">
+            {content}
+            <ReferenceList />
+          </ReferencesProvider>
+        </ErrorBoundary>
       </main>
 
       <footer className="site-footer">

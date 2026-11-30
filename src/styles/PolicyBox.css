@@ -99,3 +99,11 @@
 .tracker-coverage .tracker-count { font-size: 0.84rem; line-height: 1.45; }
 .tracker-coverage .tracker-terms { margin-top: 10px; font-size: 0.84rem; }
 .tracker-coverage .tracker-terms li { margin: 6px 0; line-height: 1.5; }
+
+/* One numbered reference list at the bottom of each page and pop-up (lib/references.jsx). */
+.reference-list { margin: 32px 0 8px; padding-top: 14px; border-top: 1px solid var(--research-rule, #d6ddd7); }
+.reference-list h3 { margin: 0 0 8px; font-size: 1rem; }
+.reference-list .source-list { font-size: 0.8rem; line-height: 1.5; }
+.reference-list .source-list li { overflow-wrap: anywhere; scroll-margin-top: 80px; }
+.reference-list .source-list li.ref-flash { background: rgba(250, 204, 21, 0.22); transition: background 0.3s; }
+.result-sources { font-size: 0.8rem; }

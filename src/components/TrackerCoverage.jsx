@@ -1,7 +1,7 @@
 import React from 'react';
 import { trackers, usBills, jurisdictionLabel, filterDrafts, domainsOf } from '../lib/data';
 import { useDrafts } from '../lib/drafts';
-import { SourceList } from './PolicyBox';
+import { Cite } from '../lib/references';
 
 // "ALL" holds the trackers' national totals across the states.
 const JURISDICTIONS = ['ALL', 'US', 'CA', 'CT', 'MI', 'TX'];
@@ -69,7 +69,7 @@ function TrackerCoverage() {
                           counts.map((c) => (
                             <div key={`${c.measure}-${c.year}`} className="tracker-count">
                               {c.prefix ? `${c.prefix} ` : ''}<strong>{c.count.toLocaleString('en-US')}</strong> {c.measure}, {c.year}
-                              <sup className="policy-ref"><a href={`#${refPrefix}-${ref(c.source)}`}>[{ref(c.source)}]</a></sup>
+                              <Cite source={c.source} />
                               {c.status === 'single-source' && <span className="check-inline" title="Found in one report only">Partly verified</span>}
                             </div>
                           ))
@@ -83,7 +83,6 @@ function TrackerCoverage() {
           </tbody>
         </table>
       </div>
-      <SourceList index={{ list, numberOf: () => null }} refPrefix={refPrefix} />
       <details className="tracker-terms">
         <summary>Terms of use and how the trackers are used here</summary>
         <ul>
@@ -92,8 +91,8 @@ function TrackerCoverage() {
             return (
               <li key={id}>
                 <strong>{t.name}</strong>: {t.terms.summary}{' '}
-                <a href={t.terms.url} target="_blank" rel="noopener noreferrer">Terms</a>
-                {t.url && <> · <a href={t.url} target="_blank" rel="noopener noreferrer">Tracker</a></>}
+                terms of use<Cite source={{ title: `${t.name}: terms of use`, url: t.terms.url }} />
+                {t.url && <> · tracker<Cite source={{ title: `${t.name}: tracker`, url: t.url }} /></>}
               </li>
             );
           })}
