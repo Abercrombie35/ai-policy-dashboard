@@ -1,6 +1,6 @@
 {
-  "version": "1.0-rc1",
-  "status": "Release candidate for version 1.0 (Nov. 27, 2026): the scheme as used across Michigan, Texas, Connecticut, California and France. It is frozen as 1.0 after human review of the AI-drafted coding (AIPD-202) and the inter-coder reliability test (AIPD-203). Changes since the pilot draft are listed in documents/codebook/CHANGELOG.md.",
+  "version": "1.0",
+  "status": "Version 1.0 (Nov. 30, 2026), frozen: the scheme used for every record in the dataset, with the decision rules in documents/coding-review/coding-guide.md (revision rc2). Frozen after the coding check (AIPD-202: blind AI recode and AI adjudication; no person reviewed the codes) and the reliability test (AIPD-203: Krippendorff's alpha 0.90 to 1.0 on every dimension in round 2, between AI coders). Any later change is a new version, listed in documents/codebook/CHANGELOG.md.",
   "dimensions": [
     {
       "id": "regulatoryOrientation",
@@ -703,6 +703,11 @@
       "version": "1.0-rc1",
       "date": "2026-11-27",
       "summary": "Added certification statuses; release candidate for 1.0, to be frozen after AIPD-202 and AIPD-203."
+    },
+    {
+      "version": "1.0",
+      "date": "2026-11-30",
+      "summary": "Frozen as 1.0 with coding guide rc2: decision rules for regulatory orientation and evidence type tightened after round 1 of the reliability test; \"federal\" means the national government in any country; categories follow the record's policy area."
     }
   ]
 }

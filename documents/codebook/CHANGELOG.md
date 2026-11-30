@@ -3,6 +3,14 @@
 The codebook is `src/data/codebook.json`. The Methodology page shows it, and the dataset downloads include it. Every
 record's coding uses the version listed here. The validator rejects any value that is not in the codebook.
 
+## 1.0 (2026-11-30): frozen
+
+Version 1.0 is the scheme every record in the dataset uses: the dimensions, categories, policy questions and policy
+areas in `src/data/codebook.json`, applied with the decision rules in `documents/coding-review/coding-guide.md`
+(revision rc2, below). It was frozen after the coding check (AIPD-202) and the reliability test (AIPD-203). The
+optional ChatGPT cross-check on the 20% sample, if run, is reported against 1.0 as an additional robustness check and
+does not change the version unless it leads to a rule change. Any change from here is a new version.
+
 ## Coding guide rc2 (2026-11-29)
 
 - New `documents/coding-review/coding-guide.md`: decision rules for every dimension (the codebook itself lists
