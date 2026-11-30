@@ -1,10 +1,16 @@
 CERTIFIED 2026 ELECTION RESULTS — paste everything below into ChatGPT (with web browsing on), then paste its JSON reply back to Claude.
 
-You are checking certified results of the Nov. 3, 2026 U.S. general election for a research dashboard. For each race listed, find the OFFICIAL certified results, or the official canvass results, published by the state election authority:
-- Michigan: Michigan Department of State / Board of State Canvassers (mielections.us, michigan.gov/sos)
-- Texas: Texas Secretary of State (sos.state.tx.us, electionresults.sos.state.tx.us)
-- Connecticut: Connecticut Secretary of the State (portal.ct.gov/sots, electionhistory.ct.gov)
-- California: California Secretary of State (sos.ca.gov, including the Statement of Vote)
+You are checking certified results of the Nov. 3, 2026 U.S. general election for a research dashboard. Today is November 30, 2026. For each race listed, find the OFFICIAL certified results, or the official canvass results, published by the state election authority:
+- Alaska Division of Elections (elections.alaska.gov)
+- California Secretary of State, including the Statement of Vote (sos.ca.gov)
+- Connecticut Secretary of the State (portal.ct.gov/sots, electionhistory.ct.gov)
+- Florida Department of State, Division of Elections, and the Elections Canvassing Commission (dos.fl.gov, floridaelectionwatch.gov)
+- Iowa Secretary of State and the State Board of Canvassers (sos.iowa.gov)
+- Kansas Secretary of State and the State Board of Canvassers (sos.ks.gov)
+- Maine Secretary of State, Bureau of Corporations, Elections and Commissions (maine.gov/sos)
+- Michigan Department of State / Board of State Canvassers (mielections.us, michigan.gov/sos)
+- Ohio Secretary of State (ohiosos.gov)
+- Texas Secretary of State (sos.state.tx.us, results.texas-election.com); the Legislature canvasses the governor's race
 
 Rules:
 1. Use only the state's official source for the vote figures. News reports and AP counts do not count, even if they say "certified".
@@ -16,12 +22,19 @@ Rules:
 
 Races:
 - result-mi-senate-2026: U.S. Senate, MI (2026-11-03). Candidates on our list: Abdul El-Sayed (Democratic), Mike Rogers (Republican), Lydia Christensen (Libertarian). What we know: certified, Michigan Board of State Canvassers, 2026-11-23.
-- result-tx-senate-2026: U.S. Senate, TX (2026-11-03). Candidates on our list: James Talarico (Democratic), Ken Paxton (Republican), Ted Brown (Libertarian). What we know: pending.
+- result-tx-senate-2026: U.S. Senate, TX (2026-11-03). Candidates on our list: James Talarico (Democratic), Ken Paxton (Republican), Ted Brown (Libertarian). What we know: pending. Note: The date of the Texas state canvass for this race has not been confirmed.
 - result-mi-governor-2026: Governor, MI (2026-11-03). Candidates on our list: Jocelyn Benson (Democratic), John James (Republican), Anthony Hudson (Libertarian). What we know: certified, Michigan Board of State Canvassers, 2026-11-23.
-- result-tx-governor-2026: Governor, TX (2026-11-03). Candidates on our list: Gina Hinojosa (Democratic), Greg Abbott (Republican), Pat Dixon (Libertarian). What we know: pending, Texas Legislature, expected January 2027.
-- result-ct-governor-2026: Governor, CT (2026-11-03). Candidates on our list: Ned Lamont (Democratic), Ryan Fazio (Republican). What we know: canvass-complete, Connecticut Secretary of the State, 2026-11-25, expected early 2027.
-- result-ct-house-04-2026: U.S. House (CT-4), CT (2026-11-03). Candidates on our list: Jim Himes (Democratic), Michael Goldstein (Republican), Benjamin Wesley (Independent Party). What we know: canvass-complete, Connecticut Secretary of the State, 2026-11-25, expected early 2027.
+- result-tx-governor-2026: Governor, TX (2026-11-03). Candidates on our list: Gina Hinojosa (Democratic), Greg Abbott (Republican), Pat Dixon (Libertarian). What we know: pending, Texas Legislature, expected January 2027. Note: The incoming Legislature canvasses the governor's race when it meets in January.
+- result-ct-governor-2026: Governor, CT (2026-11-03). Candidates on our list: Ned Lamont (Democratic), Ryan Fazio (Republican). What we know: canvass-complete, Connecticut Secretary of the State, 2026-11-25, expected early 2027. Note: The official statement of vote, with certified totals, is due in early 2027.
+- result-ct-house-04-2026: U.S. House (CT-4), CT (2026-11-03). Candidates on our list: Jim Himes (Democratic), Michael Goldstein (Republican), Benjamin Wesley (Independent Party). What we know: canvass-complete, Connecticut Secretary of the State, 2026-11-25, expected early 2027. Note: The official statement of vote, with certified totals, is due in early 2027.
 - result-ca-governor-2026: Governor, CA (2026-11-03). Candidates on our list: Xavier Becerra (Democratic), Steve Hilton (Republican). What we know: pending, California Secretary of State, expected 2026-12-11.
+- result-fl-governor-2026: Governor, FL (2026-11-03). Candidates on our list: Byron Donalds (Republican), David Jolly (Democratic). What we know: pending. Note: The Elections Canvassing Commission was due to certify the results on Nov. 17, 2026; no report confirming that it did so was found.
+- result-fl-senate-2026: U.S. Senate (special), FL (2026-11-03). Candidates on our list: Ashley Moody (Republican), Angie Nixon (Democratic). What we know: pending. Note: The Elections Canvassing Commission was due to certify the results on Nov. 17, 2026; no report confirming that it did so was found.
+- result-ks-senate-2026: U.S. Senate, KS (2026-11-03). Candidates on our list: Adam Hamilton (Democratic), Roger Marshall (Republican), David Graham (Libertarian). What we know: pending, Kansas State Board of Canvassers. Note: The State Board of Canvassers has not yet certified; in 2024 it certified in early December.
+- result-me-senate-2026: U.S. Senate, ME (2026-11-03). Candidates on our list: Troy Jackson (Democratic), Susan Collins (Republican). What we know: pending, Maine Secretary of State (tabulation, submitted to the Governor). Note: No state tabulation or certification was found as of Nov. 27, 2026.
+- result-oh-senate-2026: U.S. Senate (special), OH (2026-11-03). Candidates on our list: Sherrod Brown (Democratic), Jon Husted (Republican), Bill Redpath (Libertarian), Gregory Levy (Independent). What we know: pending, Ohio Secretary of State Frank LaRose (after county boards' official canvass). Note: Not yet certified; counties had until Nov. 24, 2026 to finish their official canvass.
+- result-ia-senate-2026: U.S. Senate, IA (2026-11-03). Candidates on our list: Josh Turek (Democratic), Ashley Hinson (Republican), Thomas Laehn (Libertarian). What we know: pending, Iowa State Board of Canvassers. Note: The State Board of Canvassers has not yet certified; it certified on Dec. 1 in 2022 and Dec. 2 in 2024.
+- result-ak-senate-2026: U.S. Senate, AK (2026-11-03). Candidates on our list: Mary Peltola (Democratic), Dan Sullivan (Republican), Gerald Heikes (Republican), Dan J. Sullivan (No Party Affiliation). What we know: pending, Director of the Alaska Division of Elections. Note: The Division of Elections targeted Nov. 25, 2026 for certification; it was not confirmed as of Nov. 27. Peltola won a first-round majority, so no ranked-choice count was needed.
 
 Reply with JSON only, one object per race, in this format:
 [

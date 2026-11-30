@@ -390,8 +390,8 @@ function MethodsView() {
         <p>
           A <a href={APPENDIX} target="_blank" rel="noopener noreferrer">methods appendix</a> for reviewers is generated
           from the same data as this page (<code>npm run appendix</code>). It covers the sample, labels, coding scheme,
-          verification counts, certification, party lines, archived sources, reliability results (pending the
-          inter-coder test) and the project's limitations.
+          verification counts, certification, party lines, archived sources, the coding check and its reliability results
+          (Krippendorff's alpha, two rounds) and the project's limitations.
         </p>
       </section>
 

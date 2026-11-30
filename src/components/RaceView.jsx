@@ -1,4 +1,5 @@
 import React from 'react';
+import { Cite } from '../lib/references';
 import CandidateComparison from './CandidateComparison';
 import ItemCard, { HiddenDraftsNotice } from './ItemCard';
 import ElectionResult from './ElectionResult';
@@ -16,8 +17,8 @@ const SEAT_LABELS = { open: 'Open seat', incumbent: 'Incumbent running', 'to-ver
 const longDate = (iso) =>
   new Date(`${iso}T12:00:00Z`).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 
-// Sourced background on a race abroad (dates, who can run), numbered like
-// the sources under policy boxes.
+// Sourced background on a race abroad (dates, who can run), cited in the
+// page's reference list.
 function ContextNotes({ race }) {
   const notes = race.contextNotes || [];
   if (notes.length === 0) return null;
@@ -27,19 +28,11 @@ function ContextNotes({ race }) {
         {notes.map((n, i) => (
           <li key={n.source.url}>
             {n.text}{' '}
-            <sup className="policy-ref"><a href={`#ctx-${race.id}-${i + 1}`} onClick={(e) => { e.preventDefault(); document.getElementById(`ctx-${race.id}-${i + 1}`)?.scrollIntoView({ block: 'center' }); }}>[{i + 1}]</a></sup>
+            <Cite source={n.source} />
             <CheckNote id={`${race.id}#context${i}`} className="check-inline" />
           </li>
         ))}
       </ul>
-      <ol className="source-list">
-        {notes.map((n, i) => (
-          <li key={n.source.url} id={`ctx-${race.id}-${i + 1}`}>
-            <span className="src-n">[{i + 1}]</span>{' '}
-            <a href={n.source.url} target="_blank" rel="noopener noreferrer">{n.source.title}</a>
-          </li>
-        ))}
-      </ol>
     </section>
   );
 }

@@ -3,6 +3,7 @@ import { stanceLabel, tracks, confidenceLevels, stateName, blocs, BLOC_IDS } fro
 import { STATUS, deviationCell, questionsInDomain, partyLine, timeline } from '../lib/analysis';
 import { useDrafts } from '../lib/drafts';
 import { PolicyBox, SourceList, makeSourceIndex, CheckNote } from './PolicyBox';
+import { Cite } from '../lib/references';
 import '../styles/Analysis.css';
 
 const fmtDate = (record) => record.publishedDate || record.dateNote || 'Date unknown';
@@ -24,7 +25,10 @@ export function TrackTag({ track }) {
 function SourceLink({ source }) {
   if (!source?.url) return <span className="missing">No source</span>;
   return (
-    <a href={source.url} target="_blank" rel="noopener noreferrer">{source.title || source.url}</a>
+    <>
+      {source.title || 'source'}
+      <Cite source={source} />
+    </>
   );
 }
 

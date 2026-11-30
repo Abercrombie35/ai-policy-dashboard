@@ -1,7 +1,8 @@
 import React from 'react';
 import { labelInfo, confidenceLevels, dimensions, categoryLabel, isVerified, trackOf, domainsOf, domains, stanceLabel, questionById, categoryById, categoriesOf } from '../lib/data';
 import { TrackTag } from './Analysis';
-import { CheckNote, ArchivedCopy } from './PolicyBox';
+import { CheckNote } from './PolicyBox';
+import { Cite } from '../lib/references';
 import { useDrafts } from '../lib/drafts';
 import '../styles/ItemCard.css';
 
@@ -27,8 +28,8 @@ export function RecordMeta({ record }) {
         <dd>
           {src.url ? (
             <>
-              <a href={src.url} target="_blank" rel="noopener noreferrer">{src.title || src.url}</a>
-              <ArchivedCopy url={src.url} />
+              {src.title || 'Source'}
+              <Cite record={record} />
             </>
           ) : (
             src.title || <span className="missing">None recorded</span>

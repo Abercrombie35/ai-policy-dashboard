@@ -1,4 +1,4 @@
-# Codebook reference (1.0-rc1)
+# Codebook reference (1.0)
 
 Use these ids in the sheets; separate several values with semicolons.
 

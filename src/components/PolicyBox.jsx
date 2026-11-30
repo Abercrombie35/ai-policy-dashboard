@@ -1,6 +1,10 @@
 import React from 'react';
 import { headlineOf, placeOf, billStatuses, trackOf, checkOf, CHECK_RESULTS, trackerName, archiveOf } from '../lib/data';
+import { Cite } from '../lib/references';
 import '../styles/PolicyBox.css';
+
+// Every page and pop-up has a reference list at the bottom, so section lists are off.
+const PAGE_REFERENCES = true;
 
 const tintOf = (party) => {
   if (party === 'Democratic') return 'democratic';
@@ -96,13 +100,7 @@ export function PolicyBox({ record, party, bloc, race, candidate, refNum, refPre
     <article className={`policy-box tint-${tint}`}>
       <p className="policy-headline">
         {headlineOf(record)}
-        {refNum && (
-          <sup className="policy-ref">
-            <a href={`#${refPrefix}-${refNum}`} onClick={(e) => { e.preventDefault(); document.getElementById(`${refPrefix}-${refNum}`)?.scrollIntoView({ block: 'center' }); }} aria-label={`Source ${refNum}`}>
-              [{refNum}]
-            </a>
-          </sup>
-        )}
+        <Cite record={record} />
       </p>
       <p className="policy-who">{whoOf(record, { race, candidate })}</p>
       {details && (
@@ -115,7 +113,8 @@ export function PolicyBox({ record, party, bloc, race, candidate, refNum, refPre
               {record.trackers.map((t, i) => (
                 <React.Fragment key={t.tracker}>
                   {i > 0 && ' · '}
-                  {t.url ? <a href={t.url} target="_blank" rel="noopener noreferrer">{trackerName(t.tracker)}</a> : trackerName(t.tracker)}
+                  {trackerName(t.tracker)}
+                  {t.url && <Cite source={{ title: `${trackerName(t.tracker)} tracker`, url: t.url }} />}
                 </React.Fragment>
               ))}
             </p>
@@ -143,8 +142,10 @@ export function ArchivedCopy({ url }) {
   );
 }
 
+// Sources now go in one numbered list at the bottom of the page (lib/references);
+// the per-section list is kept only for components outside a page.
 export function SourceList({ index, refPrefix }) {
-  if (index.list.length === 0) return null;
+  if (index.list.length === 0 || PAGE_REFERENCES) return null;
   return (
     <ol className="source-list" aria-label="Sources">
       {index.list.map(({ n, source, also, primary }) => (

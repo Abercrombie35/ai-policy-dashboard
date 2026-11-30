@@ -1,4 +1,5 @@
 import React, { useCallback, useEffect, useRef } from 'react';
+import { ReferencesProvider, ReferenceList } from '../lib/references';
 import RaceView from './RaceView';
 import ErrorBoundary from './ErrorBoundary';
 import { placeOf } from '../lib/data';
@@ -84,7 +85,10 @@ function RaceModal({ race }) {
       >
         <button type="button" className="modal-close" onClick={close} aria-label="Close">×</button>
         <ErrorBoundary resetKey={race.id}>
-          <RaceView race={race} onBack={close} />
+          <ReferencesProvider key={race.id} idPrefix={`ref-${race.id}`}>
+            <RaceView race={race} onBack={close} />
+            <ReferenceList />
+          </ReferencesProvider>
         </ErrorBoundary>
       </div>
     </div>

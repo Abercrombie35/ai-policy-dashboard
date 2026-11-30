@@ -1,4 +1,4 @@
-# Coding guide (decision rules; codebook 1.0-rc1, guide revision rc2)
+# Coding guide (decision rules for codebook 1.0; guide revision rc2)
 
 The codebook lists each dimension's categories by label. This guide adds the decision rules a coder (person or model)
 applies to one item: a candidate record (what a candidate said, proposed or did) or a bill (a bill, law or official

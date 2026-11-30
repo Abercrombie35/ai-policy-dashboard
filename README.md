@@ -287,6 +287,9 @@ Key files:
 - src/data/archives.json, documents/archive/: archived copies of cited pages and campaign issue pages (AIPD-101).
   `documents/archive/archive_pages.py` captures them in the Wayback Machine (run on your own computer);
   `tools/import_archives.py` imports the results and rebuilds the list of pages to archive.
+- src/lib/references.jsx: one numbered reference list per page and per pop-up. Sections show only markers such as [3]
+  (`<Cite record={...} />` or `<Cite source={...} />`); the links are listed once, in order of first use, under
+  "References" at the bottom (`<ReferenceList />`). A source cited twice keeps one number.
 - src/components/ItemCard.jsx: the labeled record card used everywhere.
 - src/components/BillCard.jsx: a bill record.
 - src/components/ElectionResult.jsx: the election-result panel and badges, with a table per round for two-round
@@ -307,6 +310,9 @@ Key files:
 - tools/coding_review.py: the coding check (AIPD-202, AIPD-203). By the project owner's decision the AI-drafted codes
   were checked by an independent blind AI recode, AI adjudication of disagreements under documents/coding-review/
   coding-guide.md, and two rounds of Krippendorff's alpha; no person reviewed them. See documents/coding-review/README.md.
+- tools/make_certified_prompt.py: writes documents/chatgpt-verification/certified-results.txt for every race whose
+  certified figures are not yet entered; tools/import_certified.py imports the reply (AIPD-108).
+- tools/usability_summary.py and documents/usability/: the usability and comprehension test kit (AIPD-601).
 - tools/make_chatgpt_batches.py: writes the next ChatGPT verification batches for every claim not yet checked
   against its primary source; tools/import_chatgpt.py imports the replies (AIPD-201, AIPD-212).
 - tools/build-state-paths.mjs: regenerates the map shapes from us-atlas (U.S.

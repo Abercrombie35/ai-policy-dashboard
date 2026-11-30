@@ -1,4 +1,5 @@
 import React, { useEffect, useRef } from 'react';
+import { ReferencesProvider, ReferenceList } from '../lib/references';
 import StateView from './StateView';
 import ErrorBoundary from './ErrorBoundary';
 import { stateName } from '../lib/data';
@@ -39,7 +40,10 @@ function StateModal({ stateAbbr, onClose }) {
       >
         <button type="button" className="modal-close" onClick={onClose} aria-label="Close">×</button>
         <ErrorBoundary resetKey={stateAbbr}>
-          <StateView stateAbbr={stateAbbr} onClose={onClose} />
+          <ReferencesProvider key={stateAbbr} idPrefix={`ref-state-${stateAbbr}`}>
+            <StateView stateAbbr={stateAbbr} onClose={onClose} />
+            <ReferenceList />
+          </ReferencesProvider>
         </ErrorBoundary>
       </div>
     </div>

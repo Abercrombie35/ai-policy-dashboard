@@ -1,5 +1,6 @@
 import React from 'react';
 import { salienceFor, SALIENCE_SIGNALS } from '../lib/salience';
+import { Cite } from '../lib/references';
 import '../styles/Salience.css';
 
 // Four pips, filled for each signal present: a magnitude (0-4), so one hue.
@@ -43,7 +44,7 @@ export function RaceSalience({ race }) {
                 <td>{mark(r.signals.proposal)} {r.proposals.length ? <span className="sig-detail">({r.proposals.length})</span> : null}</td>
                 <td>
                   {mark(r.signals.page)}{' '}
-                  {r.aiPages[0] && <a className="sig-detail" href={r.aiPages[0].url} target="_blank" rel="noopener noreferrer">page</a>}
+                  {r.aiPages[0] && <Cite source={{ title: `${r.candidate.name} campaign: ${r.aiPages[0].title}`, url: r.aiPages[0].url }} />}
                 </td>
                 <td>{mark(r.signals.adDebate)}</td>
               </tr>

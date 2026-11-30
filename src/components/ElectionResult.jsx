@@ -1,6 +1,7 @@
 import React from 'react';
 import { RecordMeta } from './ItemCard';
 import { CheckNote } from './PolicyBox';
+import { Cite } from '../lib/references';
 import { resultForRace, hasHiddenResult, resultLabel, resultStatuses, confidenceLevels, certificationText } from '../lib/data';
 import { useDrafts } from '../lib/drafts';
 import '../styles/ElectionResult.css';
@@ -144,7 +145,8 @@ function ElectionResult({ race }) {
           {result.certification.source?.url && (
             <>
               {' '}
-              <a href={result.certification.source.url} target="_blank" rel="noopener noreferrer">Official notice</a>
+              Official notice
+              <Cite source={result.certification.source} />
             </>
           )}
         </p>
@@ -157,16 +159,9 @@ function ElectionResult({ race }) {
       )}
 
       {sources.length > 1 && (
-        <details className="result-sources">
-          <summary>All sources ({sources.length})</summary>
-          <ul>
-            {sources.map((s) => (
-              <li key={s.url}>
-                <a href={s.url} target="_blank" rel="noopener noreferrer">{s.title || s.url}</a>
-              </li>
-            ))}
-          </ul>
-        </details>
+        <p className="result-sources">
+          All sources ({sources.length}): {sources.map((s) => <Cite key={s.url} source={s} />)}
+        </p>
       )}
     </section>
   );

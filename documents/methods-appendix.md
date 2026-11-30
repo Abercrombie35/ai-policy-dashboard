@@ -1,6 +1,6 @@
 # Methods appendix
 
-Generated from the dashboard's data on 2026-11-29 (site version 2026-11-29.5, codebook 1.0-rc1) by `npm run appendix`. The Methodology page on the site is the readable version of the same definitions; this appendix adds the current counts, the reliability results (when available) and the limitations.
+Generated from the dashboard's data on 2026-11-30 (site version 2026-11-30.1, codebook 1.0) by `npm run appendix`. The Methodology page on the site is the readable version of the same definitions; this appendix adds the current counts, the reliability results (when available) and the limitations.
 
 ## 1. Scope and sample
 
@@ -70,7 +70,7 @@ Two policy areas (Data centers; Everything else in AI) and two tracks (What is s
 
 ## 3. Coding scheme
 
-Codebook 1.0-rc1. Release candidate for version 1.0 (Nov. 27, 2026): the scheme as used across Michigan, Texas, Connecticut, California and France. It is frozen as 1.0 after human review of the AI-drafted coding (AIPD-202) and the inter-coder reliability test (AIPD-203). Changes since the pilot draft are listed in documents/codebook/CHANGELOG.md.
+Codebook 1.0. Version 1.0 (Nov. 30, 2026), frozen: the scheme used for every record in the dataset, with the decision rules in documents/coding-review/coding-guide.md (revision rc2). Frozen after the coding check (AIPD-202: blind AI recode and AI adjudication; no person reviewed the codes) and the reliability test (AIPD-203: Krippendorff's alpha 0.90 to 1.0 on every dimension in round 2, between AI coders). Any later change is a new version, listed in documents/codebook/CHANGELOG.md.
 
 | Dimension | Categories |
 |---|---|

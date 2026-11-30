@@ -19,10 +19,12 @@ Working documents for the project (not part of the website).
   sheets to fill in and `tools/coding_review.py` to import them and compute Krippendorff's alpha (AIPD-202, AIPD-203).
 - `research/`: web-search research for new races (Florida; Kansas, Maine, Ohio, Iowa and Alaska) in the format of
   `research/SCHEMA.md`, with the coding decisions applied by `tools/import_research.py` (AIPD-103, AIPD-109).
-- `codebook/CHANGELOG.md`: codebook changes since the pilot draft; version 1.0-rc1 (AIPD-204).
+- `codebook/CHANGELOG.md`: codebook changes since the pilot draft; frozen as version 1.0 on Nov. 30, 2026 (AIPD-204).
 - `methods-appendix.md`: the methods appendix for reviewers, regenerated with `npm run appendix` (AIPD-504).
 - `backlog/`: the product backlog built from the project proposal, as Scrum stories with acceptance
   criteria, points and priority (Must-Must, Must, Should, Could, Won't). `backlog.csv` imports into Jira,
   Trello or GitHub Projects.
 
 Updated on 2026-11-27.
+- `usability/`: the usability and comprehension test kit (AIPD-601): protocol with eight tasks and five comprehension
+  questions, result templates, and `tools/usability_summary.py` to turn results into findings and backlog items.
