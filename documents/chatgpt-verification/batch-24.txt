@@ -1,0 +1,89 @@
+You are fact-checking claims for a research dashboard on AI policy. Today is November 29, 2026. Use web browsing and open every page you rely on.
+
+For EACH claim below:
+1. Find the PRIMARY source: the official legislature or government page (bill text, bill status, roll call, press release), the politician's or campaign's own page or post, an official transcript or video, or the official election results page, or for polls the pollster's own release or topline. Use a news report only when no primary source exists, and say so.
+2. Open it and check every key fact: who, what, when (date), numbers, and for bills the CURRENT status as of today.
+3. Do not rely on search snippets, aggregators, AI summaries or Wikipedia. Only cite pages you actually opened. If a page is paywalled or will not open, say so. Never guess.
+
+Verdicts: "verified" (every key fact matches the primary source), "partly-verified" (main point matches, some detail does not or is missing), "contradicted" (a key fact is wrong; give the correct value), "not-found" (no source found).
+
+Reply with ONLY one JSON code block: an array with one object per claim, in the same order, exactly in this shape:
+{"id": "...", "verdict": "verified | partly-verified | contradicted | not-found", "source_type": "official | campaign | transcript | election-office | news | other", "source_url": "https://...", "source_title": "...", "source_date": "YYYY-MM-DD or null", "exact_quote": "up to 40 words copied verbatim from the source that support the verdict", "corrections": [{"field": "e.g. date, status, sponsors, text, vote share", "correct": "...", "evidence": "..."}], "not_confirmed": ["details you could not confirm"], "notes": "one sentence"}
+
+Claims:
+- id: fi-2026-ai-act-supervision-amendment
+  type: bill, law or official action
+  claim: Finland HE 270/2026 vp, "Amendments to the Act on the Supervision of Certain AI Systems and section 71 of the Act on the Financial Supervisory Authority" (2026 valtiopäivät). Sponsors: Finnish Government (Orpo cabinet) (KOK-PS-RKP-KD coalition). Status: introduced on 2026-10-22. Submitted to Parliament on 22 Oct. 2026; listed as under deliberation; no committee report found. What it does: Updates Finland's AI supervision law following the EU's AI digital omnibus regulation, including a national notification duty for high-risk AI systems used in critical infrastructure; most changes would apply from 1 Feb. 2027 and the Financial Supervisory Authority changes from 3 May 2027.
+  date given: 2026-10-22
+  source we cited (may be secondary): https://www.edilex.fi/he/20260270
+
+- id: fi-2026-ai-public-authority-advice
+  type: bill, law or official action
+  claim: Finland HE 106/2026 vp, "Amendment to the Act on the Provision of Digital Services allowing AI-generated advice by authorities" (2026 valtiopäivät). Sponsors: Finnish Government (Orpo cabinet) (KOK-PS-RKP-KD coalition). Status: in-committee on 2026-06-04. Submitted to Parliament on 4 June 2026; the Administration Committee has issued report HaVM 25/2026 vp; a final vote was not found. Intended to take effect 1 Jan. 2027. What it does: Would let authorities give automated advice using AI that generates answers in real time from material the authority defines, instead of only pre-written answers, provided data protection and security requirements are met.
+  date given: 2026-06-04
+  source we cited (may be secondary): https://valtioneuvosto.fi/-/10623/viranomaiset-voisivat-jatkossa-antaa-neuvontaa-myos-tekoalyn-avulla
+
+- id: fi-2026-data-centre-new-generation-bill
+  type: bill, law or official action
+  claim: Finland Members' bill (number not found), "Members' bill on electricity conditions for data centres (Vestman)" (2026 valtiopäivät). Sponsors: Heikki Vestman (National Coalition Party (Kok.)). Status: introduced on 2026-06-29. Filed in summer 2026; a 29 June 2026 release said it had over 100 MP signatures, meaning the committee must take it up; later reports said it would go to committee in the autumn. What it does: Would require data centres to cover their annual electricity use with long-term purchase agreements for new generation in Finland and to secure backup or balancing capacity for windless periods.
+  date given: 2026-06-29
+  source we cited (may be secondary): https://www.sttinfo.fi/tiedote/72167903/kokoomuksen-vestmanin-lakialoitteelle-datakeskusten-tiukoista-ehdoista-yli-100-kansanedustajan-tuki?lang=fi
+
+- id: fi-2026-data-centre-register
+  type: bill, law or official action
+  claim: Finland HE 282/2026 vp, "Laki datakeskusrekisteristä (Data Centre Register Act)" (2026 valtiopäivät). Sponsors: Finnish Government (Orpo cabinet) (KOK-PS-RKP-KD coalition). Status: introduced. Draft was on public consultation 3 Sept.-2 Oct. 2026; the bill was then submitted to Parliament (exact date not found); proposed entry into force 1 April 2027. What it does: Would require data centre operators to notify the National Emergency Supply Agency (Huoltovarmuuskeskus), which would keep a national register covering operating and planned data centres, their uses, ownership, electricity consumption and grid effects, and publish quarterly summaries.
+  source we cited (may be secondary): https://www.edilex.fi/he/20260282
+
+- id: fi-2026-tpa-41-data-centre-regulation
+  type: bill, law or official action
+  claim: Finland TPA 41/2026 vp, "Motion on developing the regulation of data centre construction (toimenpidealoite)" (2026 valtiopäivät). Sponsors: Mauri Kontu and other Centre Party MPs (Centre Party of Finland (Kesk.)). Status: introduced on 2026-05-21. Filed on 21 May 2026; no committee action found. What it does: Asks the government to regulate data centre construction so projects maximise benefits to society, including steering siting by grid capacity and assessing environmental impacts, landowners' rights and security.
+  date given: 2026-05-21
+  source we cited (may be secondary): https://www2.eduskunta.fi/pdf/TPA+41/2026
+
+- id: it-2024-pd-ddl-autorita-ia
+  type: bill, law or official action
+  claim: Italy Senate bill (number not found), "Istituzione dell'Autorità nazionale per l'intelligenza artificiale e le neurotecnologie (seat in Genoa)" (XIX legislatura). Sponsors: Lorenzo Basso (Partito Democratico (PD)). Status: introduced on 2024-10-25. PD senators presented the bill on 25 October 2024 as an alternative to the government's plan to assign AI oversight to existing agencies; the government model was enacted in Law 132/2025 instead. What it does: Would create an independent national authority for AI and neurotechnologies based in Genoa to protect human rights and democratic values in AI use.
+  date given: 2024-10-25
+  source we cited (may be secondary): https://www.agi.it/politica/news/2024-10-25/intelligenza-artificiale-disegno-legge-pd-per-authority-indipendente-28423987/
+
+- id: it-2025-legge-132
+  type: bill, law or official action
+  claim: Italy Legge 132/2025 (A.S. 1146 / A.C. 2316 / A.S. 1146-B), "Disposizioni e deleghe al Governo in materia di intelligenza artificiale" (XIX legislatura). Sponsors: Council of Ministers (Meloni government) (Fratelli d'Italia-led coalition). Status: enacted on 2025-09-23. The Senate passed it on 20 March 2025 (85-42), the Chamber amended and passed it on 25 June 2025 (136-94, 5 abstentions), the Senate gave final approval on 17 September 2025 (77-55, 2 abstentions), and it was published in GU no. 223 on 25 September 2025, in force 10 October 2025. What it does: National AI framework meant to operate alongside the EU AI Act: AgID and the National Cybersecurity Agency oversee AI, under-14s need parental consent to use AI services, harmful dissemination of AI-generated deepfakes becomes a crime (one to five years), and the government is delegated to adopt implementing decrees; the law was accompanied by up to EUR 1 billion in AI investment.
+  date given: 2025-09-23
+  source we cited (may be secondary): https://www.normattiva.it/eli/stato/LEGGE/2025/09/23/132/ORIGINAL
+
+- id: it-2026-ddl-delega-data-center
+  type: bill, law or official action
+  claim: Italy A.C. 1928-2083-2091-2152-2194 (unified text) / A.S. 1821, "Delega al Governo per l'organizzazione, la realizzazione, lo sviluppo e il potenziamento dei centri di elaborazione dati" (XIX legislatura). Sponsors: Giulia Pastorella (Azione (Az)), Giulio Centemero (Lega), Vincenzo Amich (Fratelli d'Italia (FdI)), Anna Ascani (Partito Democratico (PD)), Antonino Iaria (Movimento 5 Stelle (M5S)). Status: passed-one-chamber on 2026-02-24. The Chamber approved the unified text on 24 February 2026 (243 in favour, none against, 6 abstentions) and sent it to the Senate on 26 February 2026, where Pagella Politica reports it returned to the environment committee in October 2026. What it does: Would delegate the government to adopt, within six months, decrees regulating data centres, including a dedicated ATECO activity code and priority for disused industrial and energy sites; much of its content was reportedly absorbed into the energy decree.
+  date given: 2026-02-24
+  source we cited (may be secondary): https://temi.camera.it/leg19/provvedimento/delega-al-governo-per-l-organizzazione-la-realizzazione-lo-sviluppo-e-il-potenziamento-dei-centri-di-elaborazione-dati.html
+
+- id: it-2026-dl-21-data-center
+  type: bill, law or official action
+  claim: Italy D.L. 20 febbraio 2026, n. 21 (art. 8), converted by Legge 10 aprile 2026, n. 49, "Misure urgenti per la riduzione del costo dell'energia per la competitività delle imprese e la decarbonizzazione delle industrie ('decreto bollette') - data-centre single authorisation" (XIX legislatura). Sponsors: Council of Ministers (Meloni government) (Fratelli d'Italia-led coalition). Status: enacted on 2026-04-10. The decree took effect on 21 February 2026 and was converted into Law 49 of 10 April 2026 (published 18 April 2026), which extended the single authorisation to data-centre operation. What it does: Creates a single authorisation procedure, run by the environment ministry for the largest plants and regions for smaller ones, for building, expanding and operating data centres and their grid connections; national strategic projects keep a separate fast-track procedure.
+  date given: 2026-04-10
+  source we cited (may be secondary): https://temi.camera.it/leg19/temi/d-l-21-2026-misure-urgenti-per-la-riduzione-del-costo-dell-energia-per-la-competitivit-delle-imprese-e-la-decarbonizzazione-delle-industrie.html
+
+- id: it-2026-dlgs-160
+  type: bill, law or official action
+  claim: Italy D.Lgs. 9 settembre 2026, n. 160, "Legislative decree implementing Law 132/2025 on AI use in policing and civil and criminal liability" (XIX legislatura). Sponsors: Council of Ministers (Meloni government) (Fratelli d'Italia-led coalition). Status: enacted on 2026-09-09. Given preliminary approval by the Council of Ministers on 10 June 2026 and final approval on 4 August 2026, it was published in GU no. 214 on 15 September 2026 and took effect on 30 September 2026. What it does: Regulates police use of AI systems and civil and criminal liability, including a new offence tied to failing to adopt safety measures for high-risk AI systems.
+  date given: 2026-09-09
+  source we cited (may be secondary): https://www.dirittobancario.it/wp-content/uploads/2026/09/Decreto-Legislativo-9-settembre-2026-n.-160.pdf
+
+- id: it-2026-dlgs-179
+  type: bill, law or official action
+  claim: Italy D.Lgs. 7 ottobre 2026, n. 179, "Legislative decree on national AI authorities' powers, supervision, sanctions and AI in training (EU Regulation 2024/1689)" (XIX legislatura). Sponsors: Council of Ministers (Meloni government) (Fratelli d'Italia-led coalition). Status: enacted on 2026-10-07. Given final approval by the Council of Ministers on 4 August 2026 after opinions including the privacy authority's (29 July 2026), it was published in GU no. 234 on 8 October 2026 and, per Agenda Digitale, took effect on 23 October 2026. What it does: Sets the powers of national AI authorities, supervision and sanctions under the EU AI Act, regulatory sandboxes, AI in training, and some workplace rules.
+  date given: 2026-10-07
+  source we cited (may be secondary): https://www.assolombarda.it/servizi/lavoro-e-previdenza/informazioni/d-lgs-179-del-7-ottobre-2026
+
+- id: it-2026-lombardia-lr-11
+  type: bill, law or official action
+  claim: Italy L.R. Lombardia 3 giugno 2026, n. 11 (PDL 150), "Lombardy regional law on data-centre siting and regulation" (Lombardy Regional Council, 2026). Sponsors: Lombardy regional government (President Attilio Fontana) (Centre-right majority). Status: enacted on 2026-06-03. The Regional Council approved it on 26 May 2026 with centre-right majority votes only, and it became Regional Law no. 11 of 3 June 2026; an amending bill adding renewable-power purchase and grid-connection rules was approved by the regional government on 22 October and awaits Council review. What it does: Italy's first regional data-centre law: it bars potable water for cooling in favour of closed-loop systems, promotes waste-heat recovery, prioritises disused industrial sites, raises construction charges (up to 200%) on agricultural or green land and creates a regional single desk.
+  date given: 2026-06-03
+  source we cited (may be secondary): https://www.osborneclarke.com/it/insights/lr-lombardia-3-giugno-2026-n11-un-primo-esempio-di-disciplina-organica-linsediamento-di
+
+- id: result-es-general-2026
+  type: election result (Nov. 3, 2026)
+  claim: Congress of Deputies, Spain: Alberto Núñez Feijóo won. Unofficial shares: Alberto Núñez Feijóo (Partido Popular (PP)) 32.53%; Pedro Sánchez (Partido Socialista Obrero Español (PSOE)) 28.88%; Santiago Abascal (Vox) 16.1%; Ada Colau (Frente Amplio (FA)) 6.74%; Gabriel Rufián (Esquerra Republicana de Catalunya (ERC)) 3.0%; Oskar Matute (Euskal Herria Bildu (EH Bildu)) 1.82%; Míriam Nogueras (Junts per Catalunya (Junts)) 1.52%; José Ignacio García (Adelante Andalucía (Adelante)) 1.91%; Néstor Rego (Bloque Nacionalista Galego (BNG)) 1.01%; Maribel Vaquero (Partido Nacionalista Vasco (EAJ-PNV)) 0.91%; Cristina Valido (Coalición Canaria (CC)) 0.46%; Unión del Pueblo Navarro-Partido Popular (UPN-PP) (Unión del Pueblo Navarro-Partido Popular (UPN-PP)) 0.41%; Irene Montero (Podemos) 0.32%. Also check whether the result has been certified and, if so, the certified shares.
+  date given: 2026-11-03
+  source we cited (may be secondary): https://www.democrata.es/elecciones-generales-espana/herramientas/resultados-29n

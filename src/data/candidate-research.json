@@ -7156,6 +7156,1416 @@
           "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Only the cited source was found; not yet checked against other reports. Coding, stance and categories were assigned by an AI model and have not been reviewed by a person. Source in Spanish; quotations are given in the original with an English translation."
         }
       ]
+    },
+    {
+      "id": "cr-it-gen-meloni-1",
+      "raceId": "it-general-2027",
+      "candidateId": "giorgia-meloni",
+      "kind": "statement",
+      "labelType": "source-summary",
+      "text": "In a video message to an AgID conference, Prime Minister Meloni announced a EUR 1 billion AI investment through CDP Venture Capital funds together with a national AI bill.",
+      "source": {
+        "title": "ANSA: Meloni announces Italian AI law, 1 bn investment fund (2024-03-12)",
+        "url": "https://ansa.it/amp/english/news/2024/03/12/meloni-announces-italian-ai-law-1-bn-investment-fund_f32171e3-c91e-4231-bb4d-202375297690.html"
+      },
+      "publishedDate": "2024-03-12",
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "balanced",
+        "levelOfGovernment": [
+          "federal"
+        ],
+        "instruments": [
+          "funding"
+        ],
+        "issueAreas": [
+          "innovation-competitiveness"
+        ],
+        "specificity": "concrete-proposal",
+        "evidenceType": "reported",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "categories": [
+        "ai-innovation",
+        "ai-comprehensive"
+      ],
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (AGI, Il Foglio). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "cr-it-gen-meloni-2",
+      "raceId": "it-general-2027",
+      "candidateId": "giorgia-meloni",
+      "kind": "action",
+      "labelType": "source-summary",
+      "text": "The Senate gave final approval to the Meloni government's AI bill (A.S. 1146-B) by 77 votes to 55 with 2 abstentions, producing Law 132/2025, which covers AI governance, deepfakes and children's access to AI.",
+      "source": {
+        "title": "AGI: Il Senato approva il ddl sull'intelligenza artificiale (2025-09-17)",
+        "url": "https://www.agi.it/politica/news/2025-09-17/senato-approva-ddl-intelligenza-artificiale-33206473/"
+      },
+      "publishedDate": "2025-09-17",
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "balanced",
+        "levelOfGovernment": [
+          "federal",
+          "international"
+        ],
+        "instruments": [
+          "bans",
+          "liability"
+        ],
+        "issueAreas": [
+          "safety",
+          "deepfakes-elections",
+          "child-safety"
+        ],
+        "specificity": "legislative-action",
+        "evidenceType": "reported",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "stances": {
+        "harmful-content": "supports-rules",
+        "safety-rules": "targeted-binding"
+      },
+      "categories": [
+        "ai-comprehensive",
+        "ai-deepfakes",
+        "ai-child-safety"
+      ],
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Forbes Italia, Reuters (via AOL)). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "cr-it-gen-meloni-3",
+      "raceId": "it-general-2027",
+      "candidateId": "giorgia-meloni",
+      "kind": "action",
+      "labelType": "source-summary",
+      "text": "The Meloni government's Decree-Law 21/2026 on energy costs (the 'decreto bollette'), in force from 21 February 2026, created a single authorisation procedure for building and expanding data centres and their grid connections; Parliament converted it into Law 49 of 10 April 2026, extending the procedure to operation.",
+      "source": {
+        "title": "Camera dei deputati: D.L. 21/2026 - Misure urgenti per la riduzione del costo dell'energia (2026-03-27)",
+        "url": "https://temi.camera.it/leg19/temi/d-l-21-2026-misure-urgenti-per-la-riduzione-del-costo-dell-energia-per-la-competitivit-delle-imprese-e-la-decarbonizzazione-delle-industrie.html"
+      },
+      "publishedDate": "2026-02-20",
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "innovation-first",
+        "levelOfGovernment": [
+          "federal"
+        ],
+        "instruments": [
+          "licensing"
+        ],
+        "issueAreas": [
+          "energy-data-centers"
+        ],
+        "specificity": "legislative-action",
+        "evidenceType": "bill",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "stances": {
+        "data-centers": "accelerate"
+      },
+      "categories": [
+        "dc-permitting"
+      ],
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Agenda Digitale, Greenberg Traurig). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "cr-it-gen-schlein-1",
+      "raceId": "it-general-2027",
+      "candidateId": "elly-schlein",
+      "kind": "statement",
+      "labelType": "source-summary",
+      "text": "At a PD seminar on AI with Nobel physicist Giorgio Parisi, Schlein backed a public European AI research centre and said 'il progresso non si può lasciare solo nelle mani delle imprese private e alle logiche del profitto' [progress cannot be left only in the hands of private companies and the logic of profit].",
+      "source": {
+        "title": "Il Foglio: La terza via di Elly Schlein sull'intelligenza artificiale passa per Parisi e Bernie Sanders (2026-06-09)",
+        "url": "https://www.ilfoglio.it/politica/2026/06/09/news/la-terza-via-elly-schlein-sullintelligenza-artificiale-passa-per-parisi-e-bernie-sanders--400288"
+      },
+      "publishedDate": "2026-06-09",
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "balanced",
+        "levelOfGovernment": [
+          "federal",
+          "international"
+        ],
+        "instruments": [
+          "funding"
+        ],
+        "issueAreas": [
+          "innovation-competitiveness"
+        ],
+        "specificity": "concrete-proposal",
+        "evidenceType": "reported",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "categories": [
+        "ai-innovation",
+        "ai-sovereignty"
+      ],
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (AGI, laRegione). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "cr-it-gen-schlein-2",
+      "raceId": "it-general-2027",
+      "candidateId": "elly-schlein",
+      "kind": "statement",
+      "labelType": "source-summary",
+      "text": "Schlein asked political forces not to use AI to attribute invented words or actions to opponents during the 2027 campaign, and Prime Minister Meloni said she agreed to the proposal.",
+      "source": {
+        "title": "Sky TG24: Elezioni, patto Meloni-Schlein per non usare deepfake in campagna elettorale (2026-07-24)",
+        "url": "https://tg24.sky.it/politica/2026/07/24/elezioni-2027-meloni-schlein-deepfake"
+      },
+      "publishedDate": "2026-07",
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "balanced",
+        "levelOfGovernment": [
+          "federal"
+        ],
+        "instruments": [
+          "voluntary-standards"
+        ],
+        "issueAreas": [
+          "deepfakes-elections"
+        ],
+        "specificity": "concrete-proposal",
+        "evidenceType": "reported",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "stances": {
+        "harmful-content": "supports-rules"
+      },
+      "categories": [
+        "ai-deepfakes"
+      ],
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Il Foglio). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "cr-it-gen-schlein-3",
+      "raceId": "it-general-2027",
+      "candidateId": "elly-schlein",
+      "kind": "action",
+      "labelType": "source-summary",
+      "text": "PD deputies led by Anna Ascani authored bill C.2152 delegating the government to regulate data centres; it was merged into a unified text the Chamber approved on 24 February 2026 (243 in favour, none against, 6 abstentions), and the PD said it pushed for widespread development that prioritises disused sites.",
+      "source": {
+        "title": "Camera dei deputati: Dossier - Delega al Governo per l'organizzazione, la realizzazione, lo sviluppo e il potenziamento dei centri di elaborazione dati (2026-02-03)",
+        "url": "https://temi.camera.it/leg19/dossier/OCD18-22702/delega-al-governo-l-organizzazione-realizzazione-lo-sviluppo-e-potenziamento-centri-elaborazione-dati.html"
+      },
+      "publishedDate": "2026-02-24",
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "balanced",
+        "levelOfGovernment": [
+          "federal"
+        ],
+        "instruments": [
+          "licensing"
+        ],
+        "issueAreas": [
+          "energy-data-centers"
+        ],
+        "specificity": "legislative-action",
+        "evidenceType": "bill",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "stances": {
+        "data-centers": "conditional"
+      },
+      "categories": [
+        "dc-local-control",
+        "dc-economy-jobs"
+      ],
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Corriere Comunicazioni, Pagella Politica). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "cr-it-gen-conte-1",
+      "raceId": "it-general-2027",
+      "candidateId": "giuseppe-conte",
+      "kind": "action",
+      "labelType": "source-summary",
+      "text": "M5S deputies led by Antonino Iaria filed bill C.2194 to promote data-centre construction while addressing energy and water use and favouring already-urbanised areas under the principle of 'consumo di suolo zero' [zero land consumption]; it was later merged into the unified text the Chamber passed in February 2026.",
+      "source": {
+        "title": "Camera dei deputati: Proposta di legge C. 2194 (Iaria, Fede, Morfino) - promozione della costruzione di centri di elaborazione dati (2025-01-13)",
+        "url": "https://documenti.camera.it/leg19/pdl/pdf/leg.19.pdl.camera.2194.19PDL0123790.pdf"
+      },
+      "publishedDate": "2025-01-13",
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "balanced",
+        "levelOfGovernment": [
+          "federal"
+        ],
+        "instruments": [],
+        "issueAreas": [
+          "energy-data-centers"
+        ],
+        "specificity": "legislative-action",
+        "evidenceType": "bill",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "stances": {
+        "data-centers": "conditional"
+      },
+      "categories": [
+        "dc-water-environment",
+        "dc-local-control"
+      ],
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Camera dei deputati, Pagella Politica). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "cr-it-gen-conte-2",
+      "raceId": "it-general-2027",
+      "candidateId": "giuseppe-conte",
+      "kind": "statement",
+      "labelType": "source-summary",
+      "text": "Speaking at the 'Idia - Dentro l'intelligenza artificiale' event in Rome, Conte said AI processes need to be steered by politics and announced an M5S 'green book' on AI for public consultation.",
+      "source": {
+        "title": "Corriere Comunicazioni: Il dibattito [Conte at the Idia AI event] (2023-11)",
+        "url": "https://www.corrierecomunicazioni.it/?p=279824"
+      },
+      "publishedDate": "2023-11",
+      "lastVerified": "2026-12-01",
+      "confidence": "low",
+      "coding": {
+        "regulatoryOrientation": "balanced",
+        "levelOfGovernment": [
+          "federal"
+        ],
+        "instruments": [],
+        "issueAreas": [
+          "safety"
+        ],
+        "specificity": "stated-principle",
+        "evidenceType": "reported",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "categories": [
+        "ai-comprehensive"
+      ],
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Only the cited source was found; not yet checked against other reports. Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "cr-it-gen-tajani-1",
+      "raceId": "it-general-2027",
+      "candidateId": "antonio-tajani",
+      "kind": "statement",
+      "labelType": "source-summary",
+      "text": "At the UN General Assembly, Foreign Minister Tajani called for common international rules on AI, warned that 'intere professioni potranno scomparire o trasformarsi' [entire professions could disappear or be transformed], and said 'governare l'innovazione non significa demonizzarla' [governing innovation does not mean demonising it].",
+      "source": {
+        "title": "La Notizia (askanews): Tajani: l'IA va governata, non demonizzata, ruolo importante per l'Onu (2026-09)",
+        "url": "https://www.lanotiziagiornale.it/askanews-video/tajani-la-va-governata-non-demonizzata-ruolo-importante-per-lonu/"
+      },
+      "publishedDate": "2026-09",
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "balanced",
+        "levelOfGovernment": [
+          "international"
+        ],
+        "instruments": [],
+        "issueAreas": [
+          "safety",
+          "labor",
+          "innovation-competitiveness"
+        ],
+        "specificity": "stated-principle",
+        "evidenceType": "direct-quote",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "categories": [
+        "ai-comprehensive",
+        "ai-workers"
+      ],
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Euronews, Ministero degli Esteri). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "cr-it-gen-tajani-2",
+      "raceId": "it-general-2027",
+      "candidateId": "antonio-tajani",
+      "kind": "statement",
+      "labelType": "source-summary",
+      "text": "Environment and Energy Security Minister Gilberto Pichetto Fratin of Forza Italia said data centres cannot run only on solar and wind power and need a continuous source, arguing for nuclear power to meet rising demand.",
+      "source": {
+        "title": "Teleborsa: Energia, Pichetto: solo con nucleare risposta ad aumento domanda e decarbonizzazione (2026-07-13)",
+        "url": "https://www.teleborsa.it/News/2026/07/13/energia-pichetto-solo-con-nucleare-risposta-ad-aumento-domanda-e-decarbonizzazione-131.html"
+      },
+      "publishedDate": "2026-07-13",
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "innovation-first",
+        "levelOfGovernment": [
+          "federal"
+        ],
+        "instruments": [],
+        "issueAreas": [
+          "energy-data-centers"
+        ],
+        "specificity": "stated-principle",
+        "evidenceType": "reported",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "categories": [
+        "dc-ratepayer"
+      ],
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Open, Agenzia Nova). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "cr-it-gen-salvini-1",
+      "raceId": "it-general-2027",
+      "candidateId": "matteo-salvini",
+      "kind": "statement",
+      "labelType": "source-summary",
+      "text": "Lega was the only major parliamentary party not to sign the 'Deepfake e politica' pledge against creating or spreading deepfakes of opponents; the party said 'preferiamo esprimerci con i fatti e non con gli appelli' [we prefer to express ourselves with facts, not appeals] and called such deepfakes unacceptable.",
+      "source": {
+        "title": "Pagella Politica: C'è un accordo tra i partiti per non usare i deepfake contro gli avversari (2025-12-18, updated 2025-12-22)",
+        "url": "https://pagellapolitica.it/articoli/accordo-partiti-deepfake-avversari"
+      },
+      "publishedDate": "2025-12-22",
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "balanced",
+        "levelOfGovernment": [
+          "federal"
+        ],
+        "instruments": [],
+        "issueAreas": [
+          "deepfakes-elections"
+        ],
+        "specificity": "stated-principle",
+        "evidenceType": "reported",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "stances": {
+        "harmful-content": "supports-rules"
+      },
+      "categories": [
+        "ai-deepfakes"
+      ],
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Sky TG24, AGI, Open). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "cr-it-gen-salvini-2",
+      "raceId": "it-general-2027",
+      "candidateId": "matteo-salvini",
+      "kind": "position",
+      "labelType": "source-summary",
+      "text": "Lega Senate group leader Massimiliano Romeo proposed spreading data centres' electricity consumption across all of Italy's electricity market zones, a change to zonal pricing that Lombardy's regional government also sought.",
+      "source": {
+        "title": "Il Giorno: [report on zonal electricity tariffs, Lombardy, Calabria and the Lega] (2026-07-13)",
+        "url": "https://www.ilgiorno.it/milano/cronaca/energia-tariffe-a-zone-lombardia-calabria-lega-h8qrip8v"
+      },
+      "publishedDate": "2026-07-13",
+      "lastVerified": "2026-12-01",
+      "confidence": "low",
+      "coding": {
+        "regulatoryOrientation": "innovation-first",
+        "levelOfGovernment": [
+          "federal",
+          "state"
+        ],
+        "instruments": [],
+        "issueAreas": [
+          "energy-data-centers"
+        ],
+        "specificity": "concrete-proposal",
+        "evidenceType": "reported",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "stances": {
+        "data-centers": "accelerate"
+      },
+      "categories": [
+        "dc-ratepayer"
+      ],
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Only the cited source was found; not yet checked against other reports. Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "cr-it-gen-salvini-3",
+      "raceId": "it-general-2027",
+      "candidateId": "matteo-salvini",
+      "kind": "action",
+      "labelType": "source-summary",
+      "text": "Lega deputy Giulio Centemero's bill C.2083 on data-centre regulation was merged into the unified delegation text the Chamber approved on 24 February 2026 with no votes against; Centemero described data centres as strategic infrastructure and favoured a single-desk permitting model.",
+      "source": {
+        "title": "Camera dei deputati: Dossier - Delega al Governo ... centri di elaborazione dati (2026-02-03)",
+        "url": "https://temi.camera.it/leg19/dossier/OCD18-22702/delega-al-governo-l-organizzazione-realizzazione-lo-sviluppo-e-potenziamento-centri-elaborazione-dati.html"
+      },
+      "publishedDate": "2026-02-24",
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "innovation-first",
+        "levelOfGovernment": [
+          "federal"
+        ],
+        "instruments": [
+          "licensing"
+        ],
+        "issueAreas": [
+          "energy-data-centers"
+        ],
+        "specificity": "legislative-action",
+        "evidenceType": "bill",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "stances": {
+        "data-centers": "accelerate"
+      },
+      "categories": [
+        "dc-permitting"
+      ],
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Il Sole 24 Ore (English), Pagella Politica). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "cr-it-gen-calenda-1",
+      "raceId": "it-general-2027",
+      "candidateId": "carlo-calenda",
+      "kind": "action",
+      "labelType": "source-summary",
+      "text": "Azione deputy Giulia Pastorella's bill C.1928 was the lead text of the unified data-centre delegation bill approved by the Chamber on 24 February 2026; she later criticised the government for folding its content into the energy decree.",
+      "source": {
+        "title": "Camera dei deputati: Dossier - Delega al Governo ... centri di elaborazione dati (2026-02-03)",
+        "url": "https://temi.camera.it/leg19/dossier/OCD18-22702/delega-al-governo-l-organizzazione-realizzazione-lo-sviluppo-e-potenziamento-centri-elaborazione-dati.html"
+      },
+      "publishedDate": "2026-02-24",
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "balanced",
+        "levelOfGovernment": [
+          "federal"
+        ],
+        "instruments": [
+          "licensing"
+        ],
+        "issueAreas": [
+          "energy-data-centers"
+        ],
+        "specificity": "legislative-action",
+        "evidenceType": "bill",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "stances": {
+        "data-centers": "conditional"
+      },
+      "categories": [
+        "dc-permitting",
+        "dc-local-control"
+      ],
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Corriere Comunicazioni, Pagella Politica). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "cr-fi-gen-orpo-1",
+      "raceId": "fi-parliamentary-2027",
+      "candidateId": "petteri-orpo",
+      "kind": "statement",
+      "labelType": "source-summary",
+      "text": "In a speech at the Turku AI Summit, Prime Minister Orpo spoke about AI and Finland's strengths in the field, saying \"we need a brave and confident approach to AI\".",
+      "source": {
+        "title": "Finnish Government: Speech by Prime Minister Petteri Orpo at the Turku AI Summit on 17 November 2025",
+        "url": "https://valtioneuvosto.fi/en/-/speech-by-prime-minister-petteri-orpo-at-turku-ai-summit-on-november-17-2025"
+      },
+      "publishedDate": "2025-11-17",
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "innovation-first",
+        "levelOfGovernment": [
+          "federal"
+        ],
+        "instruments": [],
+        "issueAreas": [
+          "innovation-competitiveness"
+        ],
+        "specificity": "general-rhetoric",
+        "evidenceType": "direct-quote",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "categories": [
+        "ai-innovation"
+      ],
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (City of Turku). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "cr-fi-gen-orpo-2",
+      "raceId": "fi-parliamentary-2027",
+      "candidateId": "petteri-orpo",
+      "kind": "position",
+      "labelType": "source-summary",
+      "text": "The National Coalition Party's parliamentary group published an AI report with ten policy decisions and a 100-day programme for the next government; the first decision is a national compute and data centre strategy and securing enough electricity generation and transmission grid capacity. The party's target programme adopted in June also proposes an AI accountability act (tekoälyvastuulaki) clarifying the responsibilities of AI developers, deployers and authorities.",
+      "source": {
+        "title": "STT Info (Kokoomuksen eduskuntaryhmä): Kokoomuksen eduskuntaryhmä julkaisi tekoälyraportin: kymmenen konkreettista päätöstä ja sadan päivän ohjelma Suomelle (June 30, 2026)",
+        "url": "https://www.sttinfo.fi/tiedote/72172140/kokoomuksen-eduskuntaryhma-julkaisi-tekoalyraportin-kymmenen-konkreettista-paatosta-ja-sadan-paivan-ohjelma-suomelle?lang=fi"
+      },
+      "publishedDate": "2026-06-30",
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "balanced",
+        "levelOfGovernment": [
+          "federal"
+        ],
+        "instruments": [],
+        "issueAreas": [
+          "innovation-competitiveness",
+          "safety"
+        ],
+        "specificity": "concrete-proposal",
+        "evidenceType": "direct-quote",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "categories": [
+        "ai-innovation",
+        "ai-comprehensive"
+      ],
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Verkkouutiset, STT Info (Kokoomuksen eduskuntaryhmä)). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "cr-fi-gen-orpo-3",
+      "raceId": "fi-parliamentary-2027",
+      "candidateId": "petteri-orpo",
+      "kind": "action",
+      "labelType": "source-summary",
+      "text": "National Coalition MP Heikki Vestman's members' bill would require data centres to cover their electricity use by building or buying new generation in Finland, for example through long-term power purchase agreements, and to secure backup or balancing capacity; the bill gathered signatures from more than 100 MPs across government and opposition.",
+      "source": {
+        "title": "STT Info (Kokoomuksen eduskuntaryhmä): Kokoomuksen Vestmanin lakialoitteelle datakeskusten tiukoista ehdoista yli 100 kansanedustajan tuki (June 29, 2026)",
+        "url": "https://www.sttinfo.fi/tiedote/72167903/kokoomuksen-vestmanin-lakialoitteelle-datakeskusten-tiukoista-ehdoista-yli-100-kansanedustajan-tuki?lang=fi"
+      },
+      "publishedDate": "2026-06-29",
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "balanced",
+        "levelOfGovernment": [
+          "federal"
+        ],
+        "instruments": [],
+        "issueAreas": [
+          "energy-data-centers"
+        ],
+        "specificity": "legislative-action",
+        "evidenceType": "bill",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "stances": {
+        "data-centers": "conditional"
+      },
+      "categories": [
+        "dc-ratepayer"
+      ],
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Suomen Yrittäjät, Verkkouutiset). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "cr-fi-gen-lindtman-1",
+      "raceId": "fi-parliamentary-2027",
+      "candidateId": "antti-lindtman",
+      "kind": "statement",
+      "labelType": "source-summary",
+      "text": "Opening the SDP party congress in Tampere, Lindtman said Finland is again in the middle of an upheaval in which AI is changing work and clean energy is changing industry and the economy.",
+      "source": {
+        "title": "Kaleva: Antti Lindtmanin jatkokausi SDP:n johdossa varmistui (May 2026)",
+        "url": "https://www.kaleva.fi/antti-lindtmanin-jatkokausi-sdpn-johdossa-varmistu/13507399"
+      },
+      "publishedDate": "2026-05-23",
+      "lastVerified": "2026-12-01",
+      "confidence": "low",
+      "coding": {
+        "regulatoryOrientation": "unclear",
+        "levelOfGovernment": [
+          "federal"
+        ],
+        "instruments": [],
+        "issueAreas": [
+          "labor"
+        ],
+        "specificity": "general-rhetoric",
+        "evidenceType": "reported",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "categories": [
+        "ai-workers"
+      ],
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Only the cited source was found; not yet checked against other reports. Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "cr-fi-gen-lindtman-2",
+      "raceId": "fi-parliamentary-2027",
+      "candidateId": "antti-lindtman",
+      "kind": "position",
+      "labelType": "source-summary",
+      "text": "SDP deputy chair Pinja Perholehto called for criminalising the making of sexual deepfakes of real people without consent, noting that under current law only distributing them is punishable, and backed a members' bill to amend the Criminal Code. Her release was headlined \"Seksuaalisten deepfake-väärennösten valmistaminen on kriminalisoitava\" [Making sexual deepfakes must be criminalised].",
+      "source": {
+        "title": "STT Info (SDP): SDP:n varapuheenjohtaja Pinja Perholehto: Seksuaalisten deepfake-väärennösten valmistaminen on kriminalisoitava (June 14, 2026)",
+        "url": "https://www.sttinfo.fi/tiedote/72135170/sdpn-varapuheenjohtaja-pinja-perholehto-seksuaalisten-deepfake-vaarennosten-valmistaminen-on-kriminalisoitava?lang=fi"
+      },
+      "publishedDate": "2026-06-14",
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "balanced",
+        "levelOfGovernment": [
+          "federal"
+        ],
+        "instruments": [
+          "bans",
+          "liability"
+        ],
+        "issueAreas": [
+          "deepfakes-elections"
+        ],
+        "specificity": "concrete-proposal",
+        "evidenceType": "direct-quote",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "stances": {
+        "harmful-content": "supports-rules"
+      },
+      "categories": [
+        "ai-deepfakes"
+      ],
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Yle). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "cr-fi-gen-lindtman-3",
+      "raceId": "fi-parliamentary-2027",
+      "candidateId": "antti-lindtman",
+      "kind": "statement",
+      "labelType": "source-summary",
+      "text": "SDP MP Seppo Eskelinen said securing enough electricity requires quick action and that future data centres, as major electricity consumers, should bear responsibility and commit to taking part in future energy investments.",
+      "source": {
+        "title": "STT Info (SDP): SDP:n Seppo Eskelinen: Sähkön riittävyys vaatii ripeästi päättäväisiä toimia, myös datakeskusten kannettava vastuunsa (Sept. 2026)",
+        "url": "https://www.sttinfo.fi/tiedote/72338710/sdpn-seppo-eskelinen-sahkon-riittavyys-vaatii-ripeasti-paattavaisia-toimia-myos-datakeskusten-kannettava-vastuunsa?lang=fi"
+      },
+      "publishedDate": "2026-09",
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "balanced",
+        "levelOfGovernment": [
+          "federal"
+        ],
+        "instruments": [],
+        "issueAreas": [
+          "energy-data-centers"
+        ],
+        "specificity": "stated-principle",
+        "evidenceType": "direct-quote",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "stances": {
+        "data-centers": "conditional"
+      },
+      "categories": [
+        "dc-ratepayer"
+      ],
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Capacity Global). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "cr-fi-gen-purra-1",
+      "raceId": "fi-parliamentary-2027",
+      "candidateId": "riikka-purra",
+      "kind": "action",
+      "labelType": "source-summary",
+      "text": "The government, through Finance Minister Purra's ministry, proposed moving electricity used in data centres from the reduced tax class II to the general class I from 1 July 2026, ending a tax benefit in place since 2014; the annual revenue effect was estimated at about EUR 47 million. Parliament passed the bill in December 2025.",
+      "source": {
+        "title": "Eduskunta: HE 156/2025 vp (government bill on electricity tax class for data centres)",
+        "url": "https://www.eduskunta.fi/pdf/HE+156/2025+vp?lang=fi"
+      },
+      "publishedDate": "2025-10",
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "balanced",
+        "levelOfGovernment": [
+          "federal"
+        ],
+        "instruments": [
+          "funding"
+        ],
+        "issueAreas": [
+          "energy-data-centers"
+        ],
+        "specificity": "legislative-action",
+        "evidenceType": "bill",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "stances": {
+        "data-centers": "conditional"
+      },
+      "categories": [
+        "dc-tax-incentives"
+      ],
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Bloomberg Law, Kaleva). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "cr-fi-gen-purra-2",
+      "raceId": "fi-parliamentary-2027",
+      "candidateId": "riikka-purra",
+      "kind": "statement",
+      "labelType": "source-summary",
+      "text": "On Yle's Ykkösaamu programme, Purra said Finland should not become a place where data centre companies only use cheap electricity and that data centres should bring other activity with them; the report's headline quoted a risk that Finland becomes \"Euroopan konesalivarasto\" [Europe's server-hall warehouse].",
+      "source": {
+        "title": "Verkkouutiset: Riikka Purra Ylellä: On vaarana, että Suomesta tulee Euroopan konesalivarasto (Apr. 25, 2026)",
+        "url": "https://www.verkkouutiset.fi/a/riikka-purra-ylella-on-vaarana-etta-suomesta-tulee-euroopan-konesalivarasto/"
+      },
+      "publishedDate": "2026-04-25",
+      "lastVerified": "2026-12-01",
+      "confidence": "low",
+      "coding": {
+        "regulatoryOrientation": "balanced",
+        "levelOfGovernment": [
+          "federal"
+        ],
+        "instruments": [],
+        "issueAreas": [
+          "energy-data-centers",
+          "innovation-competitiveness"
+        ],
+        "specificity": "stated-principle",
+        "evidenceType": "reported",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "stances": {
+        "data-centers": "conditional"
+      },
+      "categories": [
+        "dc-economy-jobs"
+      ],
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Only the cited source was found; not yet checked against other reports. Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "cr-fi-gen-purra-3",
+      "raceId": "fi-parliamentary-2027",
+      "candidateId": "riikka-purra",
+      "kind": "action",
+      "labelType": "source-summary",
+      "text": "After coalition talks on the 2027 budget, Purra said the government had dropped plans for new public financial support for data centres, which had been meant to replace the ended electricity tax benefit, because Finland's attractiveness for data centre investment did not depend on tax subsidies.",
+      "source": {
+        "title": "The Star (Xinhua): Finland drops planned financial support for data centers (Sept. 2, 2026)",
+        "url": "https://www.thestar.com.my/news/world/2026/09/02/finland-drops-planned-financial-support-for-data-centers"
+      },
+      "publishedDate": "2026-09-01",
+      "lastVerified": "2026-12-01",
+      "confidence": "low",
+      "coding": {
+        "regulatoryOrientation": "balanced",
+        "levelOfGovernment": [
+          "federal"
+        ],
+        "instruments": [
+          "funding"
+        ],
+        "issueAreas": [
+          "energy-data-centers"
+        ],
+        "specificity": "legislative-action",
+        "evidenceType": "reported",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "categories": [
+        "dc-tax-incentives"
+      ],
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Only the cited source was found; not yet checked against other reports. Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "cr-fi-gen-kaikkonen-1",
+      "raceId": "fi-parliamentary-2027",
+      "candidateId": "antti-kaikkonen",
+      "kind": "statement",
+      "labelType": "source-summary",
+      "text": "After Google's investment announcement, Kaikkonen told Reuters that data centres are welcome but that \"no one is really looking after the overall picture\", and called for a national permitting system for new data centre investments and for ensuring enough electricity and transmission capacity.",
+      "source": {
+        "title": "Reuters via WHBL: Finland risks strained power supply after Google AI deal, opposition warns (Sept. 10, 2026)",
+        "url": "https://whbl.com/2026/09/10/finland-risks-strained-power-supply-after-google-ai-deal-opposition-warns/"
+      },
+      "publishedDate": "2026-09-10",
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "balanced",
+        "levelOfGovernment": [
+          "federal"
+        ],
+        "instruments": [
+          "licensing"
+        ],
+        "issueAreas": [
+          "energy-data-centers"
+        ],
+        "specificity": "concrete-proposal",
+        "evidenceType": "reported",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "stances": {
+        "data-centers": "conditional"
+      },
+      "categories": [
+        "dc-permitting",
+        "dc-local-control"
+      ],
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Capacity Global, Reuters via KFGO). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "cr-fi-gen-kaikkonen-2",
+      "raceId": "fi-parliamentary-2027",
+      "candidateId": "antti-kaikkonen",
+      "kind": "action",
+      "labelType": "source-summary",
+      "text": "Centre Party MPs led by Mauri Kontu filed a motion (TPA 41/2026 vp) asking the government to develop regulation of data centre construction so that projects maximise benefits to society, arguing that market-led siting without public steering could raise electricity price spikes, weaken environmental protection and affect landowners' rights, and proposing siting guided by grid capacity.",
+      "source": {
+        "title": "Eduskunta: TPA 41/2026 vp, toimenpidealoite datakeskusrakentamisen sääntelyn kehittämisestä (May 21, 2026)",
+        "url": "https://www2.eduskunta.fi/pdf/TPA+41/2026"
+      },
+      "publishedDate": "2026-05-21",
+      "lastVerified": "2026-12-01",
+      "confidence": "low",
+      "coding": {
+        "regulatoryOrientation": "balanced",
+        "levelOfGovernment": [
+          "federal"
+        ],
+        "instruments": [
+          "licensing"
+        ],
+        "issueAreas": [
+          "energy-data-centers"
+        ],
+        "specificity": "legislative-action",
+        "evidenceType": "bill",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "stances": {
+        "data-centers": "conditional"
+      },
+      "categories": [
+        "dc-local-control",
+        "dc-water-environment"
+      ],
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Only the cited source was found; not yet checked against other reports. Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "cr-fi-gen-kaikkonen-3",
+      "raceId": "fi-parliamentary-2027",
+      "candidateId": "antti-kaikkonen",
+      "kind": "position",
+      "labelType": "source-summary",
+      "text": "The Centre Party's AI policy paper sets out a vision in which AI should serve people and society in ways the public accepts; a spring 2026 draft statement adds that AI literacy and responsible, safe use of AI are basic civic skills.",
+      "source": {
+        "title": "Keskusta: Tekoälylinjaus, marraskuu 2025 (PDF)",
+        "url": "https://keskusta.fi/wp-content/uploads/2025/11/Tekoalylinjaus-marraskuu-2025.pdf"
+      },
+      "publishedDate": "2025-11",
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "balanced",
+        "levelOfGovernment": [
+          "federal"
+        ],
+        "instruments": [],
+        "issueAreas": [
+          "safety"
+        ],
+        "specificity": "stated-principle",
+        "evidenceType": "direct-quote",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "categories": [
+        "ai-comprehensive"
+      ],
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Keskusta). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "cr-fi-gen-virta-1",
+      "raceId": "fi-parliamentary-2027",
+      "candidateId": "sofia-virta",
+      "kind": "statement",
+      "labelType": "source-summary",
+      "text": "Green MP Mari Holopainen said no separate data centre subsidy is needed and that the government should instead ensure investments strengthen Finland's and the EU's AI economy, warning that hosting server capacity alone could leave Finland at the bottom of the value chain. Release headline: \"Erillistä datakeskustukea ei tarvita\" [No separate data centre subsidy is needed].",
+      "source": {
+        "title": "STT Info (Vihreät): Kansanedustaja Mari Holopainen: Erillistä datakeskustukea ei tarvita (Sept. 1, 2026)",
+        "url": "https://www.sttinfo.fi/tiedote/72282676/kansanedustaja-mari-holopainen-erillista-datakeskustukea-ei-tarvita-datakeskusten-tukemisen-sijaan-hallituksen-pitaa-varmistaa-etta-investoinnit-vahvistavat-suomen-ja-eun-tekoalytaloutta?lang=fi"
+      },
+      "publishedDate": "2026-09-01",
+      "lastVerified": "2026-12-01",
+      "confidence": "low",
+      "coding": {
+        "regulatoryOrientation": "balanced",
+        "levelOfGovernment": [
+          "federal"
+        ],
+        "instruments": [
+          "funding"
+        ],
+        "issueAreas": [
+          "energy-data-centers",
+          "innovation-competitiveness"
+        ],
+        "specificity": "stated-principle",
+        "evidenceType": "direct-quote",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "stances": {
+        "data-centers": "conditional"
+      },
+      "categories": [
+        "dc-tax-incentives",
+        "dc-economy-jobs"
+      ],
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Only the cited source was found; not yet checked against other reports. Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "cr-fi-gen-virta-2",
+      "raceId": "fi-parliamentary-2027",
+      "candidateId": "sofia-virta",
+      "kind": "position",
+      "labelType": "source-summary",
+      "text": "Green MEP Maria Ohisalo called for pausing data centre projects until regulation is in place, and for data centres to buy new emission-free power, take part in electricity market flexibility and present plans to use their waste heat in district heating or industry. Release headline: \"Datakeskushankkeet jäihin, kunnes sääntely on kunnossa\" [Data centre projects on ice until regulation is in order].",
+      "source": {
+        "title": "STT Info (Vihreät): Vihreiden Ohisalo: Datakeskushankkeet jäihin, kunnes sääntely on kunnossa (Oct. 28, 2026)",
+        "url": "https://www.sttinfo.fi/tiedote/72453442/vihreiden-ohisalo-datakeskushankkeet-jaihin-kunnes-saantely-on-kunnossa?publisherId=69818482"
+      },
+      "publishedDate": "2026-10-28",
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "precautionary",
+        "levelOfGovernment": [
+          "federal",
+          "international"
+        ],
+        "instruments": [
+          "bans"
+        ],
+        "issueAreas": [
+          "energy-data-centers"
+        ],
+        "specificity": "concrete-proposal",
+        "evidenceType": "direct-quote",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "stances": {
+        "data-centers": "pause"
+      },
+      "categories": [
+        "dc-moratorium",
+        "dc-water-environment",
+        "dc-ratepayer"
+      ],
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (STT Info (Vihreät)). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "cr-fi-gen-virta-3",
+      "raceId": "fi-parliamentary-2027",
+      "candidateId": "sofia-virta",
+      "kind": "position",
+      "labelType": "source-summary",
+      "text": "The Greens published 14 measures for managing AI risks under the title \"Ihminen ensin\" [People first], including a right to refuse AI in public and private services, a public register of AI and algorithms used in public services, a national AI situation centre, and a gradual increase of a basic income to EUR 600 citing AI's effects on work.",
+      "source": {
+        "title": "STT Info (Vihreät): Ihminen ensin – Vihreät esittää 14 keinoa tekoälyn riskien hallintaan (Oct. 2026)",
+        "url": "https://www.sttinfo.fi/tiedote/72416785/ihminen-ensin-vihreat-esittaa-14-keinoa-tekoalyn-riskien-hallintaan?lang=fi"
+      },
+      "publishedDate": "2026-10",
+      "lastVerified": "2026-12-01",
+      "confidence": "low",
+      "coding": {
+        "regulatoryOrientation": "precautionary",
+        "levelOfGovernment": [
+          "federal"
+        ],
+        "instruments": [
+          "disclosure"
+        ],
+        "issueAreas": [
+          "safety",
+          "labor",
+          "privacy"
+        ],
+        "specificity": "concrete-proposal",
+        "evidenceType": "direct-quote",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "stances": {
+        "safety-rules": "broad-binding",
+        "workers": "active-protections"
+      },
+      "categories": [
+        "ai-comprehensive",
+        "ai-workers",
+        "ai-consumer-protection"
+      ],
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Only the cited source was found; not yet checked against other reports. Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "cr-fi-gen-koskela-1",
+      "raceId": "fi-parliamentary-2027",
+      "candidateId": "minja-koskela",
+      "kind": "statement",
+      "labelType": "source-summary",
+      "text": "Left Alliance MP Mai Kivelä called for a separate data centre tax so that society can collect an appropriate benefit from data centres through taxation, citing Tax Administration estimates that data centres have so far produced very little tax revenue. Release headline: \"On otettava käyttöön erillinen datakeskusvero\" [A separate data centre tax must be introduced].",
+      "source": {
+        "title": "STT Info (Vasemmistoliitto): Mai Kivelä: On otettava käyttöön erillinen datakeskusvero (July 3, 2026)",
+        "url": "https://www.sttinfo.fi/tiedote/72180213/mai-kivela-on-otettava-kayttoon-erillinen-datakeskusvero?lang=fi"
+      },
+      "publishedDate": "2026-07-03",
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "balanced",
+        "levelOfGovernment": [
+          "federal"
+        ],
+        "instruments": [],
+        "issueAreas": [
+          "energy-data-centers"
+        ],
+        "specificity": "concrete-proposal",
+        "evidenceType": "direct-quote",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "stances": {
+        "data-centers": "conditional"
+      },
+      "categories": [
+        "dc-tax-incentives"
+      ],
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Verkkouutiset). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "cr-fi-gen-adlercreutz-1",
+      "raceId": "fi-parliamentary-2027",
+      "candidateId": "anders-adlercreutz",
+      "kind": "action",
+      "labelType": "source-summary",
+      "text": "The Ministry of Education and Culture, led by Adlercreutz, and the Finnish National Agency for Education published national recommendations on AI use from early childhood education to adult education; education providers are expected to set AI guidelines before adopting AI tools, and Adlercreutz stressed equal opportunities for all children to build AI skills.",
+      "source": {
+        "title": "Finnish Government (OKM): Tekoälysuositukset varhaiskasvatukseen, opetukseen ja koulutukseen on julkaistu (Mar. 31, 2025)",
+        "url": "https://valtioneuvosto.fi/-/1410845/tekoalysuositukset-varhaiskasvatukseen-opetukseen-ja-koulutukseen-on-julkaistu"
+      },
+      "publishedDate": "2025-03-31",
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "balanced",
+        "levelOfGovernment": [
+          "federal"
+        ],
+        "instruments": [
+          "voluntary-standards"
+        ],
+        "issueAreas": [
+          "child-safety",
+          "innovation-competitiveness"
+        ],
+        "specificity": "legislative-action",
+        "evidenceType": "bill",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "categories": [
+        "ai-child-safety",
+        "ai-innovation"
+      ],
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Opetushallitus). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "cr-fi-gen-adlercreutz-2",
+      "raceId": "fi-parliamentary-2027",
+      "candidateId": "anders-adlercreutz",
+      "kind": "action",
+      "labelType": "source-summary",
+      "text": "Adlercreutz and Estonia's education minister Kristina Kallas signed a declaration in Tallinn stating that AI, digitalisation and media literacy are civic skills for everyone that should be continuously upgraded, with education seen as key to safeguarding democracy and the rule of law.",
+      "source": {
+        "title": "Finnish Government: Finnish-Estonian declaration emphasises importance of education and media literacy in the age of artificial intelligence (Feb. 18, 2025)",
+        "url": "https://valtioneuvosto.fi/en/-/1410845/finnish-estonian-declaration-emphasises-importance-of-education-and-media-literacy-in-the-age-of-artificial-intelligence"
+      },
+      "publishedDate": "2025-02-18",
+      "lastVerified": "2026-12-01",
+      "confidence": "low",
+      "coding": {
+        "regulatoryOrientation": "balanced",
+        "levelOfGovernment": [
+          "federal",
+          "international"
+        ],
+        "instruments": [],
+        "issueAreas": [
+          "innovation-competitiveness"
+        ],
+        "specificity": "stated-principle",
+        "evidenceType": "bill",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "categories": [
+        "ai-innovation"
+      ],
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Only the cited source was found; not yet checked against other reports. Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
     }
   ]
 }

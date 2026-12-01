@@ -1,0 +1,108 @@
+You are fact-checking claims for a research dashboard on AI policy. Today is November 29, 2026. Use web browsing and open every page you rely on.
+
+For EACH claim below:
+1. Find the PRIMARY source: the official legislature or government page (bill text, bill status, roll call, press release), the politician's or campaign's own page or post, an official transcript or video, or the official election results page, or for polls the pollster's own release or topline. Use a news report only when no primary source exists, and say so.
+2. Open it and check every key fact: who, what, when (date), numbers, and for bills the CURRENT status as of today.
+3. Do not rely on search snippets, aggregators, AI summaries or Wikipedia. Only cite pages you actually opened. If a page is paywalled or will not open, say so. Never guess.
+
+Verdicts: "verified" (every key fact matches the primary source), "partly-verified" (main point matches, some detail does not or is missing), "contradicted" (a key fact is wrong; give the correct value), "not-found" (no source found).
+
+Reply with ONLY one JSON code block: an array with one object per claim, in the same order, exactly in this shape:
+{"id": "...", "verdict": "verified | partly-verified | contradicted | not-found", "source_type": "official | campaign | transcript | election-office | news | other", "source_url": "https://...", "source_title": "...", "source_date": "YYYY-MM-DD or null", "exact_quote": "up to 40 words copied verbatim from the source that support the verdict", "corrections": [{"field": "e.g. date, status, sponsors, text, vote share", "correct": "...", "evidence": "..."}], "not_confirmed": ["details you could not confirm"], "notes": "one sentence"}
+
+Claims:
+- id: cr-es-gen-abascal-1
+  type: candidate statement or position
+  claim: Santiago Abascal (Vox), party leader in Spain's 2026 parliamentary election (the record covers the party): Demócrata reports that Vox's program includes general statements on boosting AI and easing its use in companies and public administrations, with the party's emphasis on productivity and cutting bureaucracy.
+  date given: 2026-11
+  source we cited (may be secondary): https://www.democrata.es/en/policies/data-centers-and-artificial-intelligence-what-psoe-pp-frente-amplio-and-vox-propose/
+
+- id: cr-es-gen-colau-1
+  type: candidate statement or position
+  claim: Ada Colau (Frente Amplio (FA)), party leader in Spain's 2026 parliamentary election (the record covers the party): Frente Amplio's 29N program proposes declaring data centers national strategic infrastructure and placing them under public or European control or ownership, according to Demócrata's comparison of programs.
+  date given: 2026-11
+  source we cited (may be secondary): https://www.democrata.es/politicas/centros-datos-inteligencia-artificial-proponen-psoe-pp-frente-amplio-vox/
+
+- id: cr-es-gen-colau-2
+  type: candidate statement or position
+  claim: Ada Colau (Frente Amplio (FA)), party leader in Spain's 2026 parliamentary election (the record covers the party): According to iAgua's review, Frente Amplio's program (p. 81) proposes a levy on the water consumed by data centers and a ban on water-based cooling in river basins affected by drought.
+  date given: 2026-11-16
+  source we cited (may be secondary): https://www.iagua.es/landing/el-agua-en-las-urnas-29n/libro
+
+- id: cr-es-gen-colau-3
+  type: candidate statement or position
+  claim: Ada Colau (Frente Amplio (FA)), party leader in Spain's 2026 parliamentary election (the record covers the party): Demócrata reports that Frente Amplio calls for AI under public control with labor guarantees, and with the PSOE proposes new rules to supervise AI use and limit its risks.
+  date given: 2026-11
+  source we cited (may be secondary): https://www.democrata.es/politicas/centros-datos-inteligencia-artificial-proponen-psoe-pp-frente-amplio-vox/
+
+- id: cr-es-gen-colau-4
+  type: candidate statement or position
+  claim: Ada Colau (Frente Amplio (FA)), party leader in Spain's 2026 parliamentary election (the record covers the party): After a PP AI-generated video depicting Begoña Gómez, Colau wrote to Sánchez, Feijóo and Abascal proposing a pact not to use AI to humiliate political rivals or impersonate identities in the campaign, and called for future electoral regulation of the practice. Sánchez accepted; no reply from Feijóo or Abascal was found.
+  date given: 2026-10
+  source we cited (may be secondary): https://www.democrata.es/en/politics/colau-asks-feijoo-abascal-and-sanchez-for-a-pact-not-to-use-ai-to-humiliate-political-rivals/
+
+- id: cr-es-gen-colau-5
+  type: candidate statement or position
+  claim: Ada Colau (Frente Amplio (FA)), party leader in Spain's 2026 parliamentary election (the record covers the party): The Sumar parliamentary group registered a Congress initiative asking the government to publish, with public participation, an overall plan for the data center sector, to make environmental sustainability a binding requirement for both new and operating data centers, and to prioritize transposing the EU directive on assessing data centers.
+  date given: 2025-10
+  source we cited (may be secondary): https://prensamercosur.org/2025/10/12/sumar-exige-en-el-congreso-elaborar-un-plan-de-sostenibilidad-para-los-centros-de-datos/
+
+- id: cr-es-gen-feijoo-1
+  type: candidate statement or position
+  claim: Alberto Núñez Feijóo (Partido Popular (PP)), party leader in Spain's 2026 parliamentary election (the record covers the party): The PP's 249-measure manifesto, "La Reconstrucción Nacional" [The National Reconstruction], proposes anticipating the electricity capacity needed in industrial, logistics and data center zones, with an 18-month shock plan to clear the bottlenecks that hold up grid connections; iAgua lists this as measure 230.
+  date given: 2026-11
+  source we cited (may be secondary): https://www.democrata.es/politicas/centros-datos-inteligencia-artificial-proponen-psoe-pp-frente-amplio-vox/
+
+- id: cr-es-gen-feijoo-2
+  type: candidate statement or position
+  claim: Alberto Núñez Feijóo (Partido Popular (PP)), party leader in Spain's 2026 parliamentary election (the record covers the party): PP deputy secretary for economy Alberto Nadal, visiting the site of Merlin's planned data center in Navalmoral de la Mata (Cáceres) with a PP Congress candidate, said the government's data center decree ends Spain's technological future and Extremadura's options, called for "immediate" reinforcement of the electricity grid, and repeated the PP's pledge of a 12-to-18-month shock plan on grid access.
+  date given: 2026-10
+  source we cited (may be secondary): https://www.democrata.es/en/politics/the-pp-attacks-the-government-s-regulation-on-data-centers-and-labels-it-as-the-end-of-spain-s-technological-future/
+
+- id: cr-es-gen-feijoo-3
+  type: candidate statement or position
+  claim: Alberto Núñez Feijóo (Partido Popular (PP)), party leader in Spain's 2026 parliamentary election (the record covers the party): According to Demócrata's comparison, the PP program focuses on extending AI to businesses and workers through incentives and training, and proposes adding AI, cyberdefense and drones to Spain's defense capabilities.
+  date given: 2026-11
+  source we cited (may be secondary): https://www.democrata.es/politicas/centros-datos-inteligencia-artificial-proponen-psoe-pp-frente-amplio-vox/
+
+- id: cr-es-gen-feijoo-4
+  type: candidate statement or position
+  claim: Alberto Núñez Feijóo (Partido Popular (PP)), party leader in Spain's 2026 parliamentary election (the record covers the party): The PP published an AI-generated campaign video depicting Begoña Gómez, the prime minister's wife; she filed a complaint for impersonation of her image. PP campaign spokesperson Ester Muñoz defended the party's use of AI, arguing the video was evidently artificial.
+  date given: 2026-10
+  source we cited (may be secondary): https://www.democrata.es/en/general-elections-spain/begona-gomez-takes-the-pp-to-court-for-using-ai-in-an-electoral-video/
+
+- id: cr-es-gen-sanchez-1
+  type: candidate statement or position
+  claim: Pedro Sánchez (Partido Socialista Obrero Español (PSOE)), party leader in Spain's 2026 parliamentary election (the record covers the party): The PSOE's 29N manifesto includes a chapter titled "Derechos en la era de la inteligencia artificial" [Rights in the age of artificial intelligence]. According to Demócrata's comparison of programs, the PSOE proposes a legal framework to regulate the development and use of AI and, for SMEs, ready-to-use AI applications, testing environments and support from the AESIA supervisory agency.
+  date given: 2026-11
+  source we cited (may be secondary): https://www.democrata.es/uploads/s1/35/40/05/6/programapsoe29n26.pdf
+
+- id: cr-es-gen-sanchez-2
+  type: candidate statement or position
+  claim: Pedro Sánchez (Partido Socialista Obrero Español (PSOE)), party leader in Spain's 2026 parliamentary election (the record covers the party): iAgua's review of the 29N manifestos lists PSOE measure 266 as addressing data centers through responsible water use and renewable energy. Demócrata reports the PSOE proposes accelerating the expansion and digitalization of electricity transmission and distribution grids and attracting large technology investments, without a specific list of environmental obligations for data centers.
+  date given: 2026-11
+  source we cited (may be secondary): https://www.iagua.es/landing/el-agua-en-las-urnas-29n/libro
+
+- id: cr-es-gen-sanchez-3
+  type: candidate statement or position
+  claim: Pedro Sánchez (Partido Socialista Obrero Español (PSOE)), party leader in Spain's 2026 parliamentary election (the record covers the party): In a Bloomberg Opinion column, Sánchez called for "proactive" regulation of data centers, arguing the question is how they are developed rather than whether they are needed, that any significant rise in electricity demand should be matched by new renewable capacity, and that grid access is a strategic resource that should not go to projects lacking viability or economic contribution.
+  date given: 2026-09
+  source we cited (may be secondary): https://www.koreatimes.co.kr/opinion/20260922/how-to-stop-data-centers-from-grabbing-too-much-power
+
+- id: cr-es-gen-sanchez-4
+  type: candidate statement or position
+  claim: Pedro Sánchez (Partido Socialista Obrero Español (PSOE)), party leader in Spain's 2026 parliamentary election (the record covers the party): Presenting the government's IA360 plan, Sánchez called for human supervision and traceability of AI, said AI should help people decide without replacing human judgment where it must prevail, and argued that the sector cannot regulate itself. Ara's headline quoted him: "Sin el control humano es una estupidez" [Without human control it is stupidity].
+  date given: 2026-09-21
+  source we cited (may be secondary): https://www.lamoncloa.gob.es/presidente/intervenciones/paginas/2026/20260921-transcripcion-pg-acto-plan-ia.aspx
+
+- id: cr-es-gen-sanchez-5
+  type: candidate statement or position
+  claim: Pedro Sánchez (Partido Socialista Obrero Español (PSOE)), party leader in Spain's 2026 parliamentary election (the record covers the party): At a UN high-level dialogue in New York on protecting children's rights from AI, Sánchez said "Un mundo digital sin reglas no es un espacio de juego, es una jungla sin ley" [A digital world without rules is not a playground, it is a lawless jungle], and pointed to Spain's bill setting 16 as the minimum age for social media with parental controls on by default.
+  date given: 2026-09-22
+  source we cited (may be secondary): https://www.lamoncloa.gob.es/presidente/actividades/paginas/2026/220926-sanchez-infancia-inteligencia-artifical.aspx
+
+- id: cr-es-gen-sanchez-6
+  type: candidate statement or position
+  claim: Pedro Sánchez (Partido Socialista Obrero Español (PSOE)), party leader in Spain's 2026 parliamentary election (the record covers the party): Responding to a letter from Frente Amplio candidate Ada Colau, Sánchez said the PSOE was not using AI in its 29N campaign. He also announced that his wife, Begoña Gómez, had filed a complaint against the PP over an AI-generated campaign video that used her image and voice.
+  date given: 2026-10
+  source we cited (may be secondary): https://www.vozpopuli.com/espana/politica/sanchez-anuncia-que-begona-gomez-ha-denunciado-al-pp-por-la-suplantacion-de-su-imagen-con-ia.html

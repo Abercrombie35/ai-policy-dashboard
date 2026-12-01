@@ -25,7 +25,7 @@
       "plan": "Optional extension",
       "euAiAct": true,
       "dateStatus": "verified",
-      "coverage": "not-started"
+      "coverage": "in-progress"
     },
     {
       "id": "pl-2027-parliamentary",
@@ -51,7 +51,7 @@
       "plan": "Optional extension",
       "euAiAct": true,
       "dateStatus": "verified",
-      "coverage": "not-started"
+      "coverage": "in-progress"
     },
     {
       "id": "es-2026-snap",

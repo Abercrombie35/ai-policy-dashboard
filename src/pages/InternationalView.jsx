@@ -11,9 +11,10 @@ function InternationalView() {
       <header className="page-head">
         <h2>Elections outside the U.S.</h2>
         <p>
-          A pilot to show that the framework works outside the U.S. (research question 5). It starts with France's
-          presidential election, which compares candidates the same way the U.S. races do. Parliamentary contests compare
-          party manifestos instead.
+          Testing whether the framework works outside the U.S. (research question 5). France's presidential election
+          compares candidates the same way the U.S. races do. The parliamentary elections in Spain (held Nov. 29, 2026),
+          Finland and Italy compare parties instead, through their leaders, manifestos and records, with results in seats.
+          See <a href="#/methods#races-abroad">how races abroad are compared</a>.
         </p>
         <p className="fine-print">{internationalNote}</p>
       </header>

@@ -7429,6 +7429,884 @@
           "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (RTVC, Ara). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
         }
       ]
+    },
+    {
+      "id": "it-2025-legge-132",
+      "country": "IT",
+      "session": "XIX legislatura",
+      "billNumber": "Legge 132/2025 (A.S. 1146 / A.C. 2316 / A.S. 1146-B)",
+      "title": "Disposizioni e deleghe al Governo in materia di intelligenza artificiale",
+      "sponsors": [
+        {
+          "name": "Council of Ministers (Meloni government)",
+          "party": "Fratelli d'Italia-led coalition",
+          "bloc": "right",
+          "role": "sponsor",
+          "linkedCandidateId": null
+        }
+      ],
+      "status": "enacted",
+      "statusDate": "2025-09-23",
+      "statusNote": "The Senate passed it on 20 March 2025 (85-42), the Chamber amended and passed it on 25 June 2025 (136-94, 5 abstentions), the Senate gave final approval on 17 September 2025 (77-55, 2 abstentions), and it was published in GU no. 223 on 25 September 2025, in force 10 October 2025.",
+      "categories": [
+        "ai-comprehensive",
+        "ai-deepfakes",
+        "ai-child-safety"
+      ],
+      "summary": "National AI framework meant to operate alongside the EU AI Act: AgID and the National Cybersecurity Agency oversee AI, under-14s need parental consent to use AI services, harmful dissemination of AI-generated deepfakes becomes a crime (one to five years), and the government is delegated to adopt implementing decrees; the law was accompanied by up to EUR 1 billion in AI investment.",
+      "labelType": "source-summary",
+      "source": {
+        "title": "Normattiva: Legge 23 settembre 2025, n. 132",
+        "url": "https://www.normattiva.it/eli/stato/LEGGE/2025/09/23/132/ORIGINAL"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "balanced",
+        "levelOfGovernment": [
+          "federal",
+          "international"
+        ],
+        "instruments": [
+          "bans",
+          "liability",
+          "funding"
+        ],
+        "issueAreas": [
+          "safety",
+          "deepfakes-elections",
+          "child-safety"
+        ],
+        "specificity": "legislative-action",
+        "evidenceType": "bill",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Senato della Repubblica, L'Espresso, Reuters (via AOL)). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "it-2026-dlgs-160",
+      "country": "IT",
+      "session": "XIX legislatura",
+      "billNumber": "D.Lgs. 9 settembre 2026, n. 160",
+      "title": "Legislative decree implementing Law 132/2025 on AI use in policing and civil and criminal liability",
+      "sponsors": [
+        {
+          "name": "Council of Ministers (Meloni government)",
+          "party": "Fratelli d'Italia-led coalition",
+          "bloc": "right",
+          "role": "sponsor",
+          "linkedCandidateId": null
+        }
+      ],
+      "status": "enacted",
+      "statusDate": "2026-09-09",
+      "statusNote": "Given preliminary approval by the Council of Ministers on 10 June 2026 and final approval on 4 August 2026, it was published in GU no. 214 on 15 September 2026 and took effect on 30 September 2026.",
+      "categories": [
+        "ai-privacy-surveillance",
+        "ai-comprehensive"
+      ],
+      "summary": "Regulates police use of AI systems and civil and criminal liability, including a new offence tied to failing to adopt safety measures for high-risk AI systems.",
+      "labelType": "source-summary",
+      "source": {
+        "title": "DirittoBancario: Decreto Legislativo 9 settembre 2026 n. 160 (PDF)",
+        "url": "https://www.dirittobancario.it/wp-content/uploads/2026/09/Decreto-Legislativo-9-settembre-2026-n.-160.pdf"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "balanced",
+        "levelOfGovernment": [
+          "federal"
+        ],
+        "instruments": [
+          "liability"
+        ],
+        "issueAreas": [
+          "safety",
+          "privacy"
+        ],
+        "specificity": "legislative-action",
+        "evidenceType": "bill",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Euronews, DirittoBancario, ItaliaOggi). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "it-2026-dlgs-179",
+      "country": "IT",
+      "session": "XIX legislatura",
+      "billNumber": "D.Lgs. 7 ottobre 2026, n. 179",
+      "title": "Legislative decree on national AI authorities' powers, supervision, sanctions and AI in training (EU Regulation 2024/1689)",
+      "sponsors": [
+        {
+          "name": "Council of Ministers (Meloni government)",
+          "party": "Fratelli d'Italia-led coalition",
+          "bloc": "right",
+          "role": "sponsor",
+          "linkedCandidateId": null
+        }
+      ],
+      "status": "enacted",
+      "statusDate": "2026-10-07",
+      "statusNote": "Given final approval by the Council of Ministers on 4 August 2026 after opinions including the privacy authority's (29 July 2026), it was published in GU no. 234 on 8 October 2026 and, per Agenda Digitale, took effect on 23 October 2026.",
+      "categories": [
+        "ai-comprehensive",
+        "ai-workers"
+      ],
+      "summary": "Sets the powers of national AI authorities, supervision and sanctions under the EU AI Act, regulatory sandboxes, AI in training, and some workplace rules.",
+      "labelType": "source-summary",
+      "source": {
+        "title": "Assolombarda: D.Lgs. 179 del 7 ottobre 2026 (2026-10)",
+        "url": "https://www.assolombarda.it/servizi/lavoro-e-previdenza/informazioni/d-lgs-179-del-7-ottobre-2026"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "balanced",
+        "levelOfGovernment": [
+          "federal",
+          "international"
+        ],
+        "instruments": [
+          "liability",
+          "audits"
+        ],
+        "issueAreas": [
+          "safety",
+          "labor"
+        ],
+        "specificity": "legislative-action",
+        "evidenceType": "bill",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Agenda Digitale, FiscoeTasse). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "it-2026-dl-21-data-center",
+      "country": "IT",
+      "session": "XIX legislatura",
+      "billNumber": "D.L. 20 febbraio 2026, n. 21 (art. 8), converted by Legge 10 aprile 2026, n. 49",
+      "title": "Misure urgenti per la riduzione del costo dell'energia per la competitività delle imprese e la decarbonizzazione delle industrie ('decreto bollette') - data-centre single authorisation",
+      "sponsors": [
+        {
+          "name": "Council of Ministers (Meloni government)",
+          "party": "Fratelli d'Italia-led coalition",
+          "bloc": "right",
+          "role": "sponsor",
+          "linkedCandidateId": null
+        }
+      ],
+      "status": "enacted",
+      "statusDate": "2026-04-10",
+      "statusNote": "The decree took effect on 21 February 2026 and was converted into Law 49 of 10 April 2026 (published 18 April 2026), which extended the single authorisation to data-centre operation.",
+      "categories": [
+        "dc-permitting"
+      ],
+      "summary": "Creates a single authorisation procedure, run by the environment ministry for the largest plants and regions for smaller ones, for building, expanding and operating data centres and their grid connections; national strategic projects keep a separate fast-track procedure.",
+      "labelType": "source-summary",
+      "source": {
+        "title": "Camera dei deputati: D.L. 21/2026 - Misure urgenti per la riduzione del costo dell'energia (2026-03-27)",
+        "url": "https://temi.camera.it/leg19/temi/d-l-21-2026-misure-urgenti-per-la-riduzione-del-costo-dell-energia-per-la-competitivit-delle-imprese-e-la-decarbonizzazione-delle-industrie.html"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "innovation-first",
+        "levelOfGovernment": [
+          "federal",
+          "state"
+        ],
+        "instruments": [
+          "licensing"
+        ],
+        "issueAreas": [
+          "energy-data-centers"
+        ],
+        "specificity": "legislative-action",
+        "evidenceType": "bill",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Andersen, Agenda Digitale, Greenberg Traurig). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "it-2026-ddl-delega-data-center",
+      "country": "IT",
+      "session": "XIX legislatura",
+      "billNumber": "A.C. 1928-2083-2091-2152-2194 (unified text) / A.S. 1821",
+      "title": "Delega al Governo per l'organizzazione, la realizzazione, lo sviluppo e il potenziamento dei centri di elaborazione dati",
+      "sponsors": [
+        {
+          "name": "Giulia Pastorella",
+          "party": "Azione (Az)",
+          "bloc": "centre",
+          "role": "sponsor",
+          "linkedCandidateId": null
+        },
+        {
+          "name": "Giulio Centemero",
+          "party": "Lega",
+          "bloc": "far-right",
+          "role": "sponsor",
+          "linkedCandidateId": null
+        },
+        {
+          "name": "Vincenzo Amich",
+          "party": "Fratelli d'Italia (FdI)",
+          "bloc": "right",
+          "role": "sponsor",
+          "linkedCandidateId": null
+        },
+        {
+          "name": "Anna Ascani",
+          "party": "Partito Democratico (PD)",
+          "bloc": "left",
+          "role": "sponsor",
+          "linkedCandidateId": null
+        },
+        {
+          "name": "Antonino Iaria",
+          "party": "Movimento 5 Stelle (M5S)",
+          "bloc": "left",
+          "role": "sponsor",
+          "linkedCandidateId": null
+        }
+      ],
+      "status": "passed-one-chamber",
+      "statusDate": "2026-02-24",
+      "statusNote": "The Chamber approved the unified text on 24 February 2026 (243 in favour, none against, 6 abstentions) and sent it to the Senate on 26 February 2026, where Pagella Politica reports it returned to the environment committee in October 2026.",
+      "categories": [
+        "dc-permitting",
+        "dc-local-control"
+      ],
+      "summary": "Would delegate the government to adopt, within six months, decrees regulating data centres, including a dedicated ATECO activity code and priority for disused industrial and energy sites; much of its content was reportedly absorbed into the energy decree.",
+      "labelType": "source-summary",
+      "source": {
+        "title": "Camera dei deputati: Delega al Governo per l'organizzazione, la realizzazione, lo sviluppo e il potenziamento dei centri di elaborazione dati (2026-02-23)",
+        "url": "https://temi.camera.it/leg19/provvedimento/delega-al-governo-per-l-organizzazione-la-realizzazione-lo-sviluppo-e-il-potenziamento-dei-centri-di-elaborazione-dati.html"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "balanced",
+        "levelOfGovernment": [
+          "federal"
+        ],
+        "instruments": [
+          "licensing"
+        ],
+        "issueAreas": [
+          "energy-data-centers",
+          "innovation-competitiveness"
+        ],
+        "specificity": "legislative-action",
+        "evidenceType": "bill",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Senato della Repubblica, Corriere Comunicazioni, Pagella Politica). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "it-2026-lombardia-lr-11",
+      "country": "IT",
+      "session": "Lombardy Regional Council, 2026",
+      "billNumber": "L.R. Lombardia 3 giugno 2026, n. 11 (PDL 150)",
+      "title": "Lombardy regional law on data-centre siting and regulation",
+      "sponsors": [
+        {
+          "name": "Lombardy regional government (President Attilio Fontana)",
+          "party": "Centre-right majority",
+          "bloc": "right",
+          "role": "sponsor",
+          "linkedCandidateId": null
+        }
+      ],
+      "status": "enacted",
+      "statusDate": "2026-06-03",
+      "statusNote": "The Regional Council approved it on 26 May 2026 with centre-right majority votes only, and it became Regional Law no. 11 of 3 June 2026; an amending bill adding renewable-power purchase and grid-connection rules was approved by the regional government on 22 October and awaits Council review.",
+      "categories": [
+        "dc-water-environment",
+        "dc-local-control"
+      ],
+      "summary": "Italy's first regional data-centre law: it bars potable water for cooling in favour of closed-loop systems, promotes waste-heat recovery, prioritises disused industrial sites, raises construction charges (up to 200%) on agricultural or green land and creates a regional single desk.",
+      "labelType": "source-summary",
+      "source": {
+        "title": "Osborne Clarke: L.R. Lombardia 3 giugno 2026, n. 11 - Un primo esempio di disciplina organica per l'insediamento di data center (2026)",
+        "url": "https://www.osborneclarke.com/it/insights/lr-lombardia-3-giugno-2026-n11-un-primo-esempio-di-disciplina-organica-linsediamento-di"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "balanced",
+        "levelOfGovernment": [
+          "state"
+        ],
+        "instruments": [
+          "bans"
+        ],
+        "issueAreas": [
+          "energy-data-centers"
+        ],
+        "specificity": "legislative-action",
+        "evidenceType": "bill",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Il Giorno, Il Sole 24 Ore (English), Forbes Italia). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "it-2024-pd-ddl-autorita-ia",
+      "country": "IT",
+      "session": "XIX legislatura",
+      "billNumber": "Senate bill (number not found)",
+      "title": "Istituzione dell'Autorità nazionale per l'intelligenza artificiale e le neurotecnologie (seat in Genoa)",
+      "sponsors": [
+        {
+          "name": "Lorenzo Basso",
+          "party": "Partito Democratico (PD)",
+          "bloc": "left",
+          "role": "sponsor",
+          "linkedCandidateId": null
+        }
+      ],
+      "status": "introduced",
+      "statusDate": "2024-10-25",
+      "statusNote": "PD senators presented the bill on 25 October 2024 as an alternative to the government's plan to assign AI oversight to existing agencies; the government model was enacted in Law 132/2025 instead.",
+      "categories": [
+        "ai-comprehensive",
+        "ai-privacy-surveillance"
+      ],
+      "summary": "Would create an independent national authority for AI and neurotechnologies based in Genoa to protect human rights and democratic values in AI use.",
+      "labelType": "source-summary",
+      "source": {
+        "title": "AGI: Intelligenza artificiale, disegno di legge PD per authority indipendente (2024-10-25)",
+        "url": "https://www.agi.it/politica/news/2024-10-25/intelligenza-artificiale-disegno-legge-pd-per-authority-indipendente-28423987/"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "precautionary",
+        "levelOfGovernment": [
+          "federal"
+        ],
+        "instruments": [],
+        "issueAreas": [
+          "safety",
+          "privacy"
+        ],
+        "specificity": "legislative-action",
+        "evidenceType": "bill",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Corriere Comunicazioni). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "fi-2025-ai-act-implementation",
+      "country": "FI",
+      "session": "2025 valtiopäivät",
+      "billNumber": "HE 46/2025 vp (Act 1377/2025)",
+      "title": "Laki eräiden tekoälyjärjestelmien valvonnasta (Act on the Supervision of Certain Artificial Intelligence Systems), implementing the EU AI Act",
+      "sponsors": [
+        {
+          "name": "Finnish Government (Orpo cabinet)",
+          "party": "KOK-PS-RKP-KD coalition",
+          "bloc": "right",
+          "role": "sponsor",
+          "linkedCandidateId": null
+        }
+      ],
+      "status": "enacted",
+      "statusDate": "2026-01-01",
+      "statusNote": "Submitted to Parliament on 8 May 2025; Economic Affairs Committee report TaVM 18/2025 vp moved entry into force from the proposed 2 Aug. 2025 to 1 Jan. 2026; Parliament's reply EV 162/2025 vp; published as Act 1377/2025 and in force from 1 Jan. 2026.",
+      "categories": [
+        "ai-comprehensive"
+      ],
+      "summary": "Sets up national market surveillance of AI systems under the EU AI Act using existing authorities: Traficom coordinates and supervises transparency obligations, and the Data Protection Ombudsman supervises prohibited practices, alongside sector regulators.",
+      "labelType": "source-summary",
+      "source": {
+        "title": "Finnish Government: National supervision of EU Artificial Intelligence Act to begin - laws on powers of authorities to take effect at start of the year (Dec. 2025)",
+        "url": "https://valtioneuvosto.fi/en/-/1410877/national-supervision-of-eu-artificial-intelligence-act-to-begin-laws-on-powers-of-authorities-to-take-effect-at-start-of-the-year"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "balanced",
+        "levelOfGovernment": [
+          "federal",
+          "international"
+        ],
+        "instruments": [
+          "audits",
+          "liability"
+        ],
+        "issueAreas": [
+          "safety"
+        ],
+        "specificity": "legislative-action",
+        "evidenceType": "bill",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Finlex, Eduskunta, MLex). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "fi-2026-ai-act-supervision-amendment",
+      "country": "FI",
+      "session": "2026 valtiopäivät",
+      "billNumber": "HE 270/2026 vp",
+      "title": "Amendments to the Act on the Supervision of Certain AI Systems and section 71 of the Act on the Financial Supervisory Authority",
+      "sponsors": [
+        {
+          "name": "Finnish Government (Orpo cabinet)",
+          "party": "KOK-PS-RKP-KD coalition",
+          "bloc": "right",
+          "role": "sponsor",
+          "linkedCandidateId": null
+        }
+      ],
+      "status": "introduced",
+      "statusDate": "2026-10-22",
+      "statusNote": "Submitted to Parliament on 22 Oct. 2026; listed as under deliberation; no committee report found.",
+      "categories": [
+        "ai-comprehensive",
+        "ai-national-security"
+      ],
+      "summary": "Updates Finland's AI supervision law following the EU's AI digital omnibus regulation, including a national notification duty for high-risk AI systems used in critical infrastructure; most changes would apply from 1 Feb. 2027 and the Financial Supervisory Authority changes from 3 May 2027.",
+      "labelType": "source-summary",
+      "source": {
+        "title": "Edilex: HE 270/2026 vp",
+        "url": "https://www.edilex.fi/he/20260270"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "balanced",
+        "levelOfGovernment": [
+          "federal",
+          "international"
+        ],
+        "instruments": [
+          "disclosure"
+        ],
+        "issueAreas": [
+          "safety",
+          "national-security-china"
+        ],
+        "specificity": "legislative-action",
+        "evidenceType": "bill",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Digital Policy Alert). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "fi-2025-data-centre-electricity-tax",
+      "country": "FI",
+      "session": "2025 valtiopäivät",
+      "billNumber": "HE 156/2025 vp",
+      "title": "Electricity tax class change for data centres (amendment to the Act on Excise Duty on Electricity and Certain Fuels)",
+      "sponsors": [
+        {
+          "name": "Finnish Government (Orpo cabinet)",
+          "party": "KOK-PS-RKP-KD coalition",
+          "bloc": "right",
+          "role": "sponsor",
+          "linkedCandidateId": null
+        }
+      ],
+      "status": "enacted",
+      "statusDate": "2026-07-01",
+      "statusNote": "Parliament adopted the bill on 16 Dec. 2025 (EV 169/2025 vp; final vote 131 for, 38 against, 30 absent); the change applies from 1 July 2026.",
+      "categories": [
+        "dc-tax-incentives"
+      ],
+      "summary": "Moves electricity used in data centres from the reduced tax class II (0.05 c/kWh) to the general class I (2.24 c/kWh) from 1 July 2026, ending a benefit in place since 2014; estimated to raise about EUR 47 million a year at 2026 levels.",
+      "labelType": "source-summary",
+      "source": {
+        "title": "Eduskunta: EV 169/2025 vp, Eduskunnan vastaus (Dec. 16, 2025)",
+        "url": "https://www.eduskunta.fi/pdf/EV+169/2025+vp?lang=fi"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "balanced",
+        "levelOfGovernment": [
+          "federal"
+        ],
+        "instruments": [
+          "funding"
+        ],
+        "issueAreas": [
+          "energy-data-centers"
+        ],
+        "specificity": "legislative-action",
+        "evidenceType": "bill",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Eduskunta, Vero, Bloomberg Law). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "fi-2025-data-centre-state-aid",
+      "country": "FI",
+      "session": "2025-2026",
+      "billNumber": "Government plan (no bill)",
+      "title": "Planned temporary state aid (tax refund) programme for data centres",
+      "sponsors": [
+        {
+          "name": "Finnish Government (Orpo cabinet)",
+          "party": "KOK-PS-RKP-KD coalition",
+          "bloc": "right",
+          "role": "sponsor",
+          "linkedCandidateId": null
+        }
+      ],
+      "status": "failed",
+      "statusDate": "2026-09-01",
+      "statusNote": "Dropped in the 2027 budget talks on Sept. 1, 2026.",
+      "categories": [
+        "dc-tax-incentives",
+        "dc-water-environment"
+      ],
+      "summary": "Would have refunded electricity tax to data centres registered under a new obligation that reuse waste heat or exceed energy-efficiency requirements, replacing the ended tax benefit.",
+      "labelType": "source-summary",
+      "source": {
+        "title": "Finnish Government: Talouspoliittinen ministerivaliokunta linjasi datakeskusten tuen ja rekisteröinnin valmistelusta (Dec. 5, 2025)",
+        "url": "https://valtioneuvosto.fi/-/talouspoliittinen-ministerivaliokunta-linjasi-datakeskusten-tuen-ja-rekisteroinnin-valmistelusta"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "balanced",
+        "levelOfGovernment": [
+          "federal"
+        ],
+        "instruments": [
+          "funding"
+        ],
+        "issueAreas": [
+          "energy-data-centers"
+        ],
+        "specificity": "legislative-action",
+        "evidenceType": "bill",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Kaleva, MTV Uutiset, The Star (Xinhua)). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "fi-2026-data-centre-register",
+      "country": "FI",
+      "session": "2026 valtiopäivät",
+      "billNumber": "HE 282/2026 vp",
+      "title": "Laki datakeskusrekisteristä (Data Centre Register Act)",
+      "sponsors": [
+        {
+          "name": "Finnish Government (Orpo cabinet)",
+          "party": "KOK-PS-RKP-KD coalition",
+          "bloc": "right",
+          "role": "sponsor",
+          "linkedCandidateId": null
+        }
+      ],
+      "status": "introduced",
+      "statusDate": null,
+      "statusNote": "Draft was on public consultation 3 Sept.-2 Oct. 2026; the bill was then submitted to Parliament (exact date not found); proposed entry into force 1 April 2027.",
+      "categories": [
+        "dc-transparency",
+        "dc-security"
+      ],
+      "summary": "Would require data centre operators to notify the National Emergency Supply Agency (Huoltovarmuuskeskus), which would keep a national register covering operating and planned data centres, their uses, ownership, electricity consumption and grid effects, and publish quarterly summaries.",
+      "labelType": "source-summary",
+      "source": {
+        "title": "Edilex: HE 282/2026 vp",
+        "url": "https://www.edilex.fi/he/20260282"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "balanced",
+        "levelOfGovernment": [
+          "federal"
+        ],
+        "instruments": [
+          "disclosure"
+        ],
+        "issueAreas": [
+          "energy-data-centers",
+          "national-security-china"
+        ],
+        "specificity": "legislative-action",
+        "evidenceType": "bill",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Mondaq (Castren & Snellman)). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "fi-2026-ai-public-authority-advice",
+      "country": "FI",
+      "session": "2026 valtiopäivät",
+      "billNumber": "HE 106/2026 vp",
+      "title": "Amendment to the Act on the Provision of Digital Services allowing AI-generated advice by authorities",
+      "sponsors": [
+        {
+          "name": "Finnish Government (Orpo cabinet)",
+          "party": "KOK-PS-RKP-KD coalition",
+          "bloc": "right",
+          "role": "sponsor",
+          "linkedCandidateId": null
+        }
+      ],
+      "status": "in-committee",
+      "statusDate": "2026-06-04",
+      "statusNote": "Submitted to Parliament on 4 June 2026; the Administration Committee has issued report HaVM 25/2026 vp; a final vote was not found. Intended to take effect 1 Jan. 2027.",
+      "categories": [
+        "ai-innovation"
+      ],
+      "summary": "Would let authorities give automated advice using AI that generates answers in real time from material the authority defines, instead of only pre-written answers, provided data protection and security requirements are met.",
+      "labelType": "source-summary",
+      "source": {
+        "title": "Finnish Government (VM): Viranomaiset voisivat jatkossa antaa neuvontaa myös tekoälyn avulla (June 4, 2026)",
+        "url": "https://valtioneuvosto.fi/-/10623/viranomaiset-voisivat-jatkossa-antaa-neuvontaa-myos-tekoalyn-avulla"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "innovation-first",
+        "levelOfGovernment": [
+          "federal"
+        ],
+        "instruments": [
+          "procurement"
+        ],
+        "issueAreas": [
+          "innovation-competitiveness",
+          "privacy"
+        ],
+        "specificity": "legislative-action",
+        "evidenceType": "bill",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Edilex, Edilex). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "fi-2026-data-centre-new-generation-bill",
+      "country": "FI",
+      "session": "2026 valtiopäivät",
+      "billNumber": "Members' bill (number not found)",
+      "title": "Members' bill on electricity conditions for data centres (Vestman)",
+      "sponsors": [
+        {
+          "name": "Heikki Vestman",
+          "party": "National Coalition Party (Kok.)",
+          "bloc": "right",
+          "role": "sponsor",
+          "linkedCandidateId": null
+        }
+      ],
+      "status": "introduced",
+      "statusDate": "2026-06-29",
+      "statusNote": "Filed in summer 2026; a 29 June 2026 release said it had over 100 MP signatures, meaning the committee must take it up; later reports said it would go to committee in the autumn.",
+      "categories": [
+        "dc-ratepayer"
+      ],
+      "summary": "Would require data centres to cover their annual electricity use with long-term purchase agreements for new generation in Finland and to secure backup or balancing capacity for windless periods.",
+      "labelType": "source-summary",
+      "source": {
+        "title": "STT Info (Kokoomuksen eduskuntaryhmä): Kokoomuksen Vestmanin lakialoitteelle datakeskusten tiukoista ehdoista yli 100 kansanedustajan tuki (June 29, 2026)",
+        "url": "https://www.sttinfo.fi/tiedote/72167903/kokoomuksen-vestmanin-lakialoitteelle-datakeskusten-tiukoista-ehdoista-yli-100-kansanedustajan-tuki?lang=fi"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "balanced",
+        "levelOfGovernment": [
+          "federal"
+        ],
+        "instruments": [],
+        "issueAreas": [
+          "energy-data-centers"
+        ],
+        "specificity": "legislative-action",
+        "evidenceType": "bill",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Suomen Yrittäjät, Verkkouutiset). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "fi-2026-tpa-41-data-centre-regulation",
+      "country": "FI",
+      "session": "2026 valtiopäivät",
+      "billNumber": "TPA 41/2026 vp",
+      "title": "Motion on developing the regulation of data centre construction (toimenpidealoite)",
+      "sponsors": [
+        {
+          "name": "Mauri Kontu and other Centre Party MPs",
+          "party": "Centre Party of Finland (Kesk.)",
+          "bloc": "centre",
+          "role": "sponsor",
+          "linkedCandidateId": null
+        }
+      ],
+      "status": "introduced",
+      "statusDate": "2026-05-21",
+      "statusNote": "Filed on 21 May 2026; no committee action found.",
+      "categories": [
+        "dc-local-control",
+        "dc-water-environment"
+      ],
+      "summary": "Asks the government to regulate data centre construction so projects maximise benefits to society, including steering siting by grid capacity and assessing environmental impacts, landowners' rights and security.",
+      "labelType": "source-summary",
+      "source": {
+        "title": "Eduskunta: TPA 41/2026 vp",
+        "url": "https://www2.eduskunta.fi/pdf/TPA+41/2026"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-01",
+      "confidence": "low",
+      "coding": {
+        "regulatoryOrientation": "balanced",
+        "levelOfGovernment": [
+          "federal"
+        ],
+        "instruments": [
+          "licensing"
+        ],
+        "issueAreas": [
+          "energy-data-centers"
+        ],
+        "specificity": "legislative-action",
+        "evidenceType": "bill",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Only the cited source was found; not yet checked against other reports. Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
     }
   ]
 }

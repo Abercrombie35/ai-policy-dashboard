@@ -37,6 +37,7 @@ STATES = {
     'OK': 'Oklahoma', 'OR': 'Oregon', 'PA': 'Pennsylvania', 'RI': 'Rhode Island', 'SC': 'South Carolina', 'SD': 'South Dakota',
     'TN': 'Tennessee', 'TX': 'Texas', 'UT': 'Utah', 'VA': 'Virginia', 'VT': 'Vermont', 'WA': 'Washington', 'WI': 'Wisconsin',
     'WV': 'West Virginia', 'WY': 'Wyoming', 'US': 'U.S. federal', 'FR': 'France', 'EU': 'European Union',
+    'ES': 'Spain', 'FI': 'Finland', 'IT': 'Italy', 'PL': 'Poland',
 }
 
 
@@ -57,8 +58,13 @@ for f in glob.glob(D + 'races/*.json'):
 proto = {i['id'] for i in races['mi-senate-2026'].get('items', [])}
 
 
-def office(race):
-    return 'presidential' if race['office'] == 'President' else race['office']
+def role(race):
+    """How a race's candidate is described: a U.S. office, France's presidency, or a party leader in a parliamentary race."""
+    if race['office'] == 'President':
+        return f'presidential candidate in {place(race)}'
+    if race.get('country'):
+        return f"party leader in {place(race)}'s {race['cycle']} parliamentary election (the record covers the party)"
+    return f"{race['office']} candidate in {place(race)}"
 
 
 claims = []  # (group, claim dict)
@@ -67,7 +73,7 @@ for r in load('candidate-research.json')['records']:
     cand = next(c for c in race['candidates'] if c['id'] == r['candidateId'])
     claims.append((f"records-{race.get('state') or race.get('country')}", {
         'id': r['id'], 'type': 'candidate statement or position',
-        'claim': f"{cand['name']} ({cand['party']}), {office(race)} candidate in {place(race)}: {r['text']}",
+        'claim': f"{cand['name']} ({cand['party']}), {role(race)}: {r['text']}",
         'date': r.get('publishedDate') or r.get('dateNote'), 'source': r['source']['url']}))
 for b in load('legislation.json')['bills']:
     sp = ', '.join(f"{s['name']} ({s['party']})" for s in b.get('sponsors', [])) or b.get('sponsorsNote') or 'not recorded'
@@ -105,10 +111,21 @@ for f in load('public-opinion.json')['findings']:
                   f"fielded {f.get('fieldStart') or '?'} to {f.get('fieldEnd') or '?'}; question: {f['question']}"),
         'date': f.get('publishedDate'), 'source': f['source']['url']}))
 
+# Context notes of races abroad (election dates, why it was called, the result's background).
+for race in races.values():
+    for i, n in enumerate(race.get('contextNotes') or []):
+        claims.append(('context', {'id': f"{race['id']}#context{i}", 'type': f"election context, {place(race)}",
+                                   'claim': n['text'], 'date': n.get('publishedDate'), 'source': n['source']['url']}))
+
+# Claims already written into an earlier batch that has not been relayed yet are not repeated.
+already = set()
+for f in glob.glob(OUT + 'batch-*.txt'):
+    already |= set(re.findall(r'^- id: (\S+)', open(f).read(), re.M))
+
 todo = []
 for group, c in claims:
     k = checks.get(c['id'], {})
-    if c['id'] in proto or k.get('method') == 'chatgpt-primary-source' or k.get('result') == 'not-checkable':
+    if c['id'] in proto or c['id'] in already or k.get('method') == 'chatgpt-primary-source' or k.get('result') == 'not-checkable':
         continue
     c['unconfirmed'] = k.get('unconfirmed', [])
     todo.append((group, c))
@@ -116,7 +133,7 @@ for group, c in claims:
 # Batches: candidate records (ordered by state), then election results with
 # bills (both checked on official sites), then polls. Each kind is split into
 # as few batches as --size allows, of near-equal length.
-order = {'results': 1, 'bills': 1, 'polls': 2}
+order = {'results': 1, 'bills': 1, 'polls': 2, 'context': 3}
 kind_of = lambda g: 'records' if g.startswith('records') else 'official' if g in ('results', 'bills') else g
 todo.sort(key=lambda gc: (order.get(gc[0], 0), gc[0], gc[1]['id']))
 batches = []

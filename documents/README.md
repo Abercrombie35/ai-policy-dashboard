@@ -10,6 +10,7 @@ Working documents for the project (not part of the website).
   `certified-results.txt` asks for the official certified vote counts of each tracked race (AIPD-108).
   Batches 15-19 (85 claims from Florida and the five new Senate races) were written on Nov. 29 by
   `tools/make_chatgpt_batches.py`; re-run it to write batches for anything still unchecked.
+  Batches 20-26 (103 claims from Spain, Finland and Italy) were written on Dec. 1, 2026.
 - `archive/`: the pages to archive (cited sources and every candidate's campaign pages) and
   `archive_pages.py`, which you run on your own computer to save them in the Wayback Machine. Start with
   `archive/README.md` (AIPD-101).
@@ -19,6 +20,8 @@ Working documents for the project (not part of the website).
   sheets to fill in and `tools/coding_review.py` to import them and compute Krippendorff's alpha (AIPD-202, AIPD-203).
 - `research/`: web-search research for new races (Florida; Kansas, Maine, Ohio, Iowa and Alaska) in the format of
   `research/SCHEMA.md`, with the coding decisions applied by `tools/import_research.py` (AIPD-103, AIPD-109).
+  Races abroad: `research/spain-*.json`, `finland-*.json` and `italy-*.json` with `decisions-spain.py`,
+  `decisions-finland.py` and `decisions-italy.py`, applied by `tools/import_international.py` (AIPD-405).
 - `codebook/CHANGELOG.md`: codebook changes since the pilot draft; frozen as version 1.0 on Nov. 30, 2026 (AIPD-204).
 - `methods-appendix.md`: the methods appendix for reviewers, regenerated with `npm run appendix` (AIPD-504).
 - `backlog/`: the product backlog built from the project proposal, as Scrum stories with acceptance

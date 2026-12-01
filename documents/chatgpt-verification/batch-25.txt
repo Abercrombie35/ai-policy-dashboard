@@ -1,0 +1,84 @@
+You are fact-checking claims for a research dashboard on AI policy. Today is November 29, 2026. Use web browsing and open every page you rely on.
+
+For EACH claim below:
+1. Find the PRIMARY source: the official legislature or government page (bill text, bill status, roll call, press release), the politician's or campaign's own page or post, an official transcript or video, or the official election results page, or for polls the pollster's own release or topline. Use a news report only when no primary source exists, and say so.
+2. Open it and check every key fact: who, what, when (date), numbers, and for bills the CURRENT status as of today.
+3. Do not rely on search snippets, aggregators, AI summaries or Wikipedia. Only cite pages you actually opened. If a page is paywalled or will not open, say so. Never guess.
+
+Verdicts: "verified" (every key fact matches the primary source), "partly-verified" (main point matches, some detail does not or is missing), "contradicted" (a key fact is wrong; give the correct value), "not-found" (no source found).
+
+Reply with ONLY one JSON code block: an array with one object per claim, in the same order, exactly in this shape:
+{"id": "...", "verdict": "verified | partly-verified | contradicted | not-found", "source_type": "official | campaign | transcript | election-office | news | other", "source_url": "https://...", "source_title": "...", "source_date": "YYYY-MM-DD or null", "exact_quote": "up to 40 words copied verbatim from the source that support the verdict", "corrections": [{"field": "e.g. date, status, sponsors, text, vote share", "correct": "...", "evidence": "..."}], "not_confirmed": ["details you could not confirm"], "notes": "one sentence"}
+
+Claims:
+- id: vp-es-centro-de-investigaciones-so-ai-qu-2
+  type: poll (question about AI or data centers), Spain
+  claim: Centro de Investigaciones Sociológicas (CIS); fielded ? to ?; published 2025-03-21; 4004 adults; margin of error None; question: Study 3495 'Inteligencia artificial' (fieldwork February 2025): agreement that the programming and training of AI should be regulated, and that companies and organizations should inform people when they use AI instead of humans.; figures: Very or fairly agree that AI programming and training should be regulated 93.4%; Very or fairly agree that companies and organizations should inform when they use AI instead of humans 92.7%
+  date given: 2025-03-21
+  source we cited (may be secondary): https://www.cis.es/-/el-92-7-de-los-espanoles-cree-que-empresas-y-organizaciones-deben-informar-cuando-utilicen-la-ia
+
+- id: vp-es-centro-de-investigaciones-so-issue-1
+  type: poll (voters' top issues), Spain
+  claim: Centro de Investigaciones Sociológicas (CIS); fielded 2026-11-10 to 2026-11-17; published 2026-11-23; 8034 adults; margin of error None; question: Barómetro de noviembre 2026 (study 3587): main problems facing Spain, reported as the share of respondents who mentioned each among the country's main problems.; figures: Housing 59.5%; Economic problems 24.7%; Quality of employment 23.9%; Immigration 23.1%; Political problems in general 13.2%
+  date given: 2026-11-23
+  source we cited (may be secondary): https://www.cis.es/documents/d/guest/es3587mar_a-pdf
+
+- id: vp-es-fundación--la-caixa---red-es-ai-qu-3
+  type: poll (question about AI or data centers), Spain
+  claim: Fundación "la Caixa", Red.es and Fundación Hermes, with the University of Barcelona for Observatorio de Derechos Digitales; presented at the I Encuentro por los Derechos Digitales (Government of Spain and Mobile World Capital Barcelona); fielded 2025-10-20 to 2025-12-09; published 2026-05-13; 2500 adults; margin of error None; question: First Encuesta sobre la percepción social de los derechos digitales en España: views on regulating and slowing AI development and on its expected effects.; figures: Want more regulation of AI development 77%; Would prefer AI development to slow down 56%; Expect AI to have positive effects for people like them 49%
+  date given: 2026-05-13
+  source we cited (may be secondary): https://mobileworldcapital.com/en/nota-de-prensa/first-survey-on-the-social-perception-of-digital-rights-citizens-call-for-effective-protection-of-their-rights-in-the-digital-world/
+
+- id: vp-es-fundación-bbva--fieldwork-by-ai-qu-4
+  type: poll (question about AI or data centers), Spain
+  claim: Fundación BBVA (fieldwork by Imop Insights) for Fundación BBVA; fielded ? to ?; published 2026-03-05; ? adults; margin of error None; question: Estudio Fundación BBVA sobre actitudes hacia la inteligencia artificial en España: predominant feeling about AI in early 2026.; figures: Concern 49%; Enthusiasm 16%; Indifference 13%
+  date given: 2026-03-05
+  source we cited (may be secondary): https://www.fbbva.es/wp-content/uploads/2026/03/NdP_Estudio_FBBVA_Inteligencia_Artificial.pdf
+
+- id: vp-es-savanta-ai-qu-5
+  type: poll (question about AI or data centers), Spain
+  claim: Savanta; fielded ? to ?; published 2025-10-27; ? adults; margin of error None; question: Five-country survey (Germany, Spain, Ireland, Switzerland, UK) on data centres: whether respondents would object to data centres if powered by renewables (e.g. solar or wind) with their use of resources closely monitored. Two-thirds of Spanish respondents were reported to reject data centres running on fossil fuels.; figures: Spain: no objection to renewable-powered data centres with resource use closely monitored 75%; All five countries: same view 76%; All five countries: opposed 16%
+  date given: 2025-10-27
+  source we cited (may be secondary): https://www.ecoticias.com/energias-renovables/centros-datos-energias-renovables-consumo-agua
+
+- id: vp-fi-ey--ai-sentiment-2026-study-ai-qu-5
+  type: poll (question about AI or data centers), Finland
+  claim: EY, AI Sentiment 2026 study for EY; fielded ? to ?; published 2026-04-08; ? adults; margin of error None; question: As reported: use of AI in the past six months and use of autonomous AI that acts on the user's behalf (Finnish results of a 23-country survey of more than 18,000 respondents).; figures: Finns who used AI in the past six months 85%; Finns who have used autonomous AI acting on their behalf 9%; Global share who have used autonomous AI (comparison) 16%
+  date given: 2026-04-08
+  source we cited (may be secondary): https://www.ey.com/fi_fi/newsroom/2026/04/suomalaiset-kayttavat-tekoalya-aktiivisesti
+
+- id: vp-fi-iro-research-ai-qu-2
+  type: poll (question about AI or data centers), Finland
+  claim: Iro Research for Ajatuspaja Toivo (think tank); fielded 2026-05-12 to 2026-05-21; published 2026-09-15; 1000 adults; margin of error 3.2; question: As reported: attitude toward building data centres in Finland if the companies building them also invest in electricity production and infrastructure.; figures: Favourable toward data centre construction (all respondents) 72%; Favourable - National Coalition Party voters 85%; Favourable - Finns Party voters 77%; Favourable - SDP voters 76%; Favourable - Centre Party voters 74%; Favourable - Green League voters 74%; Favourable - Left Alliance voters 61%; Favourable - men 78%; Favourable - women 66%
+  date given: 2026-09-15
+  source we cited (may be secondary): https://www.sttinfo.fi/tiedote/72312941/google-iski-suotuisaan-rakoon-suomalaisten-tuki-vahvaa-jos-sahkolupaus-pidetaan-kysely-paljastaa?lang=fi
+
+- id: vp-fi-tietoykkönen-ai-qu-3
+  type: poll (question about AI or data centers), Finland
+  claim: Tietoykkönen for Uutissuomalainen (USU); fielded 2025-06-10 to 2025-06-22; published 2025-07-04; 1000 adults; margin of error 3.1; question: As reported: whether data centres are more beneficial or more harmful (USU-gallup).; figures: Data centres more harmful 18%; Benefits and harms roughly even 34%; Cannot say 23%
+  date given: 2025-07-04
+  source we cited (may be secondary): https://www.verkkouutiset.fi/a/usu-gallup-joka-neljas-pitaa-datakeskuksia-hyodyllisina/
+
+- id: vp-fi-traficom--finnish-transport--ai-qu-4
+  type: poll (question about AI or data centers), Finland
+  claim: Traficom (Finnish Transport and Communications Agency), consumer survey for Traficom; fielded ? to ?; published 2026-04-29; ? adults; margin of error None; question: As reported: use of artificial intelligence in daily life, work and studies, and trust in AI outputs.; figures: Use AI in daily life 58%; Use AI at work 21%; Use AI in studies 16%; Of those using AI for work or studies: check AI information against another source 77%; Use AI - age 18-24 80%
+  date given: 2026-04-29
+  source we cited (may be secondary): https://traficom.fi/en/news/artificial-intelligence-becoming-more-common-everyday-life-its-outputs-are-not-fully-trusted
+
+- id: vp-it-ipsos-ai-qu-3
+  type: poll (question about AI or data centers), Italy
+  claim: Ipsos for Legacoop (Area Studi) - FragilItalia 'Lavoro'; fielded 2026-04-24 to 2026-04-27; published 2026-04-30; 800 adults; margin of error None; question: How often respondents feel replaceable by machines or artificial intelligence (as reported); figures: Feel replaceable by machines/AI constantly 13%; Feel replaceable by machines/AI often 29%; Feel replaceable (constantly or often) 42%
+  date given: 2026-04-30
+  source we cited (may be secondary): https://en.ilsole24ore.com/art/work-sense-emptying-italians-four-ten-feel-they-can-be-replaced-by-machines-or-by-the-ai-AIXrfqlC
+
+- id: vp-it-ipsos-ai-qu-4
+  type: poll (question about AI or data centers), Italy
+  claim: Ipsos; fielded 2026-03-20 to 2026-04-03; ? adults; margin of error None; question: Ipsos AI Monitor 2026 (23,532 adults under 75 in 32 countries); Italian results on AI's benefits and impact (as reported); figures: AI-based products and services have more benefits than drawbacks (Italy) 53%; AI has already transformed my life (Italy) 46%; AI will transform my life even more in the near future (Italy) 62%; AI's benefits for society outweigh its environmental costs - agree (Italy) 46%; AI's benefits for society outweigh its environmental costs - disagree (Italy) 40%
+  date given: 2026-04-03
+  source we cited (may be secondary): https://www.ipsos.com/it-it/node/1076941
+
+- id: vp-it-swg-issue-1
+  type: poll (voters' top issues), Italy
+  claim: SWG; fielded 2026-07-07 to 2026-07-09; 800 adults; margin of error None; question: Main concerns/problems for Italians, up to three answers (as reported by Affaritaliani); figures: Health care 43%; Rising prices 37%; Crime 36%; Immigration 22%; Environment 20%
+  date given: 2026-07-09
+  source we cited (may be secondary): https://www.affaritaliani.it/economia/sanita-prezzi-e-criminalita-cosi-sono-cambiate-le-paure-degli-italiani.html

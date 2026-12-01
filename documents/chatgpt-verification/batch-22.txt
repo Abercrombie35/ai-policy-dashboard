@@ -1,0 +1,108 @@
+You are fact-checking claims for a research dashboard on AI policy. Today is November 29, 2026. Use web browsing and open every page you rely on.
+
+For EACH claim below:
+1. Find the PRIMARY source: the official legislature or government page (bill text, bill status, roll call, press release), the politician's or campaign's own page or post, an official transcript or video, or the official election results page, or for polls the pollster's own release or topline. Use a news report only when no primary source exists, and say so.
+2. Open it and check every key fact: who, what, when (date), numbers, and for bills the CURRENT status as of today.
+3. Do not rely on search snippets, aggregators, AI summaries or Wikipedia. Only cite pages you actually opened. If a page is paywalled or will not open, say so. Never guess.
+
+Verdicts: "verified" (every key fact matches the primary source), "partly-verified" (main point matches, some detail does not or is missing), "contradicted" (a key fact is wrong; give the correct value), "not-found" (no source found).
+
+Reply with ONLY one JSON code block: an array with one object per claim, in the same order, exactly in this shape:
+{"id": "...", "verdict": "verified | partly-verified | contradicted | not-found", "source_type": "official | campaign | transcript | election-office | news | other", "source_url": "https://...", "source_title": "...", "source_date": "YYYY-MM-DD or null", "exact_quote": "up to 40 words copied verbatim from the source that support the verdict", "corrections": [{"field": "e.g. date, status, sponsors, text, vote share", "correct": "...", "evidence": "..."}], "not_confirmed": ["details you could not confirm"], "notes": "one sentence"}
+
+Claims:
+- id: cr-fi-gen-virta-2
+  type: candidate statement or position
+  claim: Sofia Virta (Green League (Vihr.)), party leader in Finland's 2027 parliamentary election (the record covers the party): Green MEP Maria Ohisalo called for pausing data centre projects until regulation is in place, and for data centres to buy new emission-free power, take part in electricity market flexibility and present plans to use their waste heat in district heating or industry. Release headline: "Datakeskushankkeet jäihin, kunnes sääntely on kunnossa" [Data centre projects on ice until regulation is in order].
+  date given: 2026-10-28
+  source we cited (may be secondary): https://www.sttinfo.fi/tiedote/72453442/vihreiden-ohisalo-datakeskushankkeet-jaihin-kunnes-saantely-on-kunnossa?publisherId=69818482
+
+- id: cr-fi-gen-virta-3
+  type: candidate statement or position
+  claim: Sofia Virta (Green League (Vihr.)), party leader in Finland's 2027 parliamentary election (the record covers the party): The Greens published 14 measures for managing AI risks under the title "Ihminen ensin" [People first], including a right to refuse AI in public and private services, a public register of AI and algorithms used in public services, a national AI situation centre, and a gradual increase of a basic income to EUR 600 citing AI's effects on work.
+  date given: 2026-10
+  source we cited (may be secondary): https://www.sttinfo.fi/tiedote/72416785/ihminen-ensin-vihreat-esittaa-14-keinoa-tekoalyn-riskien-hallintaan?lang=fi
+
+- id: cr-it-gen-calenda-1
+  type: candidate statement or position
+  claim: Carlo Calenda (Azione (Az)), party leader in Italy's 2027 parliamentary election (the record covers the party): Azione deputy Giulia Pastorella's bill C.1928 was the lead text of the unified data-centre delegation bill approved by the Chamber on 24 February 2026; she later criticised the government for folding its content into the energy decree.
+  date given: 2026-02-24
+  source we cited (may be secondary): https://temi.camera.it/leg19/dossier/OCD18-22702/delega-al-governo-l-organizzazione-realizzazione-lo-sviluppo-e-potenziamento-centri-elaborazione-dati.html
+
+- id: cr-it-gen-conte-1
+  type: candidate statement or position
+  claim: Giuseppe Conte (Movimento 5 Stelle (M5S)), party leader in Italy's 2027 parliamentary election (the record covers the party): M5S deputies led by Antonino Iaria filed bill C.2194 to promote data-centre construction while addressing energy and water use and favouring already-urbanised areas under the principle of 'consumo di suolo zero' [zero land consumption]; it was later merged into the unified text the Chamber passed in February 2026.
+  date given: 2025-01-13
+  source we cited (may be secondary): https://documenti.camera.it/leg19/pdl/pdf/leg.19.pdl.camera.2194.19PDL0123790.pdf
+
+- id: cr-it-gen-conte-2
+  type: candidate statement or position
+  claim: Giuseppe Conte (Movimento 5 Stelle (M5S)), party leader in Italy's 2027 parliamentary election (the record covers the party): Speaking at the 'Idia - Dentro l'intelligenza artificiale' event in Rome, Conte said AI processes need to be steered by politics and announced an M5S 'green book' on AI for public consultation.
+  date given: 2023-11
+  source we cited (may be secondary): https://www.corrierecomunicazioni.it/?p=279824
+
+- id: cr-it-gen-meloni-1
+  type: candidate statement or position
+  claim: Giorgia Meloni (Fratelli d'Italia (FdI)), party leader in Italy's 2027 parliamentary election (the record covers the party): In a video message to an AgID conference, Prime Minister Meloni announced a EUR 1 billion AI investment through CDP Venture Capital funds together with a national AI bill.
+  date given: 2024-03-12
+  source we cited (may be secondary): https://ansa.it/amp/english/news/2024/03/12/meloni-announces-italian-ai-law-1-bn-investment-fund_f32171e3-c91e-4231-bb4d-202375297690.html
+
+- id: cr-it-gen-meloni-2
+  type: candidate statement or position
+  claim: Giorgia Meloni (Fratelli d'Italia (FdI)), party leader in Italy's 2027 parliamentary election (the record covers the party): The Senate gave final approval to the Meloni government's AI bill (A.S. 1146-B) by 77 votes to 55 with 2 abstentions, producing Law 132/2025, which covers AI governance, deepfakes and children's access to AI.
+  date given: 2025-09-17
+  source we cited (may be secondary): https://www.agi.it/politica/news/2025-09-17/senato-approva-ddl-intelligenza-artificiale-33206473/
+
+- id: cr-it-gen-meloni-3
+  type: candidate statement or position
+  claim: Giorgia Meloni (Fratelli d'Italia (FdI)), party leader in Italy's 2027 parliamentary election (the record covers the party): The Meloni government's Decree-Law 21/2026 on energy costs (the 'decreto bollette'), in force from 21 February 2026, created a single authorisation procedure for building and expanding data centres and their grid connections; Parliament converted it into Law 49 of 10 April 2026, extending the procedure to operation.
+  date given: 2026-02-20
+  source we cited (may be secondary): https://temi.camera.it/leg19/temi/d-l-21-2026-misure-urgenti-per-la-riduzione-del-costo-dell-energia-per-la-competitivit-delle-imprese-e-la-decarbonizzazione-delle-industrie.html
+
+- id: cr-it-gen-salvini-1
+  type: candidate statement or position
+  claim: Matteo Salvini (Lega), party leader in Italy's 2027 parliamentary election (the record covers the party): Lega was the only major parliamentary party not to sign the 'Deepfake e politica' pledge against creating or spreading deepfakes of opponents; the party said 'preferiamo esprimerci con i fatti e non con gli appelli' [we prefer to express ourselves with facts, not appeals] and called such deepfakes unacceptable.
+  date given: 2025-12-22
+  source we cited (may be secondary): https://pagellapolitica.it/articoli/accordo-partiti-deepfake-avversari
+
+- id: cr-it-gen-salvini-2
+  type: candidate statement or position
+  claim: Matteo Salvini (Lega), party leader in Italy's 2027 parliamentary election (the record covers the party): Lega Senate group leader Massimiliano Romeo proposed spreading data centres' electricity consumption across all of Italy's electricity market zones, a change to zonal pricing that Lombardy's regional government also sought.
+  date given: 2026-07-13
+  source we cited (may be secondary): https://www.ilgiorno.it/milano/cronaca/energia-tariffe-a-zone-lombardia-calabria-lega-h8qrip8v
+
+- id: cr-it-gen-salvini-3
+  type: candidate statement or position
+  claim: Matteo Salvini (Lega), party leader in Italy's 2027 parliamentary election (the record covers the party): Lega deputy Giulio Centemero's bill C.2083 on data-centre regulation was merged into the unified delegation text the Chamber approved on 24 February 2026 with no votes against; Centemero described data centres as strategic infrastructure and favoured a single-desk permitting model.
+  date given: 2026-02-24
+  source we cited (may be secondary): https://temi.camera.it/leg19/dossier/OCD18-22702/delega-al-governo-l-organizzazione-realizzazione-lo-sviluppo-e-potenziamento-centri-elaborazione-dati.html
+
+- id: cr-it-gen-schlein-1
+  type: candidate statement or position
+  claim: Elly Schlein (Partito Democratico (PD)), party leader in Italy's 2027 parliamentary election (the record covers the party): At a PD seminar on AI with Nobel physicist Giorgio Parisi, Schlein backed a public European AI research centre and said 'il progresso non si può lasciare solo nelle mani delle imprese private e alle logiche del profitto' [progress cannot be left only in the hands of private companies and the logic of profit].
+  date given: 2026-06-09
+  source we cited (may be secondary): https://www.ilfoglio.it/politica/2026/06/09/news/la-terza-via-elly-schlein-sullintelligenza-artificiale-passa-per-parisi-e-bernie-sanders--400288
+
+- id: cr-it-gen-schlein-2
+  type: candidate statement or position
+  claim: Elly Schlein (Partito Democratico (PD)), party leader in Italy's 2027 parliamentary election (the record covers the party): Schlein asked political forces not to use AI to attribute invented words or actions to opponents during the 2027 campaign, and Prime Minister Meloni said she agreed to the proposal.
+  date given: 2026-07
+  source we cited (may be secondary): https://tg24.sky.it/politica/2026/07/24/elezioni-2027-meloni-schlein-deepfake
+
+- id: cr-it-gen-schlein-3
+  type: candidate statement or position
+  claim: Elly Schlein (Partito Democratico (PD)), party leader in Italy's 2027 parliamentary election (the record covers the party): PD deputies led by Anna Ascani authored bill C.2152 delegating the government to regulate data centres; it was merged into a unified text the Chamber approved on 24 February 2026 (243 in favour, none against, 6 abstentions), and the PD said it pushed for widespread development that prioritises disused sites.
+  date given: 2026-02-24
+  source we cited (may be secondary): https://temi.camera.it/leg19/dossier/OCD18-22702/delega-al-governo-l-organizzazione-realizzazione-lo-sviluppo-e-potenziamento-centri-elaborazione-dati.html
+
+- id: cr-it-gen-tajani-1
+  type: candidate statement or position
+  claim: Antonio Tajani (Forza Italia (FI)), party leader in Italy's 2027 parliamentary election (the record covers the party): At the UN General Assembly, Foreign Minister Tajani called for common international rules on AI, warned that 'intere professioni potranno scomparire o trasformarsi' [entire professions could disappear or be transformed], and said 'governare l'innovazione non significa demonizzarla' [governing innovation does not mean demonising it].
+  date given: 2026-09
+  source we cited (may be secondary): https://www.lanotiziagiornale.it/askanews-video/tajani-la-va-governata-non-demonizzata-ruolo-importante-per-lonu/
+
+- id: cr-it-gen-tajani-2
+  type: candidate statement or position
+  claim: Antonio Tajani (Forza Italia (FI)), party leader in Italy's 2027 parliamentary election (the record covers the party): Environment and Energy Security Minister Gilberto Pichetto Fratin of Forza Italia said data centres cannot run only on solar and wind power and need a continuous source, arguing for nuclear power to meet rising demand.
+  date given: 2026-07-13
+  source we cited (may be secondary): https://www.teleborsa.it/News/2026/07/13/energia-pichetto-solo-con-nucleare-risposta-ad-aumento-domanda-e-decarbonizzazione-131.html

@@ -133,8 +133,10 @@ Built:
   proposals) against their actions (bills, votes, signed laws, official acts,
   sponsored bills), by topic and by position, per politician and per state;
   rhetoric-action.csv on the Data page.
-- International page listing the 2027 elections from the proposal, with
-  France as the pilot.
+- International page listing the elections from the proposal. Tracked races: France 2027 (presidential, the
+  pilot), Spain's Nov. 29, 2026 general election (result in seats), and Finland's and Italy's 2027 parliamentary
+  elections. Parliamentary races compare parties through their leaders and records; blocs follow each party's
+  European Parliament group (AIPD-405).
 - Methodology page: labels, confidence levels, codebook, neutrality rules,
   corrections process, and privacy statement.
 - Downloadable dataset: full JSON, campaign-records CSV, bills CSV, and the
@@ -307,6 +309,9 @@ Key files:
 - src/lib/drafts.jsx: the drafts switch. Set SHOW_DRAFTS_BY_DEFAULT to change
   the default.
 - tools/validate-data.mjs: the data checks.
+- tools/import_international.py: imports a parliamentary race abroad (parties, leaders' records, the result in seats,
+  polls, laws) from research files and a decisions file (documents/research/*-results.json, *-positions.json,
+  decisions-*.py).
 - tools/coding_review.py: the coding check (AIPD-202, AIPD-203). By the project owner's decision the AI-drafted codes
   were checked by an independent blind AI recode, AI adjudication of disagreements under documents/coding-review/
   coding-guide.md, and two rounds of Krippendorff's alpha; no person reviewed them. See documents/coding-review/README.md.

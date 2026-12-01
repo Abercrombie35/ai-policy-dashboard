@@ -78,3 +78,10 @@ governor's race in January 2027. The Methodology page shows where each race stan
 | 17 | 16 | to send | Candidate records: Maine and Ohio |
 | 18 | 19 | to send | Florida and federal bills and actions, and the seven new election results (with certification) |
 | 19 | 16 | to send | Polls in Florida, Iowa, Kansas, Maine and Ohio |
+| 20 | 16 | to send | Spain: party records (PP, PSOE, Vox, Frente Amplio) |
+| 21 | 16 | to send | Finland: party records |
+| 22 | 16 | to send | Finland and Italy: party records |
+| 23 | 13 | to send | Spain, Finland and Italy: laws and official actions |
+| 24 | 13 | to send | Laws and official actions, and Spain's provisional result in seats |
+| 25 | 12 | to send | Polls in Spain, Finland and Italy |
+| 26 | 17 | to send | Election context notes for Spain, Finland and Italy |

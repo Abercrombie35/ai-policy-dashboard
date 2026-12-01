@@ -1,0 +1,108 @@
+You are fact-checking claims for a research dashboard on AI policy. Today is November 29, 2026. Use web browsing and open every page you rely on.
+
+For EACH claim below:
+1. Find the PRIMARY source: the official legislature or government page (bill text, bill status, roll call, press release), the politician's or campaign's own page or post, an official transcript or video, or the official election results page, or for polls the pollster's own release or topline. Use a news report only when no primary source exists, and say so.
+2. Open it and check every key fact: who, what, when (date), numbers, and for bills the CURRENT status as of today.
+3. Do not rely on search snippets, aggregators, AI summaries or Wikipedia. Only cite pages you actually opened. If a page is paywalled or will not open, say so. Never guess.
+
+Verdicts: "verified" (every key fact matches the primary source), "partly-verified" (main point matches, some detail does not or is missing), "contradicted" (a key fact is wrong; give the correct value), "not-found" (no source found).
+
+Reply with ONLY one JSON code block: an array with one object per claim, in the same order, exactly in this shape:
+{"id": "...", "verdict": "verified | partly-verified | contradicted | not-found", "source_type": "official | campaign | transcript | election-office | news | other", "source_url": "https://...", "source_title": "...", "source_date": "YYYY-MM-DD or null", "exact_quote": "up to 40 words copied verbatim from the source that support the verdict", "corrections": [{"field": "e.g. date, status, sponsors, text, vote share", "correct": "...", "evidence": "..."}], "not_confirmed": ["details you could not confirm"], "notes": "one sentence"}
+
+Claims:
+- id: cr-fi-gen-adlercreutz-1
+  type: candidate statement or position
+  claim: Anders Adlercreutz (Swedish People's Party of Finland (RKP/SFP)), party leader in Finland's 2027 parliamentary election (the record covers the party): The Ministry of Education and Culture, led by Adlercreutz, and the Finnish National Agency for Education published national recommendations on AI use from early childhood education to adult education; education providers are expected to set AI guidelines before adopting AI tools, and Adlercreutz stressed equal opportunities for all children to build AI skills.
+  date given: 2025-03-31
+  source we cited (may be secondary): https://valtioneuvosto.fi/-/1410845/tekoalysuositukset-varhaiskasvatukseen-opetukseen-ja-koulutukseen-on-julkaistu
+
+- id: cr-fi-gen-adlercreutz-2
+  type: candidate statement or position
+  claim: Anders Adlercreutz (Swedish People's Party of Finland (RKP/SFP)), party leader in Finland's 2027 parliamentary election (the record covers the party): Adlercreutz and Estonia's education minister Kristina Kallas signed a declaration in Tallinn stating that AI, digitalisation and media literacy are civic skills for everyone that should be continuously upgraded, with education seen as key to safeguarding democracy and the rule of law.
+  date given: 2025-02-18
+  source we cited (may be secondary): https://valtioneuvosto.fi/en/-/1410845/finnish-estonian-declaration-emphasises-importance-of-education-and-media-literacy-in-the-age-of-artificial-intelligence
+
+- id: cr-fi-gen-kaikkonen-1
+  type: candidate statement or position
+  claim: Antti Kaikkonen (Centre Party of Finland (Kesk.)), party leader in Finland's 2027 parliamentary election (the record covers the party): After Google's investment announcement, Kaikkonen told Reuters that data centres are welcome but that "no one is really looking after the overall picture", and called for a national permitting system for new data centre investments and for ensuring enough electricity and transmission capacity.
+  date given: 2026-09-10
+  source we cited (may be secondary): https://whbl.com/2026/09/10/finland-risks-strained-power-supply-after-google-ai-deal-opposition-warns/
+
+- id: cr-fi-gen-kaikkonen-2
+  type: candidate statement or position
+  claim: Antti Kaikkonen (Centre Party of Finland (Kesk.)), party leader in Finland's 2027 parliamentary election (the record covers the party): Centre Party MPs led by Mauri Kontu filed a motion (TPA 41/2026 vp) asking the government to develop regulation of data centre construction so that projects maximise benefits to society, arguing that market-led siting without public steering could raise electricity price spikes, weaken environmental protection and affect landowners' rights, and proposing siting guided by grid capacity.
+  date given: 2026-05-21
+  source we cited (may be secondary): https://www2.eduskunta.fi/pdf/TPA+41/2026
+
+- id: cr-fi-gen-kaikkonen-3
+  type: candidate statement or position
+  claim: Antti Kaikkonen (Centre Party of Finland (Kesk.)), party leader in Finland's 2027 parliamentary election (the record covers the party): The Centre Party's AI policy paper sets out a vision in which AI should serve people and society in ways the public accepts; a spring 2026 draft statement adds that AI literacy and responsible, safe use of AI are basic civic skills.
+  date given: 2025-11
+  source we cited (may be secondary): https://keskusta.fi/wp-content/uploads/2025/11/Tekoalylinjaus-marraskuu-2025.pdf
+
+- id: cr-fi-gen-koskela-1
+  type: candidate statement or position
+  claim: Minja Koskela (Left Alliance (Vas.)), party leader in Finland's 2027 parliamentary election (the record covers the party): Left Alliance MP Mai Kivelä called for a separate data centre tax so that society can collect an appropriate benefit from data centres through taxation, citing Tax Administration estimates that data centres have so far produced very little tax revenue. Release headline: "On otettava käyttöön erillinen datakeskusvero" [A separate data centre tax must be introduced].
+  date given: 2026-07-03
+  source we cited (may be secondary): https://www.sttinfo.fi/tiedote/72180213/mai-kivela-on-otettava-kayttoon-erillinen-datakeskusvero?lang=fi
+
+- id: cr-fi-gen-lindtman-1
+  type: candidate statement or position
+  claim: Antti Lindtman (Social Democratic Party of Finland (SDP)), party leader in Finland's 2027 parliamentary election (the record covers the party): Opening the SDP party congress in Tampere, Lindtman said Finland is again in the middle of an upheaval in which AI is changing work and clean energy is changing industry and the economy.
+  date given: 2026-05-23
+  source we cited (may be secondary): https://www.kaleva.fi/antti-lindtmanin-jatkokausi-sdpn-johdossa-varmistu/13507399
+
+- id: cr-fi-gen-lindtman-2
+  type: candidate statement or position
+  claim: Antti Lindtman (Social Democratic Party of Finland (SDP)), party leader in Finland's 2027 parliamentary election (the record covers the party): SDP deputy chair Pinja Perholehto called for criminalising the making of sexual deepfakes of real people without consent, noting that under current law only distributing them is punishable, and backed a members' bill to amend the Criminal Code. Her release was headlined "Seksuaalisten deepfake-väärennösten valmistaminen on kriminalisoitava" [Making sexual deepfakes must be criminalised].
+  date given: 2026-06-14
+  source we cited (may be secondary): https://www.sttinfo.fi/tiedote/72135170/sdpn-varapuheenjohtaja-pinja-perholehto-seksuaalisten-deepfake-vaarennosten-valmistaminen-on-kriminalisoitava?lang=fi
+
+- id: cr-fi-gen-lindtman-3
+  type: candidate statement or position
+  claim: Antti Lindtman (Social Democratic Party of Finland (SDP)), party leader in Finland's 2027 parliamentary election (the record covers the party): SDP MP Seppo Eskelinen said securing enough electricity requires quick action and that future data centres, as major electricity consumers, should bear responsibility and commit to taking part in future energy investments.
+  date given: 2026-09
+  source we cited (may be secondary): https://www.sttinfo.fi/tiedote/72338710/sdpn-seppo-eskelinen-sahkon-riittavyys-vaatii-ripeasti-paattavaisia-toimia-myos-datakeskusten-kannettava-vastuunsa?lang=fi
+
+- id: cr-fi-gen-orpo-1
+  type: candidate statement or position
+  claim: Petteri Orpo (National Coalition Party (Kok.)), party leader in Finland's 2027 parliamentary election (the record covers the party): In a speech at the Turku AI Summit, Prime Minister Orpo spoke about AI and Finland's strengths in the field, saying "we need a brave and confident approach to AI".
+  date given: 2025-11-17
+  source we cited (may be secondary): https://valtioneuvosto.fi/en/-/speech-by-prime-minister-petteri-orpo-at-turku-ai-summit-on-november-17-2025
+
+- id: cr-fi-gen-orpo-2
+  type: candidate statement or position
+  claim: Petteri Orpo (National Coalition Party (Kok.)), party leader in Finland's 2027 parliamentary election (the record covers the party): The National Coalition Party's parliamentary group published an AI report with ten policy decisions and a 100-day programme for the next government; the first decision is a national compute and data centre strategy and securing enough electricity generation and transmission grid capacity. The party's target programme adopted in June also proposes an AI accountability act (tekoälyvastuulaki) clarifying the responsibilities of AI developers, deployers and authorities.
+  date given: 2026-06-30
+  source we cited (may be secondary): https://www.sttinfo.fi/tiedote/72172140/kokoomuksen-eduskuntaryhma-julkaisi-tekoalyraportin-kymmenen-konkreettista-paatosta-ja-sadan-paivan-ohjelma-suomelle?lang=fi
+
+- id: cr-fi-gen-orpo-3
+  type: candidate statement or position
+  claim: Petteri Orpo (National Coalition Party (Kok.)), party leader in Finland's 2027 parliamentary election (the record covers the party): National Coalition MP Heikki Vestman's members' bill would require data centres to cover their electricity use by building or buying new generation in Finland, for example through long-term power purchase agreements, and to secure backup or balancing capacity; the bill gathered signatures from more than 100 MPs across government and opposition.
+  date given: 2026-06-29
+  source we cited (may be secondary): https://www.sttinfo.fi/tiedote/72167903/kokoomuksen-vestmanin-lakialoitteelle-datakeskusten-tiukoista-ehdoista-yli-100-kansanedustajan-tuki?lang=fi
+
+- id: cr-fi-gen-purra-1
+  type: candidate statement or position
+  claim: Riikka Purra (Finns Party (PS)), party leader in Finland's 2027 parliamentary election (the record covers the party): The government, through Finance Minister Purra's ministry, proposed moving electricity used in data centres from the reduced tax class II to the general class I from 1 July 2026, ending a tax benefit in place since 2014; the annual revenue effect was estimated at about EUR 47 million. Parliament passed the bill in December 2025.
+  date given: 2025-10
+  source we cited (may be secondary): https://www.eduskunta.fi/pdf/HE+156/2025+vp?lang=fi
+
+- id: cr-fi-gen-purra-2
+  type: candidate statement or position
+  claim: Riikka Purra (Finns Party (PS)), party leader in Finland's 2027 parliamentary election (the record covers the party): On Yle's Ykkösaamu programme, Purra said Finland should not become a place where data centre companies only use cheap electricity and that data centres should bring other activity with them; the report's headline quoted a risk that Finland becomes "Euroopan konesalivarasto" [Europe's server-hall warehouse].
+  date given: 2026-04-25
+  source we cited (may be secondary): https://www.verkkouutiset.fi/a/riikka-purra-ylella-on-vaarana-etta-suomesta-tulee-euroopan-konesalivarasto/
+
+- id: cr-fi-gen-purra-3
+  type: candidate statement or position
+  claim: Riikka Purra (Finns Party (PS)), party leader in Finland's 2027 parliamentary election (the record covers the party): After coalition talks on the 2027 budget, Purra said the government had dropped plans for new public financial support for data centres, which had been meant to replace the ended electricity tax benefit, because Finland's attractiveness for data centre investment did not depend on tax subsidies.
+  date given: 2026-09-01
+  source we cited (may be secondary): https://www.thestar.com.my/news/world/2026/09/02/finland-drops-planned-financial-support-for-data-centers
+
+- id: cr-fi-gen-virta-1
+  type: candidate statement or position
+  claim: Sofia Virta (Green League (Vihr.)), party leader in Finland's 2027 parliamentary election (the record covers the party): Green MP Mari Holopainen said no separate data centre subsidy is needed and that the government should instead ensure investments strengthen Finland's and the EU's AI economy, warning that hosting server capacity alone could leave Finland at the bottom of the value chain. Release headline: "Erillistä datakeskustukea ei tarvita" [No separate data centre subsidy is needed].
+  date given: 2026-09-01
+  source we cited (may be secondary): https://www.sttinfo.fi/tiedote/72282676/kansanedustaja-mari-holopainen-erillista-datakeskustukea-ei-tarvita-datakeskusten-tukemisen-sijaan-hallituksen-pitaa-varmistaa-etta-investoinnit-vahvistavat-suomen-ja-eun-tekoalytaloutta?lang=fi

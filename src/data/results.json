@@ -1168,7 +1168,7 @@
         },
         {
           "name": "Santiago Abascal",
-          "party": "Vox (Vox)",
+          "party": "Vox",
           "candidateId": "santiago-abascal",
           "votePct": 16.1,
           "seats": 52
@@ -1231,7 +1231,7 @@
         },
         {
           "name": "Irene Montero",
-          "party": "Podemos (Podemos)",
+          "party": "Podemos",
           "votePct": 0.32,
           "votes": 91891,
           "seats": 0

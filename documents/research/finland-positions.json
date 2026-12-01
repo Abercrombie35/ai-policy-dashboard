@@ -1,0 +1,689 @@
+{
+  "asOf": "2026-12-01",
+  "statements": [
+    {
+      "candidateId": "petteri-orpo",
+      "party": "KOK",
+      "language": "en",
+      "date": "2025-11-17",
+      "kind": "statement",
+      "track": "said",
+      "domain": "ai-general",
+      "text": "In a speech at the Turku AI Summit, Prime Minister Orpo spoke about AI and Finland's strengths in the field, saying \"we need a brave and confident approach to AI\".",
+      "headline": "Orpo calls for a confident national approach to AI",
+      "source": {
+        "title": "Finnish Government: Speech by Prime Minister Petteri Orpo at the Turku AI Summit on 17 November 2025",
+        "url": "https://valtioneuvosto.fi/en/-/speech-by-prime-minister-petteri-orpo-at-turku-ai-summit-on-november-17-2025",
+        "type": "transcript"
+      },
+      "confirmedBy": [
+        {
+          "title": "City of Turku: AI Summit - AI Turuus vai? 2025 (event page)",
+          "url": "https://www.turku.fi/en/ai-summit-ai-turuus-vai-2025-ai-networking-and-inspiration"
+        }
+      ],
+      "notes": "Only the opening lines of the speech were visible; the page is marked 'check against delivery'. Turku event page confirms the event, not the wording."
+    },
+    {
+      "candidateId": "petteri-orpo",
+      "party": "KOK",
+      "language": "fi",
+      "date": "2026-06-30",
+      "kind": "position",
+      "track": "proposed",
+      "domain": "ai-general",
+      "text": "The National Coalition Party's parliamentary group published an AI report with ten policy decisions and a 100-day programme for the next government; the first decision is a national compute and data centre strategy and securing enough electricity generation and transmission grid capacity. The party's target programme adopted in June also proposes an AI accountability act (tekoälyvastuulaki) clarifying the responsibilities of AI developers, deployers and authorities.",
+      "headline": "Kokoomus AI report: 10 decisions, 100-day plan, AI liability act",
+      "source": {
+        "title": "STT Info (Kokoomuksen eduskuntaryhmä): Kokoomuksen eduskuntaryhmä julkaisi tekoälyraportin: kymmenen konkreettista päätöstä ja sadan päivän ohjelma Suomelle (June 30, 2026)",
+        "url": "https://www.sttinfo.fi/tiedote/72172140/kokoomuksen-eduskuntaryhma-julkaisi-tekoalyraportin-kymmenen-konkreettista-paatosta-ja-sadan-paivan-ohjelma-suomelle?lang=fi",
+        "type": "campaign"
+      },
+      "confirmedBy": [
+        {
+          "title": "Verkkouutiset: Suomesta halutaan tekoälyn kärkimaa (June 2026)",
+          "url": "https://www.verkkouutiset.fi/a/suomesta-halutaan-tekoalyn-karkimaa/"
+        },
+        {
+          "title": "STT Info (Kokoomuksen eduskuntaryhmä): Kokoomuksen Limnell ja Paasi: tavoitteena tekoälyvastuulaki seuraavaan hallitusohjelmaan (Oct. 17, 2026)",
+          "url": "https://www.sttinfo.fi/tiedote/72419698/kokoomuksen-limnell-ja-paasi-kokoomuksen-tavoitteena-tekoalyvastuulaki-seuraavaan-hallitusohjelmaan-suomesta-tekoalyn-edellakavija?lang=fi"
+        }
+      ],
+      "notes": "Report prepared by a working group led by MP Martin Paasi, not by Orpo personally. Only the first of the ten decisions was visible in search results. SDP MP Timo Harakka said the group also proposes criminalising harmful uses of AI, citing election protection; that item was not confirmed from a Kokoomus source."
+    },
+    {
+      "candidateId": "petteri-orpo",
+      "party": "KOK",
+      "language": "fi",
+      "date": "2026-06-29",
+      "kind": "action",
+      "track": "proposed",
+      "domain": "data-centers",
+      "text": "National Coalition MP Heikki Vestman's members' bill would require data centres to cover their electricity use by building or buying new generation in Finland, for example through long-term power purchase agreements, and to secure backup or balancing capacity; the bill gathered signatures from more than 100 MPs across government and opposition.",
+      "headline": "Kokoomus MP bill: data centres must add new power generation",
+      "source": {
+        "title": "STT Info (Kokoomuksen eduskuntaryhmä): Kokoomuksen Vestmanin lakialoitteelle datakeskusten tiukoista ehdoista yli 100 kansanedustajan tuki (June 29, 2026)",
+        "url": "https://www.sttinfo.fi/tiedote/72167903/kokoomuksen-vestmanin-lakialoitteelle-datakeskusten-tiukoista-ehdoista-yli-100-kansanedustajan-tuki?lang=fi",
+        "type": "campaign"
+      },
+      "confirmedBy": [
+        {
+          "title": "Suomen Yrittäjät: Kansanedustajilta tukea datakeskusten tiukoille sähköehdoille (2026)",
+          "url": "https://www.yrittajat.fi/uutiset/kansanedustajilta-tukea-datakeskusten-tiukoille-sahkoehdoille-yrittajien-ekonomisti-kritisoi-yritystukia/"
+        },
+        {
+          "title": "Verkkouutiset: Datakeskuksille vaaditaan tiukkoja sähköehtoja, tavoitteena estää hintapiikki (2026)",
+          "url": "https://www.verkkouutiset.fi/a/datakeskuksille-vaaditaan-tiukkoja-sahkoehtoja-tavoitteena-estaa-hintapiikki/"
+        }
+      ],
+      "notes": "Sponsored by MP Heikki Vestman, not by party leader Orpo; whether Orpo signed was not confirmed. Bill number and committee stage not confirmed."
+    },
+    {
+      "candidateId": "antti-lindtman",
+      "party": "SDP",
+      "language": "fi",
+      "date": "2026-05-23",
+      "kind": "statement",
+      "track": "said",
+      "domain": "ai-general",
+      "text": "Opening the SDP party congress in Tampere, Lindtman said Finland is again in the middle of an upheaval in which AI is changing work and clean energy is changing industry and the economy.",
+      "headline": "Lindtman: AI is reshaping work",
+      "source": {
+        "title": "Kaleva: Antti Lindtmanin jatkokausi SDP:n johdossa varmistui (May 2026)",
+        "url": "https://www.kaleva.fi/antti-lindtmanin-jatkokausi-sdpn-johdossa-varmistu/13507399",
+        "type": "news"
+      },
+      "confirmedBy": [],
+      "notes": "Paraphrased from a news summary of the opening speech; the speech text was not available. No SDP position on AI regulation from Lindtman himself was found."
+    },
+    {
+      "candidateId": "antti-lindtman",
+      "party": "SDP",
+      "language": "fi",
+      "date": "2026-06-14",
+      "kind": "action",
+      "track": "proposed",
+      "domain": "ai-general",
+      "text": "SDP deputy chair Pinja Perholehto called for criminalising the making of sexual deepfakes of real people without consent, noting that under current law only distributing them is punishable, and backed a members' bill to amend the Criminal Code. Her release was headlined \"Seksuaalisten deepfake-väärennösten valmistaminen on kriminalisoitava\" [Making sexual deepfakes must be criminalised].",
+      "headline": "SDP deputy chair: criminalise making sexual deepfakes",
+      "source": {
+        "title": "STT Info (SDP): SDP:n varapuheenjohtaja Pinja Perholehto: Seksuaalisten deepfake-väärennösten valmistaminen on kriminalisoitava (June 14, 2026)",
+        "url": "https://www.sttinfo.fi/tiedote/72135170/sdpn-varapuheenjohtaja-pinja-perholehto-seksuaalisten-deepfake-vaarennosten-valmistaminen-on-kriminalisoitava?lang=fi",
+        "type": "campaign"
+      },
+      "confirmedBy": [
+        {
+          "title": "Yle: Britannia kielsi väärennettyjen alastonkuvien tekemisen – Suomessa vain levittäminen laitonta (2026)",
+          "url": "https://yle.fi/a/74-20216986"
+        }
+      ],
+      "notes": "A search summary linked the release to members' bill LA 10/2026 vp amending Criminal Code chapter 20; that link was not verified. "
+    },
+    {
+      "candidateId": "antti-lindtman",
+      "party": "SDP",
+      "language": "fi",
+      "date": "2026-09",
+      "kind": "statement",
+      "track": "said",
+      "domain": "data-centers",
+      "text": "SDP MP Seppo Eskelinen said securing enough electricity requires quick action and that future data centres, as major electricity consumers, should bear responsibility and commit to taking part in future energy investments.",
+      "headline": "SDP MP: data centres should co-fund energy investment",
+      "source": {
+        "title": "STT Info (SDP): SDP:n Seppo Eskelinen: Sähkön riittävyys vaatii ripeästi päättäväisiä toimia, myös datakeskusten kannettava vastuunsa (Sept. 2026)",
+        "url": "https://www.sttinfo.fi/tiedote/72338710/sdpn-seppo-eskelinen-sahkon-riittavyys-vaatii-ripeasti-paattavaisia-toimia-myos-datakeskusten-kannettava-vastuunsa?lang=fi",
+        "type": "campaign"
+      },
+      "confirmedBy": [
+        {
+          "title": "Capacity Global: Finland's opposition calls for data centre permitting system (Sept. 2026)",
+          "url": "https://capacityglobal.com/news/finlands-opposition-calls-for-data-centre-permitting-system/"
+        }
+      ],
+      "notes": "Statement by an SDP MP, not Lindtman. Capacity Global separately reports SDP MP Niina Malm treating electricity affordability as a security matter after the Google announcement; it does not mention Eskelinen. Exact day of the release not shown."
+    },
+    {
+      "candidateId": "riikka-purra",
+      "party": "PS",
+      "language": "fi",
+      "date": "2025-10",
+      "kind": "action",
+      "track": "proposed",
+      "domain": "data-centers",
+      "text": "The government, through Finance Minister Purra's ministry, proposed moving electricity used in data centres from the reduced tax class II to the general class I from 1 July 2026, ending a tax benefit in place since 2014; the annual revenue effect was estimated at about EUR 47 million. Parliament passed the bill in December 2025.",
+      "headline": "Government ends reduced electricity tax for data centres",
+      "source": {
+        "title": "Eduskunta: HE 156/2025 vp (government bill on electricity tax class for data centres)",
+        "url": "https://www.eduskunta.fi/pdf/HE+156/2025+vp?lang=fi",
+        "type": "official"
+      },
+      "confirmedBy": [
+        {
+          "title": "Bloomberg Law: Finland Parliament Considers Bill to Increase Electricity Tax Rate for Data Centers (Oct. 2025)",
+          "url": "https://news.bloomberglaw.com/daily-tax-report/finland-parliament-considers-bill-to-increase-electricity-tax-rate-for-data-centers"
+        },
+        {
+          "title": "Kaleva: Hallitus poistaa datakeskusten sähköverotuen, mutta valmistelee niille heti uutta tukea (2025)",
+          "url": "https://www.kaleva.fi/hallitus-poistaa-datakeskusten-sahkoverotuen-mutta/12354545"
+        }
+      ],
+      "notes": "Government announcement dated 23 Oct. 2025 per a parliamentary slide deck and Bloomberg Tax tag; the bill's own submission date was not confirmed. A Verkkouutiset report says Purra presented the bill."
+    },
+    {
+      "candidateId": "riikka-purra",
+      "party": "PS",
+      "language": "fi",
+      "date": "2026-04-25",
+      "kind": "statement",
+      "track": "said",
+      "domain": "data-centers",
+      "text": "On Yle's Ykkösaamu programme, Purra said Finland should not become a place where data centre companies only use cheap electricity and that data centres should bring other activity with them; the report's headline quoted a risk that Finland becomes \"Euroopan konesalivarasto\" [Europe's server-hall warehouse].",
+      "headline": "Purra warns against Finland as Europe's server warehouse",
+      "source": {
+        "title": "Verkkouutiset: Riikka Purra Ylellä: On vaarana, että Suomesta tulee Euroopan konesalivarasto (Apr. 25, 2026)",
+        "url": "https://www.verkkouutiset.fi/a/riikka-purra-ylella-on-vaarana-etta-suomesta-tulee-euroopan-konesalivarasto/",
+        "type": "news"
+      },
+      "confirmedBy": [],
+      "notes": "Date taken from the Verkkouutiset topic-page listing (25.04.2026); the original Yle item was not found. Purra has separately warned (date unclear) that a planned Forssa data centre complex could use about half of Olkiluoto 3's output."
+    },
+    {
+      "candidateId": "riikka-purra",
+      "party": "PS",
+      "language": "en",
+      "date": "2026-09-01",
+      "kind": "action",
+      "track": "proposed",
+      "domain": "data-centers",
+      "text": "After coalition talks on the 2027 budget, Purra said the government had dropped plans for new public financial support for data centres, which had been meant to replace the ended electricity tax benefit, because Finland's attractiveness for data centre investment did not depend on tax subsidies.",
+      "headline": "Government drops planned data centre subsidy",
+      "source": {
+        "title": "The Star (Xinhua): Finland drops planned financial support for data centers (Sept. 2, 2026)",
+        "url": "https://www.thestar.com.my/news/world/2026/09/02/finland-drops-planned-financial-support-for-data-centers",
+        "type": "news"
+      },
+      "confirmedBy": [],
+      "notes": "Report says Purra spoke 'on Tuesday' (1 Sept. 2026) and cites Yle for cost figures (about EUR 47m a year for the old tax benefit, about EUR 30m for the planned scheme). No official government release or Finnish-language report on the decision was found."
+    },
+    {
+      "candidateId": "antti-kaikkonen",
+      "party": "KESK",
+      "language": "en",
+      "date": "2026-09-10",
+      "kind": "statement",
+      "track": "proposed",
+      "domain": "data-centers",
+      "text": "After Google's investment announcement, Kaikkonen told Reuters that data centres are welcome but that \"no one is really looking after the overall picture\", and called for a national permitting system for new data centre investments and for ensuring enough electricity and transmission capacity.",
+      "headline": "Kaikkonen: national permits for data centres",
+      "source": {
+        "title": "Reuters via WHBL: Finland risks strained power supply after Google AI deal, opposition warns (Sept. 10, 2026)",
+        "url": "https://whbl.com/2026/09/10/finland-risks-strained-power-supply-after-google-ai-deal-opposition-warns/",
+        "type": "news"
+      },
+      "confirmedBy": [
+        {
+          "title": "Capacity Global: Finland's opposition calls for data centre permitting system (Sept. 2026)",
+          "url": "https://capacityglobal.com/news/finlands-opposition-calls-for-data-centre-permitting-system/"
+        },
+        {
+          "title": "Reuters via KFGO: Finland opposition warns of power strain (Sept. 2026)",
+          "url": "https://kfgo.com/?p=1350695"
+        }
+      ],
+      "notes": "Quoted from syndicated Reuters copies; the original Reuters page was not seen."
+    },
+    {
+      "candidateId": "antti-kaikkonen",
+      "party": "KESK",
+      "language": "fi",
+      "date": "2026-05-21",
+      "kind": "action",
+      "track": "proposed",
+      "domain": "data-centers",
+      "text": "Centre Party MPs led by Mauri Kontu filed a motion (TPA 41/2026 vp) asking the government to develop regulation of data centre construction so that projects maximise benefits to society, arguing that market-led siting without public steering could raise electricity price spikes, weaken environmental protection and affect landowners' rights, and proposing siting guided by grid capacity.",
+      "headline": "Centre Party motion to regulate data centre siting",
+      "source": {
+        "title": "Eduskunta: TPA 41/2026 vp, toimenpidealoite datakeskusrakentamisen sääntelyn kehittämisestä (May 21, 2026)",
+        "url": "https://www2.eduskunta.fi/pdf/TPA+41/2026",
+        "type": "official"
+      },
+      "confirmedBy": [],
+      "notes": "One search summary listed Kaikkonen among the signatories; not confirmed. Committee handling not found."
+    },
+    {
+      "candidateId": "antti-kaikkonen",
+      "party": "KESK",
+      "language": "fi",
+      "date": "2025-11",
+      "kind": "position",
+      "track": "said",
+      "domain": "ai-general",
+      "text": "The Centre Party's AI policy paper sets out a vision in which AI should serve people and society in ways the public accepts; a spring 2026 draft statement adds that AI literacy and responsible, safe use of AI are basic civic skills.",
+      "headline": "Centre Party AI paper: human-centred AI and AI literacy",
+      "source": {
+        "title": "Keskusta: Tekoälylinjaus, marraskuu 2025 (PDF)",
+        "url": "https://keskusta.fi/wp-content/uploads/2025/11/Tekoalylinjaus-marraskuu-2025.pdf",
+        "type": "campaign"
+      },
+      "confirmedBy": [
+        {
+          "title": "Keskusta: Poliittisen valiokunnan esitys kannanotoksi, puoluevaltuusto kevät 2026 (PDF)",
+          "url": "https://keskusta.fi/wp-content/uploads/2026/04/Poliittisen-valiokunnan-esitys-kannanotoksi-puva-kevat-2026.pdf"
+        }
+      ],
+      "notes": "Both are party documents; no independent coverage found. A secondary news site reported that Kaikkonen suggested AI could cover part of the public sector's savings needs, which was not verified from a primary source."
+    },
+    {
+      "candidateId": "sofia-virta",
+      "party": "VIHR",
+      "language": "fi",
+      "date": "2026-09-01",
+      "kind": "statement",
+      "track": "said",
+      "domain": "data-centers",
+      "text": "Green MP Mari Holopainen said no separate data centre subsidy is needed and that the government should instead ensure investments strengthen Finland's and the EU's AI economy, warning that hosting server capacity alone could leave Finland at the bottom of the value chain. Release headline: \"Erillistä datakeskustukea ei tarvita\" [No separate data centre subsidy is needed].",
+      "headline": "Greens: no separate data centre subsidy",
+      "source": {
+        "title": "STT Info (Vihreät): Kansanedustaja Mari Holopainen: Erillistä datakeskustukea ei tarvita (Sept. 1, 2026)",
+        "url": "https://www.sttinfo.fi/tiedote/72282676/kansanedustaja-mari-holopainen-erillista-datakeskustukea-ei-tarvita-datakeskusten-tukemisen-sijaan-hallituksen-pitaa-varmistaa-etta-investoinnit-vahvistavat-suomen-ja-eun-tekoalytaloutta?lang=fi",
+        "type": "campaign"
+      },
+      "confirmedBy": [],
+      "notes": "Statement by a Green MP, not by Virta. "
+    },
+    {
+      "candidateId": "sofia-virta",
+      "party": "VIHR",
+      "language": "fi",
+      "date": "2026-10-28",
+      "kind": "position",
+      "track": "proposed",
+      "domain": "data-centers",
+      "text": "Green MEP Maria Ohisalo called for pausing data centre projects until regulation is in place, and for data centres to buy new emission-free power, take part in electricity market flexibility and present plans to use their waste heat in district heating or industry. Release headline: \"Datakeskushankkeet jäihin, kunnes sääntely on kunnossa\" [Data centre projects on ice until regulation is in order].",
+      "headline": "Greens: pause data centres until rules are in place",
+      "source": {
+        "title": "STT Info (Vihreät): Vihreiden Ohisalo: Datakeskushankkeet jäihin, kunnes sääntely on kunnossa (Oct. 28, 2026)",
+        "url": "https://www.sttinfo.fi/tiedote/72453442/vihreiden-ohisalo-datakeskushankkeet-jaihin-kunnes-saantely-on-kunnossa?publisherId=69818482",
+        "type": "campaign"
+      },
+      "confirmedBy": [
+        {
+          "title": "STT Info (Vihreät): Vihreiden Pitko: Suomi ei saa olla datakeskusten villi länsi (Sept. 26, 2026)",
+          "url": "https://www.sttinfo.fi/tiedote/72360362/vihreiden-pitko-suomi-ei-saa-olla-datakeskusten-villi-lansi?lang=fi"
+        }
+      ],
+      "notes": "Statement by a Green MEP, not by Virta; the confirming item is another party release (MP Jenni Pitko: siting on existing industrial sites, grid connection tied to new emission-free generation, mandatory ecological compensation), not independent coverage."
+    },
+    {
+      "candidateId": "sofia-virta",
+      "party": "VIHR",
+      "language": "fi",
+      "date": "2026-10",
+      "kind": "position",
+      "track": "proposed",
+      "domain": "ai-general",
+      "text": "The Greens published 14 measures for managing AI risks under the title \"Ihminen ensin\" [People first], including a right to refuse AI in public and private services, a public register of AI and algorithms used in public services, a national AI situation centre, and a gradual increase of a basic income to EUR 600 citing AI's effects on work.",
+      "headline": "Greens' 14-point AI risk plan",
+      "source": {
+        "title": "STT Info (Vihreät): Ihminen ensin – Vihreät esittää 14 keinoa tekoälyn riskien hallintaan (Oct. 2026)",
+        "url": "https://www.sttinfo.fi/tiedote/72416785/ihminen-ensin-vihreat-esittaa-14-keinoa-tekoalyn-riskien-hallintaan?lang=fi",
+        "type": "campaign"
+      },
+      "confirmedBy": [],
+      "notes": "Release quotes MP Hanna Holopainen rather than Virta. Published before 17 Oct. 2026, when Kokoomus MPs responded to it; exact day not shown."
+    },
+    {
+      "candidateId": "minja-koskela",
+      "party": "VAS",
+      "language": "fi",
+      "date": "2026-07-03",
+      "kind": "statement",
+      "track": "proposed",
+      "domain": "data-centers",
+      "text": "Left Alliance MP Mai Kivelä called for a separate data centre tax so that society can collect an appropriate benefit from data centres through taxation, citing Tax Administration estimates that data centres have so far produced very little tax revenue. Release headline: \"On otettava käyttöön erillinen datakeskusvero\" [A separate data centre tax must be introduced].",
+      "headline": "Left Alliance MP proposes a separate data centre tax",
+      "source": {
+        "title": "STT Info (Vasemmistoliitto): Mai Kivelä: On otettava käyttöön erillinen datakeskusvero (July 3, 2026)",
+        "url": "https://www.sttinfo.fi/tiedote/72180213/mai-kivela-on-otettava-kayttoon-erillinen-datakeskusvero?lang=fi",
+        "type": "campaign"
+      },
+      "confirmedBy": [
+        {
+          "title": "Verkkouutiset: Vasemmistoliitosta vaaditaan uutta veroa (July 2026)",
+          "url": "https://www.verkkouutiset.fi/a/vasemmistoliitosta-vaaditaan-uutta-veroa/"
+        }
+      ],
+      "notes": "Statement by an MP, not by Koskela. Tax base and rate not shown."
+    },
+    {
+      "candidateId": "anders-adlercreutz",
+      "party": "RKP",
+      "language": "fi",
+      "date": "2025-03-31",
+      "kind": "action",
+      "track": "proposed",
+      "domain": "ai-general",
+      "text": "The Ministry of Education and Culture, led by Adlercreutz, and the Finnish National Agency for Education published national recommendations on AI use from early childhood education to adult education; education providers are expected to set AI guidelines before adopting AI tools, and Adlercreutz stressed equal opportunities for all children to build AI skills.",
+      "headline": "National AI guidelines for schools and early education",
+      "source": {
+        "title": "Finnish Government (OKM): Tekoälysuositukset varhaiskasvatukseen, opetukseen ja koulutukseen on julkaistu (Mar. 31, 2025)",
+        "url": "https://valtioneuvosto.fi/-/1410845/tekoalysuositukset-varhaiskasvatukseen-opetukseen-ja-koulutukseen-on-julkaistu",
+        "type": "official"
+      },
+      "confirmedBy": [
+        {
+          "title": "Opetushallitus: Tekoälysuositukset varhaiskasvatukseen, opetukseen ja koulutukseen julkaistu (2025)",
+          "url": "https://www.oph.fi/fi/uutiset/2025/tekoalysuositukset-varhaiskasvatukseen-opetukseen-ja-koulutukseen-julkaistu"
+        }
+      ],
+      "notes": "Confirming source is a government agency, not an independent outlet."
+    },
+    {
+      "candidateId": "anders-adlercreutz",
+      "party": "RKP",
+      "language": "en",
+      "date": "2025-02-18",
+      "kind": "action",
+      "track": "said",
+      "domain": "ai-general",
+      "text": "Adlercreutz and Estonia's education minister Kristina Kallas signed a declaration in Tallinn stating that AI, digitalisation and media literacy are civic skills for everyone that should be continuously upgraded, with education seen as key to safeguarding democracy and the rule of law.",
+      "headline": "Finland-Estonia declaration on AI and media literacy",
+      "source": {
+        "title": "Finnish Government: Finnish-Estonian declaration emphasises importance of education and media literacy in the age of artificial intelligence (Feb. 18, 2025)",
+        "url": "https://valtioneuvosto.fi/en/-/1410845/finnish-estonian-declaration-emphasises-importance-of-education-and-media-literacy-in-the-age-of-artificial-intelligence",
+        "type": "official"
+      },
+      "confirmedBy": [],
+      "notes": "No independent coverage found. No RKP statement on data centres was found."
+    }
+  ],
+  "bills": [
+    {
+      "id": "fi-2025-ai-act-implementation",
+      "state": "FI",
+      "session": "2025 valtiopäivät",
+      "billNumber": "HE 46/2025 vp (Act 1377/2025)",
+      "title": "Laki eräiden tekoälyjärjestelmien valvonnasta (Act on the Supervision of Certain Artificial Intelligence Systems), implementing the EU AI Act",
+      "sponsors": [
+        {
+          "name": "Finnish Government (Orpo cabinet)",
+          "party": "KOK-PS-RKP-KD coalition",
+          "role": "government bill"
+        }
+      ],
+      "status": "enacted",
+      "statusDate": "2026-01-01",
+      "statusNote": "Submitted to Parliament on 8 May 2025; Economic Affairs Committee report TaVM 18/2025 vp moved entry into force from the proposed 2 Aug. 2025 to 1 Jan. 2026; Parliament's reply EV 162/2025 vp; published as Act 1377/2025 and in force from 1 Jan. 2026.",
+      "domain": "ai-general",
+      "summary": "Sets up national market surveillance of AI systems under the EU AI Act using existing authorities: Traficom coordinates and supervises transparency obligations, and the Data Protection Ombudsman supervises prohibited practices, alongside sector regulators.",
+      "source": {
+        "title": "Finnish Government: National supervision of EU Artificial Intelligence Act to begin - laws on powers of authorities to take effect at start of the year (Dec. 2025)",
+        "url": "https://valtioneuvosto.fi/en/-/1410877/national-supervision-of-eu-artificial-intelligence-act-to-begin-laws-on-powers-of-authorities-to-take-effect-at-start-of-the-year"
+      },
+      "confirmedBy": [
+        {
+          "title": "Finlex: Act 1377/2025 (PDF)",
+          "url": "https://www.finlex.fi/api/media/statute/898466/mainPdf/main.pdf"
+        },
+        {
+          "title": "Eduskunta: EV 162/2025 vp",
+          "url": "https://www.eduskunta.fi/pdf/EV+162/2025+vp?lang=fi"
+        },
+        {
+          "title": "MLex: Finland AI Act national laws enter into force (Jan. 2026)",
+          "url": "https://www.mlex.com/mlex/articles/2427344"
+        }
+      ],
+      "linkedCandidateId": null,
+      "notes": "Sources differ on the confirmation date (22 or 29 Dec. 2025)."
+    },
+    {
+      "id": "fi-2026-ai-act-supervision-amendment",
+      "state": "FI",
+      "session": "2026 valtiopäivät",
+      "billNumber": "HE 270/2026 vp",
+      "title": "Amendments to the Act on the Supervision of Certain AI Systems and section 71 of the Act on the Financial Supervisory Authority",
+      "sponsors": [
+        {
+          "name": "Finnish Government (Orpo cabinet)",
+          "party": "KOK-PS-RKP-KD coalition",
+          "role": "government bill"
+        }
+      ],
+      "status": "introduced",
+      "statusDate": "2026-10-22",
+      "statusNote": "Submitted to Parliament on 22 Oct. 2026; listed as under deliberation; no committee report found.",
+      "domain": "ai-general",
+      "summary": "Updates Finland's AI supervision law following the EU's AI digital omnibus regulation, including a national notification duty for high-risk AI systems used in critical infrastructure; most changes would apply from 1 Feb. 2027 and the Financial Supervisory Authority changes from 3 May 2027.",
+      "source": {
+        "title": "Edilex: HE 270/2026 vp",
+        "url": "https://www.edilex.fi/he/20260270"
+      },
+      "confirmedBy": [
+        {
+          "title": "Digital Policy Alert: Government submitted to Parliament bill amending Act on Supervision of Certain AI Systems (HE 270/2026) (Oct. 22, 2026)",
+          "url": "https://digitalpolicyalert.org/event/45070-government-submitted-to-parliament-bill-amending-act-on-supervision-of-certain-artificial-intelligence-systems-and-section-71-of-act-on-the-financial-supervisory-authority-he-2702026"
+        }
+      ],
+      "linkedCandidateId": null
+    },
+    {
+      "id": "fi-2025-data-centre-electricity-tax",
+      "state": "FI",
+      "session": "2025 valtiopäivät",
+      "billNumber": "HE 156/2025 vp",
+      "title": "Electricity tax class change for data centres (amendment to the Act on Excise Duty on Electricity and Certain Fuels)",
+      "sponsors": [
+        {
+          "name": "Finnish Government (Ministry of Finance, Minister Riikka Purra)",
+          "party": "KOK-PS-RKP-KD coalition",
+          "role": "government bill"
+        }
+      ],
+      "status": "enacted",
+      "statusDate": "2026-07-01",
+      "statusNote": "Parliament adopted the bill on 16 Dec. 2025 (EV 169/2025 vp; final vote 131 for, 38 against, 30 absent); the change applies from 1 July 2026.",
+      "domain": "data-centers",
+      "summary": "Moves electricity used in data centres from the reduced tax class II (0.05 c/kWh) to the general class I (2.24 c/kWh) from 1 July 2026, ending a benefit in place since 2014; estimated to raise about EUR 47 million a year at 2026 levels.",
+      "source": {
+        "title": "Eduskunta: EV 169/2025 vp, Eduskunnan vastaus (Dec. 16, 2025)",
+        "url": "https://www.eduskunta.fi/pdf/EV+169/2025+vp?lang=fi"
+      },
+      "confirmedBy": [
+        {
+          "title": "Eduskunta: PTK 130/2025 vp, plenary minutes item 3 (Dec. 16, 2025)",
+          "url": "https://www.riksdagen.fi/pdf/PTK+130/2025+3+vp?lang=fi"
+        },
+        {
+          "title": "Vero: Valmisteverotuksen muutoksia 2026",
+          "url": "https://vero.fi/tietoa-verohallinnosta/uutishuone/verotuksen_muutoksia/valmisteverotuksen-muutoksia-2026/"
+        },
+        {
+          "title": "Bloomberg Law: Finland Parliament Considers Bill to Increase Electricity Tax Rate for Data Centers (Oct. 2025)",
+          "url": "https://news.bloomberglaw.com/daily-tax-report/finland-parliament-considers-bill-to-increase-electricity-tax-rate-for-data-centers"
+        }
+      ],
+      "linkedCandidateId": "riikka-purra",
+      "notes": "How each party voted was not found."
+    },
+    {
+      "id": "fi-2025-data-centre-state-aid",
+      "state": "FI",
+      "session": "2025-2026",
+      "billNumber": null,
+      "title": "Planned temporary state aid (tax refund) programme for data centres",
+      "sponsors": [
+        {
+          "name": "Finnish Government, Ministerial Committee on Economic Policy",
+          "party": "KOK-PS-RKP-KD coalition",
+          "role": "announced"
+        }
+      ],
+      "status": "failed",
+      "statusDate": "2026-09-01",
+      "statusNote": "Announced on 5 Dec. 2025 as a ten-year tax refund capped at EUR 30 million in lost revenue; reported delayed in May 2026 over coalition disagreement; dropped on 1 Sept. 2026 in the 2027 budget talks, per Finance Minister Purra.",
+      "domain": "data-centers",
+      "summary": "Would have refunded electricity tax to data centres registered under a new obligation that reuse waste heat or exceed energy-efficiency requirements, replacing the ended tax benefit.",
+      "source": {
+        "title": "Finnish Government: Talouspoliittinen ministerivaliokunta linjasi datakeskusten tuen ja rekisteröinnin valmistelusta (Dec. 5, 2025)",
+        "url": "https://valtioneuvosto.fi/-/talouspoliittinen-ministerivaliokunta-linjasi-datakeskusten-tuen-ja-rekisteroinnin-valmistelusta"
+      },
+      "confirmedBy": [
+        {
+          "title": "Kaleva: Hallitus linjasi: Tulossa enintään 30 miljoonan euron veronpalautustuki datakeskuksille (Dec. 2025)",
+          "url": "https://www.kaleva.fi/hallitus-linjasi-tulossa-enintaan-30-miljoonan-eur/12434790"
+        },
+        {
+          "title": "MTV Uutiset: Datakeskusten tuki lykkääntyy – hallituksessa kiistaa yksityiskohdista (May 2026)",
+          "url": "https://www.mtvuutiset.fi/artikkeli/datakeskusten-tuki-lykkaantyy-hallituksessa-kiistaa-yksityiskohdista/9334928"
+        },
+        {
+          "title": "The Star (Xinhua): Finland drops planned financial support for data centers (Sept. 2, 2026)",
+          "url": "https://www.thestar.com.my/news/world/2026/09/02/finland-drops-planned-financial-support-for-data-centers"
+        }
+      ],
+      "linkedCandidateId": null,
+      "notes": "A government plan, not legislation; no bill was found. No official release on the September 2026 decision was found."
+    },
+    {
+      "id": "fi-2026-data-centre-register",
+      "state": "FI",
+      "session": "2026 valtiopäivät",
+      "billNumber": "HE 282/2026 vp",
+      "title": "Laki datakeskusrekisteristä (Data Centre Register Act)",
+      "sponsors": [
+        {
+          "name": "Finnish Government (Ministry of Economic Affairs and Employment)",
+          "party": "KOK-PS-RKP-KD coalition",
+          "role": "government bill"
+        }
+      ],
+      "status": "introduced",
+      "statusDate": null,
+      "statusNote": "Draft was on public consultation 3 Sept.-2 Oct. 2026; the bill was then submitted to Parliament (exact date not found); proposed entry into force 1 April 2027.",
+      "domain": "data-centers",
+      "summary": "Would require data centre operators to notify the National Emergency Supply Agency (Huoltovarmuuskeskus), which would keep a national register covering operating and planned data centres, their uses, ownership, electricity consumption and grid effects, and publish quarterly summaries.",
+      "source": {
+        "title": "Edilex: HE 282/2026 vp",
+        "url": "https://www.edilex.fi/he/20260282"
+      },
+      "confirmedBy": [
+        {
+          "title": "Mondaq (Castren & Snellman): Finland proposes a new data centre register - draft legislation open for comments (Sept. 17, 2026)",
+          "url": "https://www.mondaq.com/technology/1843818/finland-proposes-a-new-data-centre-register-draft-legislation-open-for-comments"
+        }
+      ],
+      "linkedCandidateId": null,
+      "notes": "A law-firm summary says the reporting threshold would be 0.5 MW of IT load; not confirmed in the bill text."
+    },
+    {
+      "id": "fi-2026-ai-public-authority-advice",
+      "state": "FI",
+      "session": "2026 valtiopäivät",
+      "billNumber": "HE 106/2026 vp",
+      "title": "Amendment to the Act on the Provision of Digital Services allowing AI-generated advice by authorities",
+      "sponsors": [
+        {
+          "name": "Finnish Government (Ministry of Finance)",
+          "party": "KOK-PS-RKP-KD coalition",
+          "role": "government bill"
+        }
+      ],
+      "status": "in-committee",
+      "statusDate": "2026-06-04",
+      "statusNote": "Submitted to Parliament on 4 June 2026; the Administration Committee has issued report HaVM 25/2026 vp; a final vote was not found. Intended to take effect 1 Jan. 2027.",
+      "domain": "ai-general",
+      "summary": "Would let authorities give automated advice using AI that generates answers in real time from material the authority defines, instead of only pre-written answers, provided data protection and security requirements are met.",
+      "source": {
+        "title": "Finnish Government (VM): Viranomaiset voisivat jatkossa antaa neuvontaa myös tekoälyn avulla (June 4, 2026)",
+        "url": "https://valtioneuvosto.fi/-/10623/viranomaiset-voisivat-jatkossa-antaa-neuvontaa-myos-tekoalyn-avulla"
+      },
+      "confirmedBy": [
+        {
+          "title": "Edilex: HE 106/2026 vp",
+          "url": "https://www.edilex.fi/he/20260106"
+        },
+        {
+          "title": "Edilex: HaVM 25/2026 vp (Administration Committee report)",
+          "url": "https://www.edilex.fi/mt/havm20260025"
+        }
+      ],
+      "linkedCandidateId": null
+    },
+    {
+      "id": "fi-2026-data-centre-new-generation-bill",
+      "state": "FI",
+      "session": "2026 valtiopäivät",
+      "billNumber": null,
+      "title": "Members' bill on electricity conditions for data centres (Vestman)",
+      "sponsors": [
+        {
+          "name": "Heikki Vestman",
+          "party": "KOK",
+          "role": "sponsor"
+        }
+      ],
+      "status": "introduced",
+      "statusDate": "2026-06-29",
+      "statusNote": "Filed in summer 2026; a 29 June 2026 release said it had over 100 MP signatures, meaning the committee must take it up; later reports said it would go to committee in the autumn.",
+      "domain": "data-centers",
+      "summary": "Would require data centres to cover their annual electricity use with long-term purchase agreements for new generation in Finland and to secure backup or balancing capacity for windless periods.",
+      "source": {
+        "title": "STT Info (Kokoomuksen eduskuntaryhmä): Kokoomuksen Vestmanin lakialoitteelle datakeskusten tiukoista ehdoista yli 100 kansanedustajan tuki (June 29, 2026)",
+        "url": "https://www.sttinfo.fi/tiedote/72167903/kokoomuksen-vestmanin-lakialoitteelle-datakeskusten-tiukoista-ehdoista-yli-100-kansanedustajan-tuki?lang=fi"
+      },
+      "confirmedBy": [
+        {
+          "title": "Suomen Yrittäjät: Kansanedustajilta tukea datakeskusten tiukoille sähköehdoille (2026)",
+          "url": "https://www.yrittajat.fi/uutiset/kansanedustajilta-tukea-datakeskusten-tiukoille-sahkoehdoille-yrittajien-ekonomisti-kritisoi-yritystukia/"
+        },
+        {
+          "title": "Verkkouutiset: Datakeskuksille vaaditaan tiukkoja sähköehtoja, tavoitteena estää hintapiikki (2026)",
+          "url": "https://www.verkkouutiset.fi/a/datakeskuksille-vaaditaan-tiukkoja-sahkoehtoja-tavoitteena-estaa-hintapiikki/"
+        }
+      ],
+      "linkedCandidateId": null,
+      "notes": "Bill (LA) number and the committee (Economic Affairs Committee per one summary) not confirmed; statusDate is the date of the 100-signature release, not the filing date."
+    },
+    {
+      "id": "fi-2026-tpa-41-data-centre-regulation",
+      "state": "FI",
+      "session": "2026 valtiopäivät",
+      "billNumber": "TPA 41/2026 vp",
+      "title": "Motion on developing the regulation of data centre construction (toimenpidealoite)",
+      "sponsors": [
+        {
+          "name": "Mauri Kontu and other Centre Party MPs",
+          "party": "KESK",
+          "role": "sponsor"
+        }
+      ],
+      "status": "introduced",
+      "statusDate": "2026-05-21",
+      "statusNote": "Filed on 21 May 2026; no committee action found.",
+      "domain": "data-centers",
+      "summary": "Asks the government to regulate data centre construction so projects maximise benefits to society, including steering siting by grid capacity and assessing environmental impacts, landowners' rights and security.",
+      "source": {
+        "title": "Eduskunta: TPA 41/2026 vp",
+        "url": "https://www2.eduskunta.fi/pdf/TPA+41/2026"
+      },
+      "confirmedBy": [],
+      "linkedCandidateId": null,
+      "notes": "A motion asking the government to act, not a bill. Whether party leader Kaikkonen signed it is unconfirmed."
+    }
+  ],
+  "gaps": [
+    "Christian Democrats (KD, Sari Essayah): no AI or data-centre statement found.",
+    "Movement Now (Liike Nyt, Harry Harkimo): no AI or data-centre statement found.",
+    "Left Alliance: no statement by chair Minja Koskela on AI or data centres found (search budget ran out); a release by MP Veronika Honkasalo asking whether data centres were required to follow collective agreements was found but undated.",
+    "Most opposition records come from MPs or MEPs rather than the party leaders; no direct AI or data-centre statements by Sofia Virta or a data-centre statement by Antti Lindtman were found.",
+    "Swedish People's Party: no data-centre position found.",
+    "Orpo's own statements after Google's announcement (that electricity will suffice and a household price cap for crises is being prepared, per MTV Uutiset) could not be dated precisely and were left out.",
+    "Party-by-party votes on HE 156/2025 vp (data-centre electricity tax) not found.",
+    "HE 282/2026 vp (data-centre register): submission date and committee not found.",
+    "HE 106/2026 vp and HE 270/2026 vp: final parliamentary outcome not found.",
+    "Members' bill LA 10/2026 vp on sexual deepfakes: link to Perholehto and status not verified.",
+    "No single national AI strategy document from the Orpo government was found; a Computer Weekly figure of about EUR 1 billion for AI-related projects in 2026-2028 was not verified against budget documents.",
+    "No official government release on dropping the data-centre support (1 Sept. 2026) was found; only a Xinhua report carried by The Star."
+  ]
+}

@@ -1,0 +1,427 @@
+{
+  "asOf": "2026-12-01",
+  "statements": [
+    {
+      "candidateId": "giorgia-meloni",
+      "party": "FdI",
+      "language": "en",
+      "date": "2024-03-12",
+      "kind": "statement",
+      "track": "proposed",
+      "domain": "ai-general",
+      "text": "In a video message to an AgID conference, Prime Minister Meloni announced a EUR 1 billion AI investment through CDP Venture Capital funds together with a national AI bill.",
+      "headline": "EUR 1bn AI investment via CDP Venture Capital announced",
+      "source": {"title": "ANSA: Meloni announces Italian AI law, 1 bn investment fund (2024-03-12)", "url": "https://ansa.it/amp/english/news/2024/03/12/meloni-announces-italian-ai-law-1-bn-investment-fund_f32171e3-c91e-4231-bb4d-202375297690.html", "type": "news"},
+      "confirmedBy": [
+        {"title": "AGI: Intelligenza artificiale, Meloni: un miliardo di investimenti (2024-03-12)", "url": "https://www.agi.it/politica/news/2024-03-12/intelligenza-artificiale-meloni-un-miliardo-investimenti-25675292/"},
+        {"title": "Il Foglio: Meloni annuncia una nuova legge e un miliardo di euro per l'intelligenza artificiale (2024-03-12)", "url": "https://www.ilfoglio.it/tecnologia/2024/03/12/news/meloni-annuncia-una-nuova-legge-e-un-miliardo-di-euro-per-lintelligenza-artificiale--94257"}
+      ],
+      "notes": "Sources describe the EUR 1bn as partly a new AI fund and partly existing CDP Venture Capital funds; the exact split differs between reports."
+    },
+    {
+      "candidateId": "giorgia-meloni",
+      "party": "FdI",
+      "language": "it",
+      "date": "2025-09-17",
+      "kind": "action",
+      "track": "proposed",
+      "domain": "ai-general",
+      "text": "The Senate gave final approval to the Meloni government's AI bill (A.S. 1146-B) by 77 votes to 55 with 2 abstentions, producing Law 132/2025, which covers AI governance, deepfakes and children's access to AI.",
+      "headline": "Government AI bill wins final Senate approval",
+      "source": {"title": "AGI: Il Senato approva il ddl sull'intelligenza artificiale (2025-09-17)", "url": "https://www.agi.it/politica/news/2025-09-17/senato-approva-ddl-intelligenza-artificiale-33206473/", "type": "news"},
+      "confirmedBy": [
+        {"title": "Forbes Italia: Italia, approvata la prima legge nazionale sull'intelligenza artificiale (2025-09-18)", "url": "https://forbes.it/2025/09/18/italia-approvata-la-prima-legge-nazionale-sullintelligenza-artificiale/"},
+        {"title": "Reuters (via AOL): Italy enacts AI law covering privacy, oversight and child access (2025-09)", "url": "https://www.aol.com/articles/italy-enacts-ai-law-covering-174524818.html"}
+      ],
+      "notes": "Reports attribute the 55 votes against to the opposition generally; no party-by-party roll call was found."
+    },
+    {
+      "candidateId": "giorgia-meloni",
+      "party": "FdI",
+      "language": "it",
+      "date": "2026-02-20",
+      "kind": "action",
+      "track": "proposed",
+      "domain": "data-centers",
+      "text": "The Meloni government's Decree-Law 21/2026 on energy costs (the 'decreto bollette'), in force from 21 February 2026, created a single authorisation procedure for building and expanding data centres and their grid connections; Parliament converted it into Law 49 of 10 April 2026, extending the procedure to operation.",
+      "headline": "Single permit procedure for data centres by decree",
+      "source": {"title": "Camera dei deputati: D.L. 21/2026 - Misure urgenti per la riduzione del costo dell'energia (2026-03-27)", "url": "https://temi.camera.it/leg19/temi/d-l-21-2026-misure-urgenti-per-la-riduzione-del-costo-dell-energia-per-la-competitivit-delle-imprese-e-la-decarbonizzazione-delle-industrie.html", "type": "official"},
+      "confirmedBy": [
+        {"title": "Agenda Digitale: Data center, il decreto bollette semplifica ma non chiude il nodo regole (2026)", "url": "https://www.agendadigitale.eu/infrastrutture/data-center/data-center-il-decreto-bollette-semplifica-ma-non-chiude-il-nodo-regole/"},
+        {"title": "Greenberg Traurig: Italy introduces a unified authorization procedure for data centers under new energy decree (2026-03)", "url": "https://www.gtlaw.com/en/insights/2026/3/italy-introduces-a-unified-authorization-procedure-for-data-centers-under-new-energy-decree"}
+      ],
+      "notes": "Corriere Comunicazioni reports that much of the parliamentary data-centre delegation bill was absorbed into the energy decree; Azione's Giulia Pastorella called the result 'un quadro caotico' [a chaotic framework]."
+    },
+    {
+      "candidateId": "elly-schlein",
+      "party": "PD",
+      "language": "it",
+      "date": "2026-06-09",
+      "kind": "statement",
+      "track": "said",
+      "domain": "ai-general",
+      "text": "At a PD seminar on AI with Nobel physicist Giorgio Parisi, Schlein backed a public European AI research centre and said 'il progresso non si può lasciare solo nelle mani delle imprese private e alle logiche del profitto' [progress cannot be left only in the hands of private companies and the logic of profit].",
+      "headline": "Schlein backs public European AI research centre",
+      "source": {"title": "Il Foglio: La terza via di Elly Schlein sull'intelligenza artificiale passa per Parisi e Bernie Sanders (2026-06-09)", "url": "https://www.ilfoglio.it/politica/2026/06/09/news/la-terza-via-elly-schlein-sullintelligenza-artificiale-passa-per-parisi-e-bernie-sanders--400288", "type": "news"},
+      "confirmedBy": [
+        {"title": "AGI: IA, potere e politica - Parisi (2026-06-09)", "url": "https://www.agi.it/scienza/news/2026-06-09/ia-potere-politica-parisi-37463823/"},
+        {"title": "laRegione: Intelligenza artificiale, Schlein e la risposta a Usa e Cina (2026-06-14)", "url": "https://www.laregione.ch/rubriche/tecnologia/1932260/intelligenza-schlein-risposta-ia-cina"}
+      ],
+      "notes": "On 14 June 2026 at Repubblica delle Idee (Bologna) she repeated the proposal and, per laRegione, said some companies already justify layoffs by claiming they replaced workers with AI (exact wording not fully verified)."
+    },
+    {
+      "candidateId": "elly-schlein",
+      "party": "PD",
+      "language": "it",
+      "date": "2026-07",
+      "kind": "statement",
+      "track": "proposed",
+      "domain": "ai-general",
+      "text": "Schlein asked political forces not to use AI to attribute invented words or actions to opponents during the 2027 campaign, and Prime Minister Meloni said she agreed to the proposal.",
+      "headline": "Proposed cross-party pact against campaign deepfakes",
+      "source": {"title": "Sky TG24: Elezioni, patto Meloni-Schlein per non usare deepfake in campagna elettorale (2026-07-24)", "url": "https://tg24.sky.it/politica/2026/07/24/elezioni-2027-meloni-schlein-deepfake", "type": "news"},
+      "confirmedBy": [
+        {"title": "Il Foglio: Meloni dice sì al patto sull'AI con Schlein (2026-07-23)", "url": "https://www.ilfoglio.it/politica/2026/07/23/news/meloni-dice-si-al-patto-sullai-di-schlein--403023"}
+      ],
+      "notes": "Month-level date because the two reports are dated 23 and 24 July 2026. A separate PD bill to ban deepfakes in political propaganda is described by Pagella Politica as heading to the Chamber floor and by other reports as rejected; status unresolved."
+    },
+    {
+      "candidateId": "elly-schlein",
+      "party": "PD",
+      "language": "it",
+      "date": "2026-02-24",
+      "kind": "action",
+      "track": "proposed",
+      "domain": "data-centers",
+      "text": "PD deputies led by Anna Ascani authored bill C.2152 delegating the government to regulate data centres; it was merged into a unified text the Chamber approved on 24 February 2026 (243 in favour, none against, 6 abstentions), and the PD said it pushed for widespread development that prioritises disused sites.",
+      "headline": "PD data-centre bill merged into text passed by Chamber",
+      "source": {"title": "Camera dei deputati: Dossier - Delega al Governo per l'organizzazione, la realizzazione, lo sviluppo e il potenziamento dei centri di elaborazione dati (2026-02-03)", "url": "https://temi.camera.it/leg19/dossier/OCD18-22702/delega-al-governo-l-organizzazione-realizzazione-lo-sviluppo-e-potenziamento-centri-elaborazione-dati.html", "type": "official"},
+      "confirmedBy": [
+        {"title": "Corriere Comunicazioni: [report on Chamber approval of the data-centre delegation bill] (2026-02)", "url": "https://www.corrierecomunicazioni.it/?p=338107"},
+        {"title": "Pagella Politica: L'Italia non ha ancora una strategia sui data center (2026)", "url": "https://pagellapolitica.it/articoli/italia-manca-strategia-data-center"}
+      ],
+      "notes": "Pagella Politica reports a PD mayor rejected a specific data-centre project; Lombardy's regional data-centre law passed with centre-right votes only (Affaritaliani)."
+    },
+    {
+      "candidateId": "giuseppe-conte",
+      "party": "M5S",
+      "language": "it",
+      "date": "2024-09-06",
+      "kind": "position",
+      "track": "said",
+      "domain": "ai-general",
+      "text": "An M5S digital-transition committee paper titled 'Intelligenza Artificiale: Opportunità, Sfide e Strategie per un Futuro Etico e Sostenibile in Italia ed Europa' set out the party's views on AI, including an industrial strategy for Italy.",
+      "headline": "M5S policy paper on ethical, sustainable AI",
+      "source": {"title": "Movimento 5 Stelle: Comitato transizione digitale - Intelligenza Artificiale: Opportunità, Sfide e Strategie (2024-09-06)", "url": "https://movimento5stelle.eu/wp-content/uploads/2024/09/QDA-Comitato-transizione-digitale.pdf", "type": "campaign"},
+      "confirmedBy": [],
+      "notes": "Only the title, date and a general reference to an industrial strategy were visible in search results; detailed proposals not verified. No independent coverage found."
+    },
+    {
+      "candidateId": "giuseppe-conte",
+      "party": "M5S",
+      "language": "it",
+      "date": "2025-01-13",
+      "kind": "action",
+      "track": "proposed",
+      "domain": "data-centers",
+      "text": "M5S deputies led by Antonino Iaria filed bill C.2194 to promote data-centre construction while addressing energy and water use and favouring already-urbanised areas under the principle of 'consumo di suolo zero' [zero land consumption]; it was later merged into the unified text the Chamber passed in February 2026.",
+      "headline": "M5S bill: data centres on already-urbanised land",
+      "source": {"title": "Camera dei deputati: Proposta di legge C. 2194 (Iaria, Fede, Morfino) - promozione della costruzione di centri di elaborazione dati (2025-01-13)", "url": "https://documenti.camera.it/leg19/pdl/pdf/leg.19.pdl.camera.2194.19PDL0123790.pdf", "type": "official"},
+      "confirmedBy": [
+        {"title": "Camera dei deputati: Dossier - Delega al Governo ... centri di elaborazione dati (2026-02-03)", "url": "https://temi.camera.it/leg19/dossier/OCD18-22702/delega-al-governo-l-organizzazione-realizzazione-lo-sviluppo-e-potenziamento-centri-elaborazione-dati.html"},
+        {"title": "Pagella Politica: L'Italia non ha ancora una strategia sui data center (2026)", "url": "https://pagellapolitica.it/articoli/italia-manca-strategia-data-center"}
+      ],
+      "notes": "Search summaries also say M5S opposed Lombardy's regional data-centre law, but the original wording was not verified."
+    },
+    {
+      "candidateId": "giuseppe-conte",
+      "party": "M5S",
+      "language": "it",
+      "date": "2023-11",
+      "kind": "statement",
+      "track": "said",
+      "domain": "ai-general",
+      "text": "Speaking at the 'Idia - Dentro l'intelligenza artificiale' event in Rome, Conte said AI processes need to be steered by politics and announced an M5S 'green book' on AI for public consultation.",
+      "headline": "Conte: politics must steer AI; M5S green book announced",
+      "source": {"title": "Corriere Comunicazioni: Il dibattito [Conte at the Idia AI event] (2023-11)", "url": "https://www.corrierecomunicazioni.it/?p=279824", "type": "news"},
+      "confirmedBy": [],
+      "notes": "Older statement; no independent confirmation found and publication of the green book not verified. A later Conte speech in Oristano linking AI and robotics to job losses and proposing to shift Strait bridge funds to education could not be dated."
+    },
+    {
+      "candidateId": "antonio-tajani",
+      "party": "FI",
+      "language": "it",
+      "date": "2026-09",
+      "kind": "statement",
+      "track": "said",
+      "domain": "ai-general",
+      "text": "At the UN General Assembly, Foreign Minister Tajani called for common international rules on AI, warned that 'intere professioni potranno scomparire o trasformarsi' [entire professions could disappear or be transformed], and said 'governare l'innovazione non significa demonizzarla' [governing innovation does not mean demonising it].",
+      "headline": "Tajani at UN: govern AI with common rules",
+      "source": {"title": "La Notizia (askanews): Tajani: l'IA va governata, non demonizzata, ruolo importante per l'Onu (2026-09)", "url": "https://www.lanotiziagiornale.it/askanews-video/tajani-la-va-governata-non-demonizzata-ruolo-importante-per-lonu/", "type": "news"},
+      "confirmedBy": [
+        {"title": "Euronews: Tajani interviene all'Assemblea generale dell'Onu (2026-09-24)", "url": "https://it.euronews.com/2026/09/24/tajani-interviene-allassemblea-generale-dellonu-le-nazioni-unite-devono-ritrovare-la-capac"},
+        {"title": "Ministero degli Esteri: Tajani interviene oggi all'Assemblea generale dell'Onu a New York (2026-09)", "url": "https://www.esteri.it/en/sala_stampa/archivionotizie/comunicati/2026/09/tajani-interviene-oggi-allassemblea-generale-dellonu-a-new-york/"}
+      ],
+      "notes": "Exact day of the speech not confirmed (reports dated 22-24 September 2026); speech given at the 81st session in place of the prime minister."
+    },
+    {
+      "candidateId": "antonio-tajani",
+      "party": "FI",
+      "language": "it",
+      "date": "2026-07-13",
+      "kind": "statement",
+      "track": "said",
+      "domain": "data-centers",
+      "text": "Environment and Energy Security Minister Gilberto Pichetto Fratin of Forza Italia said data centres cannot run only on solar and wind power and need a continuous source, arguing for nuclear power to meet rising demand.",
+      "headline": "FI energy minister: data centres need nuclear power",
+      "source": {"title": "Teleborsa: Energia, Pichetto: solo con nucleare risposta ad aumento domanda e decarbonizzazione (2026-07-13)", "url": "https://www.teleborsa.it/News/2026/07/13/energia-pichetto-solo-con-nucleare-risposta-ad-aumento-domanda-e-decarbonizzazione-131.html", "type": "news"},
+      "confirmedBy": [
+        {"title": "Open: [report on Pichetto Fratin, nuclear power and energy demand] (2026-07-13)", "url": "https://www.open.online/2026/07/13/nucleare-pichetto-fratin-domanda-energia/"},
+        {"title": "Agenzia Nova: Pichetto, per decarbonizzare servono più rinnovabili e nucleare sostenibile (2026-07)", "url": "https://www.agenzianova.com/news/pichetto-per-decarbonizzare-servono-piu-rinnovabili-e-nucleare-sostenibile/"}
+      ],
+      "notes": "Statement by a Forza Italia minister, not by Tajani; Pichetto's FI affiliation inferred from L'Espresso's interview headline (2026-09-21). No Tajani statement on data centres was found."
+    },
+    {
+      "candidateId": "matteo-salvini",
+      "party": "Lega",
+      "language": "it",
+      "date": "2025-12-22",
+      "kind": "statement",
+      "track": "said",
+      "domain": "ai-general",
+      "text": "Lega was the only major parliamentary party not to sign the 'Deepfake e politica' pledge against creating or spreading deepfakes of opponents; the party said 'preferiamo esprimerci con i fatti e non con gli appelli' [we prefer to express ourselves with facts, not appeals] and called such deepfakes unacceptable.",
+      "headline": "Lega declines cross-party anti-deepfake pledge",
+      "source": {"title": "Pagella Politica: C'è un accordo tra i partiti per non usare i deepfake contro gli avversari (2025-12-18, updated 2025-12-22)", "url": "https://pagellapolitica.it/articoli/accordo-partiti-deepfake-avversari", "type": "news"},
+      "confirmedBy": [
+        {"title": "Sky TG24: Accordo tra i partiti italiani per non usare i deepfake contro gli avversari (2025-12-18)", "url": "https://tg24.sky.it/politica/2025/12/18/accordo-partiti-deepfake"},
+        {"title": "AGI: Deepfake e politica, l'appello (2025-12-19)", "url": "https://www.agi.it/politica/news/2025-12-19/deepfake-politica-appello-34702169/"},
+        {"title": "Open: Deepfake, appello firmato dai partiti politici, no della Lega (2025-12-18)", "url": "https://www.open.online/2025/12/18/deepfake-appello-firmato-partiti-politici-no-lega-viktor-orban-ungheria-video-falsi/"}
+      ],
+      "notes": "Pagella Politica (a co-promoter of the pledge) is both source and organiser. Lega also argued the government had already acted on the issue."
+    },
+    {
+      "candidateId": "matteo-salvini",
+      "party": "Lega",
+      "language": "it",
+      "date": "2026-07-13",
+      "kind": "position",
+      "track": "proposed",
+      "domain": "data-centers",
+      "text": "Lega Senate group leader Massimiliano Romeo proposed spreading data centres' electricity consumption across all of Italy's electricity market zones, a change to zonal pricing that Lombardy's regional government also sought.",
+      "headline": "Spread data-centre power demand across price zones",
+      "source": {"title": "Il Giorno: [report on zonal electricity tariffs, Lombardy, Calabria and the Lega] (2026-07-13)", "url": "https://www.ilgiorno.it/milano/cronaca/energia-tariffe-a-zone-lombardia-calabria-lega-h8qrip8v", "type": "news"},
+      "confirmedBy": [],
+      "notes": "Single source; outcome of the proposal not found. Romeo is described as Lega's Senate group leader in other 2026 coverage of the election-date debate."
+    },
+    {
+      "candidateId": "matteo-salvini",
+      "party": "Lega",
+      "language": "it",
+      "date": "2026-02-24",
+      "kind": "action",
+      "track": "proposed",
+      "domain": "data-centers",
+      "text": "Lega deputy Giulio Centemero's bill C.2083 on data-centre regulation was merged into the unified delegation text the Chamber approved on 24 February 2026 with no votes against; Centemero described data centres as strategic infrastructure and favoured a single-desk permitting model.",
+      "headline": "Lega data-centre bill merged into text passed by Chamber",
+      "source": {"title": "Camera dei deputati: Dossier - Delega al Governo ... centri di elaborazione dati (2026-02-03)", "url": "https://temi.camera.it/leg19/dossier/OCD18-22702/delega-al-governo-l-organizzazione-realizzazione-lo-sviluppo-e-potenziamento-centri-elaborazione-dati.html", "type": "official"},
+      "confirmedBy": [
+        {"title": "Il Sole 24 Ore (English): Data centre, view to first green light from Chamber (Parlamento 24)", "url": "https://en.ilsole24ore.com/art/data-centre-view-first-green-light-chamber-AIEkYnGB"},
+        {"title": "Pagella Politica: I data center stanno diventando un problema per i partiti (2026)", "url": "https://pagellapolitica.it/articoli/data-center-problema-partiti"}
+      ],
+      "notes": "Date is the Chamber vote; C.2083's filing date not found. No dated Salvini statement on AI or data centres was found (his remarks at a Lombardy 'Stati generali' AI event were undated)."
+    },
+    {
+      "candidateId": "carlo-calenda",
+      "party": "Az",
+      "language": "it",
+      "date": "2026-02-24",
+      "kind": "action",
+      "track": "proposed",
+      "domain": "data-centers",
+      "text": "Azione deputy Giulia Pastorella's bill C.1928 was the lead text of the unified data-centre delegation bill approved by the Chamber on 24 February 2026; she later criticised the government for folding its content into the energy decree.",
+      "headline": "Azione's data-centre bill leads unified Chamber text",
+      "source": {"title": "Camera dei deputati: Dossier - Delega al Governo ... centri di elaborazione dati (2026-02-03)", "url": "https://temi.camera.it/leg19/dossier/OCD18-22702/delega-al-governo-l-organizzazione-realizzazione-lo-sviluppo-e-potenziamento-centri-elaborazione-dati.html", "type": "official"},
+      "confirmedBy": [
+        {"title": "Corriere Comunicazioni: Data center, le norme della pdl confluiscono nel decreto Energia. Pastorella: un quadro caotico", "url": "https://www.corrierecomunicazioni.it/digital-economy/data-center-le-norme-della-pdl-confluiscono-nel-decreto-energia-pastorella-un-quadro-caotico/"},
+        {"title": "Pagella Politica: I data center stanno diventando un problema per i partiti (2026)", "url": "https://pagellapolitica.it/articoli/data-center-problema-partiti"}
+      ],
+      "notes": "The Camera dossier lists C.1928 under the Azione-Italia Viva-Renew group. Date of Pastorella's criticism not confirmed."
+    }
+  ],
+  "bills": [
+    {
+      "id": "it-2025-legge-132",
+      "state": "IT",
+      "session": "XIX legislatura",
+      "billNumber": "Legge 132/2025 (A.S. 1146 / A.C. 2316 / A.S. 1146-B)",
+      "title": "Disposizioni e deleghe al Governo in materia di intelligenza artificiale",
+      "sponsors": [{"name": "Council of Ministers (Meloni government)", "party": "FdI-led coalition", "role": "sponsor"}],
+      "status": "enacted",
+      "statusDate": "2025-09-23",
+      "statusNote": "The Senate passed it on 20 March 2025 (85-42), the Chamber amended and passed it on 25 June 2025 (136-94, 5 abstentions), the Senate gave final approval on 17 September 2025 (77-55, 2 abstentions), and it was published in GU no. 223 on 25 September 2025, in force 10 October 2025.",
+      "domain": "ai-general",
+      "summary": "National AI framework meant to operate alongside the EU AI Act: AgID and the National Cybersecurity Agency oversee AI, under-14s need parental consent to use AI services, harmful dissemination of AI-generated deepfakes becomes a crime (one to five years), and the government is delegated to adopt implementing decrees; the law was accompanied by up to EUR 1 billion in AI investment.",
+      "source": {"title": "Normattiva: Legge 23 settembre 2025, n. 132", "url": "https://www.normattiva.it/eli/stato/LEGGE/2025/09/23/132/ORIGINAL"},
+      "confirmedBy": [
+        {"title": "Senato della Repubblica: Archivio delle notizie [AI bill]", "url": "https://www.senato.it/attualita/archivio-notizie?nid=85700"},
+        {"title": "L'Espresso: [Chamber approves the Italian AI law] (2025-06-25)", "url": "https://lespresso.it/c/innovazione/2025/6/25/legge-italiana-intelligenza-artificiale-approvazione-camera/55196"},
+        {"title": "Reuters (via AOL): Italy enacts AI law covering privacy, oversight and child access (2025-09)", "url": "https://www.aol.com/articles/italy-enacts-ai-law-covering-174524818.html"}
+      ],
+      "linkedCandidateId": "giorgia-meloni"
+    },
+    {
+      "id": "it-2026-dlgs-160",
+      "state": "IT",
+      "session": "XIX legislatura",
+      "billNumber": "D.Lgs. 9 settembre 2026, n. 160",
+      "title": "Legislative decree implementing Law 132/2025 on AI use in policing and civil and criminal liability",
+      "sponsors": [{"name": "Council of Ministers (Meloni government)", "party": "FdI-led coalition", "role": "sponsor"}],
+      "status": "enacted",
+      "statusDate": "2026-09-09",
+      "statusNote": "Given preliminary approval by the Council of Ministers on 10 June 2026 and final approval on 4 August 2026, it was published in GU no. 214 on 15 September 2026 and took effect on 30 September 2026.",
+      "domain": "ai-general",
+      "summary": "Regulates police use of AI systems and civil and criminal liability, including a new offence tied to failing to adopt safety measures for high-risk AI systems.",
+      "source": {"title": "DirittoBancario: Decreto Legislativo 9 settembre 2026 n. 160 (PDF)", "url": "https://www.dirittobancario.it/wp-content/uploads/2026/09/Decreto-Legislativo-9-settembre-2026-n.-160.pdf"},
+      "confirmedBy": [
+        {"title": "Euronews: Intelligenza artificiale, l'Italia approva le nuove regole nazionali (2026-06-11)", "url": "https://it.euronews.com/2026/06/11/intelligenza-artificiale-litalia-approva-le-nuove-regole-nazionali"},
+        {"title": "DirittoBancario: Intelligenza artificiale, il Governo approva i decreti attuativi (2026-08-05)", "url": "https://www.dirittobancario.it/art/intelligenza-artificiale-il-governo-approva-i-decreti-attuativi/"},
+        {"title": "ItaliaOggi: Intelligenza artificiale, risarcimenti più facili (2026-09)", "url": "https://www.italiaoggi.it/diritto-e-fisco/giustizia/intelligenza-artificiale-risarcimenti-piu-facili-j099od09"}
+      ],
+      "linkedCandidateId": "giorgia-meloni"
+    },
+    {
+      "id": "it-2026-dlgs-179",
+      "state": "IT",
+      "session": "XIX legislatura",
+      "billNumber": "D.Lgs. 7 ottobre 2026, n. 179",
+      "title": "Legislative decree on national AI authorities' powers, supervision, sanctions and AI in training (EU Regulation 2024/1689)",
+      "sponsors": [{"name": "Council of Ministers (Meloni government)", "party": "FdI-led coalition", "role": "sponsor"}],
+      "status": "enacted",
+      "statusDate": "2026-10-07",
+      "statusNote": "Given final approval by the Council of Ministers on 4 August 2026 after opinions including the privacy authority's (29 July 2026), it was published in GU no. 234 on 8 October 2026 and, per Agenda Digitale, took effect on 23 October 2026.",
+      "domain": "ai-general",
+      "summary": "Sets the powers of national AI authorities, supervision and sanctions under the EU AI Act, regulatory sandboxes, AI in training, and some workplace rules.",
+      "source": {"title": "Assolombarda: D.Lgs. 179 del 7 ottobre 2026 (2026-10)", "url": "https://www.assolombarda.it/servizi/lavoro-e-previdenza/informazioni/d-lgs-179-del-7-ottobre-2026"},
+      "confirmedBy": [
+        {"title": "Agenda Digitale: AI Act, l'Italia avvia i controlli - cosa rischiano le imprese (2026-10)", "url": "https://www.agendadigitale.eu/sicurezza/ai-act-litalia-avvia-i-controlli-cosa-rischiano-le-imprese/"},
+        {"title": "FiscoeTasse: D.Lgs. 179/2026 (PDF)", "url": "https://www.fiscoetasse.com/files/22519/dlsg-179-ai.pdf"}
+      ],
+      "linkedCandidateId": "giorgia-meloni"
+    },
+    {
+      "id": "it-2026-dl-21-data-center",
+      "state": "IT",
+      "session": "XIX legislatura",
+      "billNumber": "D.L. 20 febbraio 2026, n. 21 (art. 8), converted by Legge 10 aprile 2026, n. 49",
+      "title": "Misure urgenti per la riduzione del costo dell'energia per la competitività delle imprese e la decarbonizzazione delle industrie ('decreto bollette') - data-centre single authorisation",
+      "sponsors": [{"name": "Council of Ministers (Meloni government)", "party": "FdI-led coalition", "role": "sponsor"}],
+      "status": "enacted",
+      "statusDate": "2026-04-10",
+      "statusNote": "The decree took effect on 21 February 2026 and was converted into Law 49 of 10 April 2026 (published 18 April 2026), which extended the single authorisation to data-centre operation.",
+      "domain": "data-centers",
+      "summary": "Creates a single authorisation procedure, run by the environment ministry for the largest plants and regions for smaller ones, for building, expanding and operating data centres and their grid connections; national strategic projects keep a separate fast-track procedure.",
+      "source": {"title": "Camera dei deputati: D.L. 21/2026 - Misure urgenti per la riduzione del costo dell'energia (2026-03-27)", "url": "https://temi.camera.it/leg19/temi/d-l-21-2026-misure-urgenti-per-la-riduzione-del-costo-dell-energia-per-la-competitivit-delle-imprese-e-la-decarbonizzazione-delle-industrie.html"},
+      "confirmedBy": [
+        {"title": "Andersen: Approfondimento Decreto bollette (2026-04, PDF)", "url": "https://it.andersen.com/wp-content/uploads/2026/04/Andersen-in-Italy_Approfondimento_Decreto-bollette.pdf"},
+        {"title": "Agenda Digitale: Data center, il decreto bollette semplifica ma non chiude il nodo regole (2026)", "url": "https://www.agendadigitale.eu/infrastrutture/data-center/data-center-il-decreto-bollette-semplifica-ma-non-chiude-il-nodo-regole/"},
+        {"title": "Greenberg Traurig: Italy introduces a unified authorization procedure for data centers under new energy decree (2026-03)", "url": "https://www.gtlaw.com/en/insights/2026/3/italy-introduces-a-unified-authorization-procedure-for-data-centers-under-new-energy-decree"}
+      ],
+      "linkedCandidateId": "giorgia-meloni"
+    },
+    {
+      "id": "it-2026-ddl-delega-data-center",
+      "state": "IT",
+      "session": "XIX legislatura",
+      "billNumber": "A.C. 1928-2083-2091-2152-2194 (unified text) / A.S. 1821",
+      "title": "Delega al Governo per l'organizzazione, la realizzazione, lo sviluppo e il potenziamento dei centri di elaborazione dati",
+      "sponsors": [
+        {"name": "Giulia Pastorella", "party": "Azione", "role": "sponsor (C.1928, lead text)"},
+        {"name": "Giulio Centemero", "party": "Lega", "role": "sponsor (C.2083)"},
+        {"name": "Vincenzo Amich", "party": "FdI", "role": "sponsor (C.2091) and rapporteur"},
+        {"name": "Anna Ascani", "party": "PD", "role": "sponsor (C.2152)"},
+        {"name": "Antonino Iaria", "party": "M5S", "role": "sponsor (C.2194)"}
+      ],
+      "status": "passed-one-chamber",
+      "statusDate": "2026-02-24",
+      "statusNote": "The Chamber approved the unified text on 24 February 2026 (243 in favour, none against, 6 abstentions) and sent it to the Senate on 26 February 2026, where Pagella Politica reports it returned to the environment committee in October 2026.",
+      "domain": "data-centers",
+      "summary": "Would delegate the government to adopt, within six months, decrees regulating data centres, including a dedicated ATECO activity code and priority for disused industrial and energy sites; much of its content was reportedly absorbed into the energy decree.",
+      "source": {"title": "Camera dei deputati: Delega al Governo per l'organizzazione, la realizzazione, lo sviluppo e il potenziamento dei centri di elaborazione dati (2026-02-23)", "url": "https://temi.camera.it/leg19/provvedimento/delega-al-governo-per-l-organizzazione-la-realizzazione-lo-sviluppo-e-il-potenziamento-dei-centri-di-elaborazione-dati.html"},
+      "confirmedBy": [
+        {"title": "Senato della Repubblica: Scheda DDL 1821 (PDF)", "url": "https://www.senato.it/leg/19/BGT/Schede/FascicoloSchedeDDL/ebook/59943.pdf"},
+        {"title": "Corriere Comunicazioni: [report on Chamber approval of the data-centre delegation bill] (2026-02)", "url": "https://www.corrierecomunicazioni.it/?p=338107"},
+        {"title": "Pagella Politica: I data center stanno diventando un problema per i partiti (2026)", "url": "https://pagellapolitica.it/articoli/data-center-problema-partiti"}
+      ],
+      "linkedCandidateId": null
+    },
+    {
+      "id": "it-2026-lombardia-lr-11",
+      "state": "IT",
+      "session": "Lombardy Regional Council, 2026",
+      "billNumber": "L.R. Lombardia 3 giugno 2026, n. 11 (PDL 150)",
+      "title": "Lombardy regional law on data-centre siting and regulation",
+      "sponsors": [{"name": "Lombardy regional government (President Attilio Fontana)", "party": "centre-right majority", "role": "sponsor"}],
+      "status": "enacted",
+      "statusDate": "2026-06-03",
+      "statusNote": "The Regional Council approved it on 26 May 2026 with centre-right majority votes only, and it became Regional Law no. 11 of 3 June 2026; an amending bill adding renewable-power purchase and grid-connection rules was approved by the regional government on 22 October and awaits Council review.",
+      "domain": "data-centers",
+      "summary": "Italy's first regional data-centre law: it bars potable water for cooling in favour of closed-loop systems, promotes waste-heat recovery, prioritises disused industrial sites, raises construction charges (up to 200%) on agricultural or green land and creates a regional single desk.",
+      "source": {"title": "Osborne Clarke: L.R. Lombardia 3 giugno 2026, n. 11 - Un primo esempio di disciplina organica per l'insediamento di data center (2026)", "url": "https://www.osborneclarke.com/it/insights/lr-lombardia-3-giugno-2026-n11-un-primo-esempio-di-disciplina-organica-linsediamento-di"},
+      "confirmedBy": [
+        {"title": "Il Giorno: [report: Lombardy is the first region with a data-centre law] (2026)", "url": "https://www.ilgiorno.it/politica/la-lombardia-e-la-prima-74409903"},
+        {"title": "Il Sole 24 Ore (English): Lombardy introduces increased charges of up to 200 per cent for data centre construction in green and agricultural areas (2026)", "url": "https://en.ilsole24ore.com/art/lombardy-introduces-increased-charges-of-up-to-200-per-cent-for-data-centre-construction-in-green-and-agricultural-areas-AI6Jp4ID"},
+        {"title": "Forbes Italia: [data centres, AI and water consumption] (2026-09-03)", "url": "https://forbes.it/2026/09/03/data-center-intelligenza-artificiale-consumi-acqua/"}
+      ],
+      "linkedCandidateId": null
+    },
+    {
+      "id": "it-2024-pd-ddl-autorita-ia",
+      "state": "IT",
+      "session": "XIX legislatura",
+      "billNumber": "Senate bill (PD), number not found",
+      "title": "Istituzione dell'Autorità nazionale per l'intelligenza artificiale e le neurotecnologie (seat in Genoa)",
+      "sponsors": [{"name": "Lorenzo Basso", "party": "PD", "role": "sponsor (first signatory)"}],
+      "status": "introduced",
+      "statusDate": "2024-10-25",
+      "statusNote": "PD senators presented the bill on 25 October 2024 as an alternative to the government's plan to assign AI oversight to existing agencies; the government model was enacted in Law 132/2025 instead.",
+      "domain": "ai-general",
+      "summary": "Would create an independent national authority for AI and neurotechnologies based in Genoa to protect human rights and democratic values in AI use.",
+      "source": {"title": "AGI: Intelligenza artificiale, disegno di legge PD per authority indipendente (2024-10-25)", "url": "https://www.agi.it/politica/news/2024-10-25/intelligenza-artificiale-disegno-legge-pd-per-authority-indipendente-28423987/"},
+      "confirmedBy": [
+        {"title": "Corriere Comunicazioni: Intelligenza artificiale, la proposta del PD: istituire a Genova un'autorità indipendente (2024-10)", "url": "https://www.corrierecomunicazioni.it/digital-economy/intelligenza-artificiale-la-proposta-del-pd-istituire-a-genova-unautorita-indipendente/"}
+      ],
+      "linkedCandidateId": null
+    },
+    {
+      "id": "it-2024-cdp-ai-fund",
+      "state": "IT",
+      "session": "XIX legislatura",
+      "billNumber": "n/a (government announcement)",
+      "title": "EUR 1 billion AI investment through CDP Venture Capital",
+      "sponsors": [{"name": "Giorgia Meloni", "party": "FdI", "role": "announced"}],
+      "status": "announced",
+      "statusDate": "2024-03-12",
+      "statusNote": "Meloni announced the investment in a video message to an AgID conference on 12 March 2024, saying it would be channelled through CDP Venture Capital funds.",
+      "domain": "ai-general",
+      "summary": "Government pledge of EUR 1 billion for AI through new and existing CDP Venture Capital funds, expected to draw further private capital.",
+      "source": {"title": "ANSA: Meloni announces Italian AI law, 1 bn investment fund (2024-03-12)", "url": "https://ansa.it/amp/english/news/2024/03/12/meloni-announces-italian-ai-law-1-bn-investment-fund_f32171e3-c91e-4231-bb4d-202375297690.html"},
+      "confirmedBy": [
+        {"title": "Swissinfo (Reuters): Italy to set up AI fund of 1 billion euros, PM says (2024-03)", "url": "https://www.swissinfo.ch/eng/italy-to-set-up-ai-fund-of-1-billion-euros,-pm-says/73645924"},
+        {"title": "AGI: Intelligenza artificiale, Meloni: un miliardo di investimenti (2024-03-12)", "url": "https://www.agi.it/politica/news/2024-03-12/intelligenza-artificiale-meloni-un-miliardo-investimenti-25675292/"}
+      ],
+      "linkedCandidateId": "giorgia-meloni"
+    }
+  ],
+  "gaps": [
+    "No party-by-party roll call found for any of the three AI-law votes (Senate 20 Mar 2025, Chamber 25 Jun 2025, Senate 17 Sep 2025); reports attribute the votes against to the opposition generally. PD's Susanna Camusso called it an 'occasione persa' [missed opportunity] in the final Senate debate and PD's Anna Ascani called the bill an 'occasione mancata', but these were not recorded as separate statements.",
+    "AVS and Italia Viva: no dated AI or data-centre statements found.",
+    "Lega/Salvini: no dated Salvini statement on AI or data centres found; his remarks at a Lombardy AI 'Stati generali' event (AI should not be refused out of fear; nuclear is 'fondamentale') are undated, and his push for a Milan nuclear plant by 2032 is not explicitly tied to data centres in the results.",
+    "M5S/Conte: no Conte statement on data-centre water or energy use found; his Oristano speech linking AI and robotics to job losses is undated.",
+    "Forza Italia: no FI party programme on AI found; Tajani's Nov. 2026 remark that AI 'must be governed by humans' (Affaritaliani) was not verified in detail.",
+    "Council of Ministers' designation of the Equinix and Cavour Hyperscale Campus data-centre programmes (about EUR 8bn) as strategic: sources conflict on the date (May vs July 2026), so it was left out of bills.",
+    "MIMIT data-centre investment strategy (reported as published Nov 2025; an earlier document is dated July 2025) and the Strategia italiana per l'IA 2024-2026 publication date were not confirmed, so neither was added to bills.",
+    "PD bill banning deepfakes in political propaganda: status conflicting (scheduled for the Chamber floor vs. rejected).",
+    "Current Senate status of the data-centre delegation bill (A.S. 1821) after October 2026 not confirmed.",
+    "The session's web-search budget ran out before further verification could be done."
+  ]
+}
