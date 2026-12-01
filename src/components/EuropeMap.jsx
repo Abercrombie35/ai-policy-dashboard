@@ -1,10 +1,10 @@
 import React from 'react';
-import { europeGeo, electionsForCountry, internationalNextSteps, racesForCountry } from '../lib/data';
+import { europeGeo, electionsForCountry, internationalNextSteps, racesForCountry, countryName } from '../lib/data';
 import '../styles/USMap.css';
 
-// Europe map for the international track. France (the pilot) has a tracked
-// race; other countries with 2027 elections listed in the proposal are marked
-// as planned.
+// Europe map for the international track. Countries with a tracked race
+// (France, the pilot; Spain) are marked tracked; other countries with elections
+// listed in the proposal are marked as planned.
 const PILOT = internationalNextSteps?.countryCode || 'FR';
 
 function statusOf(code, country) {
@@ -13,8 +13,12 @@ function statusOf(code, country) {
   return country.eu ? 'eu' : 'other';
 }
 
+const trackedText = (code) => {
+  const list = racesForCountry(code);
+  return list.length ? `tracked race (${list.map((r) => `${r.cycle} ${r.office.toLowerCase()}`).join('; ')})` : 'tracked race';
+};
 const STATUS_TEXT = {
-  pilot: 'tracked race (2027 presidential election)',
+  pilot: 'tracked race',
   planned: '2027 election listed',
   eu: 'EU member, no data yet',
   other: 'no data yet',
@@ -28,7 +32,7 @@ function EuropeMap({ selectedCountry, onCountryClick }) {
         {europeGeo.background.map((d, i) => <path key={i} d={d} className="land-background" aria-hidden="true" />)}
         {entries.map(([code, c]) => {
           const status = statusOf(code, c);
-          const label = `${c.name}: ${STATUS_TEXT[status]}`;
+          const label = `${c.name}: ${status === 'pilot' ? trackedText(code) : STATUS_TEXT[status]}`;
           const activate = () => onCountryClick(code);
           return (
             <path
@@ -53,14 +57,14 @@ function EuropeMap({ selectedCountry, onCountryClick }) {
         {entries
           .filter(([code, c]) => ['pilot', 'planned'].includes(statusOf(code, c)))
           .map(([code, c]) => (
-            <text key={code} x={c.label[0]} y={c.label[1]} className={`state-label ${code === PILOT ? 'has-races' : ''}`} aria-hidden="true">
+            <text key={code} x={c.label[0]} y={c.label[1]} className={`state-label ${statusOf(code, c) === 'pilot' ? 'has-races' : ''}`} aria-hidden="true">
               {code}
             </text>
           ))}
       </svg>
       <ul className="map-legend" aria-label="Europe map legend">
-        <li><span className="swatch country-pilot" /> Tracked race: France</li>
-        <li><span className="swatch country-planned" /> 2027 election listed</li>
+        <li><span className="swatch country-pilot" /> Tracked race: {entries.filter(([code, c]) => statusOf(code, c) === 'pilot').map(([code]) => countryName(code)).join(', ')}</li>
+        <li><span className="swatch country-planned" /> Election listed</li>
         <li><span className="swatch country-eu" /> EU member</li>
         <li><span className="swatch no-data" /> Other</li>
       </ul>

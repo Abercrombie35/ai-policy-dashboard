@@ -301,12 +301,23 @@ results.forEach((r, i) => {
     if (c.candidateId != null && !known.has(c.candidateId)) fail(w, `candidateId "${c.candidateId}" is not in the race`);
     if (c.votePct != null && (typeof c.votePct !== 'number' || c.votePct < 0 || c.votePct > 100)) fail(w, `votePct for ${c.name} must be 0-100`);
     if (c.votes != null && !Number.isInteger(c.votes)) fail(w, `votes for ${c.name} must be a whole number`);
+    if (c.seats != null && (!Number.isInteger(c.seats) || c.seats < 0)) fail(w, `seats for ${c.name} must be a whole number`);
     total += c.votePct || 0;
     names.add(c.name);
   });
   if (total > 100.5) fail(w, `vote shares add up to ${total.toFixed(1)}%`);
   if (!r.winner?.name || !names.has(r.winner.name)) fail(w, 'winner must be one of the listed result candidates');
   if (r.winner?.candidateId != null && !known.has(r.winner.candidateId)) fail(w, 'winner.candidateId is not in the race');
+  // Parliamentary elections (AIPD-405): seats per party; the "winner" is the party with the most seats.
+  if (r.system != null && r.system !== 'parliamentary') fail(w, 'system must be "parliamentary" when given');
+  if (r.system === 'parliamentary') {
+    if (!Number.isInteger(r.totalSeats) || r.totalSeats < 1) fail(w, 'a parliamentary result needs totalSeats');
+    const seatSum = (r.candidates || []).reduce((a, c) => a + (c.seats || 0), 0);
+    if (seatSum > r.totalSeats) fail(w, `seats add up to ${seatSum}, more than ${r.totalSeats}`);
+    const top = Math.max(...(r.candidates || []).map((c) => c.seats ?? -1));
+    const win = (r.candidates || []).find((c) => c.name === r.winner?.name);
+    if (win && win.seats !== top) fail(w, 'in a parliamentary result the "winner" is the party with the most seats');
+  }
   if (!r.figuresAsOf) fail(w, 'figuresAsOf is required: say when and where the figures were taken');
   (r.additionalSources || []).forEach((s) => {
     if (!s.url) fail(w, 'each additional source needs a url');
