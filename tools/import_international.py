@@ -86,6 +86,15 @@ if os.path.exists(path):
 
 parties = {p['abbr']: p for p in res_r['parties']}
 tracked = [parties[a] for a in RACE['tracked']]
+# Blocs follow the party's European Parliament group (the rule used for every race abroad):
+# S&D, Greens/EFA, The Left -> left; Renew -> centre; EPP, ECR -> right; Patriots, ESN -> far-right.
+EP_BLOC = {'S&D': 'left', 'Greens/EFA': 'left', 'The Left': 'left', 'Renew': 'centre', 'EPP': 'right', 'ECR': 'right',
+           'Patriots': 'far-right', 'ESN': 'far-right'}
+for p in tracked:
+    group = RACE.get('epGroups', {}).get(p['abbr']) or p.get('epGroup')
+    if group in EP_BLOC:
+        p['bloc'] = EP_BLOC[group]
+    p['bloc'] = RACE.get('blocs', {}).get(p['abbr']) or p.get('bloc')
 for p in tracked:
     if p.get('bloc') not in ('left', 'centre', 'right', 'far-right'):
         sys.exit(f"{p['abbr']}: a tracked party needs a bloc from the codebook (left, centre, right, far-right)")
@@ -94,7 +103,8 @@ party_of = {p['leaderId']: p for p in tracked}
 
 # Race file: the tracked parties' leaders are the candidates; context notes carry the election's facts.
 race = {
-    'id': rid, 'country': cc, 'office': RACE['office'], 'cycle': RACE['cycle'], 'electionDate': RACE['electionDate'],
+    'id': rid, 'country': cc, 'office': RACE['office'], 'cycle': RACE['cycle'], 'status': RACE['status'], 'electionDate': RACE['electionDate'],
+    **({'electionDateNote': RACE['electionDateNote']} if RACE.get('electionDateNote') else {}),
     'seat': RACE['seat'], 'nomineesSource': RACE['nomineesSource'],
     'candidates': [{'id': p['leaderId'], 'name': p['leader'], 'party': p['party'], 'bloc': p['bloc'],
                     **({'note': DECISIONS.get('notes', {}).get(p['abbr']) or p['note']} if (DECISIONS.get('notes', {}).get(p['abbr']) or p.get('note')) else {}),
