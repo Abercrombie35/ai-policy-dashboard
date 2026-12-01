@@ -6860,6 +6860,575 @@
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. The draft codes were kept."
         }
       ]
+    },
+    {
+      "id": "es-2024-ai-strategy",
+      "country": "ES",
+      "session": "XV Legislature",
+      "billNumber": "Government strategy",
+      "title": "Estrategia de Inteligencia Artificial 2024 (Spain's 2024 AI Strategy)",
+      "sponsors": [
+        {
+          "name": "Government of Spain (Council of Ministers)",
+          "party": "PSOE-Sumar coalition government",
+          "bloc": "left",
+          "role": "sponsor",
+          "linkedCandidateId": null
+        }
+      ],
+      "status": "announced",
+      "statusDate": "2024-05-14",
+      "statusNote": "Strategy presented to the Council of Ministers on 14 May 2024 (date from Moncloa document filename); a government plan, not legislation.",
+      "categories": [
+        "ai-innovation"
+      ],
+      "summary": "Government roadmap for AI in Spain; a 2026 ministry note says it estimates about 2.5 GW of computing capacity in Spain by 2030.",
+      "labelType": "source-summary",
+      "source": {
+        "title": "Ministerio para la Transformación Digital: Estrategia de Inteligencia Artificial 2024 (PDF)",
+        "url": "https://digital.gob.es/dam/es/portalmtdfp/DigitalizacionIA/Estrategia_IA_2024.pdf"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "innovation-first",
+        "levelOfGovernment": [
+          "federal"
+        ],
+        "instruments": [
+          "funding"
+        ],
+        "issueAreas": [
+          "innovation-competitiveness"
+        ],
+        "specificity": "legislative-action",
+        "evidenceType": "bill",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (La Moncloa). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "es-2025-alia-models",
+      "country": "ES",
+      "session": "XV Legislature",
+      "billNumber": "Government programme",
+      "title": "Publication of the ALIA public AI language models",
+      "sponsors": [
+        {
+          "name": "Government of Spain (Council of Ministers)",
+          "party": "PSOE-Sumar coalition government",
+          "bloc": "left",
+          "role": "sponsor",
+          "linkedCandidateId": null
+        }
+      ],
+      "status": "announced",
+      "statusDate": "2025-01-20",
+      "statusNote": "Sánchez announced the publication and open availability of the first ALIA models at the 'HispanIA 2040' event on 20 Jan 2025.",
+      "categories": [
+        "ai-innovation",
+        "ai-sovereignty"
+      ],
+      "summary": "ALIA is a publicly funded family of AI models trained with a higher share of Spanish and co-official languages; pilots announced included a Tax Agency chatbot and a primary-care heart-failure diagnosis tool.",
+      "labelType": "source-summary",
+      "source": {
+        "title": "La Moncloa: Sánchez - inteligencia artificial, acto HispanIA 2040 (Jan. 20, 2025)",
+        "url": "https://www.lamoncloa.gob.es/presidente/actividades/Paginas/2025/200125-sanchez-inteligencia-artificial.aspx"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "innovation-first",
+        "levelOfGovernment": [
+          "federal"
+        ],
+        "instruments": [
+          "funding"
+        ],
+        "issueAreas": [
+          "innovation-competitiveness"
+        ],
+        "specificity": "legislative-action",
+        "evidenceType": "bill",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (El Independiente). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "es-2025-ai-law",
+      "country": "ES",
+      "session": "XV Legislature",
+      "billNumber": "Government bill (proyecto de ley orgánica)",
+      "title": "Proyecto de Ley Orgánica para el buen uso y la gobernanza de la inteligencia artificial",
+      "sponsors": [
+        {
+          "name": "Government of Spain (Council of Ministers)",
+          "party": "PSOE-Sumar coalition government",
+          "bloc": "left",
+          "role": "sponsor",
+          "linkedCandidateId": null
+        }
+      ],
+      "status": "failed",
+      "statusDate": "2026-10-06",
+      "statusNote": "Lapsed when the Cortes were dissolved for the snap election (Royal Decree 806/2026, published Oct. 6, 2026).",
+      "categories": [
+        "ai-comprehensive",
+        "ai-deepfakes"
+      ],
+      "summary": "Would have adapted Spanish law to the EU AI Act, with the AESIA (based in A Coruña) as main supervisor, AEPD for biometrics and the CGPJ for judicial systems, mandatory labeling of AI-generated content, a ban on systems that generate sexual deepfakes, and fines of up to EUR 35 million. The EU regulation remains directly applicable.",
+      "labelType": "source-summary",
+      "source": {
+        "title": "Ministerio para la Transformación Digital: El Gobierno aprueba el proyecto de ley que garantizará una supervisión humana y un uso confiable de la IA (May 26, 2026)",
+        "url": "https://digital.gob.es/comunicacion/notas-prensa/mtdfp/2026/05/el-gobierno-aprueba-el-proyecto-de-ley-que-garantizara-una-super.html"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "precautionary",
+        "levelOfGovernment": [
+          "federal",
+          "international"
+        ],
+        "instruments": [
+          "disclosure",
+          "bans",
+          "liability"
+        ],
+        "issueAreas": [
+          "safety",
+          "deepfakes-elections"
+        ],
+        "specificity": "legislative-action",
+        "evidenceType": "bill",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Mobile World Live, Mobile World Live, Pérez-Llorca). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "es-2026-honor-deepfakes-law",
+      "country": "ES",
+      "session": "XV Legislature",
+      "billNumber": "Government bill (proyecto de ley orgánica)",
+      "title": "Proyecto de Ley Orgánica de protección civil del derecho al honor, a la intimidad personal y familiar y a la propia imagen",
+      "sponsors": [
+        {
+          "name": "Government of Spain (Council of Ministers)",
+          "party": "PSOE-Sumar coalition government",
+          "bloc": "left",
+          "role": "sponsor",
+          "linkedCandidateId": null
+        }
+      ],
+      "status": "failed",
+      "statusDate": "2026-10-06",
+      "statusNote": "Lapsed when the Cortes were dissolved for the snap election (Royal Decree 806/2026, published Oct. 6, 2026).",
+      "categories": [
+        "ai-deepfakes",
+        "ai-privacy-surveillance"
+      ],
+      "summary": "Reform of the 1982 honor and image law that would for the first time ban non-consensual deepfakes and treat AI use of a person's voice or image for commercial purposes without consent as an unlawful intrusion, with a labeled-AI exception for satire involving public figures.",
+      "labelType": "source-summary",
+      "source": {
+        "title": "Ministerio de Justicia: Nueva ley del derecho al honor (2026)",
+        "url": "https://www.mjusticia.gob.es/es/institucional/gabinete-comunicacion/noticias-ministerio/nueva-ley-derecho-honor"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "balanced",
+        "levelOfGovernment": [
+          "federal"
+        ],
+        "instruments": [
+          "bans",
+          "liability"
+        ],
+        "issueAreas": [
+          "deepfakes-elections",
+          "privacy"
+        ],
+        "specificity": "legislative-action",
+        "evidenceType": "bill",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (El Español, Mobile World Live). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "es-2025-minors-digital-law",
+      "country": "ES",
+      "session": "XV Legislature",
+      "billNumber": "Government bill (proyecto de ley orgánica)",
+      "title": "Proyecto de Ley Orgánica para la protección de las personas menores de edad en los entornos digitales",
+      "sponsors": [
+        {
+          "name": "Government of Spain (Council of Ministers)",
+          "party": "PSOE-Sumar coalition government",
+          "bloc": "left",
+          "role": "sponsor",
+          "linkedCandidateId": null
+        }
+      ],
+      "status": "failed",
+      "statusDate": "2026-10-06",
+      "statusNote": "Lapsed when the Cortes were dissolved for the snap election (Royal Decree 806/2026, published Oct. 6, 2026).",
+      "categories": [
+        "ai-child-safety"
+      ],
+      "summary": "Would raise the minimum age to register on social networks to 16 and require device makers to offer free parental controls on by default.",
+      "labelType": "source-summary",
+      "source": {
+        "title": "Ministerio de Justicia: El Congreso da luz verde a la tramitación de la ley orgánica para la protección de los menores en entornos digitales (Sept. 10, 2025)",
+        "url": "https://www.mjusticia.gob.es/es/institucional/gabinete-comunicacion/noticias-ministerio/100925-tramitacion-lo-proteccion-menores-entornos"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "balanced",
+        "levelOfGovernment": [
+          "federal"
+        ],
+        "instruments": [
+          "bans"
+        ],
+        "issueAreas": [
+          "child-safety"
+        ],
+        "specificity": "legislative-action",
+        "evidenceType": "bill",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Mobile World Live). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "es-2026-rdl-7-grid-access",
+      "country": "ES",
+      "session": "XV Legislature",
+      "billNumber": "Real Decreto-ley 7/2026",
+      "title": "Real Decreto-ley 7/2026, de 20 de marzo (Plan Integral de Respuesta a la Crisis en Oriente Medio)",
+      "sponsors": [
+        {
+          "name": "Government of Spain (Council of Ministers)",
+          "party": "PSOE-Sumar coalition government",
+          "bloc": "left",
+          "role": "sponsor",
+          "linkedCandidateId": null
+        }
+      ],
+      "status": "enacted",
+      "statusDate": "2026-03-26",
+      "statusNote": "Decree-law of 20 Mar 2026, published in the BOE 21 Mar and in force 22 Mar; validated by the Congress plenary on 26 Mar 2026.",
+      "categories": [
+        "dc-ratepayer",
+        "dc-permitting"
+      ],
+      "summary": "Energy package that changed the access-and-connection regime for electricity demand, including new and already-permitted data center projects, with new interim milestones whose breach voids access permits, and mandated a later royal decree setting sustainability criteria for data centers (renewable additionality and hourly matching).",
+      "labelType": "source-summary",
+      "source": {
+        "title": "BOE: Real Decreto-ley 7/2026 (BOE-A-2026-6544, consolidated text)",
+        "url": "https://www.boe.es/buscar/pdf/2026/BOE-A-2026-6544-consolidado.pdf"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "balanced",
+        "levelOfGovernment": [
+          "federal"
+        ],
+        "instruments": [
+          "licensing"
+        ],
+        "issueAreas": [
+          "energy-data-centers"
+        ],
+        "specificity": "legislative-action",
+        "evidenceType": "bill",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Fieldfisher, HSF Kramer). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "es-2026-data-center-royal-decree",
+      "country": "ES",
+      "session": "XV Legislature",
+      "billNumber": "Draft royal decree",
+      "title": "Proyecto de Real Decreto on sustainability, resilience and digital sovereignty requirements for data centers",
+      "sponsors": [
+        {
+          "name": "Government of Spain (Council of Ministers)",
+          "party": "PSOE-Sumar coalition government",
+          "bloc": "left",
+          "role": "sponsor",
+          "linkedCandidateId": null
+        }
+      ],
+      "status": "announced",
+      "statusDate": "2026-08-25",
+      "statusNote": "Council of Ministers approved urgent processing on 25 Aug 2026; public hearing ran to 4 Sep; the CNMC reported on it 22 Sep; a revised text went to the Council of State in October. No approval or BOE publication was found as of 1 Dec 2026.",
+      "categories": [
+        "dc-water-environment",
+        "dc-transparency",
+        "dc-ratepayer"
+      ],
+      "summary": "Would condition grid access for data centers of 1 MW or more on new renewable generation covering at least 80% of consumption in each hour, top EU-label energy and water efficiency, and reporting for centers of 500 kW or more; the revised text reportedly gives EU AI gigafactories such as Móra la Nova more time and looser water limits. The government denied it amounted to a moratorium; industry group SpainDC opposed it.",
+      "labelType": "source-summary",
+      "source": {
+        "title": "MITECO: El Gobierno plantea impulsar los centros de datos sostenibles, eficientes y soberanos (Aug. 27, 2026)",
+        "url": "https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/agosto/-el-gobierno-plantea-impulsar-los-centros-de-datos-sostenibles--.html"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "balanced",
+        "levelOfGovernment": [
+          "federal"
+        ],
+        "instruments": [
+          "licensing",
+          "disclosure"
+        ],
+        "issueAreas": [
+          "energy-data-centers"
+        ],
+        "specificity": "legislative-action",
+        "evidenceType": "bill",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Cuatrecasas, Ara, DatacenterDynamics). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "es-2026-ai-gigafactory",
+      "country": "ES",
+      "session": "XV Legislature",
+      "billNumber": "Council of Ministers agreement",
+      "title": "EUR 719 million public stake in the Spanish EU AI gigafactory consortium (Móra la Nova / San Fernando de Henares)",
+      "sponsors": [
+        {
+          "name": "Government of Spain (Council of Ministers)",
+          "party": "PSOE-Sumar coalition government",
+          "bloc": "left",
+          "role": "sponsor",
+          "linkedCandidateId": null
+        }
+      ],
+      "status": "enacted",
+      "statusDate": "2026-06-16",
+      "statusNote": "Council of Ministers authorized the investment through SETT and the creation of the public-private company on 16 Jun 2026 (executive act, not legislation); the bid for an EU AI gigafactory was not affected by the dissolution.",
+      "categories": [
+        "dc-economy-jobs"
+      ],
+      "summary": "Public contribution to a consortium with Santander, ACS and Telefónica, headquartered in Móra la Nova (Tarragona) with a second site in San Fernando de Henares (Madrid), bidding to host one of the EU's AI gigafactories.",
+      "labelType": "source-summary",
+      "source": {
+        "title": "Ministerio para la Transformación Digital: El Gobierno aprueba una inversión de 719 millones de euros en un consorcio para la gigafactoría de IA (Jun. 16, 2026)",
+        "url": "https://digital.gob.es/comunicacion/notas-prensa/mtdfp/2026/06/el-gobierno-aprueba-una-inversion-de-719-millones-de-euros-en-un"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "innovation-first",
+        "levelOfGovernment": [
+          "federal",
+          "international"
+        ],
+        "instruments": [
+          "funding"
+        ],
+        "issueAreas": [
+          "energy-data-centers",
+          "innovation-competitiveness"
+        ],
+        "specificity": "legislative-action",
+        "evidenceType": "bill",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (elDiario.es, Merca2). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "es-2026-ai-business-funds",
+      "country": "ES",
+      "session": "XV Legislature",
+      "billNumber": "Council of Ministers agreement",
+      "title": "EUR 180 million to accelerate the roll-out of AI in businesses",
+      "sponsors": [
+        {
+          "name": "Government of Spain (Council of Ministers)",
+          "party": "PSOE-Sumar coalition government",
+          "bloc": "left",
+          "role": "sponsor",
+          "linkedCandidateId": null
+        }
+      ],
+      "status": "announced",
+      "statusDate": "2026-08-31",
+      "statusNote": "Announced by the government on 31 Aug 2026; programme details were not visible in search results.",
+      "categories": [
+        "ai-innovation"
+      ],
+      "summary": "Government funding allocation to speed up AI adoption by companies.",
+      "labelType": "source-summary",
+      "source": {
+        "title": "La Moncloa: Government allocates EUR 180 million to accelerate the roll-out of artificial intelligence in businesses (Aug. 31, 2026)",
+        "url": "https://www.lamoncloa.gob.es/lang/en/gobierno/news/paginas/2026/20260831-funds-ai-businesses.aspx"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-01",
+      "confidence": "low",
+      "coding": {
+        "regulatoryOrientation": "innovation-first",
+        "levelOfGovernment": [
+          "federal"
+        ],
+        "instruments": [
+          "funding"
+        ],
+        "issueAreas": [
+          "innovation-competitiveness"
+        ],
+        "specificity": "legislative-action",
+        "evidenceType": "bill",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Only the cited source was found; not yet checked against other reports. Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "es-2026-ia360-plan",
+      "country": "ES",
+      "session": "XV Legislature",
+      "billNumber": "Government plan",
+      "title": "Plan IA360: plan para un despliegue responsable de la inteligencia artificial",
+      "sponsors": [
+        {
+          "name": "Government of Spain (Council of Ministers)",
+          "party": "PSOE-Sumar coalition government",
+          "bloc": "left",
+          "role": "sponsor",
+          "linkedCandidateId": null
+        }
+      ],
+      "status": "announced",
+      "statusDate": "2026-09-21",
+      "statusNote": "Presented by Sánchez at La Moncloa on 21 Sep 2026 as a 12-month roadmap.",
+      "categories": [
+        "ai-innovation",
+        "ai-comprehensive",
+        "ai-child-safety"
+      ],
+      "summary": "Four axes: strategic technology projects, AI as an economic engine and talent source (including an AI voucher for SMEs and the self-employed), stronger AI governance, and citizen protection with priority for minors; it proposed a national 'country agreement' with business and unions.",
+      "labelType": "source-summary",
+      "source": {
+        "title": "La Moncloa: IA360 plan presentation (Sept. 21, 2026)",
+        "url": "https://www.lamoncloa.gob.es/lang/en/presidente/news/Paginas/2026/20260921-ia360-plan-presentation.aspx"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "balanced",
+        "levelOfGovernment": [
+          "federal"
+        ],
+        "instruments": [
+          "funding"
+        ],
+        "issueAreas": [
+          "innovation-competitiveness",
+          "safety",
+          "child-safety"
+        ],
+        "specificity": "legislative-action",
+        "evidenceType": "bill",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (RTVC, Ara). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
     }
   ]
 }

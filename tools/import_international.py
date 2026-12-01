@@ -99,6 +99,7 @@ for p in tracked:
     if p.get('bloc') not in ('left', 'centre', 'right', 'far-right'):
         sys.exit(f"{p['abbr']}: a tracked party needs a bloc from the codebook (left, centre, right, far-right)")
 cand_ids = {p['leaderId'] for p in tracked}
+cand_names = {p['leader'] for p in tracked}
 party_of = {p['leaderId']: p for p in tracked}
 
 # Race file: the tracked parties' leaders are the candidates; context notes carry the election's facts.
@@ -130,7 +131,9 @@ if r and r.get('parties'):
     for row in r['parties']:
         p = parties.get(row['abbr'], {'party': row['abbr'], 'leader': row['abbr']})
         tracked_p = row['abbr'] in RACE['tracked']
-        rows.append({'name': p['leader'] if tracked_p else p['party'], 'party': p['party'],
+        # Untracked parties are listed by leader too, unless the leader already heads a tracked party (joint lists).
+        name = p['leader'] if tracked_p or p.get('leader') not in cand_names else p['party']
+        rows.append({'name': name or p['party'], 'party': p['party'],
                      **({'candidateId': p['leaderId']} if tracked_p else {}),
                      **({'votePct': row['votePct']} if row.get('votePct') is not None else {}),
                      **({'votes': row['votes']} if isinstance(row.get('votes'), int) else {}),
