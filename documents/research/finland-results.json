@@ -1,0 +1,466 @@
+{
+  "asOf": "2026-12-01",
+  "context": [
+    {
+      "text": "Finland holds a parliamentary election (eduskuntavaalit) on 18 April 2027 to elect the 200 members of the Eduskunta for the 2027-2031 term; advance voting in Finland runs 7-13 April 2027. Government decree 968/2026, issued on 5 November 2026, concerns this election, including the allocation of seats among the electoral districts.",
+      "date": "2027-04-18",
+      "source": {
+        "title": "Finlex/Edilex: Statsrådets förordning 968/2026 (issued 5 Nov. 2026)",
+        "url": "https://www.edilex.fi/forfattningssamling/20260968.pdf"
+      },
+      "confirmedBy": [
+        {
+          "title": "City of Helsinki: Eduskuntavaalit 2027 (election day 18.4.2027)",
+          "url": "https://www.hel.fi/fi/paatoksenteko-ja-hallinto/osallistu-ja-vaikuta/osallistu-paatoksentekoon/vaalit-ja-aanestaminen/eduskuntavaalit-2027"
+        },
+        {
+          "title": "Wikipedia: 2027 Finnish parliamentary election (200 seats)",
+          "url": "https://en.wikipedia.org/wiki/2027_Finnish_parliamentary_election"
+        }
+      ]
+    },
+    {
+      "text": "Prime Minister Petteri Orpo (National Coalition Party) has led a four-party coalition since 20 June 2023, made up of the National Coalition Party, the Finns Party, the Swedish People's Party and the Christian Democrats; Finns Party leader Riikka Purra is Minister of Finance.",
+      "date": "2023-06-20",
+      "source": {
+        "title": "Finnish Government: Prime Minister Orpo's Government appointed (June 20, 2023)",
+        "url": "https://valtioneuvosto.fi/en/-/prime-minister-orpo-s-government-appointed"
+      },
+      "confirmedBy": [
+        {
+          "title": "Euronews: 5 things we already know about Finland's new right-wing government (June 16, 2023)",
+          "url": "https://www.euronews.com/2023/06/16/5-things-we-already-know-about-finlands-new-right-wing-government"
+        },
+        {
+          "title": "Al Jazeera: Finnish PM-designate to start coalition talks with far right (Apr. 27, 2023)",
+          "url": "https://www.aljazeera.com/news/2023/4/27/finnish-pm-designate-to-start-coalition-talks-with-far-right"
+        }
+      ]
+    },
+    {
+      "text": "Large data centre investments are under way: on 9 September 2026 Google announced a EUR 13 billion investment in data centres and related infrastructure in Hamina, Kajaani, Muhos and Vaala, with energy deals including a power purchase agreement with Fortum linked to the Loviisa nuclear plant. Microsoft is building a data centre region in Espoo and Kirkkonummi whose server waste heat Fortum plans to feed into district heating, estimated at about 40 percent of the heat needs of some 250,000 users.",
+      "date": "2026-09-09",
+      "source": {
+        "title": "Google: Google deepens its commitment to Finland with a EUR 13 billion investment in AI infrastructure (Sept. 9, 2026)",
+        "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/google-ai-commitment-to-finland/"
+      },
+      "confirmedBy": [
+        {
+          "title": "Yle: Google investment in Kajaani, Muhos, Vaala and Hamina (Sept. 2026)",
+          "url": "https://yle.fi/a/74-20245301"
+        },
+        {
+          "title": "Euronews: Google to invest EUR 13bn in Finnish AI data centres, its biggest European push yet (Sept. 9, 2026)",
+          "url": "https://euronews.com/business/2026/09/09/google-to-invest-13bn-in-finnish-ai-data-centres-its-biggest-european-push-yet"
+        },
+        {
+          "title": "City of Espoo: Using waste heat from a new data center to cover 40% of Espoo's district heating needs",
+          "url": "https://www.espoo.fi/en/articles/using-waste-heat-new-data-center-cover-40-espoos-district-heating-needs"
+        },
+        {
+          "title": "Yle News: Microsoft data centre region and Fortum district heating (2022)",
+          "url": "https://yle.fi/news/3-12363215"
+        }
+      ]
+    },
+    {
+      "text": "Electricity supply and price are central to the debate: data centres moved from the reduced electricity tax class II (0.05 c/kWh) to the general class I (2.24 c/kWh) on 1 July 2026, and grid operator Fingrid has restricted new industrial-scale connections in southern Finland since early 2025, according to Capacity Global. After Google's announcement, opposition parties called for a national permitting system for data centres.",
+      "date": "2026-07-01",
+      "source": {
+        "title": "Finnish Tax Administration (Vero): Valmisteverotuksen muutoksia 2026",
+        "url": "https://vero.fi/tietoa-verohallinnosta/uutishuone/verotuksen_muutoksia/valmisteverotuksen-muutoksia-2026/"
+      },
+      "confirmedBy": [
+        {
+          "title": "Capacity Global: Finland's opposition calls for data centre permitting system (Sept. 2026)",
+          "url": "https://capacityglobal.com/news/finlands-opposition-calls-for-data-centre-permitting-system/"
+        },
+        {
+          "title": "Reuters via WHBL: Finland risks strained power supply after Google AI deal, opposition warns (Sept. 10, 2026)",
+          "url": "https://whbl.com/2026/09/10/finland-risks-strained-power-supply-after-google-ai-deal-opposition-warns/"
+        }
+      ]
+    }
+  ],
+  "parties": [
+    {
+      "party": "National Coalition Party (Kok.)",
+      "abbr": "KOK",
+      "leader": "Petteri Orpo",
+      "leaderId": "petteri-orpo",
+      "epGroup": "EPP",
+      "note": "In government; party chair and Prime Minister since June 2023. Its MEPs, including Mika Aaltola, sit in the EPP group.",
+      "source": {
+        "title": "Verkkouutiset: Petteri Orpo jatkaa kokoomuksen puheenjohtajana",
+        "url": "https://www.verkkouutiset.fi/a/petteri-orpo-jatkaa-kokoomuksen-puheenjohtajana/"
+      },
+      "epGroupSource": {
+        "title": "European Parliament Liaison Office in Finland: MEPs' spring priorities brochure 2026 (lists Mika Aaltola, EPP, Kok.)",
+        "url": "https://helsinki.europarl.europa.eu/fi/meps-spring-priorities-brochure-2026"
+      }
+    },
+    {
+      "party": "Social Democratic Party of Finland (SDP)",
+      "abbr": "SDP",
+      "leader": "Antti Lindtman",
+      "leaderId": "antti-lindtman",
+      "epGroup": "S&D",
+      "note": "In opposition; Lindtman was re-elected chair for 2026-2028 at the May 2026 party congress in Tampere without a challenger.",
+      "source": {
+        "title": "STT Info (SDP): Antti Lindtman jatkaa SDP:n puheenjohtajana (May 2026)",
+        "url": "https://www.sttinfo.fi/tiedote/72056955/antti-lindtman-jatkaa-sdpn-puheenjohtajana?lang=fi"
+      },
+      "epGroupSource": {
+        "title": "European Parliament Liaison Office in Finland: Parlamentin syksy 2026 (brochure listing Finnish MEPs 2024-2029 and their groups)",
+        "url": "https://helsinki.europarl.europa.eu/files/live/sites/eplo-helsinki/files/dossiers/media/Parlamentin%20syksy%202026.pdf"
+      }
+    },
+    {
+      "party": "Finns Party (PS)",
+      "abbr": "PS",
+      "leader": "Riikka Purra",
+      "leaderId": "riikka-purra",
+      "epGroup": "ECR",
+      "note": "In government; Purra, Minister of Finance, was re-elected chair at the June 2025 party congress in Lahti. MEP Sebastian Tynkkynen sits in the ECR group.",
+      "source": {
+        "title": "MTV Uutiset: Riikka Purra jatkaa perussuomalaisten puheenjohtajana (June 2025)",
+        "url": "https://www.mtvuutiset.fi/artikkeli/riikka-purra-jatkaa-perussuomalaisten-puheenjohtajana/9174816"
+      },
+      "epGroupSource": {
+        "title": "European Parliament Liaison Office in Finland: Parlamentin syksy 2026 (brochure listing Finnish MEPs 2024-2029 and their groups)",
+        "url": "https://helsinki.europarl.europa.eu/files/live/sites/eplo-helsinki/files/dossiers/media/Parlamentin%20syksy%202026.pdf"
+      }
+    },
+    {
+      "party": "Centre Party of Finland (Kesk.)",
+      "abbr": "KESK",
+      "leader": "Antti Kaikkonen",
+      "leaderId": "antti-kaikkonen",
+      "epGroup": "Renew",
+      "note": "In opposition; Kaikkonen was re-elected chair without a challenger at the June 2026 party congress in Tampere. MEP Elsi Katainen sits in Renew Europe.",
+      "source": {
+        "title": "Kaleva: Keskustan puheenjohtajana jatkaa odotetusti Antti Kaikkonen (June 2026)",
+        "url": "https://www.kaleva.fi/keskustan-puheenjohtajana-jatkaa-odotetusti-antti/13529431"
+      },
+      "epGroupSource": {
+        "title": "European Parliament Liaison Office in Finland: Parlamentin syksy 2026 (brochure listing Finnish MEPs 2024-2029 and their groups)",
+        "url": "https://helsinki.europarl.europa.eu/files/live/sites/eplo-helsinki/files/dossiers/media/Parlamentin%20syksy%202026.pdf"
+      }
+    },
+    {
+      "party": "Green League (Vihr.)",
+      "abbr": "VIHR",
+      "leader": "Sofia Virta",
+      "leaderId": "sofia-virta",
+      "epGroup": "Greens/EFA",
+      "note": "In opposition; Virta has chaired the party since June 2023. MEP Ville Niinistö sits in the Greens/EFA group.",
+      "source": {
+        "title": "STT Info (Vihreät): Vihreiden puheenjohtajaksi valittu Sofia Virta (June 10, 2023)",
+        "url": "https://www.sttinfo.fi/tiedote/69986791/vihreiden-puheenjohtajaksi-valittu-sofia-virta?publisherId=69818932"
+      },
+      "epGroupSource": {
+        "title": "European Parliament Liaison Office in Finland: Parlamentin syksy 2026 (brochure listing Finnish MEPs 2024-2029 and their groups)",
+        "url": "https://helsinki.europarl.europa.eu/files/live/sites/eplo-helsinki/files/dossiers/media/Parlamentin%20syksy%202026.pdf"
+      }
+    },
+    {
+      "party": "Left Alliance (Vas.)",
+      "abbr": "VAS",
+      "leader": "Minja Koskela",
+      "leaderId": "minja-koskela",
+      "epGroup": "The Left",
+      "note": "In opposition; Koskela was re-elected chair at a party congress. Its MEPs Li Andersson, Merja Kyllönen and Jussi Saramo joined The Left group in 2024.",
+      "source": {
+        "title": "Yle: Jatkokaudelle valittu vasemmistoliiton puheenjohtaja Koskela: Vahtivuorollamme ay-maksujen verovähennys palautetaan",
+        "url": "https://yle.fi/a/74-20195544"
+      },
+      "epGroupSource": {
+        "title": "Verkkouutiset: Li Anderssonin valintaa hämmästellään – putinistisena tunnettu ryhmä (2024)",
+        "url": "https://www.verkkouutiset.fi/a/li-anderssonin-valintaa-hammastellaan-putinistisena-tunnettu-ryhma/"
+      }
+    },
+    {
+      "party": "Swedish People's Party of Finland (RKP/SFP)",
+      "abbr": "RKP",
+      "leader": "Anders Adlercreutz",
+      "leaderId": "anders-adlercreutz",
+      "epGroup": "Renew",
+      "note": "In government; Adlercreutz, Minister of Education, was re-elected chair at the June 2026 party congress in Vantaa. MEP Anna-Maja Henriksson sits in Renew Europe.",
+      "source": {
+        "title": "ALDE Party: Adlercreutz re-elected as SFP marks 120 years (June 10, 2026)",
+        "url": "https://www.aldeparty.eu/blog/news-11/adlercreutz-re-elected-as-sfp-marks-120-years-525"
+      },
+      "epGroupSource": {
+        "title": "European Parliament: Anna-Maja HENRIKSSON, MEP profile",
+        "url": "https://www.europarl.europa.eu/meps/en/198073/ANNA-MAJA_HENRIKSSON/home"
+      }
+    },
+    {
+      "party": "Christian Democrats (KD)",
+      "abbr": "KD",
+      "leader": "Sari Essayah",
+      "leaderId": "sari-essayah",
+      "epGroup": "EPP",
+      "note": "In government; Essayah, Minister of Agriculture and Forestry, was re-elected chair without a challenger at the August 2025 party congress in Pori. The party is an EPP member; no current MEP was confirmed.",
+      "source": {
+        "title": "Kristillisdemokraatit: Toimintakertomus, puolue 2025 (annual report, PDF)",
+        "url": "https://www.kd.fi/app/uploads/2026/05/Toimintakertomus_puolue-2025.pdf"
+      },
+      "epGroupSource": {
+        "title": "Kristillisdemokraatit: party site stating EPP membership",
+        "url": "https://www.kd.fi/?p=15528"
+      }
+    },
+    {
+      "party": "Movement Now (Liik.)",
+      "abbr": "LIIK",
+      "leader": "Harry Harkimo",
+      "leaderId": "harry-harkimo",
+      "epGroup": "none",
+      "note": "In opposition; Verkkouutiset described Harkimo as party chair in July 2026. The party has no MEP and no European Parliament group was found.",
+      "source": {
+        "title": "Verkkouutiset: Velkajarrusta vetäytynyt Harry Harkimo kuittaa riskin dominoilmiöstä (July 2026)",
+        "url": "https://www.verkkouutiset.fi/a/velkajarrusta-vetaytynyt-harry-harkimo-kuittaa-riskin-dominoilmiosta-jokainen-paattaa-itse/"
+      },
+      "epGroupSource": null
+    }
+  ],
+  "polls": [
+    {
+      "kind": "issue-priorities",
+      "pollster": "EVA (Finnish Business and Policy Forum), Arvo- ja asennetutkimus",
+      "sponsor": "EVA",
+      "fieldStart": "2026-09-08",
+      "fieldEnd": "2026-09-22",
+      "published": "2026-11-04",
+      "population": "adults",
+      "sampleSize": 2020,
+      "marginOfError": null,
+      "marginOfErrorNote": "Reported as 2-3 percentage points in either direction at the level of the whole population.",
+      "question": "As reported: which of 34 policy topics the next government should emphasise more than now (exact wording not shown in search results).",
+      "issues": [
+        {
+          "issue": "Improving employment (more emphasis than now)",
+          "pct": 84
+        },
+        {
+          "issue": "Accelerating economic growth (more emphasis than now)",
+          "pct": 61
+        }
+      ],
+      "aiOffered": null,
+      "figures": [],
+      "source": {
+        "title": "STT Info (EVA): Työllisyyden parantaminen ykköstoive seuraavalle hallitukselle (Nov. 4, 2026)",
+        "url": "https://www.sttinfo.fi/tiedote/72464694/eva-tyollisyyden-parantaminen-ykkostoive-seuraavalle-hallitukselle?lang=fi"
+      },
+      "additionalSources": [
+        {
+          "title": "Verkkouutiset: Tätä suomalaiset eritoten toivovat seuraavalta hallitukselta (Nov. 2026)",
+          "url": "https://verkkouutiset.fi/a/tata-asiaa-suomalaiset-eritoten-toivovat-seuraavalta-hallitukselta"
+        },
+        {
+          "title": "STT Info (EVA): SDP nousi työllisyyden ykköseksi - kokoomuksen talousote heikkenee (Nov. 7, 2026)",
+          "url": "https://www.sttinfo.fi/tiedote/72477885/eva-sdp-nousi-tyollisyyden-ykkoseksi-kokoomuksen-talousote-heikkenee?lang=fi"
+        }
+      ]
+    },
+    {
+      "kind": "ai-question",
+      "pollster": "Iro Research",
+      "sponsor": "Ajatuspaja Toivo (think tank)",
+      "fieldStart": "2026-05-12",
+      "fieldEnd": "2026-05-21",
+      "published": "2026-09-15",
+      "population": "adults",
+      "sampleSize": 1000,
+      "marginOfError": 3.2,
+      "question": "As reported: attitude toward building data centres in Finland if the companies building them also invest in electricity production and infrastructure.",
+      "issues": [],
+      "aiOffered": null,
+      "figures": [
+        {
+          "label": "Favourable toward data centre construction (all respondents)",
+          "pct": 72
+        },
+        {
+          "label": "Favourable - National Coalition Party voters",
+          "pct": 85
+        },
+        {
+          "label": "Favourable - Finns Party voters",
+          "pct": 77
+        },
+        {
+          "label": "Favourable - SDP voters",
+          "pct": 76
+        },
+        {
+          "label": "Favourable - Centre Party voters",
+          "pct": 74
+        },
+        {
+          "label": "Favourable - Green League voters",
+          "pct": 74
+        },
+        {
+          "label": "Favourable - Left Alliance voters",
+          "pct": 61
+        },
+        {
+          "label": "Favourable - men",
+          "pct": 78
+        },
+        {
+          "label": "Favourable - women",
+          "pct": 66
+        }
+      ],
+      "source": {
+        "title": "STT Info (Ajatuspaja Toivo): Google iski suotuisaan rakoon - Suomalaisten tuki vahvaa jos sähkölupaus pidetään, kysely paljastaa (Sept. 15, 2026)",
+        "url": "https://www.sttinfo.fi/tiedote/72312941/google-iski-suotuisaan-rakoon-suomalaisten-tuki-vahvaa-jos-sahkolupaus-pidetaan-kysely-paljastaa?lang=fi"
+      },
+      "additionalSources": [
+        {
+          "title": "Verkkouutiset: Kysely: Datakeskukset saavat suomalaisilta vahvan tuen (Sept. 2026)",
+          "url": "https://www.verkkouutiset.fi/a/kysely-datakeskukset-saavat-suomalaisilta-vahvan-tuen/"
+        },
+        {
+          "title": "MTV Uutiset: Suomalaiset: datakeskukset sopivat yhdellä ehdolla (Sept. 2026)",
+          "url": "https://www.mtvuutiset.fi/artikkeli/suomalaiset-datakeskukset-sopivat-yhdella-ehdolla/9392774"
+        }
+      ]
+    },
+    {
+      "kind": "ai-question",
+      "pollster": "Tietoykkönen",
+      "sponsor": "Uutissuomalainen (USU)",
+      "fieldStart": "2025-06-10",
+      "fieldEnd": "2025-06-22",
+      "published": "2025-07-04",
+      "population": "adults",
+      "sampleSize": 1000,
+      "marginOfError": 3.1,
+      "question": "As reported: whether data centres are more beneficial or more harmful (USU-gallup).",
+      "issues": [],
+      "aiOffered": null,
+      "figures": [
+        {
+          "label": "Data centres more harmful",
+          "pct": 18
+        },
+        {
+          "label": "Benefits and harms roughly even",
+          "pct": 34
+        },
+        {
+          "label": "Cannot say",
+          "pct": 23
+        }
+      ],
+      "source": {
+        "title": "Verkkouutiset: USU-gallup: Joka neljäs pitää datakeskuksia hyödyllisinä (July 4, 2025)",
+        "url": "https://www.verkkouutiset.fi/a/usu-gallup-joka-neljas-pitaa-datakeskuksia-hyodyllisina/"
+      },
+      "additionalSources": [],
+      "notes": "Headline says one in four consider data centres useful; the exact percentage was not shown in search results. Sample reported as 'tuhat suomalaista' (about 1,000)."
+    },
+    {
+      "kind": "ai-question",
+      "pollster": "Traficom (Finnish Transport and Communications Agency), consumer survey",
+      "sponsor": "Traficom",
+      "fieldStart": null,
+      "fieldEnd": null,
+      "published": "2026-04-29",
+      "population": "adults",
+      "sampleSize": null,
+      "marginOfError": null,
+      "question": "As reported: use of artificial intelligence in daily life, work and studies, and trust in AI outputs.",
+      "issues": [],
+      "aiOffered": null,
+      "figures": [
+        {
+          "label": "Use AI in daily life",
+          "pct": 58
+        },
+        {
+          "label": "Use AI at work",
+          "pct": 21
+        },
+        {
+          "label": "Use AI in studies",
+          "pct": 16
+        },
+        {
+          "label": "Of those using AI for work or studies: check AI information against another source",
+          "pct": 77
+        },
+        {
+          "label": "Use AI - age 18-24",
+          "pct": 80
+        }
+      ],
+      "source": {
+        "title": "Traficom: Artificial intelligence is becoming more common in everyday life, but its outputs are not fully trusted (Apr. 29, 2026)",
+        "url": "https://traficom.fi/en/news/artificial-intelligence-becoming-more-common-everyday-life-its-outputs-are-not-fully-trusted"
+      },
+      "additionalSources": [
+        {
+          "title": "Verkkouutiset: Suomalaisista jo 58 prosenttia käyttää tekoälyä arjessa (Apr. 2026)",
+          "url": "https://www.verkkouutiset.fi/a/suomalaisista-jo-58-prosenttia-kayttaa-tekoalya-arjessa/"
+        }
+      ]
+    },
+    {
+      "kind": "ai-question",
+      "pollster": "EY, AI Sentiment 2026 study",
+      "sponsor": "EY",
+      "fieldStart": null,
+      "fieldEnd": null,
+      "published": "2026-04-08",
+      "population": "adults",
+      "sampleSize": null,
+      "marginOfError": null,
+      "question": "As reported: use of AI in the past six months and use of autonomous AI that acts on the user's behalf (Finnish results of a 23-country survey of more than 18,000 respondents).",
+      "issues": [],
+      "aiOffered": null,
+      "figures": [
+        {
+          "label": "Finns who used AI in the past six months",
+          "pct": 85
+        },
+        {
+          "label": "Finns who have used autonomous AI acting on their behalf",
+          "pct": 9
+        },
+        {
+          "label": "Global share who have used autonomous AI (comparison)",
+          "pct": 16
+        }
+      ],
+      "source": {
+        "title": "EY Finland: Suomalaiset käyttävät tekoälyä aktiivisesti (Apr. 8, 2026)",
+        "url": "https://www.ey.com/fi_fi/newsroom/2026/04/suomalaiset-kayttavat-tekoalya-aktiivisesti"
+      },
+      "additionalSources": [
+        {
+          "title": "EY: AI Sentiment study wave 4, 2026 (PDF)",
+          "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/ai/documents/ey-gl-ai-sentiment-study-wave-04-2026.pdf"
+        }
+      ],
+      "notes": "Finnish subsample size not shown in search results."
+    }
+  ],
+  "gaps": [
+    "Decree 968/2026: search results show it allocates seats among electoral districts for the 18 April 2027 election; its exact wording on setting the election date was not visible.",
+    "No Yle/Taloustutkimus or HS/Verian poll on voters' top issues with figures was found; the EVA poll's exact question wording was not shown. A search summary also reported 53% wanting more emphasis on stopping debt accumulation (down 28 points from 2023), which could not be cross-checked and was left out.",
+    "No Finnish poll on AI regulation (as opposed to AI use or data centres) was found.",
+    "Liike Nyt: Harkimo is described as chair in July 2026, but no 2025-2026 party congress result confirming his current term was found; no source on any European Parliament affiliation.",
+    "Christian Democrats: EPP membership is sourced, but whether the party currently has an MEP is unconfirmed (one European Parliament record suggests a brief link in mid-2024).",
+    "Left Alliance: the date of Minja Koskela's re-election as chair was not confirmed.",
+    "Kokoomus: the date of Orpo's latest re-election as chair was not confirmed (search results mixed the 2024 and 2026 congresses).",
+    "Party secretaries agreed joint ground rules on AI-assisted campaign communication (labelling AI-generated text, no AI video of a person without consent) in June; the year was not shown in search results.",
+    "Fingrid's own figures on data centre grid connections were not found from a primary source.",
+    "The web search budget ran out before all checks were complete."
+  ]
+}

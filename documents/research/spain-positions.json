@@ -1,0 +1,812 @@
+{
+  "asOf": "2026-12-01",
+  "statements": [
+    {
+      "candidateId": "pedro-sanchez",
+      "party": "PSOE",
+      "language": "es",
+      "date": "2026-11",
+      "kind": "position",
+      "track": "proposed",
+      "domain": "ai-general",
+      "text": "The PSOE's 29N manifesto includes a chapter titled \"Derechos en la era de la inteligencia artificial\" [Rights in the age of artificial intelligence]. According to Demócrata's comparison of programs, the PSOE proposes a legal framework to regulate the development and use of AI and, for SMEs, ready-to-use AI applications, testing environments and support from the AESIA supervisory agency.",
+      "headline": "Manifesto: AI rights chapter and legal framework for AI",
+      "source": {
+        "title": "PSOE: Programa electoral elecciones generales 29N 2026 (PDF copy hosted by Demócrata, Nov. 2026)",
+        "url": "https://www.democrata.es/uploads/s1/35/40/05/6/programapsoe29n26.pdf",
+        "type": "campaign"
+      },
+      "confirmedBy": [
+        {
+          "title": "Demócrata: Centros de datos e inteligencia artificial: qué proponen PSOE, PP, Frente Amplio y Vox (Nov. 2026)",
+          "url": "https://www.democrata.es/politicas/centros-datos-inteligencia-artificial-proponen-psoe-pp-frente-amplio-vox/"
+        }
+      ],
+      "notes": "Only the manifesto's index (chapter title, p. 96) was visible in results; the chapter's text was not. The SME measures come from Demócrata's summary; other search summaries attributed similar adoption measures to other parties, so details should be checked against the PDF. One outlet (tarifaluzhora.es) dates the manifesto's release to 15 Nov 2026."
+    },
+    {
+      "candidateId": "pedro-sanchez",
+      "party": "PSOE",
+      "language": "es",
+      "date": "2026-11",
+      "kind": "position",
+      "track": "proposed",
+      "domain": "data-centers",
+      "text": "iAgua's review of the 29N manifestos lists PSOE measure 266 as addressing data centers through responsible water use and renewable energy. Demócrata reports the PSOE proposes accelerating the expansion and digitalization of electricity transmission and distribution grids and attracting large technology investments, without a specific list of environmental obligations for data centers.",
+      "headline": "Manifesto: grid expansion; water and renewables for data centers",
+      "source": {
+        "title": "iAgua: El agua en las urnas · Elecciones generales del 29N (updated Nov. 16, 2026)",
+        "url": "https://www.iagua.es/landing/el-agua-en-las-urnas-29n/libro",
+        "type": "news"
+      },
+      "confirmedBy": [
+        {
+          "title": "Demócrata: Centros de datos e inteligencia artificial: qué proponen PSOE, PP, Frente Amplio y Vox (Nov. 2026)",
+          "url": "https://www.democrata.es/politicas/centros-datos-inteligencia-artificial-proponen-psoe-pp-frente-amplio-vox/"
+        }
+      ],
+      "notes": "Exact wording of measure 266 not seen; description is iAgua's summary. An earlier iAgua version said only the PSOE program mentioned data center water use."
+    },
+    {
+      "candidateId": "pedro-sanchez",
+      "party": "PSOE",
+      "language": "en",
+      "date": "2026-09",
+      "kind": "statement",
+      "track": "said",
+      "domain": "data-centers",
+      "text": "In a Bloomberg Opinion column, Sánchez called for \"proactive\" regulation of data centers, arguing the question is how they are developed rather than whether they are needed, that any significant rise in electricity demand should be matched by new renewable capacity, and that grid access is a strategic resource that should not go to projects lacking viability or economic contribution.",
+      "headline": "Sánchez op-ed calls for 'proactive' data center rules",
+      "source": {
+        "title": "The Korea Times (Bloomberg Opinion syndication): How to stop data centers from grabbing too much power (Sept. 22, 2026)",
+        "url": "https://www.koreatimes.co.kr/opinion/20260922/how-to-stop-data-centers-from-grabbing-too-much-power",
+        "type": "news"
+      },
+      "confirmedBy": [
+        {
+          "title": "DatacenterDynamics: Pedro Sánchez reclama una regulación proactiva para los data centers (Sept. 2026)",
+          "url": "https://www.datacenterdynamics.com/es/noticias/pedro-s%C3%A1nchez-reclama-una-regulaci%C3%B3n-proactiva-para-los-data-centers/"
+        },
+        {
+          "title": "The Olive Press: Sánchez calls for tighter regulation on data centres (Sept. 18, 2026)",
+          "url": "https://www.theolivepress.es/spain-news/2026/09/18/sanchez-calls-for-tighter-regulation-on-data-centres/"
+        }
+      ],
+      "notes": "The Bloomberg original was not in results; text is from syndicated copies and coverage. Coverage ties the column to the government's August 2026 draft data center royal decree (80% hourly renewable requirement)."
+    },
+    {
+      "candidateId": "pedro-sanchez",
+      "party": "PSOE",
+      "language": "es",
+      "date": "2026-09-21",
+      "kind": "statement",
+      "track": "said",
+      "domain": "ai-general",
+      "text": "Presenting the government's IA360 plan, Sánchez called for human supervision and traceability of AI, said AI should help people decide without replacing human judgment where it must prevail, and argued that the sector cannot regulate itself. Ara's headline quoted him: \"Sin el control humano es una estupidez\" [Without human control it is stupidity].",
+      "headline": "Sánchez: AI needs human control; self-regulation fails",
+      "source": {
+        "title": "La Moncloa: Intervención del presidente del Gobierno en la clausura del acto 'IA360: plan para un despliegue responsable de la IA' (Sept. 21, 2026)",
+        "url": "https://www.lamoncloa.gob.es/presidente/intervenciones/paginas/2026/20260921-transcripcion-pg-acto-plan-ia.aspx",
+        "type": "transcript"
+      },
+      "confirmedBy": [
+        {
+          "title": "Ara: Sánchez presenta su plan para la IA: \"Sin el control humano es una estupidez\" (Sept. 21, 2026)",
+          "url": "https://es.ara.cat/economia/tecnologia/sanchez-presenta-plan-ia-control-humano-estupidez_1_5856251.html"
+        },
+        {
+          "title": "La República: Presidente español Pedro Sánchez dice que el sector de la IA no puede autorregularse (Sept. 2026)",
+          "url": "https://www.larepublica.co/globoeconomia/presidente-espanol-pedro-sanchez-dice-que-el-sector-de-la-ia-no-puede-autorregularse-4486701"
+        }
+      ],
+      "notes": "The official transcript's wording reportedly differs from Ara's headline (it reportedly says AI without collective human control is chaos and probably also stupidity); the exact Spanish transcript sentence was not shown in results."
+    },
+    {
+      "candidateId": "pedro-sanchez",
+      "party": "PSOE",
+      "language": "es",
+      "date": "2026-09-22",
+      "kind": "statement",
+      "track": "said",
+      "domain": "ai-general",
+      "text": "At a UN high-level dialogue in New York on protecting children's rights from AI, Sánchez said \"Un mundo digital sin reglas no es un espacio de juego, es una jungla sin ley\" [A digital world without rules is not a playground, it is a lawless jungle], and pointed to Spain's bill setting 16 as the minimum age for social media with parental controls on by default.",
+      "headline": "Sánchez urges rules to protect children from AI",
+      "source": {
+        "title": "La Moncloa: Pedro Sánchez: \"Un mundo digital sin reglas no es un espacio de juego, es una jungla sin ley\" (Sept. 22, 2026)",
+        "url": "https://www.lamoncloa.gob.es/presidente/actividades/paginas/2026/220926-sanchez-infancia-inteligencia-artifical.aspx",
+        "type": "official"
+      },
+      "confirmedBy": [
+        {
+          "title": "Demócrata: Sánchez y Macron reclaman blindar a la infancia ante la IA para evitar una jungla sin ley (Sept. 2026)",
+          "url": "https://www.democrata.es/internacional/sanchez-y-macron-reclaman-blindar-a-la-infancia-ante-la-ia-para-evitar-una-jungla-sin-ley/"
+        }
+      ],
+      "notes": "The official speech PDF reportedly continues the sentence differently from the press release. The minors' digital protection bill he cited lapsed with the October 2026 dissolution of the Cortes."
+    },
+    {
+      "candidateId": "pedro-sanchez",
+      "party": "PSOE",
+      "language": "es",
+      "date": "2026-10",
+      "kind": "statement",
+      "track": "said",
+      "domain": "ai-general",
+      "text": "Responding to a letter from Frente Amplio candidate Ada Colau, Sánchez said the PSOE was not using AI in its 29N campaign. He also announced that his wife, Begoña Gómez, had filed a complaint against the PP over an AI-generated campaign video that used her image and voice.",
+      "headline": "Sánchez says PSOE is not using AI in its campaign",
+      "source": {
+        "title": "Vozpópuli: Sánchez anuncia que Begoña Gómez ha denunciado al PP por la suplantación de su imagen con IA (Oct. 2026)",
+        "url": "https://www.vozpopuli.com/espana/politica/sanchez-anuncia-que-begona-gomez-ha-denunciado-al-pp-por-la-suplantacion-de-su-imagen-con-ia.html",
+        "type": "news"
+      },
+      "confirmedBy": [
+        {
+          "title": "Demócrata: Colau backs Begoña Gómez in the face of 'unacceptable harassment' and urges Feijóo to stop demeaning with AI in the campaign (Oct. 2026)",
+          "url": "https://www.democrata.es/en/politics/colau-backs-begona-gomez-in-the-face-of-unacceptable-harassment-and-urges-feijoo-to-stop-demeaning-with-ai-in-the-campaign/"
+        }
+      ],
+      "notes": "Exact day not shown in results; late October 2026. Colau publicly welcomed Sánchez's acceptance of her proposal."
+    },
+    {
+      "candidateId": "pedro-sanchez",
+      "party": "PSOE",
+      "language": "es",
+      "date": "2024-12-12",
+      "kind": "action",
+      "track": "proposed",
+      "domain": "ai-general",
+      "text": "Congress approved a PSOE non-legislative motion (proposición no de ley) urging incentives for companies whose productivity rises through AI to share the gains with staff, for example through more holidays and higher pay. One report says ERC, EH Bildu, PNV and BNG backed it, PP and Vox voted against and Junts was absent.",
+      "headline": "PSOE motion on sharing AI productivity gains with workers",
+      "source": {
+        "title": "The Objective: El Congreso pide que las empresas que usen IA incrementen salarios (Dec. 12, 2024)",
+        "url": "https://theobjective.com/espana/politica/2024-12-12/congreso-empresas-ia-incrementen-salarios/",
+        "type": "news"
+      },
+      "confirmedBy": [
+        {
+          "title": "Artículo 14: El Congreso promueve que las empresas que usen la IA den más vacaciones (Dec. 13, 2024)",
+          "url": "https://www.articulo14.es/economia/las-empresas-que-usen-la-ia-podrian-verse-obligadas-a-dar-mas-vacaciones-en-el-futuro-20241213.html"
+        }
+      ],
+      "notes": "Vote breakdown comes from a single report. A fragmentary BOCG extract in results showed 'Desestimación' near this item (file 161/001540, per search summary), so the official record should be checked. Defended by PSOE AI spokesperson Luisa Sanz."
+    },
+    {
+      "candidateId": "alberto-nunez-feijoo",
+      "party": "PP",
+      "language": "es",
+      "date": "2026-11",
+      "kind": "position",
+      "track": "proposed",
+      "domain": "data-centers",
+      "text": "The PP's 249-measure manifesto, \"La Reconstrucción Nacional\" [The National Reconstruction], proposes anticipating the electricity capacity needed in industrial, logistics and data center zones, with an 18-month shock plan to clear the bottlenecks that hold up grid connections; iAgua lists this as measure 230.",
+      "headline": "Manifesto: 18-month grid shock plan incl. data center zones",
+      "source": {
+        "title": "Demócrata: Centros de datos e inteligencia artificial: qué proponen PSOE, PP, Frente Amplio y Vox (Nov. 2026)",
+        "url": "https://www.democrata.es/politicas/centros-datos-inteligencia-artificial-proponen-psoe-pp-frente-amplio-vox/",
+        "type": "news"
+      },
+      "confirmedBy": [
+        {
+          "title": "iAgua: El agua en las urnas · Elecciones generales del 29N (updated Nov. 16, 2026)",
+          "url": "https://www.iagua.es/landing/el-agua-en-las-urnas-29n/libro"
+        },
+        {
+          "title": "Energía Estratégica: El Partido Popular mueve fichas en energía de cara a las elecciones españolas: cuáles son sus principales propuestas (Nov. 2026)",
+          "url": "https://www.energiaestrategica.com/es/notes/el-partido-popular-mueve-fichas-en-energia-de-cara-a-las-elecciones-espanolas-cuales-son-sus-principales-propuestas"
+        }
+      ],
+      "notes": "The PP's 2026 manifesto PDF on pp.es did not appear in results. An RBC analysis (via Bolsamanía) says the program mentions data centers specifically but sets no concrete regulation for them."
+    },
+    {
+      "candidateId": "alberto-nunez-feijoo",
+      "party": "PP",
+      "language": "en",
+      "date": "2026-10",
+      "kind": "statement",
+      "track": "said",
+      "domain": "data-centers",
+      "text": "PP deputy secretary for economy Alberto Nadal, visiting the site of Merlin's planned data center in Navalmoral de la Mata (Cáceres) with a PP Congress candidate, said the government's data center decree ends Spain's technological future and Extremadura's options, called for \"immediate\" reinforcement of the electricity grid, and repeated the PP's pledge of a 12-to-18-month shock plan on grid access.",
+      "headline": "PP says government data center decree hurts tech future",
+      "source": {
+        "title": "Demócrata: The PP attacks the Government's regulation on data centers and labels it as the end of Spain's technological future (Oct. 2026)",
+        "url": "https://www.democrata.es/en/politics/the-pp-attacks-the-government-s-regulation-on-data-centers-and-labels-it-as-the-end-of-spain-s-technological-future/",
+        "type": "news"
+      },
+      "confirmedBy": [],
+      "notes": "Speaker is Alberto Nadal, not Feijóo. Article says the remarks were made on a Saturday; exact date not shown. No independent second report found."
+    },
+    {
+      "candidateId": "alberto-nunez-feijoo",
+      "party": "PP",
+      "language": "es",
+      "date": "2026-11",
+      "kind": "position",
+      "track": "proposed",
+      "domain": "ai-general",
+      "text": "According to Demócrata's comparison, the PP program focuses on extending AI to businesses and workers through incentives and training, and proposes adding AI, cyberdefense and drones to Spain's defense capabilities.",
+      "headline": "Manifesto: AI adoption, worker training and defense AI",
+      "source": {
+        "title": "Demócrata: Centros de datos e inteligencia artificial: qué proponen PSOE, PP, Frente Amplio y Vox (Nov. 2026)",
+        "url": "https://www.democrata.es/politicas/centros-datos-inteligencia-artificial-proponen-psoe-pp-frente-amplio-vox/",
+        "type": "news"
+      },
+      "confirmedBy": [
+        {
+          "title": "Demócrata: Data centers and artificial intelligence: what PSOE, PP, Frente Amplio and Vox propose (Nov. 2026)",
+          "url": "https://www.democrata.es/en/policies/data-centers-and-artificial-intelligence-what-psoe-pp-frente-amplio-and-vox-propose/"
+        }
+      ],
+      "notes": "Different search summaries attributed an AI training voucher that stays with the worker when changing jobs to the PP in one case and the PSOE in another; it is omitted here."
+    },
+    {
+      "candidateId": "alberto-nunez-feijoo",
+      "party": "PP",
+      "language": "en",
+      "date": "2026-10",
+      "kind": "statement",
+      "track": "said",
+      "domain": "ai-general",
+      "text": "The PP published an AI-generated campaign video depicting Begoña Gómez, the prime minister's wife; she filed a complaint for impersonation of her image. PP campaign spokesperson Ester Muñoz defended the party's use of AI, arguing the video was evidently artificial.",
+      "headline": "PP defends AI-generated campaign video",
+      "source": {
+        "title": "Demócrata: Begoña Gómez denounces the PP for impersonating her image with AI in an electoral video (Oct. 2026)",
+        "url": "https://www.democrata.es/en/general-elections-spain/begona-gomez-takes-the-pp-to-court-for-using-ai-in-an-electoral-video/",
+        "type": "news"
+      },
+      "confirmedBy": [
+        {
+          "title": "RTVC: Begoña Gómez denuncia al PP por utilizar su imagen en un vídeo creado con inteligencia artificial (Oct. 28, 2026)",
+          "url": "https://rtvc.es/begona-gomez-denuncia-pp-28-octubre-2026/"
+        },
+        {
+          "title": "Diari de Tarragona: Begoña Gómez denuncia al PP por utilizar su imagen en un vídeo creado con IA (Oct. 2026)",
+          "url": "https://www.diaridetarragona.com/espana/274238/begona-gomez-denuncia-pp-utilizar-imagen-video-creado-ia.html"
+        }
+      ],
+      "notes": "Speaker is Ester Muñoz, not Feijóo. The video was reportedly posted on X on 21 Oct 2026; the complaint date (around 28 Oct) is inferred from a URL. Which outlet carried Muñoz's remarks was not pinned down in results."
+    },
+    {
+      "candidateId": "alberto-nunez-feijoo",
+      "party": "PP",
+      "language": "es",
+      "date": "2024-12-12",
+      "kind": "action",
+      "track": "proposed",
+      "domain": "ai-general",
+      "text": "The PP voted against a PSOE non-legislative motion, approved by Congress, urging incentives for companies that raise productivity through AI to share gains with workers, according to one report.",
+      "headline": "Voted against PSOE motion on AI productivity gains",
+      "source": {
+        "title": "The Objective: El Congreso pide que las empresas que usen IA incrementen salarios (Dec. 12, 2024)",
+        "url": "https://theobjective.com/espana/politica/2024-12-12/congreso-empresas-ia-incrementen-salarios/",
+        "type": "news"
+      },
+      "confirmedBy": [],
+      "notes": "Vote breakdown from a single report; see PSOE record of the same date."
+    },
+    {
+      "candidateId": "santiago-abascal",
+      "party": "Vox",
+      "language": "es",
+      "date": "2026-11",
+      "kind": "position",
+      "track": "said",
+      "domain": "data-centers",
+      "text": "Vox's 29N program contains no specific measures on data centers, according to Demócrata's comparison of programs and iAgua's review, which found no express Vox measure on data center water use.",
+      "headline": "Program has no specific data center measures",
+      "source": {
+        "title": "Demócrata: Centros de datos e inteligencia artificial: qué proponen PSOE, PP, Frente Amplio y Vox (Nov. 2026)",
+        "url": "https://www.democrata.es/politicas/centros-datos-inteligencia-artificial-proponen-psoe-pp-frente-amplio-vox/",
+        "type": "news"
+      },
+      "confirmedBy": [
+        {
+          "title": "iAgua: El agua en las urnas · Elecciones generales del 29N (updated Nov. 16, 2026)",
+          "url": "https://www.iagua.es/landing/el-agua-en-las-urnas-29n/libro"
+        }
+      ],
+      "notes": "Absence of a measure, as reported by two outlets; no Abascal statement on data centers was found."
+    },
+    {
+      "candidateId": "santiago-abascal",
+      "party": "Vox",
+      "language": "en",
+      "date": "2026-11",
+      "kind": "position",
+      "track": "said",
+      "domain": "ai-general",
+      "text": "Demócrata reports that Vox's program includes general statements on boosting AI and easing its use in companies and public administrations, with the party's emphasis on productivity and cutting bureaucracy.",
+      "headline": "Program: general support for AI adoption, less red tape",
+      "source": {
+        "title": "Demócrata: Data centers and artificial intelligence: what PSOE, PP, Frente Amplio and Vox propose (Nov. 2026)",
+        "url": "https://www.democrata.es/en/policies/data-centers-and-artificial-intelligence-what-psoe-pp-frente-amplio-and-vox-propose/",
+        "type": "news"
+      },
+      "confirmedBy": [],
+      "notes": "Search summaries of the same article attributed further AI measures (an AI governance law with labeling and a non-consensual deepfake ban, a sovereign cloud, a European sovereign AI fund financed by a tax on big-tech shares) to Vox inconsistently, sometimes to other parties; they are omitted. A Público analysis of Vox's 2023 program said it did not mention AI."
+    },
+    {
+      "candidateId": "santiago-abascal",
+      "party": "Vox",
+      "language": "es",
+      "date": "2024-12-12",
+      "kind": "action",
+      "track": "proposed",
+      "domain": "ai-general",
+      "text": "Vox voted against a PSOE non-legislative motion, approved by Congress, urging incentives for companies that raise productivity through AI to share gains with workers, according to one report.",
+      "headline": "Voted against PSOE motion on AI productivity gains",
+      "source": {
+        "title": "The Objective: El Congreso pide que las empresas que usen IA incrementen salarios (Dec. 12, 2024)",
+        "url": "https://theobjective.com/espana/politica/2024-12-12/congreso-empresas-ia-incrementen-salarios/",
+        "type": "news"
+      },
+      "confirmedBy": [],
+      "notes": "Vote breakdown from a single report; see PSOE record of the same date."
+    },
+    {
+      "candidateId": "ada-colau",
+      "party": "FA",
+      "language": "es",
+      "date": "2026-11",
+      "kind": "position",
+      "track": "proposed",
+      "domain": "data-centers",
+      "text": "Frente Amplio's 29N program proposes declaring data centers national strategic infrastructure and placing them under public or European control or ownership, according to Demócrata's comparison of programs.",
+      "headline": "Data centers as strategic infrastructure under public control",
+      "source": {
+        "title": "Demócrata: Centros de datos e inteligencia artificial: qué proponen PSOE, PP, Frente Amplio y Vox (Nov. 2026)",
+        "url": "https://www.democrata.es/politicas/centros-datos-inteligencia-artificial-proponen-psoe-pp-frente-amplio-vox/",
+        "type": "news"
+      },
+      "confirmedBy": [],
+      "notes": "Frente Amplio is the coalition (Movimiento Sumar, IU, Más Madrid, Comuns) that succeeded Sumar; Ada Colau was its candidate for prime minister. Party program PDF not found in results; only Demócrata (Spanish and English versions) reports this."
+    },
+    {
+      "candidateId": "ada-colau",
+      "party": "FA",
+      "language": "es",
+      "date": "2026-11-16",
+      "kind": "position",
+      "track": "proposed",
+      "domain": "data-centers",
+      "text": "According to iAgua's review, Frente Amplio's program (p. 81) proposes a levy on the water consumed by data centers and a ban on water-based cooling in river basins affected by drought.",
+      "headline": "Water levy on data centers; no water cooling in drought",
+      "source": {
+        "title": "iAgua: El agua en las urnas · Elecciones generales del 29N (updated Nov. 16, 2026)",
+        "url": "https://www.iagua.es/landing/el-agua-en-las-urnas-29n/libro",
+        "type": "news"
+      },
+      "confirmedBy": [],
+      "notes": "Date is when iAgua says the program was presented and its report updated. No second outlet found for this measure."
+    },
+    {
+      "candidateId": "ada-colau",
+      "party": "FA",
+      "language": "es",
+      "date": "2026-11",
+      "kind": "position",
+      "track": "proposed",
+      "domain": "ai-general",
+      "text": "Demócrata reports that Frente Amplio calls for AI under public control with labor guarantees, and with the PSOE proposes new rules to supervise AI use and limit its risks.",
+      "headline": "AI under public control with labor guarantees",
+      "source": {
+        "title": "Demócrata: Centros de datos e inteligencia artificial: qué proponen PSOE, PP, Frente Amplio y Vox (Nov. 2026)",
+        "url": "https://www.democrata.es/politicas/centros-datos-inteligencia-artificial-proponen-psoe-pp-frente-amplio-vox/",
+        "type": "news"
+      },
+      "confirmedBy": [
+        {
+          "title": "Demócrata: Data centers and artificial intelligence: what PSOE, PP, Frente Amplio and Vox propose (Nov. 2026)",
+          "url": "https://www.democrata.es/en/policies/data-centers-and-artificial-intelligence-what-psoe-pp-frente-amplio-and-vox-propose/"
+        }
+      ],
+      "notes": "Both confirmations are versions of the same outlet. A national AI adoption plan for SMEs, the self-employed and the social economy based on public supercomputing and open source was attributed to Frente Amplio in one search summary and to other parties in others; omitted."
+    },
+    {
+      "candidateId": "ada-colau",
+      "party": "FA",
+      "language": "en",
+      "date": "2026-10",
+      "kind": "statement",
+      "track": "proposed",
+      "domain": "ai-general",
+      "text": "After a PP AI-generated video depicting Begoña Gómez, Colau wrote to Sánchez, Feijóo and Abascal proposing a pact not to use AI to humiliate political rivals or impersonate identities in the campaign, and called for future electoral regulation of the practice. Sánchez accepted; no reply from Feijóo or Abascal was found.",
+      "headline": "Colau proposes pact against humiliating AI use in campaign",
+      "source": {
+        "title": "Demócrata: Colau asks Feijóo, Abascal, and Sánchez for a pact not to use AI to humiliate political rivals (Oct. 2026)",
+        "url": "https://www.democrata.es/en/politics/colau-asks-feijoo-abascal-and-sanchez-for-a-pact-not-to-use-ai-to-humiliate-political-rivals/",
+        "type": "news"
+      },
+      "confirmedBy": [
+        {
+          "title": "Vozpópuli: Sánchez anuncia que Begoña Gómez ha denunciado al PP por la suplantación de su imagen con IA (Oct. 2026)",
+          "url": "https://www.vozpopuli.com/espana/politica/sanchez-anuncia-que-begona-gomez-ha-denunciado-al-pp-por-la-suplantacion-de-su-imagen-con-ia.html"
+        }
+      ],
+      "notes": "One search summary dated the letter 26 Oct 2026; not confirmed, so month only."
+    },
+    {
+      "candidateId": "ada-colau",
+      "party": "FA",
+      "language": "es",
+      "date": "2025-10",
+      "kind": "action",
+      "track": "proposed",
+      "domain": "data-centers",
+      "text": "The Sumar parliamentary group registered a Congress initiative asking the government to publish, with public participation, an overall plan for the data center sector, to make environmental sustainability a binding requirement for both new and operating data centers, and to prioritize transposing the EU directive on assessing data centers.",
+      "headline": "Sumar seeks binding sustainability rules for data centers",
+      "source": {
+        "title": "Prensa Mercosur: Sumar exige en el Congreso elaborar un plan de sostenibilidad para los centros de datos (Oct. 12, 2025)",
+        "url": "https://prensamercosur.org/2025/10/12/sumar-exige-en-el-congreso-elaborar-un-plan-de-sostenibilidad-para-los-centros-de-datos/",
+        "type": "news"
+      },
+      "confirmedBy": [],
+      "notes": "Action by Sumar, Frente Amplio's predecessor, before Colau became candidate. Outcome of the initiative not found. In June 2026 Congress hosted a debate on Sumar's 'digital degrowth' proposal to curb data center water and electricity use (que.es, 10 Jun 2026)."
+    },
+    {
+      "candidateId": "irene-montero",
+      "party": "Podemos",
+      "language": "es",
+      "date": "2026-02",
+      "kind": "position",
+      "track": "proposed",
+      "domain": "data-centers",
+      "text": "In the Aragón regional campaign, the Podemos-Alianza Verde list headed by María Goikoetxea opposed data centers and proposed a moratorium so that no new ones begin construction, plus a working commission in the Cortes de Aragón.",
+      "headline": "Podemos in Aragón backs data center moratorium",
+      "source": {
+        "title": "Público: ¿Hay agua en la piscina de los centros de datos que impulsa el PP en Aragón? (Aragón campaign, 2026)",
+        "url": "https://www.publico.es/politica/hay-agua-piscina-centros-datos-impulsa-pp-aragon.amp.html",
+        "type": "news"
+      },
+      "confirmedBy": [],
+      "notes": "Regional position for the 8 Feb 2026 Aragón election, not a 29N national commitment; the article's exact publication date was not shown (month set to the election month). No AI or data center measures were visible in Podemos's 29N program index, and no Irene Montero statements on these topics were found."
+    }
+  ],
+  "bills": [
+    {
+      "id": "es-2024-ai-strategy",
+      "state": "ES",
+      "session": "XV Legislature",
+      "billNumber": "Estrategia de Inteligencia Artificial 2024",
+      "title": "Estrategia de Inteligencia Artificial 2024 (Spain's 2024 AI Strategy)",
+      "sponsors": [
+        {
+          "name": "Government of Spain - Ministry for Digital Transformation and Civil Service",
+          "party": "PSOE-Sumar coalition government",
+          "role": "sponsor"
+        }
+      ],
+      "status": "announced",
+      "statusDate": "2024-05-14",
+      "statusNote": "Strategy presented to the Council of Ministers on 14 May 2024 (date from Moncloa document filename); a government plan, not legislation.",
+      "domain": "ai-general",
+      "summary": "Government roadmap for AI in Spain; a 2026 ministry note says it estimates about 2.5 GW of computing capacity in Spain by 2030.",
+      "source": {
+        "title": "Ministerio para la Transformación Digital: Estrategia de Inteligencia Artificial 2024 (PDF)",
+        "url": "https://digital.gob.es/dam/es/portalmtdfp/DigitalizacionIA/Estrategia_IA_2024.pdf"
+      },
+      "confirmedBy": [
+        {
+          "title": "La Moncloa: Estrategia IA 2024 (Consejo de Ministros, May 14, 2024)",
+          "url": "https://lamoncloa.gob.es/consejodeministros/resumenes/Documents/2024/140524-%20Estrategia%20IA%202024.pdf"
+        }
+      ],
+      "linkedCandidateId": "pedro-sanchez"
+    },
+    {
+      "id": "es-2025-alia-models",
+      "state": "ES",
+      "session": "XV Legislature",
+      "billNumber": null,
+      "title": "Publication of the ALIA public AI language models",
+      "sponsors": [
+        {
+          "name": "Government of Spain (Council of Ministers)",
+          "party": "PSOE-Sumar coalition government",
+          "role": "sponsor"
+        }
+      ],
+      "status": "announced",
+      "statusDate": "2025-01-20",
+      "statusNote": "Sánchez announced the publication and open availability of the first ALIA models at the 'HispanIA 2040' event on 20 Jan 2025.",
+      "domain": "ai-general",
+      "summary": "ALIA is a publicly funded family of AI models trained with a higher share of Spanish and co-official languages; pilots announced included a Tax Agency chatbot and a primary-care heart-failure diagnosis tool.",
+      "source": {
+        "title": "La Moncloa: Sánchez - inteligencia artificial, acto HispanIA 2040 (Jan. 20, 2025)",
+        "url": "https://www.lamoncloa.gob.es/presidente/actividades/Paginas/2025/200125-sanchez-inteligencia-artificial.aspx"
+      },
+      "confirmedBy": [
+        {
+          "title": "El Independiente: Sánchez anuncia que el 'ChatGPT español' está listo (Jan. 20, 2025)",
+          "url": "https://www.elindependiente.com/futuro/inteligencia-artificial/2025/01/20/sanchez-anuncia-chatgpt-espanol-esta-listo/amp/"
+        }
+      ],
+      "linkedCandidateId": "pedro-sanchez"
+    },
+    {
+      "id": "es-2025-ai-law",
+      "state": "ES",
+      "session": "XV Legislature",
+      "billNumber": null,
+      "title": "Proyecto de Ley Orgánica para el buen uso y la gobernanza de la inteligencia artificial",
+      "sponsors": [
+        {
+          "name": "Government of Spain - Ministry for Digital Transformation and Civil Service",
+          "party": "PSOE-Sumar coalition government",
+          "role": "sponsor"
+        }
+      ],
+      "status": "failed",
+      "statusDate": "2026-10-06",
+      "statusNote": "Draft approved in first reading 11 Mar 2025; approved as a bill and sent to the Cortes 26 May 2026 (published in the BOCG 12 Jun 2026 per one summary); it lapsed when the Cortes were dissolved for the 29N election (decree reported as Real Decreto 806/2026 of 5 Oct, published in the BOE 6 Oct).",
+      "domain": "ai-general",
+      "summary": "Would have adapted Spanish law to the EU AI Act, with the AESIA (based in A Coruña) as main supervisor, AEPD for biometrics and the CGPJ for judicial systems, mandatory labeling of AI-generated content, a ban on systems that generate sexual deepfakes, and fines of up to EUR 35 million. The EU regulation remains directly applicable.",
+      "source": {
+        "title": "Ministerio para la Transformación Digital: El Gobierno aprueba el proyecto de ley que garantizará una supervisión humana y un uso confiable de la IA (May 26, 2026)",
+        "url": "https://digital.gob.es/comunicacion/notas-prensa/mtdfp/2026/05/el-gobierno-aprueba-el-proyecto-de-ley-que-garantizara-una-super.html"
+      },
+      "confirmedBy": [
+        {
+          "title": "Mobile World Live: El Gobierno español aprueba la ley de IA con multas de hasta 35 millones (May 2026)",
+          "url": "https://www.mobileworldlive.com/spanish/el-gobierno-espanol-aprueba-la-ley-de-ia-con-multas-de-hasta-35-millones/"
+        },
+        {
+          "title": "Mobile World Live: Las elecciones españolas del 29-N dejan en el cajón las leyes de IA, menores y deepfakes (Oct. 2026)",
+          "url": "https://www.mobileworldlive.com/spanish/las-elecciones-espanolas-del-29-n-dejan-en-el-cajon-las-leyes-de-ia-menores-y-deepfakes/"
+        },
+        {
+          "title": "Pérez-Llorca: Efectos de la disolución de las Cortes sobre la legislación en el sector audiovisual (Oct. 2026)",
+          "url": "https://www.perezllorca.com/wp-content/uploads/2026/10/Tech-Law-Nota-Juridica-Efectos-de-la-disolucion-de-las-Cortes-sobre-la-legislacion-en-el-sector-audiovisual-2.pdf"
+        }
+      ],
+      "linkedCandidateId": "pedro-sanchez"
+    },
+    {
+      "id": "es-2026-honor-deepfakes-law",
+      "state": "ES",
+      "session": "XV Legislature",
+      "billNumber": null,
+      "title": "Proyecto de Ley Orgánica de protección civil del derecho al honor, a la intimidad personal y familiar y a la propia imagen",
+      "sponsors": [
+        {
+          "name": "Government of Spain - Ministry of the Presidency, Justice and Relations with the Cortes",
+          "party": "PSOE-Sumar coalition government",
+          "role": "sponsor"
+        }
+      ],
+      "status": "failed",
+      "statusDate": "2026-10-06",
+      "statusNote": "Draft approved by the Council of Ministers in January 2026 and as a bill on 7 Jul 2026; it lapsed with the dissolution of the Cortes in October 2026.",
+      "domain": "ai-general",
+      "summary": "Reform of the 1982 honor and image law that would for the first time ban non-consensual deepfakes and treat AI use of a person's voice or image for commercial purposes without consent as an unlawful intrusion, with a labeled-AI exception for satire involving public figures.",
+      "source": {
+        "title": "Ministerio de Justicia: Nueva ley del derecho al honor (2026)",
+        "url": "https://www.mjusticia.gob.es/es/institucional/gabinete-comunicacion/noticias-ministerio/nueva-ley-derecho-honor"
+      },
+      "confirmedBy": [
+        {
+          "title": "El Español: El Gobierno aprueba el proyecto de ley del honor para reforzar la protección de la imagen frente a intromisiones con IA (Jul. 7, 2026)",
+          "url": "https://www.elespanol.com/espana/tribunales/20260707/gobierno-aprueba-proyecto-ley-honor-reforzar-proteccion-imagen-frente-intromisiones-ia/1003744312158_0.html"
+        },
+        {
+          "title": "Mobile World Live: Las elecciones españolas del 29-N dejan en el cajón las leyes de IA, menores y deepfakes (Oct. 2026)",
+          "url": "https://www.mobileworldlive.com/spanish/las-elecciones-espanolas-del-29-n-dejan-en-el-cajon-las-leyes-de-ia-menores-y-deepfakes/"
+        }
+      ],
+      "linkedCandidateId": "pedro-sanchez"
+    },
+    {
+      "id": "es-2025-minors-digital-law",
+      "state": "ES",
+      "session": "XV Legislature",
+      "billNumber": null,
+      "title": "Proyecto de Ley Orgánica para la protección de las personas menores de edad en los entornos digitales",
+      "sponsors": [
+        {
+          "name": "Government of Spain (Council of Ministers)",
+          "party": "PSOE-Sumar coalition government",
+          "role": "sponsor"
+        }
+      ],
+      "status": "failed",
+      "statusDate": "2026-10-06",
+      "statusNote": "Congress rejected an amendment to the whole and began urgent processing on 10 Sep 2025; amendments were published in December 2025; the bill lapsed with the October 2026 dissolution, and Sánchez said he wants to revive it.",
+      "domain": "ai-general",
+      "summary": "Would raise the minimum age to register on social networks to 16 and require device makers to offer free parental controls on by default.",
+      "source": {
+        "title": "Ministerio de Justicia: El Congreso da luz verde a la tramitación de la ley orgánica para la protección de los menores en entornos digitales (Sept. 10, 2025)",
+        "url": "https://www.mjusticia.gob.es/es/institucional/gabinete-comunicacion/noticias-ministerio/100925-tramitacion-lo-proteccion-menores-entornos"
+      },
+      "confirmedBy": [
+        {
+          "title": "Mobile World Live: Las elecciones españolas del 29-N dejan en el cajón las leyes de IA, menores y deepfakes (Oct. 2026)",
+          "url": "https://www.mobileworldlive.com/spanish/las-elecciones-espanolas-del-29-n-dejan-en-el-cajon-las-leyes-de-ia-menores-y-deepfakes/"
+        }
+      ],
+      "linkedCandidateId": "pedro-sanchez"
+    },
+    {
+      "id": "es-2026-rdl-7-grid-access",
+      "state": "ES",
+      "session": "XV Legislature",
+      "billNumber": "Real Decreto-ley 7/2026",
+      "title": "Real Decreto-ley 7/2026, de 20 de marzo (Plan Integral de Respuesta a la Crisis en Oriente Medio)",
+      "sponsors": [
+        {
+          "name": "Government of Spain (Council of Ministers)",
+          "party": "PSOE-Sumar coalition government",
+          "role": "sponsor"
+        }
+      ],
+      "status": "enacted",
+      "statusDate": "2026-03-26",
+      "statusNote": "Decree-law of 20 Mar 2026, published in the BOE 21 Mar and in force 22 Mar; validated by the Congress plenary on 26 Mar 2026.",
+      "domain": "data-centers",
+      "summary": "Energy package that changed the access-and-connection regime for electricity demand, including new and already-permitted data center projects, with new interim milestones whose breach voids access permits, and mandated a later royal decree setting sustainability criteria for data centers (renewable additionality and hourly matching).",
+      "source": {
+        "title": "BOE: Real Decreto-ley 7/2026 (BOE-A-2026-6544, consolidated text)",
+        "url": "https://www.boe.es/buscar/pdf/2026/BOE-A-2026-6544-consolidado.pdf"
+      },
+      "confirmedBy": [
+        {
+          "title": "Fieldfisher: El Real Decreto-Ley 7/2026: avance sobre el nuevo paquete regulatorio para las energías renovables (Mar. 2026)",
+          "url": "https://www.fieldfisher.com/es-es/locations/espana/actualidad/nuevo-paquete-regulatorio-energias-renovables"
+        },
+        {
+          "title": "HSF Kramer: Medidas energéticas del Real Decreto-ley 7/2026 de respuesta a la crisis de Oriente Medio (Apr. 2026)",
+          "url": "https://www.hsfkramer.com/notes/madrid/2026-posts/ebulletin-medidas-energeticas-realdecretoley-7-2026-respuesta-crisis-oriente-medio-abril-2026"
+        }
+      ],
+      "linkedCandidateId": "pedro-sanchez"
+    },
+    {
+      "id": "es-2026-data-center-royal-decree",
+      "state": "ES",
+      "session": "XV Legislature",
+      "billNumber": null,
+      "title": "Proyecto de Real Decreto on sustainability, resilience and digital sovereignty requirements for data centers",
+      "sponsors": [
+        {
+          "name": "Government of Spain - Ministry for the Ecological Transition (MITECO) with the Ministry for Digital Transformation",
+          "party": "PSOE-Sumar coalition government",
+          "role": "sponsor"
+        }
+      ],
+      "status": "announced",
+      "statusDate": "2026-08-25",
+      "statusNote": "Council of Ministers approved urgent processing on 25 Aug 2026; public hearing ran to 4 Sep; the CNMC reported on it 22 Sep; a revised text went to the Council of State in October. No approval or BOE publication was found as of 1 Dec 2026.",
+      "domain": "data-centers",
+      "summary": "Would condition grid access for data centers of 1 MW or more on new renewable generation covering at least 80% of consumption in each hour, top EU-label energy and water efficiency, and reporting for centers of 500 kW or more; the revised text reportedly gives EU AI gigafactories such as Móra la Nova more time and looser water limits. The government denied it amounted to a moratorium; industry group SpainDC opposed it.",
+      "source": {
+        "title": "MITECO: El Gobierno plantea impulsar los centros de datos sostenibles, eficientes y soberanos (Aug. 27, 2026)",
+        "url": "https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/agosto/-el-gobierno-plantea-impulsar-los-centros-de-datos-sostenibles--.html"
+      },
+      "confirmedBy": [
+        {
+          "title": "Cuatrecasas: Centros de datos: claves del Proyecto de Real Decreto (Sept. 2026)",
+          "url": "https://www.cuatrecasas.com/es/global/publico/art/centros-datos-proyecto-real-decreto"
+        },
+        {
+          "title": "Ara: El decreto de los centros de datos diluye las exigencias para gigafactorías de IA como la de Móra la Nova (Oct. 2026)",
+          "url": "https://es.ara.cat/economia/decreto-centros-datos-diluye-exigencias-gigafactorias-ia-mora-nova_1_5891917.html"
+        },
+        {
+          "title": "DatacenterDynamics: El decreto de data centers afronta una carrera antes del 29N (Oct. 2026)",
+          "url": "https://www.datacenterdynamics.com/es/noticias/el-decreto-de-data-centers-afronta-una-carrera-antes-del-29n/"
+        }
+      ],
+      "linkedCandidateId": "pedro-sanchez"
+    },
+    {
+      "id": "es-2026-ai-gigafactory",
+      "state": "ES",
+      "session": "XV Legislature",
+      "billNumber": null,
+      "title": "EUR 719 million public stake in the Spanish EU AI gigafactory consortium (Móra la Nova / San Fernando de Henares)",
+      "sponsors": [
+        {
+          "name": "Government of Spain - Ministry for Digital Transformation and Civil Service",
+          "party": "PSOE-Sumar coalition government",
+          "role": "sponsor"
+        }
+      ],
+      "status": "enacted",
+      "statusDate": "2026-06-16",
+      "statusNote": "Council of Ministers authorized the investment through SETT and the creation of the public-private company on 16 Jun 2026 (executive act, not legislation); the bid for an EU AI gigafactory was not affected by the dissolution.",
+      "domain": "data-centers",
+      "summary": "Public contribution to a consortium with Santander, ACS and Telefónica, headquartered in Móra la Nova (Tarragona) with a second site in San Fernando de Henares (Madrid), bidding to host one of the EU's AI gigafactories.",
+      "source": {
+        "title": "Ministerio para la Transformación Digital: El Gobierno aprueba una inversión de 719 millones de euros en un consorcio para la gigafactoría de IA (Jun. 16, 2026)",
+        "url": "https://digital.gob.es/comunicacion/notas-prensa/mtdfp/2026/06/el-gobierno-aprueba-una-inversion-de-719-millones-de-euros-en-un"
+      },
+      "confirmedBy": [
+        {
+          "title": "elDiario.es: El Gobierno invierte 719 millones en la gigafactoría de IA que se reparten Catalunya y Madrid (Jun. 2026)",
+          "url": "https://www.eldiario.es/tecnologia/gobierno-invierte-719-millones-gigafactoria-ia-reparten-catalunya-madrid_1_13307959.html"
+        },
+        {
+          "title": "Merca2: El Gobierno autoriza 719 millones de euros para la gigafactoría de IA en España (Jun. 17, 2026)",
+          "url": "https://www.merca2.es/2026/06/17/gigafactoria-ia-espana-719-millones-2399338/"
+        }
+      ],
+      "linkedCandidateId": "pedro-sanchez"
+    },
+    {
+      "id": "es-2026-ai-business-funds",
+      "state": "ES",
+      "session": "XV Legislature",
+      "billNumber": null,
+      "title": "EUR 180 million to accelerate the roll-out of AI in businesses",
+      "sponsors": [
+        {
+          "name": "Government of Spain (Council of Ministers)",
+          "party": "PSOE-Sumar coalition government",
+          "role": "sponsor"
+        }
+      ],
+      "status": "announced",
+      "statusDate": "2026-08-31",
+      "statusNote": "Announced by the government on 31 Aug 2026; programme details were not visible in search results.",
+      "domain": "ai-general",
+      "summary": "Government funding allocation to speed up AI adoption by companies.",
+      "source": {
+        "title": "La Moncloa: Government allocates EUR 180 million to accelerate the roll-out of artificial intelligence in businesses (Aug. 31, 2026)",
+        "url": "https://www.lamoncloa.gob.es/lang/en/gobierno/news/paginas/2026/20260831-funds-ai-businesses.aspx"
+      },
+      "confirmedBy": [],
+      "linkedCandidateId": "pedro-sanchez"
+    },
+    {
+      "id": "es-2026-ia360-plan",
+      "state": "ES",
+      "session": "XV Legislature",
+      "billNumber": null,
+      "title": "Plan IA360: plan para un despliegue responsable de la inteligencia artificial",
+      "sponsors": [
+        {
+          "name": "Government of Spain (Council of Ministers)",
+          "party": "PSOE-Sumar coalition government",
+          "role": "sponsor"
+        }
+      ],
+      "status": "announced",
+      "statusDate": "2026-09-21",
+      "statusNote": "Presented by Sánchez at La Moncloa on 21 Sep 2026 as a 12-month roadmap.",
+      "domain": "ai-general",
+      "summary": "Four axes: strategic technology projects, AI as an economic engine and talent source (including an AI voucher for SMEs and the self-employed), stronger AI governance, and citizen protection with priority for minors; it proposed a national 'country agreement' with business and unions.",
+      "source": {
+        "title": "La Moncloa: IA360 plan presentation (Sept. 21, 2026)",
+        "url": "https://www.lamoncloa.gob.es/lang/en/presidente/news/Paginas/2026/20260921-ia360-plan-presentation.aspx"
+      },
+      "confirmedBy": [
+        {
+          "title": "RTVC: El Gobierno impulsará un 'acuerdo de país' para la IA y traza una hoja de ruta a 12 meses (Sept. 21, 2026)",
+          "url": "https://rtvc.es/el-gobierno-impulsara-un-acuerdo-de-pais-para-la-ia-21-septiembre-2026/"
+        },
+        {
+          "title": "Ara: Sánchez presenta su plan para la IA: \"Sin el control humano es una estupidez\" (Sept. 21, 2026)",
+          "url": "https://es.ara.cat/economia/tecnologia/sanchez-presenta-plan-ia-control-humano-estupidez_1_5856251.html"
+        }
+      ],
+      "linkedCandidateId": "pedro-sanchez"
+    }
+  ],
+  "gaps": [
+    "29N election results (seat totals, winner) were not found in search results as of 1 Dec 2026.",
+    "Party abbreviation 'FA' is used for Frente Amplio, the Sumar successor coalition (Movimiento Sumar, IU, Más Madrid, Comuns) led by Ada Colau; one record is a 2025 Sumar group action.",
+    "Search summaries of Demócrata's party comparison gave conflicting attributions for several AI measures (an AI governance law with labeling and a non-consensual deepfake ban; a sovereign cloud and a European sovereign AI fund financed by a 50% tax on big-tech shares; a national AI adoption plan with public supercomputing and open source; an AI training voucher kept by the worker) across PSOE, PP, Vox and Frente Amplio; all omitted.",
+    "A PSOE manifesto proposal to open an international debate on taxing AI tokens appeared in only one summary; omitted.",
+    "Text of the PSOE manifesto chapter 'Derechos en la era de la inteligencia artificial' (p. 96) and the wording of PSOE measure 266 and PP measure 230 were not visible.",
+    "PP's 2026 manifesto PDF on pp.es was not found; no Feijóo statements on AI or data centers in the 29N campaign were found. PP records rely on Demócrata, iAgua and statements by Alberto Nadal and Ester Muñoz.",
+    "No Abascal or Vox statements on AI or data centers were found; Vox records describe program content or absence of measures.",
+    "Podemos's 29N program index showed no AI or digital chapter and no Irene Montero statements were found; the only Podemos data center position found is regional (Aragón, Feb 2026).",
+    "No Ada Colau statements on data centers were found; Frente Amplio data center positions come from program reviews by Demócrata and iAgua.",
+    "Final status of the data center royal decree is unknown: no Council of Ministers approval or BOE publication was found, and whether a caretaker government will approve it is unclear.",
+    "No party positions specific to the Castilla-La Mancha data center projects (e.g. Meta in Talavera de la Reina) were found; Aragón positions found are regional (PP's Jorge Azcón, Podemos, IU/Sumar).",
+    "ERC, Junts, PNV and EH Bildu: no clear AI or data center positions found in results.",
+    "Exact dates not found for: Colau's letter (one summary said 26 Oct 2026), Nadal's remarks (October 2026), Sánchez's reply on AI use, and the Público article on Aragón.",
+    "The 12 Dec 2024 PSOE AI-and-workers motion: vote breakdown (PP and Vox against) comes from one report, and a fragmentary BOCG extract showed 'Desestimación'; official result unconfirmed.",
+    "A PP non-legislative motion on using AI in companies to retain talent (Forbes, Demócrata) was found without a date; omitted.",
+    "Congress bill numbers for the AI law, honor/deepfakes law and minors' digital law were not confirmed; the dissolution decree number (RD 806/2026) comes from one law-firm note.",
+    "No 2024-2026 act specific to the AESIA agency itself was found beyond its role in the lapsed AI bill."
+  ]
+}

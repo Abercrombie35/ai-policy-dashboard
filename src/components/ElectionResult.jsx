@@ -24,12 +24,23 @@ export function ResultBadges({ result }) {
   );
 }
 
+// "Partido Popular (PP)" -> "PP"; other names unchanged.
+const partyAbbr = (p) => p?.match(/\(([^)]+)\)$/)?.[1] || p;
+
 // One-line summary used on race cards and in the race header.
 export function ResultSummary({ raceId }) {
   const { includeDrafts } = useDrafts();
   const result = resultForRace(raceId, includeDrafts);
   if (!result) return <span className="result-summary pending">Result not yet recorded</span>;
   const status = resultStatuses[result.resultStatus]?.label.toLowerCase();
+  if (result.system === 'parliamentary') {
+    const top = result.candidates.find((c) => c.name === result.winner?.name);
+    return (
+      <span className="result-summary">
+        Largest party ({status}): {partyAbbr(result.winner?.party)}{top?.seats != null ? `, ${top.seats} of ${result.totalSeats} seats` : ''}
+      </span>
+    );
+  }
   return (
     <span className="result-summary">
       Winner ({status}): {result.winner?.name} ({result.winner?.party?.[0]})
@@ -43,16 +54,18 @@ const longDate = (iso) =>
     : iso;
 
 // Vote shares for one round (or the only round), highest first.
-function ResultTable({ candidates, winnerName, statusLabel, label, advancing = [] }) {
-  const sorted = [...(candidates || [])].sort((a, b) => (b.votePct ?? -1) - (a.votePct ?? -1));
+function ResultTable({ candidates, winnerName, statusLabel, label, advancing = [], parliamentary = false, totalSeats = null }) {
+  const sorted = [...(candidates || [])].sort((a, b) => (parliamentary ? (b.seats ?? -1) - (a.seats ?? -1) : 0) || (b.votePct ?? -1) - (a.votePct ?? -1));
+  const hasSeats = sorted.some((c) => c.seats != null);
   return (
     <div className="table-wrap" role="region" aria-label={label} tabIndex={0}>
       <table className="result-table">
         <thead>
           <tr>
-            <th scope="col">Candidate</th>
+            <th scope="col">{parliamentary ? 'Party leader' : 'Candidate'}</th>
             <th scope="col">Party</th>
             <th scope="col">Vote share ({statusLabel})</th>
+            {hasSeats && <th scope="col">Seats{totalSeats ? ` (of ${totalSeats})` : ''}</th>}
           </tr>
         </thead>
         <tbody>
@@ -60,7 +73,7 @@ function ResultTable({ candidates, winnerName, statusLabel, label, advancing = [
             <tr key={c.name} className={c.name === winnerName ? 'winner' : ''}>
               <th scope="row">
                 {c.name}
-                {c.name === winnerName && <span className="winner-mark"> · Winner</span>}
+                {c.name === winnerName && <span className="winner-mark"> · {parliamentary ? 'Largest party' : 'Winner'}</span>}
                 {advancing.includes(c.name) && <span className="winner-mark"> · To the runoff</span>}
               </th>
               <td title={c.partyNote || undefined}>
@@ -79,6 +92,7 @@ function ResultTable({ candidates, winnerName, statusLabel, label, advancing = [
                   </div>
                 )}
               </td>
+              {hasSeats && <td className="result-seats">{c.seats ?? <span className="missing">n/a</span>}</td>}
             </tr>
           ))}
         </tbody>
@@ -97,7 +111,7 @@ function ElectionResult({ race }) {
         <h3>Election result</h3>
         <p className="empty-note">
           {race.status === 'upcoming'
-            ? `Not yet held. ${race.runoffDate ? 'First round' : 'Election day'}: ${race.electionDate}${race.runoffDate ? `; runoff: ${race.runoffDate}` : ''}.`
+            ? `Not yet held. ${race.runoffDate ? 'First round' : 'Election day'}: ${race.electionDateNote ? `${race.electionDateNote} (${race.electionDate})` : race.electionDate}${race.runoffDate ? `; runoff: ${race.runoffDate}` : ''}.`
             : hasHiddenResult(race.id, includeDrafts)
               ? 'An unverified draft result is hidden until it is checked.'
               : 'Result not yet recorded.'}
@@ -121,7 +135,17 @@ function ElectionResult({ race }) {
       </div>
 
       <p className="result-winner">
-        <strong>{result.winner.name}</strong> ({result.winner.party}) won{decidedInRunoff ? ' the runoff' : rounds ? ' in the first round' : ''}.{' '}
+        {result.system === 'parliamentary' ? (
+          <>
+            <strong>{result.winner.party}</strong>, led by {result.winner.name}, won the most seats
+            {(() => { const top = result.candidates.find((c) => c.name === result.winner.name); return top?.seats != null ? ` (${top.seats} of ${result.totalSeats})` : ''; })()}.{' '}
+            {result.majorityNote && <span className="result-call">{result.majorityNote} </span>}
+          </>
+        ) : (
+          <>
+            <strong>{result.winner.name}</strong> ({result.winner.party}) won{decidedInRunoff ? ' the runoff' : rounds ? ' in the first round' : ''}.{' '}
+          </>
+        )}
         {result.call && <span className="result-call">{result.call}</span>}
         <CheckNote id={result.id} className="check-inline" />
       </p>
@@ -135,7 +159,7 @@ function ElectionResult({ race }) {
           </div>
         ))
       ) : (
-        <ResultTable candidates={result.candidates} winnerName={result.winner.name} statusLabel={statusLabel} label="Election result vote shares" />
+        <ResultTable candidates={result.candidates} winnerName={result.winner.name} statusLabel={statusLabel} label="Election result vote shares" parliamentary={result.system === 'parliamentary'} totalSeats={result.totalSeats} />
       )}
 
       <p className="result-asof">{result.figuresAsOf}</p>

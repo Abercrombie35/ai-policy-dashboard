@@ -4938,6 +4938,1397 @@
       ],
       "quote": "local communities should have a voice in the discussion and that data centers should pay their own way.",
       "level": "medium"
+    },
+    "es-general-2026#context0": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (France 24). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "France 24: Spanish lawmakers vote down affordable housing bills in blow to Sanchez's government (Oct. 2, 2026)",
+          "url": "https://www.france24.com/en/europe/20261002-spanish-lawmakers-vote-down-affordable-housing-bills-in-blow-to-sanchez-s-government"
+        }
+      ]
+    },
+    "es-general-2026#context1": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (France 24, South China Morning Post). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "France 24: Spain PM calls early election after housing crisis defeat (Oct. 5, 2026)",
+          "url": "https://www.france24.com/en/live-news/20261005-spain-pm-calls-early-election-after-housing-crisis-defeat"
+        },
+        {
+          "title": "South China Morning Post: Spain's prime minister calls early election as housing becomes a national flashpoint (Oct. 2026)",
+          "url": "https://scmp.com/news/world/europe/article/3369786/spains-prime-minister-calls-early-election-housing-becomes-national-flashpoint"
+        }
+      ]
+    },
+    "es-general-2026#context2": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Legal Today, El Derecho). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Legal Today: El BOE publica el real decreto de disolución de las Cortes y la convocatoria electoral para el 29 de noviembre (Oct. 6, 2026)",
+          "url": "https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/el-boe-publica-el-real-decreto-de-disolucion-de-las-cortes-y-la-convocatoria-electoral-para-el-29-de-noviembre-2026-10-06/"
+        },
+        {
+          "title": "El Derecho: El BOE publica la disolución de las Cortes tras la convocatoria de elecciones generales el 29 de noviembre (Oct. 6, 2026)",
+          "url": "https://elderecho.com/el-boe-publica-la-disolucion-de-las-cortes-tras-la-convocatoria-de-elecciones-generales-el-29-de-noviembre"
+        }
+      ]
+    },
+    "es-general-2026#context3": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Infobae, Euronews). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Infobae: Así ha quedado el Senado: el PP consigue mayoría absoluta (Nov. 29, 2026)",
+          "url": "https://www.infobae.com/espana/2026/11/29/asi-ha-quedado-el-senado-el-pp-consigue-mayoria-absoluta-con-la-coalicion-de-psoe-y-frente-amplio-en-segundo-lugar/"
+        },
+        {
+          "title": "Euronews: Spain's Popular Party wins election, secures majority with far-right Vox (Nov. 29, 2026)",
+          "url": "https://www.euronews.com/2026/11/29/spains-popular-party-wins-election-secures-majority-with-far-right-vox"
+        }
+      ]
+    },
+    "es-general-2026#context4": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Al Jazeera, France 24). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Al Jazeera: Spain swings to the right, handing Vox kingmaker role (Nov. 30, 2026)",
+          "url": "https://www.aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power"
+        },
+        {
+          "title": "France 24: Sanchez concedes as Spain's right-wing parties win majority of seats (Nov. 29, 2026)",
+          "url": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez"
+        }
+      ]
+    },
+    "es-general-2026#context5": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Infobae, Al Jazeera). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Infobae: Pedro Sánchez dimite tras la derrota electoral del 29-N (Nov. 30, 2026)",
+          "url": "https://www.infobae.com/espana/2026/11/30/pedro-sanchez-dimite-deja-su-cargo-como-secretario-general-del-psoe-tras-la-derrota-electoral-del-29n/"
+        },
+        {
+          "title": "Al Jazeera: Spanish PM Sanchez concedes defeat as right-wing parties win election (Nov. 29, 2026)",
+          "url": "https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority"
+        }
+      ]
+    },
+    "es-general-2026#context6": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Infobae, France 24). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Infobae: Abascal habla con Feijóo y espera negociar pronto el gobierno, sin descartar fórmulas (Nov. 30, 2026)",
+          "url": "https://www.infobae.com/espana/agencias/2026/11/30/abascal-habla-con-feijoo-y-espera-negociar-pronto-el-gobierno-sin-descartar-formulas/"
+        },
+        {
+          "title": "France 24: Spain's conservative leader vows 'stable government' after election win (Dec. 1, 2026)",
+          "url": "https://www.france24.com/en/live-news/20261201-spain-s-conservative-leader-vows-stable-government-after-election-win"
+        }
+      ]
+    },
+    "es-general-2026#context7": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Demócrata). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Demócrata: El PP afianza su mayoría absoluta en el Senado (Nov. 30, 2026)",
+          "url": "https://www.democrata.es/politica/congreso-y-senado/ampliacion-el-pp-revalida-la-mayoria-absoluta-en-el-senado-y-la-izquierda-suma-91-escanos/"
+        }
+      ]
+    },
+    "es-general-2026#context8": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Demócrata, Ara). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Demócrata: Quedan en el aire las leyes sobre deepfakes con IA y el registro estatal de medios por el adelanto electoral (Oct. 2026)",
+          "url": "https://www.democrata.es/economia/quedan-en-el-aire-las-leyes-sobre-deepfakes-con-ia-y-el-registro-estatal-de-medios-por-el-adelanto-electoral/"
+        },
+        {
+          "title": "Ara: Todo lo que descarrila en el Congreso por las elecciones al Estado (Oct. 2026)",
+          "url": "https://es.ara.cat/politica/descarrila-congreso-elecciones_1_5870195.html"
+        }
+      ]
+    },
+    "es-general-2026#candidates": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Demócrata, elDiario.es, Diari de Tarragona). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Demócrata: This is how Sánchez, Feijóo, Abascal and Colau arrived at the four-way debate of the 29N (Nov. 2026)",
+          "url": "https://www.democrata.es/en/general-elections-spain/sanchez-feijoo-abascal-and-colau-arrive-at-the-debate-at-four-with-their-trusted-teams/"
+        },
+        {
+          "title": "elDiario.es: Vox crece hasta los 52 escaños y será clave para gobernar junto al PP (Nov. 29, 2026)",
+          "url": "https://www.eldiario.es/politica/abascal-crece-52-escanos-sera-clave-gobernar-pp_1_13703203.html"
+        },
+        {
+          "title": "Diari de Tarragona: Ada Colau, candidata del Frente Amplio a la Presidencia del Gobierno (Oct. 2026)",
+          "url": "https://www.diaridetarragona.com/catalunya/272983/ada-colau-candidata-frente-amplio-presidencia-gobierno.html"
+        }
+      ]
+    },
+    "result-es-general-2026": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (elDiario.es, Infobae, Público). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "elDiario.es: Resultados elecciones generales 2026 en España (Nov. 30, 2026)",
+          "url": "https://elecciones.eldiario.es/generales/congreso/29-noviembre-2026"
+        },
+        {
+          "title": "Infobae: Las elecciones generales de España, en gráficos (Nov. 30, 2026)",
+          "url": "https://www.infobae.com/espana/2026/11/30/las-elecciones-generales-de-espana-en-graficos-la-victoria-del-pp-el-crecimiento-de-vox-la-caida-del-psoe-y-la-izquerda-la-desaparicion-de-podemos/"
+        },
+        {
+          "title": "Público: El reparto de escaños apenas varió desde que el recuento estaba en el 32% hasta el final (Nov. 30, 2026)",
+          "url": "https://www.publico.es/politica/reparto-escanos-apenas-vario-recuento-32-final.html"
+        }
+      ]
+    },
+    "cr-es-gen-sanchez-1": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Demócrata). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Demócrata: Centros de datos e inteligencia artificial: qué proponen PSOE, PP, Frente Amplio y Vox (Nov. 2026)",
+          "url": "https://www.democrata.es/politicas/centros-datos-inteligencia-artificial-proponen-psoe-pp-frente-amplio-vox/"
+        }
+      ]
+    },
+    "cr-es-gen-sanchez-2": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Demócrata). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Demócrata: Centros de datos e inteligencia artificial: qué proponen PSOE, PP, Frente Amplio y Vox (Nov. 2026)",
+          "url": "https://www.democrata.es/politicas/centros-datos-inteligencia-artificial-proponen-psoe-pp-frente-amplio-vox/"
+        }
+      ]
+    },
+    "cr-es-gen-sanchez-3": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (DatacenterDynamics, The Olive Press). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "DatacenterDynamics: Pedro Sánchez reclama una regulación proactiva para los data centers (Sept. 2026)",
+          "url": "https://www.datacenterdynamics.com/es/noticias/pedro-s%C3%A1nchez-reclama-una-regulaci%C3%B3n-proactiva-para-los-data-centers/"
+        },
+        {
+          "title": "The Olive Press: Sánchez calls for tighter regulation on data centres (Sept. 18, 2026)",
+          "url": "https://www.theolivepress.es/spain-news/2026/09/18/sanchez-calls-for-tighter-regulation-on-data-centres/"
+        }
+      ]
+    },
+    "cr-es-gen-sanchez-4": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Ara, La República). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Ara: Sánchez presenta su plan para la IA: \"Sin el control humano es una estupidez\" (Sept. 21, 2026)",
+          "url": "https://es.ara.cat/economia/tecnologia/sanchez-presenta-plan-ia-control-humano-estupidez_1_5856251.html"
+        },
+        {
+          "title": "La República: Presidente español Pedro Sánchez dice que el sector de la IA no puede autorregularse (Sept. 2026)",
+          "url": "https://www.larepublica.co/globoeconomia/presidente-espanol-pedro-sanchez-dice-que-el-sector-de-la-ia-no-puede-autorregularse-4486701"
+        }
+      ]
+    },
+    "cr-es-gen-sanchez-5": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Demócrata). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Demócrata: Sánchez y Macron reclaman blindar a la infancia ante la IA para evitar una jungla sin ley (Sept. 2026)",
+          "url": "https://www.democrata.es/internacional/sanchez-y-macron-reclaman-blindar-a-la-infancia-ante-la-ia-para-evitar-una-jungla-sin-ley/"
+        }
+      ]
+    },
+    "cr-es-gen-sanchez-6": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Demócrata). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Demócrata: Colau backs Begoña Gómez in the face of 'unacceptable harassment' and urges Feijóo to stop demeaning with AI in the campaign (Oct. 2026)",
+          "url": "https://www.democrata.es/en/politics/colau-backs-begona-gomez-in-the-face-of-unacceptable-harassment-and-urges-feijoo-to-stop-demeaning-with-ai-in-the-campaign/"
+        }
+      ]
+    },
+    "cr-es-gen-feijoo-1": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (iAgua, Energía Estratégica). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "iAgua: El agua en las urnas · Elecciones generales del 29N (updated Nov. 16, 2026)",
+          "url": "https://www.iagua.es/landing/el-agua-en-las-urnas-29n/libro"
+        },
+        {
+          "title": "Energía Estratégica: El Partido Popular mueve fichas en energía de cara a las elecciones españolas: cuáles son sus principales propuestas (Nov. 2026)",
+          "url": "https://www.energiaestrategica.com/es/notes/el-partido-popular-mueve-fichas-en-energia-de-cara-a-las-elecciones-espanolas-cuales-son-sus-principales-propuestas"
+        }
+      ]
+    },
+    "cr-es-gen-feijoo-2": {
+      "result": "not-checked",
+      "checkedOn": "2026-12-01",
+      "note": "Only the cited source was found by web search on 2026-12-01; this claim has not yet been checked against other reports.",
+      "sources": []
+    },
+    "cr-es-gen-feijoo-3": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Demócrata). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Demócrata: Data centers and artificial intelligence: what PSOE, PP, Frente Amplio and Vox propose (Nov. 2026)",
+          "url": "https://www.democrata.es/en/policies/data-centers-and-artificial-intelligence-what-psoe-pp-frente-amplio-and-vox-propose/"
+        }
+      ]
+    },
+    "cr-es-gen-feijoo-4": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (RTVC, Diari de Tarragona). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "RTVC: Begoña Gómez denuncia al PP por utilizar su imagen en un vídeo creado con inteligencia artificial (Oct. 28, 2026)",
+          "url": "https://rtvc.es/begona-gomez-denuncia-pp-28-octubre-2026/"
+        },
+        {
+          "title": "Diari de Tarragona: Begoña Gómez denuncia al PP por utilizar su imagen en un vídeo creado con IA (Oct. 2026)",
+          "url": "https://www.diaridetarragona.com/espana/274238/begona-gomez-denuncia-pp-utilizar-imagen-video-creado-ia.html"
+        }
+      ]
+    },
+    "cr-es-gen-abascal-1": {
+      "result": "not-checked",
+      "checkedOn": "2026-12-01",
+      "note": "Only the cited source was found by web search on 2026-12-01; this claim has not yet been checked against other reports.",
+      "sources": []
+    },
+    "cr-es-gen-colau-1": {
+      "result": "not-checked",
+      "checkedOn": "2026-12-01",
+      "note": "Only the cited source was found by web search on 2026-12-01; this claim has not yet been checked against other reports.",
+      "sources": []
+    },
+    "cr-es-gen-colau-2": {
+      "result": "not-checked",
+      "checkedOn": "2026-12-01",
+      "note": "Only the cited source was found by web search on 2026-12-01; this claim has not yet been checked against other reports.",
+      "sources": []
+    },
+    "cr-es-gen-colau-3": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Demócrata). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Demócrata: Data centers and artificial intelligence: what PSOE, PP, Frente Amplio and Vox propose (Nov. 2026)",
+          "url": "https://www.democrata.es/en/policies/data-centers-and-artificial-intelligence-what-psoe-pp-frente-amplio-and-vox-propose/"
+        }
+      ]
+    },
+    "cr-es-gen-colau-4": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Vozpópuli). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Vozpópuli: Sánchez anuncia que Begoña Gómez ha denunciado al PP por la suplantación de su imagen con IA (Oct. 2026)",
+          "url": "https://www.vozpopuli.com/espana/politica/sanchez-anuncia-que-begona-gomez-ha-denunciado-al-pp-por-la-suplantacion-de-su-imagen-con-ia.html"
+        }
+      ]
+    },
+    "cr-es-gen-colau-5": {
+      "result": "not-checked",
+      "checkedOn": "2026-12-01",
+      "note": "Only the cited source was found by web search on 2026-12-01; this claim has not yet been checked against other reports.",
+      "sources": []
+    },
+    "vp-es-centro-de-investigaciones-so-issue-1": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Infobae (Europa Press), Demócrata, elDiario.es). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Infobae (Europa Press): La preocupación por la vivienda marca nuevo récord y crece la que generan la economía y la calidad del empleo (Nov. 23, 2026)",
+          "url": "https://www.infobae.com/espana/agencias/2026/11/23/la-preocupacion-por-la-vivienda-marca-nuevo-record-y-crece-la-que-generan-la-economia-y-la-calidad-del-empleo/"
+        },
+        {
+          "title": "Demócrata: El CIS dispara la alarma por vivienda, economía y empleo (Nov. 23, 2026)",
+          "url": "https://www.democrata.es/politica/la-inquietud-por-la-vivienda-bate-record-y-se-disparan-las-preocupaciones-por-economia-y-calidad-del-empleo/"
+        },
+        {
+          "title": "elDiario.es: El último CIS antes de las elecciones da al PSOE una ventaja de casi diez puntos sobre el PP (Nov. 23, 2026)",
+          "url": "https://www.eldiario.es/politica/ultimo-cis-elecciones-da-psoe-ventaja-diez-puntos-pp-vox-no-suma-mayoria-absoluta_1_13685466.html"
+        }
+      ]
+    },
+    "vp-es-centro-de-investigaciones-so-ai-qu-2": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (CIS, El Debate). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "CIS: Ficha técnica, estudio 3495",
+          "url": "https://www.cis.es/documents/20117/13445501/FT3495.pdf"
+        },
+        {
+          "title": "El Debate: Los españoles desconfían de la inteligencia artificial, según la última encuesta del CIS (Mar. 21, 2025)",
+          "url": "https://www.eldebate.com/sociedad/20250321/espanoles-desconfian-inteligencia-artificial-segun-ultima-encuesta-cis_281054.html"
+        }
+      ]
+    },
+    "vp-es-fundación--la-caixa---red-es-ai-qu-3": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Ara, Ara (English)). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Ara: El 77% de los ciudadanos reclaman regular la inteligencia artificial (May 2026)",
+          "url": "https://es.ara.cat/economia/tecnologia/77-ciudadanos-reclaman-regular-inteligencia-artificial_1_5735952.html"
+        },
+        {
+          "title": "Ara (English): 77% of citizens demand more regulation of artificial intelligence (May 2026)",
+          "url": "https://en.ara.cat/economy/77-of-citizens-demand-more-regulation-of-artificial-intelligence_1_5735950.html"
+        }
+      ]
+    },
+    "vp-es-fundación-bbva--fieldwork-by-ai-qu-4": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Fundación BBVA). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Fundación BBVA: Estudio sobre actitudes hacia la inteligencia artificial en España (July 2026)",
+          "url": "https://www.fbbva.es/wp-content/uploads/2026/07/DE_2026_estudio-actitudes-hacia-ia-espana_web.pdf"
+        }
+      ]
+    },
+    "vp-es-savanta-ai-qu-5": {
+      "result": "not-checked",
+      "checkedOn": "2026-12-01",
+      "note": "Only the cited source was found by web search on 2026-12-01; this poll has not yet been checked against other reports.",
+      "sources": []
+    },
+    "es-2024-ai-strategy": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (La Moncloa). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "La Moncloa: Estrategia IA 2024 (Consejo de Ministros, May 14, 2024)",
+          "url": "https://lamoncloa.gob.es/consejodeministros/resumenes/Documents/2024/140524-%20Estrategia%20IA%202024.pdf"
+        }
+      ]
+    },
+    "es-2025-alia-models": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (El Independiente). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "El Independiente: Sánchez anuncia que el 'ChatGPT español' está listo (Jan. 20, 2025)",
+          "url": "https://www.elindependiente.com/futuro/inteligencia-artificial/2025/01/20/sanchez-anuncia-chatgpt-espanol-esta-listo/amp/"
+        }
+      ]
+    },
+    "es-2025-ai-law": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Mobile World Live, Mobile World Live, Pérez-Llorca). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Mobile World Live: El Gobierno español aprueba la ley de IA con multas de hasta 35 millones (May 2026)",
+          "url": "https://www.mobileworldlive.com/spanish/el-gobierno-espanol-aprueba-la-ley-de-ia-con-multas-de-hasta-35-millones/"
+        },
+        {
+          "title": "Mobile World Live: Las elecciones españolas del 29-N dejan en el cajón las leyes de IA, menores y deepfakes (Oct. 2026)",
+          "url": "https://www.mobileworldlive.com/spanish/las-elecciones-espanolas-del-29-n-dejan-en-el-cajon-las-leyes-de-ia-menores-y-deepfakes/"
+        },
+        {
+          "title": "Pérez-Llorca: Efectos de la disolución de las Cortes sobre la legislación en el sector audiovisual (Oct. 2026)",
+          "url": "https://www.perezllorca.com/wp-content/uploads/2026/10/Tech-Law-Nota-Juridica-Efectos-de-la-disolucion-de-las-Cortes-sobre-la-legislacion-en-el-sector-audiovisual-2.pdf"
+        }
+      ]
+    },
+    "es-2026-honor-deepfakes-law": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (El Español, Mobile World Live). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "El Español: El Gobierno aprueba el proyecto de ley del honor para reforzar la protección de la imagen frente a intromisiones con IA (Jul. 7, 2026)",
+          "url": "https://www.elespanol.com/espana/tribunales/20260707/gobierno-aprueba-proyecto-ley-honor-reforzar-proteccion-imagen-frente-intromisiones-ia/1003744312158_0.html"
+        },
+        {
+          "title": "Mobile World Live: Las elecciones españolas del 29-N dejan en el cajón las leyes de IA, menores y deepfakes (Oct. 2026)",
+          "url": "https://www.mobileworldlive.com/spanish/las-elecciones-espanolas-del-29-n-dejan-en-el-cajon-las-leyes-de-ia-menores-y-deepfakes/"
+        }
+      ]
+    },
+    "es-2025-minors-digital-law": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Mobile World Live). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Mobile World Live: Las elecciones españolas del 29-N dejan en el cajón las leyes de IA, menores y deepfakes (Oct. 2026)",
+          "url": "https://www.mobileworldlive.com/spanish/las-elecciones-espanolas-del-29-n-dejan-en-el-cajon-las-leyes-de-ia-menores-y-deepfakes/"
+        }
+      ]
+    },
+    "es-2026-rdl-7-grid-access": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Fieldfisher, HSF Kramer). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Fieldfisher: El Real Decreto-Ley 7/2026: avance sobre el nuevo paquete regulatorio para las energías renovables (Mar. 2026)",
+          "url": "https://www.fieldfisher.com/es-es/locations/espana/actualidad/nuevo-paquete-regulatorio-energias-renovables"
+        },
+        {
+          "title": "HSF Kramer: Medidas energéticas del Real Decreto-ley 7/2026 de respuesta a la crisis de Oriente Medio (Apr. 2026)",
+          "url": "https://www.hsfkramer.com/notes/madrid/2026-posts/ebulletin-medidas-energeticas-realdecretoley-7-2026-respuesta-crisis-oriente-medio-abril-2026"
+        }
+      ]
+    },
+    "es-2026-data-center-royal-decree": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Cuatrecasas, Ara, DatacenterDynamics). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Cuatrecasas: Centros de datos: claves del Proyecto de Real Decreto (Sept. 2026)",
+          "url": "https://www.cuatrecasas.com/es/global/publico/art/centros-datos-proyecto-real-decreto"
+        },
+        {
+          "title": "Ara: El decreto de los centros de datos diluye las exigencias para gigafactorías de IA como la de Móra la Nova (Oct. 2026)",
+          "url": "https://es.ara.cat/economia/decreto-centros-datos-diluye-exigencias-gigafactorias-ia-mora-nova_1_5891917.html"
+        },
+        {
+          "title": "DatacenterDynamics: El decreto de data centers afronta una carrera antes del 29N (Oct. 2026)",
+          "url": "https://www.datacenterdynamics.com/es/noticias/el-decreto-de-data-centers-afronta-una-carrera-antes-del-29n/"
+        }
+      ]
+    },
+    "es-2026-ai-gigafactory": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (elDiario.es, Merca2). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "elDiario.es: El Gobierno invierte 719 millones en la gigafactoría de IA que se reparten Catalunya y Madrid (Jun. 2026)",
+          "url": "https://www.eldiario.es/tecnologia/gobierno-invierte-719-millones-gigafactoria-ia-reparten-catalunya-madrid_1_13307959.html"
+        },
+        {
+          "title": "Merca2: El Gobierno autoriza 719 millones de euros para la gigafactoría de IA en España (Jun. 17, 2026)",
+          "url": "https://www.merca2.es/2026/06/17/gigafactoria-ia-espana-719-millones-2399338/"
+        }
+      ]
+    },
+    "es-2026-ai-business-funds": {
+      "result": "not-checked",
+      "checkedOn": "2026-12-01",
+      "note": "Only the cited source was found by web search on 2026-12-01; this bill has not yet been checked against other reports.",
+      "sources": []
+    },
+    "es-2026-ia360-plan": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (RTVC, Ara). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "RTVC: El Gobierno impulsará un 'acuerdo de país' para la IA y traza una hoja de ruta a 12 meses (Sept. 21, 2026)",
+          "url": "https://rtvc.es/el-gobierno-impulsara-un-acuerdo-de-pais-para-la-ia-21-septiembre-2026/"
+        },
+        {
+          "title": "Ara: Sánchez presenta su plan para la IA: \"Sin el control humano es una estupidez\" (Sept. 21, 2026)",
+          "url": "https://es.ara.cat/economia/tecnologia/sanchez-presenta-plan-ia-control-humano-estupidez_1_5856251.html"
+        }
+      ]
+    },
+    "it-general-2027#context0": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Pagella Politica, Il Foglio (English)). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Pagella Politica: Non è ancora chiaro quando si voterà alle prossime elezioni politiche (2026)",
+          "url": "https://pagellapolitica.it/articoli/data-incerta-elezioni-politiche-2027"
+        },
+        {
+          "title": "Il Foglio (English): So when is the vote? (2026-09-08)",
+          "url": "https://www.ilfoglio.it/en/politics/2026/09/08/news/so-when-is-the-vote--406901"
+        }
+      ]
+    },
+    "it-general-2027#context1": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Euronews, Pagella Politica, Avvenire). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Euronews: Italy approves Meloni's electoral reform in confidence vote ahead of 2027 election (2026-10-08)",
+          "url": "https://www.euronews.com/2026/10/08/italy-approves-melonis-electoral-reform-in-confidence-vote-ahead-of-2027-election"
+        },
+        {
+          "title": "Pagella Politica: [explainer on the approved 'Stabilicum' electoral law] (2026)",
+          "url": "https://pagellapolitica.it/articoli/approvata-legge-elettorale-stabilicum-cosa-prevede"
+        },
+        {
+          "title": "Avvenire: Mattarella ha promulgato la legge elettorale. Ora tocca alla Consulta (2026-10)",
+          "url": "https://www.avvenire.it/politica/mattarella-ha-promulgato-la-legge-elettorale-ora-tocca-alla-consulta-due-i-punti-sotto-esame_114120"
+        }
+      ]
+    },
+    "it-general-2027#context2": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Reuters (via AOL), LavoriPubblici.it). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Reuters (via AOL): Italy enacts AI law covering privacy, oversight and child access (2025-09)",
+          "url": "https://www.aol.com/articles/italy-enacts-ai-law-covering-174524818.html"
+        },
+        {
+          "title": "LavoriPubblici.it: Intelligenza artificiale, pubblicata in Gazzetta Ufficiale la Legge sull'AI (2025-09)",
+          "url": "https://www.lavoripubblici.it/news/intelligenza-artificiale-pubblicata-gazzetta-ufficiale-legge-ai-132-2025-36444"
+        }
+      ]
+    },
+    "it-general-2027#context3": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Il Post, Microsoft News Centre Italia, Il Post). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Il Post: In Italia ci sono già 200 data center, e altre decine ne arriveranno (2026-07-05)",
+          "url": "https://www.ilpost.it/2026/07/05/data-center-espansione-italia/"
+        },
+        {
+          "title": "Microsoft News Centre Italia: Microsoft invests EUR 4.3B to boost AI infrastructure and cloud capacity in Italy (2024-10-02)",
+          "url": "https://news.microsoft.com/it-it/2024/10/02/microsoft-invests-e4-3b-to-boost-ai-infrastructure-and-cloud-capacity-in-italy/"
+        },
+        {
+          "title": "Il Post: [article on the Stop Data Center movement in Italy] (2026-10-18)",
+          "url": "https://www.ilpost.it/2026/10/18/movimento-stop-data-center-italia/"
+        }
+      ]
+    },
+    "it-general-2027#candidates": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Il Post, ANSA, Open). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Il Post: Il Movimento 5 Stelle è entrato a far parte del gruppo della Sinistra al Parlamento Europeo (2024-07-04)",
+          "url": "https://www.ilpost.it/2024/07/04/movimento-cinque-stelle-sinistra-gruppo-parlamento-europeo/"
+        },
+        {
+          "title": "ANSA: League joining Patriots group in EU, says Salvini (2024-07-08)",
+          "url": "https://ansa.it/english/news/politics/2024/07/08/league-joining-patriots-group-in-eu-says-salvini_e0bd9bd6-fe79-496d-8b9c-5731cc82539f.html"
+        },
+        {
+          "title": "Open: Il flop dell'ex Terzo polo alle Europee, batosta per Renzi e Calenda (2024-06-10)",
+          "url": "https://www.open.online/2024/06/10/europee-2024-flop-ex-terzo-polo-renzi-calenda-risultati"
+        }
+      ]
+    },
+    "cr-it-gen-meloni-1": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (AGI, Il Foglio). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "AGI: Intelligenza artificiale, Meloni: un miliardo di investimenti (2024-03-12)",
+          "url": "https://www.agi.it/politica/news/2024-03-12/intelligenza-artificiale-meloni-un-miliardo-investimenti-25675292/"
+        },
+        {
+          "title": "Il Foglio: Meloni annuncia una nuova legge e un miliardo di euro per l'intelligenza artificiale (2024-03-12)",
+          "url": "https://www.ilfoglio.it/tecnologia/2024/03/12/news/meloni-annuncia-una-nuova-legge-e-un-miliardo-di-euro-per-lintelligenza-artificiale--94257"
+        }
+      ]
+    },
+    "cr-it-gen-meloni-2": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Forbes Italia, Reuters (via AOL)). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Forbes Italia: Italia, approvata la prima legge nazionale sull'intelligenza artificiale (2025-09-18)",
+          "url": "https://forbes.it/2025/09/18/italia-approvata-la-prima-legge-nazionale-sullintelligenza-artificiale/"
+        },
+        {
+          "title": "Reuters (via AOL): Italy enacts AI law covering privacy, oversight and child access (2025-09)",
+          "url": "https://www.aol.com/articles/italy-enacts-ai-law-covering-174524818.html"
+        }
+      ]
+    },
+    "cr-it-gen-meloni-3": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Agenda Digitale, Greenberg Traurig). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Agenda Digitale: Data center, il decreto bollette semplifica ma non chiude il nodo regole (2026)",
+          "url": "https://www.agendadigitale.eu/infrastrutture/data-center/data-center-il-decreto-bollette-semplifica-ma-non-chiude-il-nodo-regole/"
+        },
+        {
+          "title": "Greenberg Traurig: Italy introduces a unified authorization procedure for data centers under new energy decree (2026-03)",
+          "url": "https://www.gtlaw.com/en/insights/2026/3/italy-introduces-a-unified-authorization-procedure-for-data-centers-under-new-energy-decree"
+        }
+      ]
+    },
+    "cr-it-gen-schlein-1": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (AGI, laRegione). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "AGI: IA, potere e politica - Parisi (2026-06-09)",
+          "url": "https://www.agi.it/scienza/news/2026-06-09/ia-potere-politica-parisi-37463823/"
+        },
+        {
+          "title": "laRegione: Intelligenza artificiale, Schlein e la risposta a Usa e Cina (2026-06-14)",
+          "url": "https://www.laregione.ch/rubriche/tecnologia/1932260/intelligenza-schlein-risposta-ia-cina"
+        }
+      ]
+    },
+    "cr-it-gen-schlein-2": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Il Foglio). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Il Foglio: Meloni dice sì al patto sull'AI con Schlein (2026-07-23)",
+          "url": "https://www.ilfoglio.it/politica/2026/07/23/news/meloni-dice-si-al-patto-sullai-di-schlein--403023"
+        }
+      ]
+    },
+    "cr-it-gen-schlein-3": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Corriere Comunicazioni, Pagella Politica). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Corriere Comunicazioni: [report on Chamber approval of the data-centre delegation bill] (2026-02)",
+          "url": "https://www.corrierecomunicazioni.it/?p=338107"
+        },
+        {
+          "title": "Pagella Politica: L'Italia non ha ancora una strategia sui data center (2026)",
+          "url": "https://pagellapolitica.it/articoli/italia-manca-strategia-data-center"
+        }
+      ]
+    },
+    "cr-it-gen-conte-1": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Camera dei deputati, Pagella Politica). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Camera dei deputati: Dossier - Delega al Governo ... centri di elaborazione dati (2026-02-03)",
+          "url": "https://temi.camera.it/leg19/dossier/OCD18-22702/delega-al-governo-l-organizzazione-realizzazione-lo-sviluppo-e-potenziamento-centri-elaborazione-dati.html"
+        },
+        {
+          "title": "Pagella Politica: L'Italia non ha ancora una strategia sui data center (2026)",
+          "url": "https://pagellapolitica.it/articoli/italia-manca-strategia-data-center"
+        }
+      ]
+    },
+    "cr-it-gen-conte-2": {
+      "result": "not-checked",
+      "checkedOn": "2026-12-01",
+      "note": "Only the cited source was found by web search on 2026-12-01; this claim has not yet been checked against other reports.",
+      "sources": []
+    },
+    "cr-it-gen-tajani-1": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Euronews, Ministero degli Esteri). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Euronews: Tajani interviene all'Assemblea generale dell'Onu (2026-09-24)",
+          "url": "https://it.euronews.com/2026/09/24/tajani-interviene-allassemblea-generale-dellonu-le-nazioni-unite-devono-ritrovare-la-capac"
+        },
+        {
+          "title": "Ministero degli Esteri: Tajani interviene oggi all'Assemblea generale dell'Onu a New York (2026-09)",
+          "url": "https://www.esteri.it/en/sala_stampa/archivionotizie/comunicati/2026/09/tajani-interviene-oggi-allassemblea-generale-dellonu-a-new-york/"
+        }
+      ]
+    },
+    "cr-it-gen-tajani-2": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Open, Agenzia Nova). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Open: [report on Pichetto Fratin, nuclear power and energy demand] (2026-07-13)",
+          "url": "https://www.open.online/2026/07/13/nucleare-pichetto-fratin-domanda-energia/"
+        },
+        {
+          "title": "Agenzia Nova: Pichetto, per decarbonizzare servono più rinnovabili e nucleare sostenibile (2026-07)",
+          "url": "https://www.agenzianova.com/news/pichetto-per-decarbonizzare-servono-piu-rinnovabili-e-nucleare-sostenibile/"
+        }
+      ]
+    },
+    "cr-it-gen-salvini-1": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Sky TG24, AGI, Open). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Sky TG24: Accordo tra i partiti italiani per non usare i deepfake contro gli avversari (2025-12-18)",
+          "url": "https://tg24.sky.it/politica/2025/12/18/accordo-partiti-deepfake"
+        },
+        {
+          "title": "AGI: Deepfake e politica, l'appello (2025-12-19)",
+          "url": "https://www.agi.it/politica/news/2025-12-19/deepfake-politica-appello-34702169/"
+        },
+        {
+          "title": "Open: Deepfake, appello firmato dai partiti politici, no della Lega (2025-12-18)",
+          "url": "https://www.open.online/2025/12/18/deepfake-appello-firmato-partiti-politici-no-lega-viktor-orban-ungheria-video-falsi/"
+        }
+      ]
+    },
+    "cr-it-gen-salvini-2": {
+      "result": "not-checked",
+      "checkedOn": "2026-12-01",
+      "note": "Only the cited source was found by web search on 2026-12-01; this claim has not yet been checked against other reports.",
+      "sources": []
+    },
+    "cr-it-gen-salvini-3": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Il Sole 24 Ore (English), Pagella Politica). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Il Sole 24 Ore (English): Data centre, view to first green light from Chamber (Parlamento 24)",
+          "url": "https://en.ilsole24ore.com/art/data-centre-view-first-green-light-chamber-AIEkYnGB"
+        },
+        {
+          "title": "Pagella Politica: I data center stanno diventando un problema per i partiti (2026)",
+          "url": "https://pagellapolitica.it/articoli/data-center-problema-partiti"
+        }
+      ]
+    },
+    "cr-it-gen-calenda-1": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Corriere Comunicazioni, Pagella Politica). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Corriere Comunicazioni: Data center, le norme della pdl confluiscono nel decreto Energia. Pastorella: un quadro caotico",
+          "url": "https://www.corrierecomunicazioni.it/digital-economy/data-center-le-norme-della-pdl-confluiscono-nel-decreto-energia-pastorella-un-quadro-caotico/"
+        },
+        {
+          "title": "Pagella Politica: I data center stanno diventando un problema per i partiti (2026)",
+          "url": "https://pagellapolitica.it/articoli/data-center-problema-partiti"
+        }
+      ]
+    },
+    "vp-it-swg-issue-1": {
+      "result": "not-checked",
+      "checkedOn": "2026-12-01",
+      "note": "Only the cited source was found by web search on 2026-12-01; this poll has not yet been checked against other reports.",
+      "sources": []
+    },
+    "vp-it-ipsos-ai-qu-3": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Sky TG24, L'Adige). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Sky TG24: Lavoro, il 42% degli italiani afferma di sentirsi sostituibile dalle macchine e dall'AI (2026-04-30)",
+          "url": "https://tg24.sky.it/lavoro/2026/04/30/lavoro-italiani-ai"
+        },
+        {
+          "title": "L'Adige: Lavoratori preoccupati per l'IA, 4 su 10 temono di essere sostituiti (2026-04)",
+          "url": "https://www.ladige.it/attualita/lavoratori-preoccupati-per-lia-4-su-10-temono-di-essere-sostituiti-wcm0csa4"
+        }
+      ]
+    },
+    "vp-it-ipsos-ai-qu-4": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Intesa Sanpaolo, Ipsos). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Intesa Sanpaolo: Intelligenza artificiale, i pro e contro tra entusiasmo e preoccupazione (2026)",
+          "url": "https://group.intesasanpaolo.com/it/research/consumi-indagini-di-mercato/scenario/2026/Intelligenza-artificiale-pro-e-contro"
+        },
+        {
+          "title": "Ipsos: Global Attitudes on AI 2026 - The Wonder vs. Worry Divide Deepens (2026)",
+          "url": "https://www.ipsos.com/en/global-attitudes-ai-2026-wonder-vs-worry-divide-deepens"
+        }
+      ]
+    },
+    "it-2025-legge-132": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Senato della Repubblica, L'Espresso, Reuters (via AOL)). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Senato della Repubblica: Archivio delle notizie [AI bill]",
+          "url": "https://www.senato.it/attualita/archivio-notizie?nid=85700"
+        },
+        {
+          "title": "L'Espresso: [Chamber approves the Italian AI law] (2025-06-25)",
+          "url": "https://lespresso.it/c/innovazione/2025/6/25/legge-italiana-intelligenza-artificiale-approvazione-camera/55196"
+        },
+        {
+          "title": "Reuters (via AOL): Italy enacts AI law covering privacy, oversight and child access (2025-09)",
+          "url": "https://www.aol.com/articles/italy-enacts-ai-law-covering-174524818.html"
+        }
+      ]
+    },
+    "it-2026-dlgs-160": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Euronews, DirittoBancario, ItaliaOggi). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Euronews: Intelligenza artificiale, l'Italia approva le nuove regole nazionali (2026-06-11)",
+          "url": "https://it.euronews.com/2026/06/11/intelligenza-artificiale-litalia-approva-le-nuove-regole-nazionali"
+        },
+        {
+          "title": "DirittoBancario: Intelligenza artificiale, il Governo approva i decreti attuativi (2026-08-05)",
+          "url": "https://www.dirittobancario.it/art/intelligenza-artificiale-il-governo-approva-i-decreti-attuativi/"
+        },
+        {
+          "title": "ItaliaOggi: Intelligenza artificiale, risarcimenti più facili (2026-09)",
+          "url": "https://www.italiaoggi.it/diritto-e-fisco/giustizia/intelligenza-artificiale-risarcimenti-piu-facili-j099od09"
+        }
+      ]
+    },
+    "it-2026-dlgs-179": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Agenda Digitale, FiscoeTasse). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Agenda Digitale: AI Act, l'Italia avvia i controlli - cosa rischiano le imprese (2026-10)",
+          "url": "https://www.agendadigitale.eu/sicurezza/ai-act-litalia-avvia-i-controlli-cosa-rischiano-le-imprese/"
+        },
+        {
+          "title": "FiscoeTasse: D.Lgs. 179/2026 (PDF)",
+          "url": "https://www.fiscoetasse.com/files/22519/dlsg-179-ai.pdf"
+        }
+      ]
+    },
+    "it-2026-dl-21-data-center": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Andersen, Agenda Digitale, Greenberg Traurig). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Andersen: Approfondimento Decreto bollette (2026-04, PDF)",
+          "url": "https://it.andersen.com/wp-content/uploads/2026/04/Andersen-in-Italy_Approfondimento_Decreto-bollette.pdf"
+        },
+        {
+          "title": "Agenda Digitale: Data center, il decreto bollette semplifica ma non chiude il nodo regole (2026)",
+          "url": "https://www.agendadigitale.eu/infrastrutture/data-center/data-center-il-decreto-bollette-semplifica-ma-non-chiude-il-nodo-regole/"
+        },
+        {
+          "title": "Greenberg Traurig: Italy introduces a unified authorization procedure for data centers under new energy decree (2026-03)",
+          "url": "https://www.gtlaw.com/en/insights/2026/3/italy-introduces-a-unified-authorization-procedure-for-data-centers-under-new-energy-decree"
+        }
+      ]
+    },
+    "it-2026-ddl-delega-data-center": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Senato della Repubblica, Corriere Comunicazioni, Pagella Politica). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Senato della Repubblica: Scheda DDL 1821 (PDF)",
+          "url": "https://www.senato.it/leg/19/BGT/Schede/FascicoloSchedeDDL/ebook/59943.pdf"
+        },
+        {
+          "title": "Corriere Comunicazioni: [report on Chamber approval of the data-centre delegation bill] (2026-02)",
+          "url": "https://www.corrierecomunicazioni.it/?p=338107"
+        },
+        {
+          "title": "Pagella Politica: I data center stanno diventando un problema per i partiti (2026)",
+          "url": "https://pagellapolitica.it/articoli/data-center-problema-partiti"
+        }
+      ]
+    },
+    "it-2026-lombardia-lr-11": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Il Giorno, Il Sole 24 Ore (English), Forbes Italia). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Il Giorno: [report: Lombardy is the first region with a data-centre law] (2026)",
+          "url": "https://www.ilgiorno.it/politica/la-lombardia-e-la-prima-74409903"
+        },
+        {
+          "title": "Il Sole 24 Ore (English): Lombardy introduces increased charges of up to 200 per cent for data centre construction in green and agricultural areas (2026)",
+          "url": "https://en.ilsole24ore.com/art/lombardy-introduces-increased-charges-of-up-to-200-per-cent-for-data-centre-construction-in-green-and-agricultural-areas-AI6Jp4ID"
+        },
+        {
+          "title": "Forbes Italia: [data centres, AI and water consumption] (2026-09-03)",
+          "url": "https://forbes.it/2026/09/03/data-center-intelligenza-artificiale-consumi-acqua/"
+        }
+      ]
+    },
+    "it-2024-pd-ddl-autorita-ia": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Corriere Comunicazioni). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Corriere Comunicazioni: Intelligenza artificiale, la proposta del PD: istituire a Genova un'autorità indipendente (2024-10)",
+          "url": "https://www.corrierecomunicazioni.it/digital-economy/intelligenza-artificiale-la-proposta-del-pd-istituire-a-genova-unautorita-indipendente/"
+        }
+      ]
+    },
+    "fi-parliamentary-2027#context0": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (City of Helsinki, Wikipedia). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "City of Helsinki: Eduskuntavaalit 2027 (election day 18.4.2027)",
+          "url": "https://www.hel.fi/fi/paatoksenteko-ja-hallinto/osallistu-ja-vaikuta/osallistu-paatoksentekoon/vaalit-ja-aanestaminen/eduskuntavaalit-2027"
+        },
+        {
+          "title": "Wikipedia: 2027 Finnish parliamentary election (200 seats)",
+          "url": "https://en.wikipedia.org/wiki/2027_Finnish_parliamentary_election"
+        }
+      ]
+    },
+    "fi-parliamentary-2027#context1": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Euronews, Al Jazeera). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Euronews: 5 things we already know about Finland's new right-wing government (June 16, 2023)",
+          "url": "https://www.euronews.com/2023/06/16/5-things-we-already-know-about-finlands-new-right-wing-government"
+        },
+        {
+          "title": "Al Jazeera: Finnish PM-designate to start coalition talks with far right (Apr. 27, 2023)",
+          "url": "https://www.aljazeera.com/news/2023/4/27/finnish-pm-designate-to-start-coalition-talks-with-far-right"
+        }
+      ]
+    },
+    "fi-parliamentary-2027#context2": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Yle, Euronews, City of Espoo). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Yle: Google investment in Kajaani, Muhos, Vaala and Hamina (Sept. 2026)",
+          "url": "https://yle.fi/a/74-20245301"
+        },
+        {
+          "title": "Euronews: Google to invest EUR 13bn in Finnish AI data centres, its biggest European push yet (Sept. 9, 2026)",
+          "url": "https://euronews.com/business/2026/09/09/google-to-invest-13bn-in-finnish-ai-data-centres-its-biggest-european-push-yet"
+        },
+        {
+          "title": "City of Espoo: Using waste heat from a new data center to cover 40% of Espoo's district heating needs",
+          "url": "https://www.espoo.fi/en/articles/using-waste-heat-new-data-center-cover-40-espoos-district-heating-needs"
+        }
+      ]
+    },
+    "fi-parliamentary-2027#context3": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Capacity Global, Reuters via WHBL). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Capacity Global: Finland's opposition calls for data centre permitting system (Sept. 2026)",
+          "url": "https://capacityglobal.com/news/finlands-opposition-calls-for-data-centre-permitting-system/"
+        },
+        {
+          "title": "Reuters via WHBL: Finland risks strained power supply after Google AI deal, opposition warns (Sept. 10, 2026)",
+          "url": "https://whbl.com/2026/09/10/finland-risks-strained-power-supply-after-google-ai-deal-opposition-warns/"
+        }
+      ]
+    },
+    "fi-parliamentary-2027#candidates": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (STT Info (SDP), MTV Uutiset, Kaleva). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "STT Info (SDP): Antti Lindtman jatkaa SDP:n puheenjohtajana (May 2026)",
+          "url": "https://www.sttinfo.fi/tiedote/72056955/antti-lindtman-jatkaa-sdpn-puheenjohtajana?lang=fi"
+        },
+        {
+          "title": "MTV Uutiset: Riikka Purra jatkaa perussuomalaisten puheenjohtajana (June 2025)",
+          "url": "https://www.mtvuutiset.fi/artikkeli/riikka-purra-jatkaa-perussuomalaisten-puheenjohtajana/9174816"
+        },
+        {
+          "title": "Kaleva: Keskustan puheenjohtajana jatkaa odotetusti Antti Kaikkonen (June 2026)",
+          "url": "https://www.kaleva.fi/keskustan-puheenjohtajana-jatkaa-odotetusti-antti/13529431"
+        }
+      ]
+    },
+    "cr-fi-gen-orpo-1": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (City of Turku). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "City of Turku: AI Summit - AI Turuus vai? 2025 (event page)",
+          "url": "https://www.turku.fi/en/ai-summit-ai-turuus-vai-2025-ai-networking-and-inspiration"
+        }
+      ]
+    },
+    "cr-fi-gen-orpo-2": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Verkkouutiset, STT Info (Kokoomuksen eduskuntaryhmä)). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Verkkouutiset: Suomesta halutaan tekoälyn kärkimaa (June 2026)",
+          "url": "https://www.verkkouutiset.fi/a/suomesta-halutaan-tekoalyn-karkimaa/"
+        },
+        {
+          "title": "STT Info (Kokoomuksen eduskuntaryhmä): Kokoomuksen Limnell ja Paasi: tavoitteena tekoälyvastuulaki seuraavaan hallitusohjelmaan (Oct. 17, 2026)",
+          "url": "https://www.sttinfo.fi/tiedote/72419698/kokoomuksen-limnell-ja-paasi-kokoomuksen-tavoitteena-tekoalyvastuulaki-seuraavaan-hallitusohjelmaan-suomesta-tekoalyn-edellakavija?lang=fi"
+        }
+      ]
+    },
+    "cr-fi-gen-orpo-3": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Suomen Yrittäjät, Verkkouutiset). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Suomen Yrittäjät: Kansanedustajilta tukea datakeskusten tiukoille sähköehdoille (2026)",
+          "url": "https://www.yrittajat.fi/uutiset/kansanedustajilta-tukea-datakeskusten-tiukoille-sahkoehdoille-yrittajien-ekonomisti-kritisoi-yritystukia/"
+        },
+        {
+          "title": "Verkkouutiset: Datakeskuksille vaaditaan tiukkoja sähköehtoja, tavoitteena estää hintapiikki (2026)",
+          "url": "https://www.verkkouutiset.fi/a/datakeskuksille-vaaditaan-tiukkoja-sahkoehtoja-tavoitteena-estaa-hintapiikki/"
+        }
+      ]
+    },
+    "cr-fi-gen-lindtman-1": {
+      "result": "not-checked",
+      "checkedOn": "2026-12-01",
+      "note": "Only the cited source was found by web search on 2026-12-01; this claim has not yet been checked against other reports.",
+      "sources": []
+    },
+    "cr-fi-gen-lindtman-2": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Yle). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Yle: Britannia kielsi väärennettyjen alastonkuvien tekemisen – Suomessa vain levittäminen laitonta (2026)",
+          "url": "https://yle.fi/a/74-20216986"
+        }
+      ]
+    },
+    "cr-fi-gen-lindtman-3": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Capacity Global). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Capacity Global: Finland's opposition calls for data centre permitting system (Sept. 2026)",
+          "url": "https://capacityglobal.com/news/finlands-opposition-calls-for-data-centre-permitting-system/"
+        }
+      ]
+    },
+    "cr-fi-gen-purra-1": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Bloomberg Law, Kaleva). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Bloomberg Law: Finland Parliament Considers Bill to Increase Electricity Tax Rate for Data Centers (Oct. 2025)",
+          "url": "https://news.bloomberglaw.com/daily-tax-report/finland-parliament-considers-bill-to-increase-electricity-tax-rate-for-data-centers"
+        },
+        {
+          "title": "Kaleva: Hallitus poistaa datakeskusten sähköverotuen, mutta valmistelee niille heti uutta tukea (2025)",
+          "url": "https://www.kaleva.fi/hallitus-poistaa-datakeskusten-sahkoverotuen-mutta/12354545"
+        }
+      ]
+    },
+    "cr-fi-gen-purra-2": {
+      "result": "not-checked",
+      "checkedOn": "2026-12-01",
+      "note": "Only the cited source was found by web search on 2026-12-01; this claim has not yet been checked against other reports.",
+      "sources": []
+    },
+    "cr-fi-gen-purra-3": {
+      "result": "not-checked",
+      "checkedOn": "2026-12-01",
+      "note": "Only the cited source was found by web search on 2026-12-01; this claim has not yet been checked against other reports.",
+      "sources": []
+    },
+    "cr-fi-gen-kaikkonen-1": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Capacity Global, Reuters via KFGO). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Capacity Global: Finland's opposition calls for data centre permitting system (Sept. 2026)",
+          "url": "https://capacityglobal.com/news/finlands-opposition-calls-for-data-centre-permitting-system/"
+        },
+        {
+          "title": "Reuters via KFGO: Finland opposition warns of power strain (Sept. 2026)",
+          "url": "https://kfgo.com/?p=1350695"
+        }
+      ]
+    },
+    "cr-fi-gen-kaikkonen-2": {
+      "result": "not-checked",
+      "checkedOn": "2026-12-01",
+      "note": "Only the cited source was found by web search on 2026-12-01; this claim has not yet been checked against other reports.",
+      "sources": []
+    },
+    "cr-fi-gen-kaikkonen-3": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Keskusta). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Keskusta: Poliittisen valiokunnan esitys kannanotoksi, puoluevaltuusto kevät 2026 (PDF)",
+          "url": "https://keskusta.fi/wp-content/uploads/2026/04/Poliittisen-valiokunnan-esitys-kannanotoksi-puva-kevat-2026.pdf"
+        }
+      ]
+    },
+    "cr-fi-gen-virta-1": {
+      "result": "not-checked",
+      "checkedOn": "2026-12-01",
+      "note": "Only the cited source was found by web search on 2026-12-01; this claim has not yet been checked against other reports.",
+      "sources": []
+    },
+    "cr-fi-gen-virta-2": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (STT Info (Vihreät)). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "STT Info (Vihreät): Vihreiden Pitko: Suomi ei saa olla datakeskusten villi länsi (Sept. 26, 2026)",
+          "url": "https://www.sttinfo.fi/tiedote/72360362/vihreiden-pitko-suomi-ei-saa-olla-datakeskusten-villi-lansi?lang=fi"
+        }
+      ]
+    },
+    "cr-fi-gen-virta-3": {
+      "result": "not-checked",
+      "checkedOn": "2026-12-01",
+      "note": "Only the cited source was found by web search on 2026-12-01; this claim has not yet been checked against other reports.",
+      "sources": []
+    },
+    "cr-fi-gen-koskela-1": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Verkkouutiset). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Verkkouutiset: Vasemmistoliitosta vaaditaan uutta veroa (July 2026)",
+          "url": "https://www.verkkouutiset.fi/a/vasemmistoliitosta-vaaditaan-uutta-veroa/"
+        }
+      ]
+    },
+    "cr-fi-gen-adlercreutz-1": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Opetushallitus). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Opetushallitus: Tekoälysuositukset varhaiskasvatukseen, opetukseen ja koulutukseen julkaistu (2025)",
+          "url": "https://www.oph.fi/fi/uutiset/2025/tekoalysuositukset-varhaiskasvatukseen-opetukseen-ja-koulutukseen-julkaistu"
+        }
+      ]
+    },
+    "cr-fi-gen-adlercreutz-2": {
+      "result": "not-checked",
+      "checkedOn": "2026-12-01",
+      "note": "Only the cited source was found by web search on 2026-12-01; this claim has not yet been checked against other reports.",
+      "sources": []
+    },
+    "vp-fi-iro-research-ai-qu-2": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Verkkouutiset, MTV Uutiset). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Verkkouutiset: Kysely: Datakeskukset saavat suomalaisilta vahvan tuen (Sept. 2026)",
+          "url": "https://www.verkkouutiset.fi/a/kysely-datakeskukset-saavat-suomalaisilta-vahvan-tuen/"
+        },
+        {
+          "title": "MTV Uutiset: Suomalaiset: datakeskukset sopivat yhdellä ehdolla (Sept. 2026)",
+          "url": "https://www.mtvuutiset.fi/artikkeli/suomalaiset-datakeskukset-sopivat-yhdella-ehdolla/9392774"
+        }
+      ]
+    },
+    "vp-fi-tietoykkönen-ai-qu-3": {
+      "result": "not-checked",
+      "checkedOn": "2026-12-01",
+      "note": "Only the cited source was found by web search on 2026-12-01; this poll has not yet been checked against other reports.",
+      "sources": []
+    },
+    "vp-fi-traficom--finnish-transport--ai-qu-4": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Verkkouutiset). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Verkkouutiset: Suomalaisista jo 58 prosenttia käyttää tekoälyä arjessa (Apr. 2026)",
+          "url": "https://www.verkkouutiset.fi/a/suomalaisista-jo-58-prosenttia-kayttaa-tekoalya-arjessa/"
+        }
+      ]
+    },
+    "vp-fi-ey--ai-sentiment-2026-study-ai-qu-5": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (EY). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "EY: AI Sentiment study wave 4, 2026 (PDF)",
+          "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/ai/documents/ey-gl-ai-sentiment-study-wave-04-2026.pdf"
+        }
+      ]
+    },
+    "fi-2025-ai-act-implementation": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Finlex, Eduskunta, MLex). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Finlex: Act 1377/2025 (PDF)",
+          "url": "https://www.finlex.fi/api/media/statute/898466/mainPdf/main.pdf"
+        },
+        {
+          "title": "Eduskunta: EV 162/2025 vp",
+          "url": "https://www.eduskunta.fi/pdf/EV+162/2025+vp?lang=fi"
+        },
+        {
+          "title": "MLex: Finland AI Act national laws enter into force (Jan. 2026)",
+          "url": "https://www.mlex.com/mlex/articles/2427344"
+        }
+      ]
+    },
+    "fi-2026-ai-act-supervision-amendment": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Digital Policy Alert). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Digital Policy Alert: Government submitted to Parliament bill amending Act on Supervision of Certain AI Systems (HE 270/2026) (Oct. 22, 2026)",
+          "url": "https://digitalpolicyalert.org/event/45070-government-submitted-to-parliament-bill-amending-act-on-supervision-of-certain-artificial-intelligence-systems-and-section-71-of-act-on-the-financial-supervisory-authority-he-2702026"
+        }
+      ]
+    },
+    "fi-2025-data-centre-electricity-tax": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Eduskunta, Vero, Bloomberg Law). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Eduskunta: PTK 130/2025 vp, plenary minutes item 3 (Dec. 16, 2025)",
+          "url": "https://www.riksdagen.fi/pdf/PTK+130/2025+3+vp?lang=fi"
+        },
+        {
+          "title": "Vero: Valmisteverotuksen muutoksia 2026",
+          "url": "https://vero.fi/tietoa-verohallinnosta/uutishuone/verotuksen_muutoksia/valmisteverotuksen-muutoksia-2026/"
+        },
+        {
+          "title": "Bloomberg Law: Finland Parliament Considers Bill to Increase Electricity Tax Rate for Data Centers (Oct. 2025)",
+          "url": "https://news.bloomberglaw.com/daily-tax-report/finland-parliament-considers-bill-to-increase-electricity-tax-rate-for-data-centers"
+        }
+      ]
+    },
+    "fi-2025-data-centre-state-aid": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Kaleva, MTV Uutiset, The Star (Xinhua)). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Kaleva: Hallitus linjasi: Tulossa enintään 30 miljoonan euron veronpalautustuki datakeskuksille (Dec. 2025)",
+          "url": "https://www.kaleva.fi/hallitus-linjasi-tulossa-enintaan-30-miljoonan-eur/12434790"
+        },
+        {
+          "title": "MTV Uutiset: Datakeskusten tuki lykkääntyy – hallituksessa kiistaa yksityiskohdista (May 2026)",
+          "url": "https://www.mtvuutiset.fi/artikkeli/datakeskusten-tuki-lykkaantyy-hallituksessa-kiistaa-yksityiskohdista/9334928"
+        },
+        {
+          "title": "The Star (Xinhua): Finland drops planned financial support for data centers (Sept. 2, 2026)",
+          "url": "https://www.thestar.com.my/news/world/2026/09/02/finland-drops-planned-financial-support-for-data-centers"
+        }
+      ]
+    },
+    "fi-2026-data-centre-register": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Mondaq (Castren & Snellman)). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Mondaq (Castren & Snellman): Finland proposes a new data centre register - draft legislation open for comments (Sept. 17, 2026)",
+          "url": "https://www.mondaq.com/technology/1843818/finland-proposes-a-new-data-centre-register-draft-legislation-open-for-comments"
+        }
+      ]
+    },
+    "fi-2026-ai-public-authority-advice": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Edilex, Edilex). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Edilex: HE 106/2026 vp",
+          "url": "https://www.edilex.fi/he/20260106"
+        },
+        {
+          "title": "Edilex: HaVM 25/2026 vp (Administration Committee report)",
+          "url": "https://www.edilex.fi/mt/havm20260025"
+        }
+      ]
+    },
+    "fi-2026-data-centre-new-generation-bill": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-01",
+      "note": "Confirmed by other published reports found by web search (Suomen Yrittäjät, Verkkouutiset). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Suomen Yrittäjät: Kansanedustajilta tukea datakeskusten tiukoille sähköehdoille (2026)",
+          "url": "https://www.yrittajat.fi/uutiset/kansanedustajilta-tukea-datakeskusten-tiukoille-sahkoehdoille-yrittajien-ekonomisti-kritisoi-yritystukia/"
+        },
+        {
+          "title": "Verkkouutiset: Datakeskuksille vaaditaan tiukkoja sähköehtoja, tavoitteena estää hintapiikki (2026)",
+          "url": "https://www.verkkouutiset.fi/a/datakeskuksille-vaaditaan-tiukkoja-sahkoehtoja-tavoitteena-estaa-hintapiikki/"
+        }
+      ]
+    },
+    "fi-2026-tpa-41-data-centre-regulation": {
+      "result": "not-checked",
+      "checkedOn": "2026-12-01",
+      "note": "Only the cited source was found by web search on 2026-12-01; this bill has not yet been checked against other reports.",
+      "sources": []
     }
   },
   "relays": [

@@ -12,7 +12,7 @@ import { filterDrafts, placeOf, blocs, BLOC_IDS } from '../lib/data';
 import { useDrafts } from '../lib/drafts';
 import '../styles/RaceView.css';
 
-const SEAT_LABELS = { open: 'Open seat', incumbent: 'Incumbent running', 'to-verify': 'Seat status to verify' };
+const SEAT_LABELS = { open: 'Open seat', incumbent: 'Incumbent running', chamber: 'Whole chamber elected', 'to-verify': 'Seat status to verify' };
 
 const longDate = (iso) =>
   new Date(`${iso}T12:00:00Z`).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
@@ -62,10 +62,13 @@ function RaceView({ race, onBack }) {
       <div className="race-header">
         <h1>{race.office}: {place}</h1>
         <p className="race-meta">
-          {abroad ? (
+          {abroad && race.runoffDate ? (
             <span>
-              {race.cycle} presidential election · first round {longDate(race.electionDate)}
-              {race.runoffDate && <>, runoff {longDate(race.runoffDate)}</>}
+              {race.cycle} presidential election · first round {longDate(race.electionDate)}, runoff {longDate(race.runoffDate)}
+            </span>
+          ) : abroad ? (
+            <span>
+              {race.cycle} parliamentary election · {race.electionDateNote ? `${race.electionDateNote} (${longDate(race.electionDate)})` : longDate(race.electionDate)}
             </span>
           ) : (
             <span>{race.cycle} general election · {race.electionDate}</span>

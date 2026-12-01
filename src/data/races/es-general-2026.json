@@ -1,0 +1,139 @@
+{
+  "id": "es-general-2026",
+  "country": "ES",
+  "office": "Congress of Deputies",
+  "cycle": 2026,
+  "status": "held",
+  "electionDate": "2026-11-29",
+  "seat": {
+    "type": "chamber",
+    "note": "Snap election called by Prime Minister Pedro Sánchez after Congress rejected his housing decrees: all 350 seats in the Congress of Deputies (176 for a majority) and the directly elected Senate."
+  },
+  "nomineesSource": "Each national party's candidate for Prime Minister (the head of its list), as reported. Regional parties appear in the result only. Records cover the party's manifesto, leader and spokespeople.",
+  "candidates": [
+    {
+      "id": "alberto-nunez-feijoo",
+      "name": "Alberto Núñez Feijóo",
+      "party": "Partido Popular (PP)",
+      "bloc": "right",
+      "note": "PP president and candidate for Prime Minister; won the most seats and is expected to seek investiture with Vox's support.",
+      "questionnaire": {
+        "status": "not-sent",
+        "deadline": null,
+        "asOf": null
+      }
+    },
+    {
+      "id": "pedro-sanchez",
+      "name": "Pedro Sánchez",
+      "party": "Partido Socialista Obrero Español (PSOE)",
+      "bloc": "left",
+      "note": "Incumbent Prime Minister who headed the PSOE list for Madrid; conceded defeat and resigned as party leader on Nov. 30, staying on as acting PM.",
+      "questionnaire": {
+        "status": "not-sent",
+        "deadline": null,
+        "asOf": null
+      }
+    },
+    {
+      "id": "santiago-abascal",
+      "name": "Santiago Abascal",
+      "party": "Vox",
+      "bloc": "far-right",
+      "note": "Vox president and candidate; the party rose from 33 to 52 seats. Its 29N program has no specific data center measures, according to Demócrata and iAgua.",
+      "questionnaire": {
+        "status": "not-sent",
+        "deadline": null,
+        "asOf": null
+      }
+    },
+    {
+      "id": "ada-colau",
+      "name": "Ada Colau",
+      "party": "Frente Amplio (FA)",
+      "bloc": "left",
+      "note": "Successor platform to Sumar formed by IU, Más Madrid, Movimiento Sumar and the Comuns, with former Barcelona mayor Colau as candidate for Prime Minister; ran jointly with Compromís in the Valencia region.",
+      "questionnaire": {
+        "status": "not-sent",
+        "deadline": null,
+        "asOf": null
+      }
+    }
+  ],
+  "contextNotes": [
+    {
+      "text": "On Oct. 2, 2026, the Congress of Deputies rejected the minority PSOE-led government's two emergency housing decrees (172-178 and 166-184), with PP, Vox and UPN voting against and Junts withholding support; the decrees followed protests over the eviction of an 87-year-old woman in Madrid.",
+      "source": {
+        "title": "Al Jazeera: Spain's parliament rejects gov't housing decrees amid mass protests (Oct. 2, 2026)",
+        "url": "https://www.aljazeera.com/news/2026/10/2/spains-parliament-rejects-govt-housing-decrees-amid-mass-protests"
+      },
+      "publishedDate": null
+    },
+    {
+      "text": "Prime Minister Pedro Sánchez announced on Oct. 5, 2026 that he was calling a snap general election for Nov. 29 after parliament rejected his housing measures.",
+      "source": {
+        "title": "Al Jazeera: Spain's Pedro Sanchez announces snap election amid housing crisis (Oct. 5, 2026)",
+        "url": "https://aljazeera.com/news/2026/10/5/spanish-prime-minister-pedro-sanchez-announces-snap-election"
+      },
+      "publishedDate": null
+    },
+    {
+      "text": "Royal Decree 806/2026 of Oct. 5, published in the BOE on Oct. 6 under Article 115 of the Constitution, dissolved the Congress and Senate elected on July 23, 2023, called the election for Sunday Nov. 29, set the campaign from Nov. 13 to Nov. 27, and convened the new Cortes for Dec. 23 at 10:00.",
+      "source": {
+        "title": "INAP La Administración al Día: Disolución del Congreso de los Diputados y del Senado (Oct. 2026)",
+        "url": "https://laadministracionaldia.inap.es/noticia.asp?id=1269889"
+      },
+      "publishedDate": null
+    },
+    {
+      "text": "Voters elected all 350 members of the Congress of Deputies, where 176 seats are an absolute majority, and the directly elected members of the Senate (209 senators, per the Interior Ministry's results service and Infobae).",
+      "source": {
+        "title": "La Moncloa: Una web y una app facilitarán el seguimiento en tiempo real de los resultados electorales del 29N (Nov. 26, 2026)",
+        "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/interior/paginas/2026/261126-app-seguimiento-resultados-electorales.aspx"
+      },
+      "publishedDate": null
+    },
+    {
+      "text": "Provisional turnout was 79.52%, the highest of the century and 12.93 points above 2023 (66.59%); the figure covers voters resident in Spain and is expected to dip slightly once votes from abroad are added.",
+      "source": {
+        "title": "Infobae (EFE): El 29N deja la participación electoral más alta del siglo: el 79,52 % (Nov. 30, 2026)",
+        "url": "https://www.infobae.com/espana/agencias/2026/11/30/el-29n-deja-la-participacion-electoral-mas-alta-del-siglo-el-7952/"
+      },
+      "publishedDate": null
+    },
+    {
+      "text": "Sánchez conceded defeat on election night and on Nov. 30 announced his resignation as PSOE secretary-general and that he would not take up his seat; he remains acting Prime Minister and a caretaker committee (gestora) will run the party.",
+      "source": {
+        "title": "elDiario.es: Sánchez anuncia su dimisión como líder del PSOE tras la derrota electoral (Nov. 30, 2026)",
+        "url": "https://www.eldiario.es/politica/sanchez-anuncia-dimision-lider-psoe-derrota-electoral_1_13704800.html"
+      },
+      "publishedDate": null
+    },
+    {
+      "text": "PP leader Alberto Núñez Feijóo has said he would prefer to govern alone with Vox's parliamentary support without ruling out a coalition, while Vox leader Santiago Abascal said \"todo está abierto\" and has not said whether Vox will seek cabinet posts.",
+      "source": {
+        "title": "Público: Feijóo: \"Hacer una coalición de Gobierno con Vox no depende de mí\" (Nov. 30, 2026)",
+        "url": "https://www.publico.es/politica/partidos/feijoo-coalicion-gobierno-vox-depende.html"
+      },
+      "publishedDate": null
+    },
+    {
+      "text": "In the Senate, the PP retained an absolute majority with 128 directly elected senators, up from 120 in 2023, per provisional counts.",
+      "source": {
+        "title": "Infobae: Así ha quedado el Senado: el PP consigue mayoría absoluta (Nov. 29, 2026)",
+        "url": "https://www.infobae.com/espana/2026/11/29/asi-ha-quedado-el-senado-el-pp-consigue-mayoria-absoluta-con-la-coalicion-de-psoe-y-frente-amplio-en-segundo-lugar/"
+      },
+      "publishedDate": null
+    },
+    {
+      "text": "The dissolution caused pending bills to lapse, including the bill adapting the EU AI Act to Spain (then at the amendment stage), the organic law on protecting minors in digital environments and a reform covering non-consensual AI deepfakes; a planned royal decree on data centres did not lapse because it is a decree rather than a law, but would pass to the next government if not approved before Nov. 29.",
+      "source": {
+        "title": "Mobile World Live: Las elecciones españolas del 29-N dejan en el cajón las leyes de IA, menores y deepfakes (Oct. 2026)",
+        "url": "https://www.mobileworldlive.com/spanish/las-elecciones-espanolas-del-29-n-dejan-en-el-cajon-las-leyes-de-ia-menores-y-deepfakes/"
+      },
+      "publishedDate": null
+    }
+  ],
+  "items": [],
+  "contextSignals": []
+}

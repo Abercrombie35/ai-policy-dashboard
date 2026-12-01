@@ -1603,6 +1603,699 @@
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (Newsweek)."
         }
       ]
+    },
+    {
+      "id": "vp-es-centro-de-investigaciones-so-issue-1",
+      "country": "ES",
+      "races": [
+        "es-general-2026"
+      ],
+      "kind": "issue-priorities",
+      "pollster": "Centro de Investigaciones Sociológicas (CIS)",
+      "sponsor": null,
+      "fieldStart": "2026-11-10",
+      "fieldEnd": "2026-11-17",
+      "population": "adults",
+      "sampleSize": 8034,
+      "marginOfError": null,
+      "question": "Barómetro de noviembre 2026 (study 3587): main problems facing Spain, reported as the share of respondents who mentioned each among the country's main problems.",
+      "questionType": "up-to-three",
+      "issues": [
+        {
+          "issue": "Housing",
+          "pct": 59.5
+        },
+        {
+          "issue": "Economic problems",
+          "pct": 24.7
+        },
+        {
+          "issue": "Quality of employment",
+          "pct": 23.9
+        },
+        {
+          "issue": "Immigration",
+          "pct": 23.1
+        },
+        {
+          "issue": "Political problems in general",
+          "pct": 13.2
+        }
+      ],
+      "aiOffered": null,
+      "labelType": "reported-fact",
+      "source": {
+        "title": "CIS: Barómetro de noviembre 2026, avance de resultados, estudio nº 3587 (Nov. 23, 2026)",
+        "url": "https://www.cis.es/documents/d/guest/es3587mar_a-pdf"
+      },
+      "additionalSources": [
+        {
+          "title": "Infobae (Europa Press): La preocupación por la vivienda marca nuevo récord y crece la que generan la economía y la calidad del empleo (Nov. 23, 2026)",
+          "url": "https://www.infobae.com/espana/agencias/2026/11/23/la-preocupacion-por-la-vivienda-marca-nuevo-record-y-crece-la-que-generan-la-economia-y-la-calidad-del-empleo/"
+        },
+        {
+          "title": "Demócrata: El CIS dispara la alarma por vivienda, economía y empleo (Nov. 23, 2026)",
+          "url": "https://www.democrata.es/politica/la-inquietud-por-la-vivienda-bate-record-y-se-disparan-las-preocupaciones-por-economia-y-calidad-del-empleo/"
+        },
+        {
+          "title": "elDiario.es: El último CIS antes de las elecciones da al PSOE una ventaja de casi diez puntos sobre el PP (Nov. 23, 2026)",
+          "url": "https://www.eldiario.es/politica/ultimo-cis-elecciones-da-psoe-ventaja-diez-puntos-pp-vox-no-suma-mayoria-absoluta_1_13685466.html"
+        }
+      ],
+      "publishedDate": "2026-11-23",
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Infobae (Europa Press), Demócrata, elDiario.es)."
+        }
+      ]
+    },
+    {
+      "id": "vp-es-centro-de-investigaciones-so-ai-qu-2",
+      "country": "ES",
+      "races": [
+        "es-general-2026"
+      ],
+      "kind": "ai-question",
+      "pollster": "Centro de Investigaciones Sociológicas (CIS)",
+      "sponsor": null,
+      "fieldStart": null,
+      "fieldEnd": null,
+      "population": "adults",
+      "sampleSize": 4004,
+      "marginOfError": null,
+      "question": "Study 3495 'Inteligencia artificial' (fieldwork February 2025): agreement that the programming and training of AI should be regulated, and that companies and organizations should inform people when they use AI instead of humans.",
+      "figures": [
+        {
+          "label": "Very or fairly agree that AI programming and training should be regulated",
+          "pct": 93.4
+        },
+        {
+          "label": "Very or fairly agree that companies and organizations should inform when they use AI instead of humans",
+          "pct": 92.7
+        }
+      ],
+      "labelType": "reported-fact",
+      "source": {
+        "title": "CIS: El 92,7% de los españoles cree que empresas y organizaciones deben informar cuando utilicen la IA (Mar. 21, 2025)",
+        "url": "https://www.cis.es/-/el-92-7-de-los-espanoles-cree-que-empresas-y-organizaciones-deben-informar-cuando-utilicen-la-ia"
+      },
+      "additionalSources": [
+        {
+          "title": "CIS: Ficha técnica, estudio 3495",
+          "url": "https://www.cis.es/documents/20117/13445501/FT3495.pdf"
+        },
+        {
+          "title": "El Debate: Los españoles desconfían de la inteligencia artificial, según la última encuesta del CIS (Mar. 21, 2025)",
+          "url": "https://www.eldebate.com/sociedad/20250321/espanoles-desconfian-inteligencia-artificial-segun-ultima-encuesta-cis_281054.html"
+        }
+      ],
+      "publishedDate": "2025-03-21",
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (CIS, El Debate)."
+        }
+      ]
+    },
+    {
+      "id": "vp-es-fundación--la-caixa---red-es-ai-qu-3",
+      "country": "ES",
+      "races": [
+        "es-general-2026"
+      ],
+      "kind": "ai-question",
+      "pollster": "Fundación \"la Caixa\", Red.es and Fundación Hermes, with the University of Barcelona",
+      "sponsor": "Observatorio de Derechos Digitales; presented at the I Encuentro por los Derechos Digitales (Government of Spain and Mobile World Capital Barcelona)",
+      "fieldStart": "2025-10-20",
+      "fieldEnd": "2025-12-09",
+      "population": "adults",
+      "sampleSize": 2500,
+      "marginOfError": null,
+      "question": "First Encuesta sobre la percepción social de los derechos digitales en España: views on regulating and slowing AI development and on its expected effects.",
+      "figures": [
+        {
+          "label": "Want more regulation of AI development",
+          "pct": 77
+        },
+        {
+          "label": "Would prefer AI development to slow down",
+          "pct": 56
+        },
+        {
+          "label": "Expect AI to have positive effects for people like them",
+          "pct": 49
+        }
+      ],
+      "labelType": "reported-fact",
+      "source": {
+        "title": "Mobile World Capital Barcelona: First survey on the social perception of digital rights: citizens call for effective protection of their rights in the digital world (May 2026)",
+        "url": "https://mobileworldcapital.com/en/nota-de-prensa/first-survey-on-the-social-perception-of-digital-rights-citizens-call-for-effective-protection-of-their-rights-in-the-digital-world/"
+      },
+      "additionalSources": [
+        {
+          "title": "Ara: El 77% de los ciudadanos reclaman regular la inteligencia artificial (May 2026)",
+          "url": "https://es.ara.cat/economia/tecnologia/77-ciudadanos-reclaman-regular-inteligencia-artificial_1_5735952.html"
+        },
+        {
+          "title": "Ara (English): 77% of citizens demand more regulation of artificial intelligence (May 2026)",
+          "url": "https://en.ara.cat/economy/77-of-citizens-demand-more-regulation-of-artificial-intelligence_1_5735950.html"
+        }
+      ],
+      "publishedDate": "2026-05-13",
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Ara, Ara (English))."
+        }
+      ]
+    },
+    {
+      "id": "vp-es-fundación-bbva--fieldwork-by-ai-qu-4",
+      "country": "ES",
+      "races": [
+        "es-general-2026"
+      ],
+      "kind": "ai-question",
+      "pollster": "Fundación BBVA (fieldwork by Imop Insights)",
+      "sponsor": "Fundación BBVA",
+      "fieldStart": null,
+      "fieldEnd": null,
+      "population": "adults",
+      "sampleSize": null,
+      "marginOfError": null,
+      "question": "Estudio Fundación BBVA sobre actitudes hacia la inteligencia artificial en España: predominant feeling about AI in early 2026.",
+      "figures": [
+        {
+          "label": "Concern",
+          "pct": 49
+        },
+        {
+          "label": "Enthusiasm",
+          "pct": 16
+        },
+        {
+          "label": "Indifference",
+          "pct": 13
+        }
+      ],
+      "labelType": "reported-fact",
+      "source": {
+        "title": "Fundación BBVA: Nota de prensa, Estudio sobre inteligencia artificial (Mar. 5, 2026)",
+        "url": "https://www.fbbva.es/wp-content/uploads/2026/03/NdP_Estudio_FBBVA_Inteligencia_Artificial.pdf"
+      },
+      "additionalSources": [
+        {
+          "title": "Fundación BBVA: Estudio sobre actitudes hacia la inteligencia artificial en España (July 2026)",
+          "url": "https://www.fbbva.es/wp-content/uploads/2026/07/DE_2026_estudio-actitudes-hacia-ia-espana_web.pdf"
+        }
+      ],
+      "publishedDate": "2026-03-05",
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Fundación BBVA)."
+        }
+      ]
+    },
+    {
+      "id": "vp-es-savanta-ai-qu-5",
+      "country": "ES",
+      "races": [
+        "es-general-2026"
+      ],
+      "kind": "ai-question",
+      "pollster": "Savanta",
+      "sponsor": null,
+      "fieldStart": null,
+      "fieldEnd": null,
+      "population": "adults",
+      "sampleSize": null,
+      "marginOfError": null,
+      "question": "Five-country survey (Germany, Spain, Ireland, Switzerland, UK) on data centres: whether respondents would object to data centres if powered by renewables (e.g. solar or wind) with their use of resources closely monitored. Two-thirds of Spanish respondents were reported to reject data centres running on fossil fuels.",
+      "figures": [
+        {
+          "label": "Spain: no objection to renewable-powered data centres with resource use closely monitored",
+          "pct": 75
+        },
+        {
+          "label": "All five countries: same view",
+          "pct": 76
+        },
+        {
+          "label": "All five countries: opposed",
+          "pct": 16
+        }
+      ],
+      "labelType": "reported-fact",
+      "source": {
+        "title": "ECOticias (EFE): Centros de datos, energías renovables y consumo de agua (Oct. 27, 2025)",
+        "url": "https://www.ecoticias.com/energias-renovables/centros-datos-energias-renovables-consumo-agua"
+      },
+      "additionalSources": [],
+      "publishedDate": "2025-10-27",
+      "lastVerified": "2026-12-01",
+      "confidence": "low",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Only the cited source was found; not yet checked against other reports."
+        }
+      ]
+    },
+    {
+      "id": "vp-it-swg-issue-1",
+      "country": "IT",
+      "races": [
+        "it-general-2027"
+      ],
+      "kind": "issue-priorities",
+      "pollster": "SWG",
+      "sponsor": null,
+      "fieldStart": "2026-07-07",
+      "fieldEnd": "2026-07-09",
+      "population": "adults",
+      "sampleSize": 800,
+      "marginOfError": null,
+      "question": "Main concerns/problems for Italians, up to three answers (as reported by Affaritaliani)",
+      "questionType": "up-to-three",
+      "issues": [
+        {
+          "issue": "Health care",
+          "pct": 43
+        },
+        {
+          "issue": "Rising prices",
+          "pct": 37
+        },
+        {
+          "issue": "Crime",
+          "pct": 36
+        },
+        {
+          "issue": "Immigration",
+          "pct": 22
+        },
+        {
+          "issue": "Environment",
+          "pct": 20
+        }
+      ],
+      "aiOffered": null,
+      "labelType": "reported-fact",
+      "source": {
+        "title": "Affaritaliani: Sanità, prezzi e criminalità, così sono cambiate le paure degli italiani (2026-07)",
+        "url": "https://www.affaritaliani.it/economia/sanita-prezzi-e-criminalita-cosi-sono-cambiate-le-paure-degli-italiani.html"
+      },
+      "additionalSources": [],
+      "publishedDate": null,
+      "lastVerified": "2026-12-01",
+      "confidence": "low",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Only the cited source was found; not yet checked against other reports."
+        }
+      ]
+    },
+    {
+      "id": "vp-it-ipsos-ai-qu-3",
+      "country": "IT",
+      "races": [
+        "it-general-2027"
+      ],
+      "kind": "ai-question",
+      "pollster": "Ipsos",
+      "sponsor": "Legacoop (Area Studi) - FragilItalia 'Lavoro'",
+      "fieldStart": "2026-04-24",
+      "fieldEnd": "2026-04-27",
+      "population": "adults",
+      "sampleSize": 800,
+      "marginOfError": null,
+      "question": "How often respondents feel replaceable by machines or artificial intelligence (as reported)",
+      "figures": [
+        {
+          "label": "Feel replaceable by machines/AI constantly",
+          "pct": 13
+        },
+        {
+          "label": "Feel replaceable by machines/AI often",
+          "pct": 29
+        },
+        {
+          "label": "Feel replaceable (constantly or often)",
+          "pct": 42
+        }
+      ],
+      "labelType": "reported-fact",
+      "source": {
+        "title": "Il Sole 24 Ore (English): Work, sense of emptying - four in ten Italians feel they can be replaced by machines or by AI (2026-04)",
+        "url": "https://en.ilsole24ore.com/art/work-sense-emptying-italians-four-ten-feel-they-can-be-replaced-by-machines-or-by-the-ai-AIXrfqlC"
+      },
+      "additionalSources": [
+        {
+          "title": "Sky TG24: Lavoro, il 42% degli italiani afferma di sentirsi sostituibile dalle macchine e dall'AI (2026-04-30)",
+          "url": "https://tg24.sky.it/lavoro/2026/04/30/lavoro-italiani-ai"
+        },
+        {
+          "title": "L'Adige: Lavoratori preoccupati per l'IA, 4 su 10 temono di essere sostituiti (2026-04)",
+          "url": "https://www.ladige.it/attualita/lavoratori-preoccupati-per-lia-4-su-10-temono-di-essere-sostituiti-wcm0csa4"
+        }
+      ],
+      "publishedDate": "2026-04-30",
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Sky TG24, L'Adige)."
+        }
+      ]
+    },
+    {
+      "id": "vp-it-ipsos-ai-qu-4",
+      "country": "IT",
+      "races": [
+        "it-general-2027"
+      ],
+      "kind": "ai-question",
+      "pollster": "Ipsos",
+      "sponsor": null,
+      "fieldStart": "2026-03-20",
+      "fieldEnd": "2026-04-03",
+      "population": "adults",
+      "sampleSize": null,
+      "marginOfError": null,
+      "question": "Ipsos AI Monitor 2026 (23,532 adults under 75 in 32 countries); Italian results on AI's benefits and impact (as reported)",
+      "figures": [
+        {
+          "label": "AI-based products and services have more benefits than drawbacks (Italy)",
+          "pct": 53
+        },
+        {
+          "label": "AI has already transformed my life (Italy)",
+          "pct": 46
+        },
+        {
+          "label": "AI will transform my life even more in the near future (Italy)",
+          "pct": 62
+        },
+        {
+          "label": "AI's benefits for society outweigh its environmental costs - agree (Italy)",
+          "pct": 46
+        },
+        {
+          "label": "AI's benefits for society outweigh its environmental costs - disagree (Italy)",
+          "pct": 40
+        }
+      ],
+      "labelType": "reported-fact",
+      "source": {
+        "title": "Ipsos Italia: Intelligenza Artificiale nel 2026, si accentua il divario tra entusiasmo e preoccupazione (2026)",
+        "url": "https://www.ipsos.com/it-it/node/1076941"
+      },
+      "additionalSources": [
+        {
+          "title": "Intesa Sanpaolo: Intelligenza artificiale, i pro e contro tra entusiasmo e preoccupazione (2026)",
+          "url": "https://group.intesasanpaolo.com/it/research/consumi-indagini-di-mercato/scenario/2026/Intelligenza-artificiale-pro-e-contro"
+        },
+        {
+          "title": "Ipsos: Global Attitudes on AI 2026 - The Wonder vs. Worry Divide Deepens (2026)",
+          "url": "https://www.ipsos.com/en/global-attitudes-ai-2026-wonder-vs-worry-divide-deepens"
+        }
+      ],
+      "publishedDate": null,
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Intesa Sanpaolo, Ipsos)."
+        }
+      ]
+    },
+    {
+      "id": "vp-fi-iro-research-ai-qu-2",
+      "country": "FI",
+      "races": [
+        "fi-parliamentary-2027"
+      ],
+      "kind": "ai-question",
+      "pollster": "Iro Research",
+      "sponsor": "Ajatuspaja Toivo (think tank)",
+      "fieldStart": "2026-05-12",
+      "fieldEnd": "2026-05-21",
+      "population": "adults",
+      "sampleSize": 1000,
+      "marginOfError": 3.2,
+      "question": "As reported: attitude toward building data centres in Finland if the companies building them also invest in electricity production and infrastructure.",
+      "figures": [
+        {
+          "label": "Favourable toward data centre construction (all respondents)",
+          "pct": 72
+        },
+        {
+          "label": "Favourable - National Coalition Party voters",
+          "pct": 85
+        },
+        {
+          "label": "Favourable - Finns Party voters",
+          "pct": 77
+        },
+        {
+          "label": "Favourable - SDP voters",
+          "pct": 76
+        },
+        {
+          "label": "Favourable - Centre Party voters",
+          "pct": 74
+        },
+        {
+          "label": "Favourable - Green League voters",
+          "pct": 74
+        },
+        {
+          "label": "Favourable - Left Alliance voters",
+          "pct": 61
+        },
+        {
+          "label": "Favourable - men",
+          "pct": 78
+        },
+        {
+          "label": "Favourable - women",
+          "pct": 66
+        }
+      ],
+      "labelType": "reported-fact",
+      "source": {
+        "title": "STT Info (Ajatuspaja Toivo): Google iski suotuisaan rakoon - Suomalaisten tuki vahvaa jos sähkölupaus pidetään, kysely paljastaa (Sept. 15, 2026)",
+        "url": "https://www.sttinfo.fi/tiedote/72312941/google-iski-suotuisaan-rakoon-suomalaisten-tuki-vahvaa-jos-sahkolupaus-pidetaan-kysely-paljastaa?lang=fi"
+      },
+      "additionalSources": [
+        {
+          "title": "Verkkouutiset: Kysely: Datakeskukset saavat suomalaisilta vahvan tuen (Sept. 2026)",
+          "url": "https://www.verkkouutiset.fi/a/kysely-datakeskukset-saavat-suomalaisilta-vahvan-tuen/"
+        },
+        {
+          "title": "MTV Uutiset: Suomalaiset: datakeskukset sopivat yhdellä ehdolla (Sept. 2026)",
+          "url": "https://www.mtvuutiset.fi/artikkeli/suomalaiset-datakeskukset-sopivat-yhdella-ehdolla/9392774"
+        }
+      ],
+      "publishedDate": "2026-09-15",
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Verkkouutiset, MTV Uutiset)."
+        }
+      ]
+    },
+    {
+      "id": "vp-fi-tietoykkönen-ai-qu-3",
+      "country": "FI",
+      "races": [
+        "fi-parliamentary-2027"
+      ],
+      "kind": "ai-question",
+      "pollster": "Tietoykkönen",
+      "sponsor": "Uutissuomalainen (USU)",
+      "fieldStart": "2025-06-10",
+      "fieldEnd": "2025-06-22",
+      "population": "adults",
+      "sampleSize": 1000,
+      "marginOfError": 3.1,
+      "question": "As reported: whether data centres are more beneficial or more harmful (USU-gallup).",
+      "figures": [
+        {
+          "label": "Data centres more harmful",
+          "pct": 18
+        },
+        {
+          "label": "Benefits and harms roughly even",
+          "pct": 34
+        },
+        {
+          "label": "Cannot say",
+          "pct": 23
+        }
+      ],
+      "labelType": "reported-fact",
+      "source": {
+        "title": "Verkkouutiset: USU-gallup: Joka neljäs pitää datakeskuksia hyödyllisinä (July 4, 2025)",
+        "url": "https://www.verkkouutiset.fi/a/usu-gallup-joka-neljas-pitaa-datakeskuksia-hyodyllisina/"
+      },
+      "additionalSources": [],
+      "publishedDate": "2025-07-04",
+      "lastVerified": "2026-12-01",
+      "confidence": "low",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Only the cited source was found; not yet checked against other reports."
+        }
+      ]
+    },
+    {
+      "id": "vp-fi-traficom--finnish-transport--ai-qu-4",
+      "country": "FI",
+      "races": [
+        "fi-parliamentary-2027"
+      ],
+      "kind": "ai-question",
+      "pollster": "Traficom (Finnish Transport and Communications Agency), consumer survey",
+      "sponsor": "Traficom",
+      "fieldStart": null,
+      "fieldEnd": null,
+      "population": "adults",
+      "sampleSize": null,
+      "marginOfError": null,
+      "question": "As reported: use of artificial intelligence in daily life, work and studies, and trust in AI outputs.",
+      "figures": [
+        {
+          "label": "Use AI in daily life",
+          "pct": 58
+        },
+        {
+          "label": "Use AI at work",
+          "pct": 21
+        },
+        {
+          "label": "Use AI in studies",
+          "pct": 16
+        },
+        {
+          "label": "Of those using AI for work or studies: check AI information against another source",
+          "pct": 77
+        },
+        {
+          "label": "Use AI - age 18-24",
+          "pct": 80
+        }
+      ],
+      "labelType": "reported-fact",
+      "source": {
+        "title": "Traficom: Artificial intelligence is becoming more common in everyday life, but its outputs are not fully trusted (Apr. 29, 2026)",
+        "url": "https://traficom.fi/en/news/artificial-intelligence-becoming-more-common-everyday-life-its-outputs-are-not-fully-trusted"
+      },
+      "additionalSources": [
+        {
+          "title": "Verkkouutiset: Suomalaisista jo 58 prosenttia käyttää tekoälyä arjessa (Apr. 2026)",
+          "url": "https://www.verkkouutiset.fi/a/suomalaisista-jo-58-prosenttia-kayttaa-tekoalya-arjessa/"
+        }
+      ],
+      "publishedDate": "2026-04-29",
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Verkkouutiset)."
+        }
+      ]
+    },
+    {
+      "id": "vp-fi-ey--ai-sentiment-2026-study-ai-qu-5",
+      "country": "FI",
+      "races": [
+        "fi-parliamentary-2027"
+      ],
+      "kind": "ai-question",
+      "pollster": "EY, AI Sentiment 2026 study",
+      "sponsor": "EY",
+      "fieldStart": null,
+      "fieldEnd": null,
+      "population": "adults",
+      "sampleSize": null,
+      "marginOfError": null,
+      "question": "As reported: use of AI in the past six months and use of autonomous AI that acts on the user's behalf (Finnish results of a 23-country survey of more than 18,000 respondents).",
+      "figures": [
+        {
+          "label": "Finns who used AI in the past six months",
+          "pct": 85
+        },
+        {
+          "label": "Finns who have used autonomous AI acting on their behalf",
+          "pct": 9
+        },
+        {
+          "label": "Global share who have used autonomous AI (comparison)",
+          "pct": 16
+        }
+      ],
+      "labelType": "reported-fact",
+      "source": {
+        "title": "EY Finland: Suomalaiset käyttävät tekoälyä aktiivisesti (Apr. 8, 2026)",
+        "url": "https://www.ey.com/fi_fi/newsroom/2026/04/suomalaiset-kayttavat-tekoalya-aktiivisesti"
+      },
+      "additionalSources": [
+        {
+          "title": "EY: AI Sentiment study wave 4, 2026 (PDF)",
+          "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/ai/documents/ey-gl-ai-sentiment-study-wave-04-2026.pdf"
+        }
+      ],
+      "publishedDate": "2026-04-08",
+      "lastVerified": "2026-12-01",
+      "confidence": "medium",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-01",
+          "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (EY)."
+        }
+      ]
     }
   ]
 }

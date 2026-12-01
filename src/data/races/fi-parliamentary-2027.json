@@ -1,0 +1,135 @@
+{
+  "id": "fi-parliamentary-2027",
+  "country": "FI",
+  "office": "Parliament (Eduskunta)",
+  "cycle": 2027,
+  "status": "upcoming",
+  "electionDate": "2027-04-18",
+  "seat": {
+    "type": "chamber",
+    "note": "All 200 seats in the Eduskunta; Prime Minister Petteri Orpo's four-party coalition (National Coalition, Finns Party, Swedish People's Party, Christian Democrats) governs."
+  },
+  "nomineesSource": "Party chairs as reported. Records cover each party's chair, MPs, MEPs and ministries. The Christian Democrats and Movement Now are not yet tracked: no AI or data center positions were found.",
+  "candidates": [
+    {
+      "id": "petteri-orpo",
+      "name": "Petteri Orpo",
+      "party": "National Coalition Party (Kok.)",
+      "bloc": "right",
+      "note": "In government; party chair and Prime Minister since June 2023. Its MEPs, including Mika Aaltola, sit in the EPP group.",
+      "questionnaire": {
+        "status": "not-sent",
+        "deadline": null,
+        "asOf": null
+      }
+    },
+    {
+      "id": "antti-lindtman",
+      "name": "Antti Lindtman",
+      "party": "Social Democratic Party of Finland (SDP)",
+      "bloc": "left",
+      "note": "In opposition; Lindtman was re-elected chair for 2026-2028 at the May 2026 party congress in Tampere without a challenger.",
+      "questionnaire": {
+        "status": "not-sent",
+        "deadline": null,
+        "asOf": null
+      }
+    },
+    {
+      "id": "riikka-purra",
+      "name": "Riikka Purra",
+      "party": "Finns Party (PS)",
+      "bloc": "right",
+      "note": "In government; Purra, Minister of Finance, was re-elected chair at the June 2025 party congress in Lahti. MEP Sebastian Tynkkynen sits in the ECR group.",
+      "questionnaire": {
+        "status": "not-sent",
+        "deadline": null,
+        "asOf": null
+      }
+    },
+    {
+      "id": "antti-kaikkonen",
+      "name": "Antti Kaikkonen",
+      "party": "Centre Party of Finland (Kesk.)",
+      "bloc": "centre",
+      "note": "In opposition; Kaikkonen was re-elected chair without a challenger at the June 2026 party congress in Tampere. MEP Elsi Katainen sits in Renew Europe.",
+      "questionnaire": {
+        "status": "not-sent",
+        "deadline": null,
+        "asOf": null
+      }
+    },
+    {
+      "id": "sofia-virta",
+      "name": "Sofia Virta",
+      "party": "Green League (Vihr.)",
+      "bloc": "left",
+      "note": "In opposition; Virta has chaired the party since June 2023. MEP Ville Niinistö sits in the Greens/EFA group.",
+      "questionnaire": {
+        "status": "not-sent",
+        "deadline": null,
+        "asOf": null
+      }
+    },
+    {
+      "id": "minja-koskela",
+      "name": "Minja Koskela",
+      "party": "Left Alliance (Vas.)",
+      "bloc": "left",
+      "note": "In opposition; Koskela was re-elected chair at a party congress. Its MEPs Li Andersson, Merja Kyllönen and Jussi Saramo joined The Left group in 2024.",
+      "questionnaire": {
+        "status": "not-sent",
+        "deadline": null,
+        "asOf": null
+      }
+    },
+    {
+      "id": "anders-adlercreutz",
+      "name": "Anders Adlercreutz",
+      "party": "Swedish People's Party of Finland (RKP/SFP)",
+      "bloc": "centre",
+      "note": "In government; Adlercreutz, Minister of Education, was re-elected chair at the June 2026 party congress in Vantaa. MEP Anna-Maja Henriksson sits in Renew Europe.",
+      "questionnaire": {
+        "status": "not-sent",
+        "deadline": null,
+        "asOf": null
+      }
+    }
+  ],
+  "contextNotes": [
+    {
+      "text": "Finland holds a parliamentary election (eduskuntavaalit) on 18 April 2027 to elect the 200 members of the Eduskunta for the 2027-2031 term; advance voting in Finland runs 7-13 April 2027. Government decree 968/2026, issued on 5 November 2026, concerns this election, including the allocation of seats among the electoral districts.",
+      "source": {
+        "title": "Finlex/Edilex: Statsrådets förordning 968/2026 (issued 5 Nov. 2026)",
+        "url": "https://www.edilex.fi/forfattningssamling/20260968.pdf"
+      },
+      "publishedDate": "2027-04-18"
+    },
+    {
+      "text": "Prime Minister Petteri Orpo (National Coalition Party) has led a four-party coalition since 20 June 2023, made up of the National Coalition Party, the Finns Party, the Swedish People's Party and the Christian Democrats; Finns Party leader Riikka Purra is Minister of Finance.",
+      "source": {
+        "title": "Finnish Government: Prime Minister Orpo's Government appointed (June 20, 2023)",
+        "url": "https://valtioneuvosto.fi/en/-/prime-minister-orpo-s-government-appointed"
+      },
+      "publishedDate": "2023-06-20"
+    },
+    {
+      "text": "Large data centre investments are under way: on 9 September 2026 Google announced a EUR 13 billion investment in data centres and related infrastructure in Hamina, Kajaani, Muhos and Vaala, with energy deals including a power purchase agreement with Fortum linked to the Loviisa nuclear plant. Microsoft is building a data centre region in Espoo and Kirkkonummi whose server waste heat Fortum plans to feed into district heating, estimated at about 40 percent of the heat needs of some 250,000 users.",
+      "source": {
+        "title": "Google: Google deepens its commitment to Finland with a EUR 13 billion investment in AI infrastructure (Sept. 9, 2026)",
+        "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/google-ai-commitment-to-finland/"
+      },
+      "publishedDate": "2026-09-09"
+    },
+    {
+      "text": "Electricity supply and price are central to the debate: data centres moved from the reduced electricity tax class II (0.05 c/kWh) to the general class I (2.24 c/kWh) on 1 July 2026, and grid operator Fingrid has restricted new industrial-scale connections in southern Finland since early 2025, according to Capacity Global. After Google's announcement, opposition parties called for a national permitting system for data centres.",
+      "source": {
+        "title": "Finnish Tax Administration (Vero): Valmisteverotuksen muutoksia 2026",
+        "url": "https://vero.fi/tietoa-verohallinnosta/uutishuone/verotuksen_muutoksia/valmisteverotuksen-muutoksia-2026/"
+      },
+      "publishedDate": "2026-07-01"
+    }
+  ],
+  "items": [],
+  "contextSignals": []
+}

@@ -1,0 +1,105 @@
+You are fact-checking claims for a research dashboard on AI policy. Today is November 29, 2026. Use web browsing and open every page you rely on.
+
+For EACH claim below:
+1. Find the PRIMARY source: the official legislature or government page (bill text, bill status, roll call, press release), the politician's or campaign's own page or post, an official transcript or video, or the official election results page, or for polls the pollster's own release or topline. Use a news report only when no primary source exists, and say so.
+2. Open it and check every key fact: who, what, when (date), numbers, and for bills the CURRENT status as of today.
+3. Do not rely on search snippets, aggregators, AI summaries or Wikipedia. Only cite pages you actually opened. If a page is paywalled or will not open, say so. Never guess.
+
+Verdicts: "verified" (every key fact matches the primary source), "partly-verified" (main point matches, some detail does not or is missing), "contradicted" (a key fact is wrong; give the correct value), "not-found" (no source found).
+
+Reply with ONLY one JSON code block: an array with one object per claim, in the same order, exactly in this shape:
+{"id": "...", "verdict": "verified | partly-verified | contradicted | not-found", "source_type": "official | campaign | transcript | election-office | news | other", "source_url": "https://...", "source_title": "...", "source_date": "YYYY-MM-DD or null", "exact_quote": "up to 40 words copied verbatim from the source that support the verdict", "corrections": [{"field": "e.g. date, status, sponsors, text, vote share", "correct": "...", "evidence": "..."}], "not_confirmed": ["details you could not confirm"], "notes": "one sentence"}
+
+Claims:
+- id: es-general-2026#context0
+  type: election context, Spain
+  claim: On Oct. 2, 2026, the Congress of Deputies rejected the minority PSOE-led government's two emergency housing decrees (172-178 and 166-184), with PP, Vox and UPN voting against and Junts withholding support; the decrees followed protests over the eviction of an 87-year-old woman in Madrid.
+  source we cited (may be secondary): https://www.aljazeera.com/news/2026/10/2/spains-parliament-rejects-govt-housing-decrees-amid-mass-protests
+
+- id: es-general-2026#context1
+  type: election context, Spain
+  claim: Prime Minister Pedro Sánchez announced on Oct. 5, 2026 that he was calling a snap general election for Nov. 29 after parliament rejected his housing measures.
+  source we cited (may be secondary): https://aljazeera.com/news/2026/10/5/spanish-prime-minister-pedro-sanchez-announces-snap-election
+
+- id: es-general-2026#context2
+  type: election context, Spain
+  claim: Royal Decree 806/2026 of Oct. 5, published in the BOE on Oct. 6 under Article 115 of the Constitution, dissolved the Congress and Senate elected on July 23, 2023, called the election for Sunday Nov. 29, set the campaign from Nov. 13 to Nov. 27, and convened the new Cortes for Dec. 23 at 10:00.
+  source we cited (may be secondary): https://laadministracionaldia.inap.es/noticia.asp?id=1269889
+
+- id: es-general-2026#context3
+  type: election context, Spain
+  claim: Voters elected all 350 members of the Congress of Deputies, where 176 seats are an absolute majority, and the directly elected members of the Senate (209 senators, per the Interior Ministry's results service and Infobae).
+  source we cited (may be secondary): https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/interior/paginas/2026/261126-app-seguimiento-resultados-electorales.aspx
+
+- id: es-general-2026#context4
+  type: election context, Spain
+  claim: Provisional turnout was 79.52%, the highest of the century and 12.93 points above 2023 (66.59%); the figure covers voters resident in Spain and is expected to dip slightly once votes from abroad are added.
+  source we cited (may be secondary): https://www.infobae.com/espana/agencias/2026/11/30/el-29n-deja-la-participacion-electoral-mas-alta-del-siglo-el-7952/
+
+- id: es-general-2026#context5
+  type: election context, Spain
+  claim: Sánchez conceded defeat on election night and on Nov. 30 announced his resignation as PSOE secretary-general and that he would not take up his seat; he remains acting Prime Minister and a caretaker committee (gestora) will run the party.
+  source we cited (may be secondary): https://www.eldiario.es/politica/sanchez-anuncia-dimision-lider-psoe-derrota-electoral_1_13704800.html
+
+- id: es-general-2026#context6
+  type: election context, Spain
+  claim: PP leader Alberto Núñez Feijóo has said he would prefer to govern alone with Vox's parliamentary support without ruling out a coalition, while Vox leader Santiago Abascal said "todo está abierto" and has not said whether Vox will seek cabinet posts.
+  source we cited (may be secondary): https://www.publico.es/politica/partidos/feijoo-coalicion-gobierno-vox-depende.html
+
+- id: es-general-2026#context7
+  type: election context, Spain
+  claim: In the Senate, the PP retained an absolute majority with 128 directly elected senators, up from 120 in 2023, per provisional counts.
+  source we cited (may be secondary): https://www.infobae.com/espana/2026/11/29/asi-ha-quedado-el-senado-el-pp-consigue-mayoria-absoluta-con-la-coalicion-de-psoe-y-frente-amplio-en-segundo-lugar/
+
+- id: es-general-2026#context8
+  type: election context, Spain
+  claim: The dissolution caused pending bills to lapse, including the bill adapting the EU AI Act to Spain (then at the amendment stage), the organic law on protecting minors in digital environments and a reform covering non-consensual AI deepfakes; a planned royal decree on data centres did not lapse because it is a decree rather than a law, but would pass to the next government if not approved before Nov. 29.
+  source we cited (may be secondary): https://www.mobileworldlive.com/spanish/las-elecciones-espanolas-del-29-n-dejan-en-el-cajon-las-leyes-de-ia-menores-y-deepfakes/
+
+- id: fi-parliamentary-2027#context0
+  type: election context, Finland
+  claim: Finland holds a parliamentary election (eduskuntavaalit) on 18 April 2027 to elect the 200 members of the Eduskunta for the 2027-2031 term; advance voting in Finland runs 7-13 April 2027. Government decree 968/2026, issued on 5 November 2026, concerns this election, including the allocation of seats among the electoral districts.
+  date given: 2027-04-18
+  source we cited (may be secondary): https://www.edilex.fi/forfattningssamling/20260968.pdf
+
+- id: fi-parliamentary-2027#context1
+  type: election context, Finland
+  claim: Prime Minister Petteri Orpo (National Coalition Party) has led a four-party coalition since 20 June 2023, made up of the National Coalition Party, the Finns Party, the Swedish People's Party and the Christian Democrats; Finns Party leader Riikka Purra is Minister of Finance.
+  date given: 2023-06-20
+  source we cited (may be secondary): https://valtioneuvosto.fi/en/-/prime-minister-orpo-s-government-appointed
+
+- id: fi-parliamentary-2027#context2
+  type: election context, Finland
+  claim: Large data centre investments are under way: on 9 September 2026 Google announced a EUR 13 billion investment in data centres and related infrastructure in Hamina, Kajaani, Muhos and Vaala, with energy deals including a power purchase agreement with Fortum linked to the Loviisa nuclear plant. Microsoft is building a data centre region in Espoo and Kirkkonummi whose server waste heat Fortum plans to feed into district heating, estimated at about 40 percent of the heat needs of some 250,000 users.
+  date given: 2026-09-09
+  source we cited (may be secondary): https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/google-ai-commitment-to-finland/
+
+- id: fi-parliamentary-2027#context3
+  type: election context, Finland
+  claim: Electricity supply and price are central to the debate: data centres moved from the reduced electricity tax class II (0.05 c/kWh) to the general class I (2.24 c/kWh) on 1 July 2026, and grid operator Fingrid has restricted new industrial-scale connections in southern Finland since early 2025, according to Capacity Global. After Google's announcement, opposition parties called for a national permitting system for data centres.
+  date given: 2026-07-01
+  source we cited (may be secondary): https://vero.fi/tietoa-verohallinnosta/uutishuone/verotuksen_muutoksia/valmisteverotuksen-muutoksia-2026/
+
+- id: it-general-2027#context0
+  type: election context, Italy
+  claim: No date has been set for Italy's next general election in the reporting found (most recent: October 2026). Il Post puts the legislature's natural expiry at 13 October 2027; options discussed range from a spring 2027 vote (April-June, possibly alongside municipal elections) to autumn 2027, and early dissolution of the chambers is the President of the Republic's prerogative.
+  date given: 2026-10-09
+  source we cited (may be secondary): https://ilpost.it/2026/10/09/elezioni-data-legislatura-voto-anticipato-legge-elettorale
+
+- id: it-general-2027#context1
+  type: election context, Italy
+  claim: Voters will elect 400 deputies and 200 senators under a new electoral law that the Chamber gave final approval on 8 October 2026 (227 to 164): a proportional system with a fixed majority bonus (70 Chamber and 35 Senate seats) for a list or coalition reaching 42%, pushed by Prime Minister Giorgia Meloni's centre-right government. Opponents call it a 'legge truffa' and have filed court challenges that could reach the Constitutional Court.
+  date given: 2026-10-08
+  source we cited (may be secondary): https://www.agi.it/politica/news/2026-10-08/legge-elettorale-via-libera-definitivo-camera-voto-segreto-39436654/
+
+- id: it-general-2027#context2
+  type: election context, Italy
+  claim: Law no. 132 of 23 September 2025 is Italy's national AI law, published in the Gazzetta Ufficiale (no. 223) on 25 September 2025 and in force from 10 October 2025; it is framed to operate alongside the EU AI Act, requires parental consent for under-14s to use AI services and creates a crime of harmful dissemination of AI-generated content such as deepfakes (one to five years in prison).
+  date given: 2025-09-23
+  source we cited (may be secondary): https://www.normattiva.it/eli/stato/LEGGE/2025/09/23/132/ORIGINAL
+
+- id: it-general-2027#context3
+  type: election context, Italy
+  claim: Data-centre growth is concentrated around Milan: the Politecnico di Milano's Data Center Observatory, cited by L'Espresso, reports Italy's installed capacity grew 67% from 2021 to 2024, with about two-thirds in Lombardy; separately, Microsoft announced a EUR 4.3 billion AI and cloud infrastructure investment in Italy in October 2024. In 2026 local committees formed a 'Stop Data Center' network seeking a moratorium over energy, water and land use, holding a protest in Milan on 10 October 2026.
+  date given: 2026-06-29
+  source we cited (may be secondary): https://lespresso.it/c/innovazione/2026/06/29/data-center-milano-lombardia-dove-sono/63081

@@ -1,0 +1,90 @@
+You are fact-checking claims for a research dashboard on AI policy. Today is November 29, 2026. Use web browsing and open every page you rely on.
+
+For EACH claim below:
+1. Find the PRIMARY source: the official legislature or government page (bill text, bill status, roll call, press release), the politician's or campaign's own page or post, an official transcript or video, or the official election results page, or for polls the pollster's own release or topline. Use a news report only when no primary source exists, and say so.
+2. Open it and check every key fact: who, what, when (date), numbers, and for bills the CURRENT status as of today.
+3. Do not rely on search snippets, aggregators, AI summaries or Wikipedia. Only cite pages you actually opened. If a page is paywalled or will not open, say so. Never guess.
+
+Verdicts: "verified" (every key fact matches the primary source), "partly-verified" (main point matches, some detail does not or is missing), "contradicted" (a key fact is wrong; give the correct value), "not-found" (no source found).
+
+Reply with ONLY one JSON code block: an array with one object per claim, in the same order, exactly in this shape:
+{"id": "...", "verdict": "verified | partly-verified | contradicted | not-found", "source_type": "official | campaign | transcript | election-office | news | other", "source_url": "https://...", "source_title": "...", "source_date": "YYYY-MM-DD or null", "exact_quote": "up to 40 words copied verbatim from the source that support the verdict", "corrections": [{"field": "e.g. date, status, sponsors, text, vote share", "correct": "...", "evidence": "..."}], "not_confirmed": ["details you could not confirm"], "notes": "one sentence"}
+
+Claims:
+- id: es-2024-ai-strategy
+  type: bill, law or official action
+  claim: Spain Government strategy, "Estrategia de Inteligencia Artificial 2024 (Spain's 2024 AI Strategy)" (XV Legislature). Sponsors: Government of Spain (Council of Ministers) (PSOE-Sumar coalition government). Status: announced on 2024-05-14. Strategy presented to the Council of Ministers on 14 May 2024 (date from Moncloa document filename); a government plan, not legislation. What it does: Government roadmap for AI in Spain; a 2026 ministry note says it estimates about 2.5 GW of computing capacity in Spain by 2030.
+  date given: 2024-05-14
+  source we cited (may be secondary): https://digital.gob.es/dam/es/portalmtdfp/DigitalizacionIA/Estrategia_IA_2024.pdf
+
+- id: es-2025-ai-law
+  type: bill, law or official action
+  claim: Spain Government bill (proyecto de ley orgánica), "Proyecto de Ley Orgánica para el buen uso y la gobernanza de la inteligencia artificial" (XV Legislature). Sponsors: Government of Spain (Council of Ministers) (PSOE-Sumar coalition government). Status: failed on 2026-10-06. Lapsed when the Cortes were dissolved for the snap election (Royal Decree 806/2026, published Oct. 6, 2026). What it does: Would have adapted Spanish law to the EU AI Act, with the AESIA (based in A Coruña) as main supervisor, AEPD for biometrics and the CGPJ for judicial systems, mandatory labeling of AI-generated content, a ban on systems that generate sexual deepfakes, and fines of up to EUR 35 million. The EU regulation remains directly applicable.
+  date given: 2026-10-06
+  source we cited (may be secondary): https://digital.gob.es/comunicacion/notas-prensa/mtdfp/2026/05/el-gobierno-aprueba-el-proyecto-de-ley-que-garantizara-una-super.html
+
+- id: es-2025-alia-models
+  type: bill, law or official action
+  claim: Spain Government programme, "Publication of the ALIA public AI language models" (XV Legislature). Sponsors: Government of Spain (Council of Ministers) (PSOE-Sumar coalition government). Status: announced on 2025-01-20. Sánchez announced the publication and open availability of the first ALIA models at the 'HispanIA 2040' event on 20 Jan 2025. What it does: ALIA is a publicly funded family of AI models trained with a higher share of Spanish and co-official languages; pilots announced included a Tax Agency chatbot and a primary-care heart-failure diagnosis tool.
+  date given: 2025-01-20
+  source we cited (may be secondary): https://www.lamoncloa.gob.es/presidente/actividades/Paginas/2025/200125-sanchez-inteligencia-artificial.aspx
+
+- id: es-2025-minors-digital-law
+  type: bill, law or official action
+  claim: Spain Government bill (proyecto de ley orgánica), "Proyecto de Ley Orgánica para la protección de las personas menores de edad en los entornos digitales" (XV Legislature). Sponsors: Government of Spain (Council of Ministers) (PSOE-Sumar coalition government). Status: failed on 2026-10-06. Lapsed when the Cortes were dissolved for the snap election (Royal Decree 806/2026, published Oct. 6, 2026). What it does: Would raise the minimum age to register on social networks to 16 and require device makers to offer free parental controls on by default.
+  date given: 2026-10-06
+  source we cited (may be secondary): https://www.mjusticia.gob.es/es/institucional/gabinete-comunicacion/noticias-ministerio/100925-tramitacion-lo-proteccion-menores-entornos
+
+- id: es-2026-ai-business-funds
+  type: bill, law or official action
+  claim: Spain Council of Ministers agreement, "EUR 180 million to accelerate the roll-out of AI in businesses" (XV Legislature). Sponsors: Government of Spain (Council of Ministers) (PSOE-Sumar coalition government). Status: announced on 2026-08-31. Announced by the government on 31 Aug 2026; programme details were not visible in search results. What it does: Government funding allocation to speed up AI adoption by companies.
+  date given: 2026-08-31
+  source we cited (may be secondary): https://www.lamoncloa.gob.es/lang/en/gobierno/news/paginas/2026/20260831-funds-ai-businesses.aspx
+
+- id: es-2026-ai-gigafactory
+  type: bill, law or official action
+  claim: Spain Council of Ministers agreement, "EUR 719 million public stake in the Spanish EU AI gigafactory consortium (Móra la Nova / San Fernando de Henares)" (XV Legislature). Sponsors: Government of Spain (Council of Ministers) (PSOE-Sumar coalition government). Status: enacted on 2026-06-16. Council of Ministers authorized the investment through SETT and the creation of the public-private company on 16 Jun 2026 (executive act, not legislation); the bid for an EU AI gigafactory was not affected by the dissolution. What it does: Public contribution to a consortium with Santander, ACS and Telefónica, headquartered in Móra la Nova (Tarragona) with a second site in San Fernando de Henares (Madrid), bidding to host one of the EU's AI gigafactories.
+  date given: 2026-06-16
+  source we cited (may be secondary): https://digital.gob.es/comunicacion/notas-prensa/mtdfp/2026/06/el-gobierno-aprueba-una-inversion-de-719-millones-de-euros-en-un
+
+- id: es-2026-data-center-royal-decree
+  type: bill, law or official action
+  claim: Spain Draft royal decree, "Proyecto de Real Decreto on sustainability, resilience and digital sovereignty requirements for data centers" (XV Legislature). Sponsors: Government of Spain (Council of Ministers) (PSOE-Sumar coalition government). Status: announced on 2026-08-25. Council of Ministers approved urgent processing on 25 Aug 2026; public hearing ran to 4 Sep; the CNMC reported on it 22 Sep; a revised text went to the Council of State in October. No approval or BOE publication was found as of 1 Dec 2026. What it does: Would condition grid access for data centers of 1 MW or more on new renewable generation covering at least 80% of consumption in each hour, top EU-label energy and water efficiency, and reporting for centers of 500 kW or more; the revised text reportedly gives EU AI gigafactories such as Móra la Nova more time and looser water limits. The government denied it amounted to a moratorium; industry group SpainDC opposed it.
+  date given: 2026-08-25
+  source we cited (may be secondary): https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/agosto/-el-gobierno-plantea-impulsar-los-centros-de-datos-sostenibles--.html
+
+- id: es-2026-honor-deepfakes-law
+  type: bill, law or official action
+  claim: Spain Government bill (proyecto de ley orgánica), "Proyecto de Ley Orgánica de protección civil del derecho al honor, a la intimidad personal y familiar y a la propia imagen" (XV Legislature). Sponsors: Government of Spain (Council of Ministers) (PSOE-Sumar coalition government). Status: failed on 2026-10-06. Lapsed when the Cortes were dissolved for the snap election (Royal Decree 806/2026, published Oct. 6, 2026). What it does: Reform of the 1982 honor and image law that would for the first time ban non-consensual deepfakes and treat AI use of a person's voice or image for commercial purposes without consent as an unlawful intrusion, with a labeled-AI exception for satire involving public figures.
+  date given: 2026-10-06
+  source we cited (may be secondary): https://www.mjusticia.gob.es/es/institucional/gabinete-comunicacion/noticias-ministerio/nueva-ley-derecho-honor
+
+- id: es-2026-ia360-plan
+  type: bill, law or official action
+  claim: Spain Government plan, "Plan IA360: plan para un despliegue responsable de la inteligencia artificial" (XV Legislature). Sponsors: Government of Spain (Council of Ministers) (PSOE-Sumar coalition government). Status: announced on 2026-09-21. Presented by Sánchez at La Moncloa on 21 Sep 2026 as a 12-month roadmap. What it does: Four axes: strategic technology projects, AI as an economic engine and talent source (including an AI voucher for SMEs and the self-employed), stronger AI governance, and citizen protection with priority for minors; it proposed a national 'country agreement' with business and unions.
+  date given: 2026-09-21
+  source we cited (may be secondary): https://www.lamoncloa.gob.es/lang/en/presidente/news/Paginas/2026/20260921-ia360-plan-presentation.aspx
+
+- id: es-2026-rdl-7-grid-access
+  type: bill, law or official action
+  claim: Spain Real Decreto-ley 7/2026, "Real Decreto-ley 7/2026, de 20 de marzo (Plan Integral de Respuesta a la Crisis en Oriente Medio)" (XV Legislature). Sponsors: Government of Spain (Council of Ministers) (PSOE-Sumar coalition government). Status: enacted on 2026-03-26. Decree-law of 20 Mar 2026, published in the BOE 21 Mar and in force 22 Mar; validated by the Congress plenary on 26 Mar 2026. What it does: Energy package that changed the access-and-connection regime for electricity demand, including new and already-permitted data center projects, with new interim milestones whose breach voids access permits, and mandated a later royal decree setting sustainability criteria for data centers (renewable additionality and hourly matching).
+  date given: 2026-03-26
+  source we cited (may be secondary): https://www.boe.es/buscar/pdf/2026/BOE-A-2026-6544-consolidado.pdf
+
+- id: fi-2025-ai-act-implementation
+  type: bill, law or official action
+  claim: Finland HE 46/2025 vp (Act 1377/2025), "Laki eräiden tekoälyjärjestelmien valvonnasta (Act on the Supervision of Certain Artificial Intelligence Systems), implementing the EU AI Act" (2025 valtiopäivät). Sponsors: Finnish Government (Orpo cabinet) (KOK-PS-RKP-KD coalition). Status: enacted on 2026-01-01. Submitted to Parliament on 8 May 2025; Economic Affairs Committee report TaVM 18/2025 vp moved entry into force from the proposed 2 Aug. 2025 to 1 Jan. 2026; Parliament's reply EV 162/2025 vp; published as Act 1377/2025 and in force from 1 Jan. 2026. What it does: Sets up national market surveillance of AI systems under the EU AI Act using existing authorities: Traficom coordinates and supervises transparency obligations, and the Data Protection Ombudsman supervises prohibited practices, alongside sector regulators.
+  date given: 2026-01-01
+  source we cited (may be secondary): https://valtioneuvosto.fi/en/-/1410877/national-supervision-of-eu-artificial-intelligence-act-to-begin-laws-on-powers-of-authorities-to-take-effect-at-start-of-the-year
+
+- id: fi-2025-data-centre-electricity-tax
+  type: bill, law or official action
+  claim: Finland HE 156/2025 vp, "Electricity tax class change for data centres (amendment to the Act on Excise Duty on Electricity and Certain Fuels)" (2025 valtiopäivät). Sponsors: Finnish Government (Orpo cabinet) (KOK-PS-RKP-KD coalition). Status: enacted on 2026-07-01. Parliament adopted the bill on 16 Dec. 2025 (EV 169/2025 vp; final vote 131 for, 38 against, 30 absent); the change applies from 1 July 2026. What it does: Moves electricity used in data centres from the reduced tax class II (0.05 c/kWh) to the general class I (2.24 c/kWh) from 1 July 2026, ending a benefit in place since 2014; estimated to raise about EUR 47 million a year at 2026 levels.
+  date given: 2026-07-01
+  source we cited (may be secondary): https://www.eduskunta.fi/pdf/EV+169/2025+vp?lang=fi
+
+- id: fi-2025-data-centre-state-aid
+  type: bill, law or official action
+  claim: Finland Government plan (no bill), "Planned temporary state aid (tax refund) programme for data centres" (2025-2026). Sponsors: Finnish Government (Orpo cabinet) (KOK-PS-RKP-KD coalition). Status: failed on 2026-09-01. Dropped in the 2027 budget talks on Sept. 1, 2026. What it does: Would have refunded electricity tax to data centres registered under a new obligation that reuse waste heat or exceed energy-efficiency requirements, replacing the ended tax benefit.
+  date given: 2026-09-01
+  source we cited (may be secondary): https://valtioneuvosto.fi/-/talouspoliittinen-ministerivaliokunta-linjasi-datakeskusten-tuen-ja-rekisteroinnin-valmistelusta

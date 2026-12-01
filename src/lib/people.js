@@ -19,6 +19,12 @@ function outcome(race, candidate) {
   if (!result || race.status === 'upcoming') return { kind: 'running', label: 'Candidate' };
   const won = result.winner?.candidateId === candidate.id || result.winner?.name === candidate.name;
   const status = result.resultStatus === 'certified' ? 'certified result' : 'unofficial result';
+  if (result.system === 'parliamentary') {
+    // A parliamentary election elects a chamber, not a leader: report the party's seats.
+    const row = result.candidates.find((c) => c.candidateId === candidate.id || c.name === candidate.name);
+    const seats = row?.seats != null ? `${row.seats} of ${result.totalSeats} seats` : 'seats not recorded';
+    return { kind: won ? 'largest' : 'seats', label: `${won ? 'Largest party' : 'Party'}: ${seats} (${status})` };
+  }
   return won ? { kind: 'won', label: `Won (${status})` } : { kind: 'lost', label: `Lost (${status})` };
 }
 

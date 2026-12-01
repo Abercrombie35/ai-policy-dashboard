@@ -1,0 +1,124 @@
+{
+  "id": "it-general-2027",
+  "country": "IT",
+  "office": "Parliament",
+  "cycle": 2027,
+  "status": "upcoming",
+  "electionDate": "2027-12-22",
+  "electionDateNote": "No date set yet; latest legal date",
+  "seat": {
+    "type": "chamber",
+    "note": "All 400 deputies and 200 senators, under the electoral law the Chamber approved on Oct. 8, 2026; Giorgia Meloni's centre-right coalition governs."
+  },
+  "nomineesSource": "Party leaders as reported; Italy has no formal prime-ministerial candidacy. Records cover each party's leader, spokespeople, ministers and party bills. Alleanza Verdi e Sinistra and Italia Viva are not yet tracked: no dated AI or data center positions were found.",
+  "candidates": [
+    {
+      "id": "giorgia-meloni",
+      "name": "Giorgia Meloni",
+      "party": "Fratelli d'Italia (FdI)",
+      "bloc": "right",
+      "note": "Leads the governing centre-right coalition; Meloni is prime minister.",
+      "questionnaire": {
+        "status": "not-sent",
+        "deadline": null,
+        "asOf": null
+      }
+    },
+    {
+      "id": "elly-schlein",
+      "name": "Elly Schlein",
+      "party": "Partito Democratico (PD)",
+      "bloc": "left",
+      "note": "Largest opposition party; Schlein is party secretary.",
+      "questionnaire": {
+        "status": "not-sent",
+        "deadline": null,
+        "asOf": null
+      }
+    },
+    {
+      "id": "giuseppe-conte",
+      "name": "Giuseppe Conte",
+      "party": "Movimento 5 Stelle (M5S)",
+      "bloc": "left",
+      "note": "Opposition party; its MEPs joined The Left group in July 2024.",
+      "questionnaire": {
+        "status": "not-sent",
+        "deadline": null,
+        "asOf": null
+      }
+    },
+    {
+      "id": "antonio-tajani",
+      "name": "Antonio Tajani",
+      "party": "Forza Italia (FI)",
+      "bloc": "right",
+      "note": "Governing coalition partner; Tajani is foreign minister.",
+      "questionnaire": {
+        "status": "not-sent",
+        "deadline": null,
+        "asOf": null
+      }
+    },
+    {
+      "id": "matteo-salvini",
+      "name": "Matteo Salvini",
+      "party": "Lega",
+      "bloc": "far-right",
+      "note": "Governing coalition partner; Salvini is transport minister, and the Patriots group said Lega remained a full partner after MEP Roberto Vannacci left the party in February 2026.",
+      "questionnaire": {
+        "status": "not-sent",
+        "deadline": null,
+        "asOf": null
+      }
+    },
+    {
+      "id": "carlo-calenda",
+      "name": "Carlo Calenda",
+      "party": "Azione (Az)",
+      "bloc": "centre",
+      "note": "Opposition party with no MEPs after its list took about 3.35% in the June 2024 European election, below the 4% threshold (IAI describes it as Renew-affiliated).",
+      "questionnaire": {
+        "status": "not-sent",
+        "deadline": null,
+        "asOf": null
+      }
+    }
+  ],
+  "contextNotes": [
+    {
+      "text": "No date has been set for Italy's next general election in the reporting found (most recent: October 2026). Il Post puts the legislature's natural expiry at 13 October 2027; options discussed range from a spring 2027 vote (April-June, possibly alongside municipal elections) to autumn 2027, and early dissolution of the chambers is the President of the Republic's prerogative.",
+      "source": {
+        "title": "Il Post: Cosa sappiamo su quando si voterà (2026-10-09)",
+        "url": "https://ilpost.it/2026/10/09/elezioni-data-legislatura-voto-anticipato-legge-elettorale"
+      },
+      "publishedDate": "2026-10-09"
+    },
+    {
+      "text": "Voters will elect 400 deputies and 200 senators under a new electoral law that the Chamber gave final approval on 8 October 2026 (227 to 164): a proportional system with a fixed majority bonus (70 Chamber and 35 Senate seats) for a list or coalition reaching 42%, pushed by Prime Minister Giorgia Meloni's centre-right government. Opponents call it a 'legge truffa' and have filed court challenges that could reach the Constitutional Court.",
+      "source": {
+        "title": "AGI: Legge elettorale, via libera definitivo della Camera (2026-10-08)",
+        "url": "https://www.agi.it/politica/news/2026-10-08/legge-elettorale-via-libera-definitivo-camera-voto-segreto-39436654/"
+      },
+      "publishedDate": "2026-10-08"
+    },
+    {
+      "text": "Law no. 132 of 23 September 2025 is Italy's national AI law, published in the Gazzetta Ufficiale (no. 223) on 25 September 2025 and in force from 10 October 2025; it is framed to operate alongside the EU AI Act, requires parental consent for under-14s to use AI services and creates a crime of harmful dissemination of AI-generated content such as deepfakes (one to five years in prison).",
+      "source": {
+        "title": "Normattiva: Legge 23 settembre 2025, n. 132 - Disposizioni e deleghe al Governo in materia di intelligenza artificiale",
+        "url": "https://www.normattiva.it/eli/stato/LEGGE/2025/09/23/132/ORIGINAL"
+      },
+      "publishedDate": "2025-09-23"
+    },
+    {
+      "text": "Data-centre growth is concentrated around Milan: the Politecnico di Milano's Data Center Observatory, cited by L'Espresso, reports Italy's installed capacity grew 67% from 2021 to 2024, with about two-thirds in Lombardy; separately, Microsoft announced a EUR 4.3 billion AI and cloud infrastructure investment in Italy in October 2024. In 2026 local committees formed a 'Stop Data Center' network seeking a moratorium over energy, water and land use, holding a protest in Milan on 10 October 2026.",
+      "source": {
+        "title": "L'Espresso: [article on where data centres are in Milan and Lombardy] (2026-06-29)",
+        "url": "https://lespresso.it/c/innovazione/2026/06/29/data-center-milano-lombardia-dove-sono/63081"
+      },
+      "publishedDate": "2026-06-29"
+    }
+  ],
+  "items": [],
+  "contextSignals": []
+}
