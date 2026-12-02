@@ -3,5 +3,22 @@
   "framework": "vite",
   "installCommand": "npm install --no-audit --no-fund",
   "buildCommand": "npm run validate && npm run build",
-  "outputDirectory": "dist"
+  "outputDirectory": "dist",
+  "redirects": [
+    {
+      "source": "/aipolicy",
+      "destination": "/aipolicy/",
+      "permanent": false
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/aipolicy/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/aipolicy/:path*",
+      "destination": "/:path*"
+    }
+  ]
 }
