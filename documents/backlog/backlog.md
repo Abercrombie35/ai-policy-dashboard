@@ -6,7 +6,7 @@ Built from the project proposal and the dashboard as deployed on Nov. 26, 2026 (
 
 **Definition of done** (every story): `npm run validate` and the build pass; every new claim cites a source and has a check result; the Senate race files are unchanged; README and Methodology updated; page tests pass; merged to main and deployed.
 
-**Summary:** 18 stories done before Nov. 26; 45 in the backlog (269 points): Must-Must 6 (34 pts), Must 21 (142 pts), Should 12 (58 pts), Could 6 (35 pts). One story set to Won't (questionnaires).
+**Summary:** 18 stories done before Nov. 26; 48 in the backlog (298 points): Must-Must 6 (34 pts), Must 24 (171 pts), Should 12 (58 pts), Could 6 (35 pts). One story set to Won't (questionnaires). Three Must stories were added on Dec. 2, 2026 at the project owner's request: a party filter on every page (AIPD-607), a built-in assistant (AIPD-608) and people grouped by region and country with photos (AIPD-609).
 
 **Must-Must** (added Nov. 26, 2026) sits above Must: voter-priority polling with bar charts, verification through a ChatGPT hand-off, and Track B sourcing from Gallup, Pew and the IAPP, NCSL and MultiState trackers.
 
@@ -64,6 +64,9 @@ Built from the project proposal and the dashboard as deployed on Nov. 26, 2026 (
 | AIPD-506 | Analysis and paper | Paper draft | 13 | **Must** | To do | AIPD-501, AIPD-306, AIPD-503 |
 | AIPD-601 | Dashboard experience and context | Usability and comprehension testing | 5 | **Must** | In progress (Nov. 30; test kit ready in documents/usability: protocol, eight tasks, five comprehension questions, templates and a summary tool; needs 5-8 participants) | - |
 | AIPD-606 | Dashboard experience and context | Race details in a pop-up covering 80% of the screen | 5 | **Must** | Done (Nov. 27; tested in Chromium on desktop and phone, WebKit/Safari still to check) | - |
+| AIPD-607 | Dashboard experience and context | Party filter on every page | 8 | **Must** | To do (added Dec. 2, 2026) | - |
+| AIPD-608 | Dashboard experience and context | Built-in assistant that answers from the site's data | 13 | **Must** | To do (added Dec. 2, 2026; needs a decision on the AI model and its API key) | AIPD-602 |
+| AIPD-609 | Dashboard experience and context | People grouped by region and country, with photos | 8 | **Must** | To do (added Dec. 2, 2026) | AIPD-301 |
 | AIPD-104 | Track A: 2026 Senate candidates | Decide what happens to the Michigan Senate prototype drafts | 2 | **Should** | Done (Dec. 2; decision: superseded. The 42 prototype drafts (40 records, 2 poll signals) are listed in src/data/superseded.json, left out of every view and count, and published in the full JSON; the race file is unchanged; the 5 sourced Michigan Senate records are the evidence) | - |
 | AIPD-107 | Track A: 2026 Senate candidates | Race-level variables for deviation patterns | 5 | **Should** | Done (Dec. 2; src/data/race-variables.json and race-variables.csv: Cook ratings for all 14 U.S. races, seat, margin from the results (checked by the validator), EPRI data center share of state electricity 2023 (13 of 14; Alaska not in EPRI's table) and BLS computer and mathematical jobs per 1,000, May 2023; table on the Policy analysis page) | AIPD-102 |
 | AIPD-206 | Verification, coding and reliability | Corrections and right-of-reply process | 3 | **Should** | Done (Dec. 2; GitHub form .github/ISSUE_TEMPLATE/correction-or-reply.yml; acknowledge within 3 working days, decide within 10; public corrections log at #/corrections built from every record's version history, plus requests in src/data/corrections.json) | - |
@@ -589,6 +592,49 @@ Acceptance criteria:
 - [x] Page tests pass for every race on desktop and phone, with drafts on and off, including WebKit (Safari engine)
 
 Note: Races moved from a pop-up to full pages on Nov. 16 after the blank-screen report; this brings the pop-up back with those fixes built in.
+
+#### AIPD-607: Party filter on every page
+*Must · 8 points · To do (added Dec. 2, 2026) · Proposal: §7 (dashboard), RQ1 (party comparison)*
+
+As a reader, I want one clear party filter on every page so that I can see only Democrats, only Republicans, bipartisan work, records with no party, or other parties.
+
+Acceptance criteria:
+- [ ] One filter row at the top of every page and race pop-up (Map, Policy analysis, Party comparison, Legislation, People, International, Data), with the options All (default), Democrats, Republicans, Bipartisan, None or n/a, and Other; several can be chosen at once
+- [ ] Definitions on the Methodology page: **Democrats** and **Republicans** by the candidate's or sponsor's party; **Bipartisan** for bills, actions and records with sponsors or backers from both major parties; **None or n/a** for records with no party (government agencies, courts, nonpartisan offices, polls, ballot measures); **Other** for independents, third parties and parties outside the U.S.
+- [ ] Every list, card, chart, table and map count on the page follows the filter, and each option shows how many items it matches; an empty result says so and offers to clear the filter
+- [ ] The choice stays when moving between pages and is part of the page address, so a filtered view can be shared
+- [ ] Downloads offer the current filter as well as the full dataset
+- [ ] Works with the keyboard and screen readers, on desktop and phone; page tests cover each option
+
+Note: Outside the U.S., parties are grouped by bloc (left to far right), so they fall under Other here; a bloc filter for races abroad can follow.
+
+#### AIPD-608: Built-in assistant that answers from the site's data
+*Must · 13 points · To do (added Dec. 2, 2026) · Proposal: §7 (dashboard), §8 (neutrality, privacy) · Depends on: AIPD-602*
+
+As a reader, I want to ask a question in plain language and get a short, precise answer from the dashboard's own data, with a pointer to where on the site to read more.
+
+Acceptance criteria:
+- [ ] A chat button on every page opens a small panel; answers are at most two lines
+- [ ] Answers come primarily from the site's own data (records, bills, results, polls, opinion findings, methodology); each answer links to the page or section where the information is (for example a race pop-up, a person's page or a Methodology section) and names the record's source
+- [ ] When the site's data does not cover the question, the assistant says so in one line and points to the closest page; it never invents a fact, and anything not from the site's data is labelled as such
+- [ ] Neutral: no endorsements, no predictions beyond the site's labelled scenarios; unverified drafts are used only when the reader has switched them on; each answer carries a small "AI-generated answer" label
+- [ ] Privacy: questions are not stored with any personal data, and the privacy statement says what is sent where; any API key stays on the server (never in the browser), with a spending cap and rate limit
+- [ ] A test set of at least 30 questions with expected answers and links; at least 90% answered correctly with the right link, and every answer two lines or less
+
+Note: Needs your decision: which AI model and provider to use and who holds the API key and budget, or a first version without a model that answers from the site's search index only (AIPD-602).
+
+#### AIPD-609: People grouped by region and country, with photos
+*Must · 8 points · To do (added Dec. 2, 2026) · Proposal: §7 (dashboard) · Depends on: AIPD-301*
+
+As a reader, I want the People page grouped by where each person is from, with a small photo next to each name, so that I can find people quickly.
+
+Acceptance criteria:
+- [ ] U.S. people grouped by region (for example Northeast, Southeast, Midwest, Central, Mountain West, West Coast, Alaska and Hawaii), with national figures (federal officials and party leaders) in their own group; the region of every state is listed on the Methodology page
+- [ ] People in races abroad grouped by country (France, Spain, Finland, Italy, Poland, and any added later)
+- [ ] Each group shows its count and can be collapsed; people are sorted by last name within a group; the grouping works with the party filter (AIPD-607)
+- [ ] A small round photo next to each name on the People page and on each person's page, with the person's name as its alt text
+- [ ] Photos only from public-domain or openly licensed sources (for example official congressional portraits or Wikimedia Commons), stored with the site rather than linked from elsewhere, with the source, licence and credit recorded for each and shown in a credits list; the validator checks every photo has them
+- [ ] People without a licensed photo get a neutral placeholder with their initials; the same size and treatment for everyone, whatever their party
 
 #### AIPD-605: One public address for the live site
 *Should · 1 points · To do · Proposal: §7*
