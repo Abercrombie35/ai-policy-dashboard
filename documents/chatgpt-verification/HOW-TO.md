@@ -70,9 +70,16 @@ from the state election office only. Paste its JSON reply back to Claude; it is 
 - stops without changing anything if the certified winner differs from the recorded one, a recorded candidate is
   missing from the official table, or the votes do not add up to the stated total.
 
-Run it again after each state certifies: Michigan certified on Nov. 23, 2026; Connecticut completed its canvass on
-Nov. 25 (statement of vote early 2027); California certifies by Dec. 11; the Texas Legislature canvasses the
-governor's race in January 2027. The Methodology page shows where each race stands.
+Run it again after each state certifies. As of Dec. 2, 2026: Michigan, Florida, Alaska, Maine, Iowa and Kansas have
+certified; Connecticut completed its canvass on Nov. 25 (statement of vote early 2027); Ohio and the Texas Senate race
+(state canvass by Dec. 7) are pending; California certifies by Dec. 11; the Texas Legislature canvasses the governor's
+race in January 2027. No certified vote counts are entered yet, so `certified-results.txt` (regenerated Dec. 2) still
+lists all 14 races. The Methodology page shows where each race stands.
+
+Status-only checks made by Claude through web search (certification dates from official notices and news reports
+seen in search results, with no figures) are kept in `documents/research/certified-check-*.json` and applied with
+`tools/import_certified.py . FILE LABEL DATE --assistant`; they are labeled as the AI research assistant's checks and
+not listed among the relays.
 | 15 | 17 | 2026-11-29 | 4 High (Sullivan's hearing remarks, now cited to the official transcript; Sullivan's and Moody's votes to remove the AI moratorium, now confirmed by name on roll call 363; H.R. 9777 on its introduced text), 10 Medium (corrected: Jolly favors a moratorium, the "one-year" pause belonged to Lakeland's local proposal; Sullivan's address cut to what his release confirms; Donalds's guardrails wording removed; confirmed from news or with a date unchecked: Peltola, Sullivan's China bill and defense provision, Donalds on parents and on a statewide moratorium, Jolly's two other records), 3 Low (Donalds's federal-regulation view, Jolly's teachers interview, Moody's attorneys-general letter: pages would not open). |
 | 16 | 17 | 2026-11-29 | 5 High (Hinson's op-ed; Marshall's two votes, by name on roll calls 363 and 254; RESULTS Act, dated July 30 from his release; Collins's deceptive-AI bill, corrected to Apr. 16, 2025 with Sen. Bennet added), 8 Medium (corrected: Hamilton's anti-statewide-policy sentence was Scott Schwab's; Collins voted for the moratorium amendment, cosponsorship unconfirmed; her H.R. 9340 vote was cloture on the motion to proceed; Moody's environmental remarks, Nixon's economic-benefits plan and Collins's campaign AI statement removed as unconfirmed; confirmed from news: Hamilton on water, Marshall's "on fire"), 4 Low (Nixon's Newsweek interview, Marshall's two Semafor remarks, Collins's debate and forum: pages would not open). Codes no longer supported by trimmed text were removed (adjudication-log.csv). |
 | 17 | 16 | to send | Candidate records: Maine and Ohio |

@@ -53,6 +53,7 @@ export function CheckNote({ id, className = 'policy-check' }) {
     check.note,
     check.unconfirmed?.length ? `Not confirmed: ${check.unconfirmed.join('; ')}.` : '',
     check.method === 'chatgpt-primary-source' ? `Checked against the primary source with ChatGPT web browsing, relayed by the project owner (${check.checkedOn}).` : '',
+    check.method === 'assistant-official-source' ? `Checked against the official source by the AI research assistant (${check.checkedOn}).` : '',
   ]
     .filter(Boolean)
     .join(' ');

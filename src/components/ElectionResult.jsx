@@ -8,6 +8,17 @@ import '../styles/ElectionResult.css';
 
 const partyClass = (party) => (['Democratic', 'Republican'].includes(party) ? party.toLowerCase() : 'other');
 
+// A certification is cited to the state's own notice when one could be found,
+// otherwise to the report that confirmed it (the official page could not be
+// opened); the link text says which.
+const isOfficialSource = (source) => {
+  try {
+    return source.official ?? /(^|\.)gov(\.[a-z]{2})?$/.test(new URL(source.url).hostname);
+  } catch {
+    return false;
+  }
+};
+
 // Badges for the separate election-result label: the label itself, whether
 // the figures are unofficial or certified, and the confidence level.
 export function ResultBadges({ result }) {
@@ -169,7 +180,7 @@ function ElectionResult({ race }) {
           {result.certification.source?.url && (
             <>
               {' '}
-              Official notice
+              {isOfficialSource(result.certification.source) ? 'Official notice' : 'Source (not an official notice)'}
               <Cite source={result.certification.source} />
             </>
           )}

@@ -1,0 +1,96 @@
+[
+  {
+    "id": "result-ak-senate-2026",
+    "status": "certified",
+    "certified_by": "Alaska Division of Elections",
+    "certified_on": "2026-11-23",
+    "official_page_opened": false,
+    "status_source_url": "https://www.adn.com/politics/2026/11/23/division-of-elections-certifies-alaska-election-results/",
+    "status_source_title": "Anchorage Daily News: Division of Elections certifies Alaska election results (Nov. 23, 2026)",
+    "cert_note": null,
+    "notes": "Certified two days ahead of the Nov. 25 target (Anchorage Daily News; Alaska Beacon, Nov. 24; Alaska Public Media, Nov. 23). Peltola won a first-round majority, so no ranked-choice count was needed; a Justice Department suit to stop certification had been dismissed."
+  },
+  {
+    "id": "result-ks-senate-2026",
+    "status": "certified",
+    "certified_by": "Kansas State Board of Canvassers",
+    "certified_on": "2026-12-01",
+    "official_page_opened": false,
+    "status_source_url": "https://kansasreflector.com/2026/12/01/kansas-officials-certify-november-election-outcomes-after-close-race-audits-tweak-totals/",
+    "status_source_title": "Kansas Reflector: Kansas officials certify November election outcomes after close-race audits tweak totals (Dec. 1, 2026)",
+    "cert_note": null,
+    "notes": "A recount of 60 precincts in Johnson, Shawnee and Wyandotte counties, requested by Libertarian David Graham, added two votes to Hamilton's total (Kansas Reflector)."
+  },
+  {
+    "id": "result-me-senate-2026",
+    "status": "certified",
+    "certified_by": "Maine Secretary of State (official tabulation sent to the Governor)",
+    "certified_on": "2026-11-23",
+    "official_page_opened": false,
+    "status_source_url": "https://www.maine.gov/sos/news/official-results-november-2026-general-election",
+    "status_source_title": "Maine Secretary of State: Official results of November 2026 General Election",
+    "cert_note": null,
+    "notes": "Seen in search results with Maine Morning Star, Bangor Daily News and Maine Public reports of Nov. 23, 2026; the reported certified totals (Jackson 379,629, Collins 338,596) are well above the election-night figures shown and will replace them once the official file can be opened."
+  },
+  {
+    "id": "result-ia-senate-2026",
+    "status": "certified",
+    "certified_by": "Iowa State Board of Canvassers",
+    "certified_on": "2026-11-24",
+    "official_page_opened": false,
+    "status_source_url": "https://sos.iowa.gov/news-resources/iowa-state-board-canvassers-certifies-2026-midterm-election-results",
+    "status_source_title": "Iowa Secretary of State: Iowa State Board of Canvassers certifies 2026 Midterm Election results (Nov. 24, 2026)",
+    "cert_note": null,
+    "notes": "Seen in search results with The Gazette, Western Iowa Today and KCCI reports; The Gazette reports no changes from the unofficial results. Only the governor's race waits for the Legislature (Jan. 12, 2027)."
+  },
+  {
+    "id": "result-oh-senate-2026",
+    "status": "pending",
+    "certified_by": "Ohio Secretary of State Frank LaRose (after county boards' official canvass)",
+    "official_page_opened": false,
+    "cert_note": "County boards had until Nov. 24, 2026 to finish their official canvass; the Secretary of State, who then has 10 days to certify, had not announced statewide certification as of Dec. 2.",
+    "notes": "No statewide certification release was found by search on Dec. 2, 2026."
+  },
+  {
+    "id": "result-fl-governor-2026",
+    "status": "certified",
+    "certified_by": "Florida Elections Canvassing Commission",
+    "certified_on": "2026-11-17",
+    "official_page_opened": false,
+    "status_source_url": "https://flaccb.org/news/general-election-results-certified",
+    "status_source_title": "Florida Conference of Catholic Bishops: General Election Results Certified (Nov. 19, 2026)",
+    "cert_note": null,
+    "notes": "The state's election timeline and WFSU (Nov. 10, 2026) set the commission's certification meeting for Nov. 17; the Florida Conference of Catholic Bishops reports that it met that morning and certified the official returns. That is the only report after the meeting found by search; no Department of State notice was found."
+  },
+  {
+    "id": "result-fl-senate-2026",
+    "status": "certified",
+    "certified_by": "Florida Elections Canvassing Commission",
+    "certified_on": "2026-11-17",
+    "official_page_opened": false,
+    "status_source_url": "https://flaccb.org/news/general-election-results-certified",
+    "status_source_title": "Florida Conference of Catholic Bishops: General Election Results Certified (Nov. 19, 2026)",
+    "cert_note": null,
+    "notes": "The state's election timeline and WFSU (Nov. 10, 2026) set the commission's certification meeting for Nov. 17; the Florida Conference of Catholic Bishops reports that it met that morning and certified the official returns. That is the only report after the meeting found by search; no Department of State notice was found."
+  },
+  {
+    "id": "result-tx-senate-2026",
+    "status": "pending",
+    "certified_by": "Governor of Texas (state canvass)",
+    "official_page_opened": false,
+    "cert_note": "The state canvass, at which the Governor certifies the U.S. Senate result, falls between Nov. 21 and Dec. 7, 2026 under the Secretary of State's election law calendar; no report that it had taken place was found as of Dec. 2.",
+    "notes": "Canvass window from the Texas Secretary of State's Advisory 2026-28 and Nov. 3, 2026 election law calendar, seen in search results."
+  },
+  {
+    "id": "result-tx-governor-2026",
+    "status": "pending",
+    "official_page_opened": false,
+    "notes": "Still pending: the Legislature canvasses the governor's race when it convenes in January 2027."
+  },
+  {
+    "id": "result-ca-governor-2026",
+    "status": "pending",
+    "official_page_opened": false,
+    "notes": "Still pending: per the Secretary of State's key-dates page (seen in search results), counties certify by Dec. 3 and report by Dec. 4, 2026, and the Secretary of State certifies the Statement of Vote on Dec. 11."
+  }
+]
