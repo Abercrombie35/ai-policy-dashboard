@@ -1,7 +1,10 @@
 """Fetch openly licensed photos for the People page (AIPD-609).
 
-Needs network access to www.wikidata.org, commons.wikimedia.org and upload.wikimedia.org: allow them in the cloud
-environment's network settings, or run this on your own computer (Python 3.9+, no extra packages).
+Needs network access to www.wikidata.org, commons.wikimedia.org, upload.wikimedia.org and thumb.wikimedia.org (where
+Commons now serves thumbnails): allow them in the cloud environment's network settings, or run this on your own
+computer (Python 3.9+, no extra packages). Wikimedia rate-limits busy clients: the tool waits about a second between
+requests and backs off when asked (HTTP 429 with Retry-After); set PHOTO_FETCH_CONTACT to an email or URL to add it
+to the User-Agent, as Wikimedia's policy asks.
 
 usage (from the repository root):
   python3 tools/fetch_photos.py                  # every person without a photo yet
@@ -15,8 +18,9 @@ For each person (candidates in tracked races and bill sponsors, with the same id
    or held a position (P39), with citizenship (P27) in the person's country. Anything other than exactly one match
    is written to documents/photos/review.csv for a person to resolve in wikidata-ids.csv; nothing is guessed.
 2. Take the Wikidata image (P18) and read its licence on Wikimedia Commons. Keep it only if it is public domain,
-   CC0, CC BY or CC BY-SA.
-3. Save a 160-pixel-wide copy to public/people/<id>.<ext> and record its source page, licence, licence link, credit
+   CC0, CC BY or CC BY-SA. For a U.S. person tied to a state, a match whose description names a different state is
+   refused, and among several matches the one whose description names their state wins.
+3. Save a 120-pixel-wide copy (a standard Wikimedia thumbnail size) to public/people/<id>.<ext> and record its source page, licence, licence link, credit
    and date in src/data/photos.json. Then run npm run validate, which checks every photo has all of these.
 """
 import argparse
@@ -38,9 +42,11 @@ DATA = os.path.join(ROOT, 'src', 'data')
 PUBLIC = os.path.join(ROOT, 'public')
 PHOTOS_JSON = os.path.join(DATA, 'photos.json')
 DOCS = os.path.join(ROOT, 'documents', 'photos')
-# A generic client name; add your own contact details here if you want Wikimedia to be able to reach you.
-USER_AGENT = 'photo-fetcher/1.0 (academic research dashboard)'
-WIDTH = 160
+# A generic client name; set PHOTO_FETCH_CONTACT (an email or URL) if you want Wikimedia to be able to reach you.
+USER_AGENT = 'photo-fetcher/1.1 (academic research dashboard' + (f'; {os.environ["PHOTO_FETCH_CONTACT"]}' if os.environ.get('PHOTO_FETCH_CONTACT') else '') + ')'
+WIDTH = 120  # a standard thumbnail width; other widths are refused or rounded up by Wikimedia
+PAUSE = 1.0
+STATE_NAMES = {k: v['name'] for k, v in json.load(open(os.path.join(DATA, 'us-states-geo.json')))['states'].items()}
 COUNTRY_QID = {'US': 'Q30', 'FR': 'Q142', 'ES': 'Q29', 'FI': 'Q33', 'IT': 'Q38', 'PL': 'Q36'}
 ALLOWED = re.compile(r'^(public domain|pd\b|cc0|cc by(-sa)? \d)', re.I)
 
@@ -58,26 +64,43 @@ def people():
     for f in sorted(glob.glob(os.path.join(DATA, 'races', '*.json'))):
         race = json.load(open(f))
         for c in race.get('candidates', []):
-            out.setdefault(c['id'], {'id': c['id'], 'name': c['name'], 'country': race.get('country') or 'US'})
+            out.setdefault(c['id'], {'id': c['id'], 'name': c['name'], 'country': race.get('country') or 'US', 'state': race.get('state')})
     for b in json.load(open(os.path.join(DATA, 'legislation.json')))['bills']:
         for s in b.get('sponsors', []):
             pid = s.get('linkedCandidateId') or slug(s['name'])
-            out.setdefault(pid, {'id': pid, 'name': s['name'], 'country': b.get('country') or 'US'})
+            out.setdefault(pid, {'id': pid, 'name': s['name'], 'country': b.get('country') or 'US',
+                                 'state': b.get('state') if b.get('state') not in (None, 'US') else None})
     return list(out.values())
 
 
-def get(url, params=None, raw=False):
+def get(url, params=None, raw=False, tries=6):
+    """GET with a pause between requests, backing off when Wikimedia asks (429/503 with Retry-After)."""
     if params:
         url = f'{url}?{urllib.parse.urlencode(params)}'
-    req = urllib.request.Request(url, headers={'User-Agent': USER_AGENT})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        body = r.read()
-    time.sleep(0.5)  # be gentle with the Wikimedia APIs
-    return body if raw else json.loads(body)
+    for attempt in range(tries):
+        req = urllib.request.Request(url, headers={'User-Agent': USER_AGENT})
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                body = r.read()
+            time.sleep(PAUSE)
+            return body if raw else json.loads(body)
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 503) or attempt == tries - 1:
+                raise
+            wait = e.headers.get('Retry-After')
+            wait = float(wait) if wait and wait.replace('.', '', 1).isdigit() else 5 * (attempt + 1)
+            print(f'  rate-limited ({e.code}); waiting {wait:.0f} s', file=sys.stderr)
+            time.sleep(min(wait, 120))
 
 
 def claim_ids(entity, prop):
     return [c['mainsnak'].get('datavalue', {}).get('value', {}).get('id') for c in entity.get('claims', {}).get(prop, [])]
+
+
+def names_state(name, text):
+    """Whether text names this state ("Virginia" inside "West Virginia" does not count)."""
+    pattern = r'(?<!West )\bVirginia\b' if name == 'Virginia' else rf'\b{re.escape(name)}\b'
+    return re.search(pattern, text) is not None
 
 
 def find_qid(person):
@@ -98,6 +121,13 @@ def find_qid(person):
         citizen = country in claim_ids(e, 'P27')
         if human and political and citizen:
             keep.append((qid, e.get('descriptions', {}).get('en', {}).get('value', '')))
+    home = STATE_NAMES.get(person.get('state') or '')
+    if home:
+        # A description naming another state is a different person; one naming theirs wins among several.
+        keep = [(q, d) for q, d in keep if not any(names_state(n, d) for n in STATE_NAMES.values() if n != home)]
+        named = [(q, d) for q, d in keep if names_state(home, d)]
+        if len(named) == 1:
+            return named[0][0], named[0][1]
     if len(keep) == 1:
         return keep[0][0], keep[0][1]
     return None, ('several matches: ' + '; '.join(f'{q} ({d})' for q, d in keep)) if keep else 'no human politician of that country'
@@ -172,8 +202,11 @@ def main():
             ext = os.path.splitext(urllib.parse.urlparse(info['thumb']).path)[1].lower() or '.jpg'
             rel = f"people/{p['id']}{ext}"
             if not args.dry_run:
+                data = get(info['thumb'], raw=True)  # fetched in full before anything is written
+                if len(data) < 500:
+                    raise ValueError(f'image download too small ({len(data)} bytes)')
                 with open(os.path.join(PUBLIC, rel), 'wb') as f:
-                    f.write(get(info['thumb'], raw=True))
+                    f.write(data)
                 photos[p['id']] = {'file': rel, 'source': info['page'], 'license': info['license'], 'licenseUrl': info['licenseUrl'],
                                    'credit': info['credit'][:200], 'wikidata': qid, 'retrievedOn': today}
             print(f"photo {p['id']}: {qid} ({why}), {info['license']}, {info['credit'][:60]}")
