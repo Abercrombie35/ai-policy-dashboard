@@ -8,23 +8,27 @@ any of them or has another licence. Anyone without a photo is shown with a neutr
 
 ## Fetching the photos
 
-`tools/fetch_photos.py` needs `www.wikidata.org`, `commons.wikimedia.org` and `upload.wikimedia.org`, which the
-project's cloud environment cannot reach yet. Either allow those three hosts in the environment's network settings
-(Network access > Allowed domains) and ask Claude to run it, or run it on your own computer from the repository root:
+`tools/fetch_photos.py` needs `www.wikidata.org`, `commons.wikimedia.org`, `upload.wikimedia.org` and
+`thumb.wikimedia.org` (where Commons serves resized copies). Either allow those four hosts in a cloud environment's
+network settings (Network access > Allowed domains) and ask Claude to run it there, or run it on your own computer from
+the repository root:
 
 ```bash
 python3 tools/fetch_photos.py
 ```
 
-Then commit `public/people/`, `src/data/photos.json` and `documents/photos/review.csv`.
+Then commit `public/people/`, `src/data/photos.json` and `documents/photos/review.csv`. The tool waits a second
+between requests and backs off when Wikimedia rate-limits it (HTTP 429), so a full run takes a few minutes. Set
+`PHOTO_FETCH_CONTACT` to an email address or URL to add it to the tool's User-Agent, as Wikimedia asks of scripts.
 
 ## How a photo is chosen
 
 1. The person is found on Wikidata: a row in `wikidata-ids.csv` (`person_id,qid`, or `none` for no photo) wins;
    otherwise a name search keeps a result only if it is a human politician (or office holder) with citizenship in the
-   person's country. Anything other than exactly one match (for example two politicians with the same name) is listed
+   person's country. For U.S. state races and bills, a result whose description names another state is dropped, and
+   one naming the person's own state is preferred. Anything other than exactly one match (for example two politicians with the same name) is listed
    in `review.csv` and left without a photo until resolved in `wikidata-ids.csv`; nothing is guessed.
 2. The person's Wikidata image is used only if its Wikimedia Commons licence is public domain, CC0, CC BY or CC BY-SA.
-3. A 160-pixel-wide copy is saved; the credit comes from the file's author field on Commons.
+3. A 120-pixel-wide copy is saved; the credit comes from the file's author field on Commons.
 
 Institutions that sponsor bills (for example a council of ministers) have no photo and keep their initials.
