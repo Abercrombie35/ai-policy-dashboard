@@ -117,6 +117,14 @@ for rec, v, cands, total in changes:
     official = {'title': v.get('source_title') or v.get('source_url'), 'url': v.get('source_url')} if v.get('source_url') else None
     if v['status'] != 'pending' and official:
         cert['source'] = official
+    elif v['status'] != 'pending' and v.get('status_source_url'):
+        # Where the certification itself was reported (an official notice, or a news report if none could be opened).
+        cert['source'] = {'title': v.get('status_source_title') or v['status_source_url'], 'url': v['status_source_url']}
+    if 'cert_note' in v:   # replaces the certification note shown on the site; empty or null removes it
+        if v['cert_note']:
+            cert['note'] = v['cert_note']
+        else:
+            cert.pop('note', None)
     if cands:
         recorded = {norm(c['name']): c for c in rec['candidates']}
         new_cands = []
@@ -141,6 +149,10 @@ for rec, v, cands, total in changes:
         ver['checks'][rec['id']] = {'result': 'confirmed', 'checkedOn': TODAY, 'method': CHECK_METHOD, 'relay': f'certified-{LABEL}',
                                     'note': f"Certified figures from the official source ({official['title']}).", 'sources': [official],
                                     **({'quote': v['exact_quote']} if v.get('exact_quote') else {}), 'level': 'high'}
+    elif ASSISTANT:
+        note = (f"Certification status checked by the AI research assistant (web search) on {TODAY} (certified results, check {LABEL}): "
+                f"{v['status'].replace('-', ' ')}; the official results page could not be opened from the build environment, so the "
+                f"figures are unchanged." + (f" {v['notes']}" if v.get('notes') else ''))
     else:
         note = f"{METHOD}: certification status updated to {v['status'].replace('-', ' ')}; figures unchanged." + (f" {v['notes']}" if v.get('notes') else '')
     rec['certification'] = cert
