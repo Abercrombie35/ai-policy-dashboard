@@ -11,7 +11,7 @@ Working documents for the project (not part of the website).
   Batches 15-19 (85 claims from Florida and the five new Senate races) were written on Nov. 29 by
   `tools/make_chatgpt_batches.py`; re-run it to write batches for anything still unchecked.
   Batches 20-26 (103 claims from Spain, Finland and Italy) were written on Dec. 1, 2026, and batches 27-28
-  (31 claims from Poland) on Dec. 2.
+  (31 claims from Poland) and batch 29 (9 French claims on the EU AI Act) on Dec. 2.
 - `archive/`: the pages to archive (cited sources and every candidate's campaign pages) and
   `archive_pages.py`, which you run on your own computer to save them in the Wayback Machine. Start with
   `archive/README.md` (AIPD-101).

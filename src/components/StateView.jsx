@@ -3,12 +3,12 @@ import ProposalsPanel from './ProposalsPanel';
 import CategoryBreakdown from './CategoryBreakdown';
 import { ResultSummary } from './ElectionResult';
 import { PlaceVoterPriorities } from './OpinionCharts';
-import { racesForState, stateName, isVerified, itemsForRace } from '../lib/data';
+import { racesForState, stateName, isVerified, itemsForRace, signalsForRace } from '../lib/data';
 import { navigate } from '../lib/router';
 import '../styles/StateView.css';
 
 export function RaceCard({ race }) {
-  const records = [...itemsForRace(race), ...(race.contextSignals || [])];
+  const records = [...itemsForRace(race), ...signalsForRace(race)];
   const verified = records.filter(isVerified).length;
   return (
     <button type="button" className="race-card" data-race-id={race.id} onClick={() => navigate(race.country ? `/country/${race.country}/${race.id}` : `/state/${race.state}/${race.id}`)}>

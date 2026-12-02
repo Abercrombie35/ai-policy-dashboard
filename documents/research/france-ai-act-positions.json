@@ -175,20 +175,92 @@
       "original": "il s'est abstenu et estime que le texte adopté est \"un terrible recul\".",
       "translationNote": "'He abstained and considers the adopted text \"a terrible step backwards\"' (La Libre's wording, quoting Cormand).",
       "notes": "Spoken by an Écologistes MEP, not by Marine Tondelier; no statement by Tondelier on the AI Act was found. La Libre (Belgian) says French-speaking Greens MEPs abstained; the Greens/EFA group as a whole mostly voted in favour (35 for, 2 against, 9 abstentions per HowTheyVote) after securing the nudifier ban. Stance label: he objects to the changes made to the Act; no call to go beyond the Act was shown. A search-result summary of Agence Europe coverage said Greens/EFA and The Left considered there was no need to reopen the AI Act. In an undated LCP/Ici l'Europe debate, Cormand said EU digital regulation irritates Donald Trump and saw that as a further reason to keep it. No independent report of the quote was found."
+    },
+    {
+      "candidateId": "marine-le-pen",
+      "party": "Rassemblement National",
+      "language": "fr",
+      "date": "2025-02",
+      "kind": "statement",
+      "track": "said",
+      "domain": "ai-general",
+      "text": "In a question to the government on AI sovereignty, RN deputy Aurélien Lopez-Liguori said strategic French companies should be able to derogate from the GDPR and the AI Act, which he described as a regulatory prison. Minister Marc Ferracci answered in place of the AI minister, who was at the AI Action Summit.",
+      "headline": "RN deputy: strategic French firms should be exempt from AI Act",
+      "source": {
+        "title": "Assemblée nationale: Question au Gouvernement n° 374 (Aurélien Lopez-Liguori, RN, Hérault), Souveraineté en matière d'intelligence artificielle",
+        "url": "https://questions.assemblee-nationale.fr/dyn/17/questions/QANR5L17QG374.pdf",
+        "type": "official"
+      },
+      "confirmedBy": [],
+      "aiActStance": "delay-or-simplify",
+      "original": "les entreprises françaises stratégiques doivent pouvoir déroger au RGPD et à l'AI Act […] « prison réglementaire »",
+      "translationNote": "Roughly: 'strategic French companies must be able to derogate from the GDPR and the AI Act […] \"regulatory prison\"'.",
+      "notes": "Spoken by an RN deputy, not by Marine Le Pen; no personal statement by Le Pen on the AI Act was found. Only extracts of the transcript were visible. The session date was not shown: the answer says Clara Chappaz was at the AI Action Summit (Paris, 10-11 Feb. 2025) and the question cites the EUR 109bn announced there, so February 2025 is inferred. Stance label: exempting some firms narrows the Act rather than scrapping it. No independent report found."
+    },
+    {
+      "candidateId": "gabriel-attal",
+      "party": "Renaissance",
+      "language": "fr",
+      "date": "2026-09-24",
+      "kind": "position",
+      "track": "proposed",
+      "domain": "ai-general",
+      "text": "CNews reported that Attal defended the creation of an international organisation to regulate artificial intelligence; a search-result summary said the report presented it as part of his programme and cited the nuclear sector as a model. The visible material did not mention the EU AI Act.",
+      "headline": "Attal backs an international organisation to regulate AI",
+      "source": {
+        "title": "CNews: Intelligence artificielle : Gabriel Attal défend la création d'une «organisation internationale» de régulation (2026-09-24)",
+        "url": "https://www.cnews.fr/france/2026-09-24/intelligence-artificielle-gabriel-attal-defend-la-creation-dune-organisation",
+        "type": "news"
+      },
+      "confirmedBy": [],
+      "aiActStance": null,
+      "original": "Intelligence artificielle : Gabriel Attal défend la création d'une «organisation internationale» de régulation",
+      "translationNote": "Headline: 'Artificial intelligence: Gabriel Attal defends the creation of an \"international organisation\" for regulation'; the article body was not visible.",
+      "notes": "Date taken from the article URL. A campaign-tracking site (wyp.agency) attributes to Attal the words 'peut créer une régulation internationale de l'IA, qui n'entravera pas son développement' and says he wants to 'revoir en profondeur l'AI Act européen'; neither was found in a news, campaign or official source, so they are not used and no stance is assigned."
+    },
+    {
+      "candidateId": "edouard-philippe",
+      "party": "Horizons",
+      "language": "en",
+      "date": "2025-11-18",
+      "kind": "statement",
+      "track": "said",
+      "domain": "ai-general",
+      "text": "At the Berlin summit on European digital sovereignty, Anne Le Hénanff, a Horizons deputy serving as France's minister for AI and digital affairs, backed the Franco-German call to postpone the AI Act's high-risk obligations by 12 months, saying \"The AI Act now comes with too many uncertainties\" and \"We simply cannot afford to hinder our companies' ability to innovate.\"",
+      "headline": "Horizons minister Le Hénanff backs 12-month AI Act high-risk delay",
+      "source": {
+        "title": "Euronews: France, Germany support simplification push for digital rules as Commission preps revision (2025-11-18)",
+        "url": "https://www.euronews.com/2025/11/18/france-germany-support-simplification-push-for-digital-rules-as-commission-preps-revision-",
+        "type": "news"
+      },
+      "confirmedBy": [
+        {
+          "title": "Élysée: Simplification of the EU digital rulebook (Franco-German statement, 2025-11-18)",
+          "url": "https://www.elysee.fr/en/emmanuel-macron/2025/11/18/simplification-of-the-eu-digital-rulebook"
+        },
+        {
+          "title": "MLex: 12-month delay for EU AI Act's high-risk regime backed by France and Germany (Nov. 2025)",
+          "url": "https://www.mlex.com/mlex/articles/2412331"
+        }
+      ],
+      "aiActStance": "delay-or-simplify",
+      "original": null,
+      "translationNote": "The quotes are Euronews' English rendering; her original French words were not shown.",
+      "notes": "Spoken as a government minister, not on behalf of Horizons and not by Édouard Philippe. Her Horizons affiliation is from Le Monde Informatique ('députée Horizons, le parti d'Édouard Philippe'; https://www.lemondeinformatique.fr/actualites/lireamp-anne-le-henanff-nommee-ministre-de-l-ia-et-du-numerique-98147.html). The Élysée and MLex items confirm the Franco-German 12-month postponement call (also voiced by Emmanuel Macron), not her own words. The Commission's omnibus proposal followed on 19 Nov. 2025."
     }
   ],
   "gaps": [
-    "francois-ruffin (Debout!): nothing found. No Ruffin-specific search was run before the shared web-search budget ran out, and he did not appear in any other result.",
-    "bruno-retailleau (Les Républicains): no statement on the AI Act or the Digital Omnibus found. Next and Acteurs Publics report a 56-page AI document published 'en juillet' (year not shown; likely 2026) focused on investment (EUR 23bn over the term, EUR 1bn for a 'Marianne' state AI assistant) and AI in the civil service; no AI Act content was visible. No LR (EPP) MEP statement or French LR vote breakdown on the omnibus was found.",
-    "marine-le-pen: no personal statement on the AI Act. At VivaTech (19 June 2026) she said new technologies are not an absolute evil and argued for using AI to improve public policy and save money; nothing on regulation. Her record uses Patriots for Europe group behaviour.",
-    "gabriel-attal: no personal statement on the AI Act. His June 2026 BFM TV comments on US limits on Anthropic ('technological war', per Anadolu) concern investment and sovereignty, not the Act. No Renaissance programme text on the AI Act found.",
-    "edouard-philippe: no personal statement on the AI Act. An ElyseeScope page (Nov. 2026) attributing to him support for EU-level harmonised AI rules and a European AI agency was not used because it cites no statement, speech or date. His programme 'volume 1' (18 Nov. 2026, 142 proposals) reportedly includes AI-assisted video surveillance to identify rioters and criminals; how this relates to the AI Act's limits on biometric identification was not reported, and the wording was not verified.",
-    "jean-luc-melenchon: no personal statement on the AI Act. The LFI programme chapter 'Mettre l'intelligence artificielle au service de l'émancipation collective' (L'Avenir en commun) was found, but its content on EU rules was not visible. LFI MEPs' individual votes on the omnibus were not found (the 9 French votes against on 16 June 2026 are not attributed by party).",
+    "francois-ruffin (Debout!): no statement on the AI Act, the Digital Omnibus or EU AI regulation found. His resolution n° 3293 (registered 13 Oct. 2026; presented 6 Oct. 2026 with Écologiste deputies, backed by the Écologiste and communist groups) asks for a five-year moratorium on non-sovereign (non-European-funded) data centre projects; the visible extracts of its exposé des motifs cite the US Cloud Act, jobs and resource use but not the AI Act, so no record was added. His Aug. 2026 written question n° 17782 links IT job losses to AI and offshoring, with nothing on regulation.",
+    "bruno-retailleau (Les Républicains): no statement on the AI Act or the Digital Omnibus found. His AI plan (Acteurs Publics, 8 July 2026; Next) covers AI in the civil service, redeployment of staff and state investment, with no regulatory content visible. No statement or vote by LR MEPs (Bellamy, Imart, Gomart, Sailliet, Morano, Le Callennec) on the omnibus was found. The EPP group, to which LR belongs, said it would vote to delay and simplify the AI rules (EPP press release 'Make it easier for EU companies to develop and use AI'), but this is group-level and was not attributed to LR.",
+    "marine-le-pen: no personal statement on the AI Act found (searched again). At VivaTech (19 June 2026) she spoke about using AI to improve public policy and save money, not about regulation. Her two records come from the Patriots for Europe group and an RN deputy.",
+    "gabriel-attal: no verified personal statement on the AI Act. His AI programme items found (training 20 million employees, AI in school curricula, a reported EUR 200bn plan from secondary sites) and his June 2026 'technological war' remarks do not address the Act. A campaign-tracking site's claim that he wants to 'revoir en profondeur l'AI Act européen' could not be verified. No statement by Renaissance MEPs on the omnibus found; Fabienne Keller (Renew LIBE coordinator) spoke on the wider digital omnibus in Nov. 2025, but her party was not confirmed and she did not address the AI Act's high-risk rules.",
+    "edouard-philippe: no personal statement on the AI Act. An ElyseeScope page (Nov. 2026) attributing to him support for EU-level harmonised AI rules and a European AI agency was not used because it cites no statement, speech or date. His programme 'volume 1' (18 Nov. 2026, 142 proposals) reportedly includes AI-assisted video surveillance to identify rioters and criminals; its relation to the AI Act's limits on biometric identification was not reported. No statement by Horizons MEPs found.",
+    "jean-luc-melenchon: no personal statement on the AI Act. The LFI programme chapter 'Mettre l'intelligence artificielle au service de l'émancipation collective' (L'Avenir en commun) was found, but its content on EU rules was not visible. LFI deputy Ugo Bernalicis's question n° 331 (JO 29 Jan. 2025) on the 'directive européenne sur l'intelligence artificielle' cites Disclose reporting that France lobbied in 2023 for a national-security exemption from AI bans, but his own demand was not visible, so it was not added. LFI MEPs' individual omnibus votes not found (the 9 French votes against on 16 June 2026 are not attributed by party).",
     "marine-tondelier: no personal statement on the AI Act. Les Écologistes' digital doctrine (early July) and the AI measures in their 2027 programme were not visible in results.",
-    "Date of Bardella's written explanation of vote on the AI omnibus not shown; March 2026 is inferred.",
+    "Clara Chappaz (AI minister 2024-2025): her party affiliation was not confirmed in results, so her statements were not attributed to any candidate.",
+    "Date of Bardella's written explanation of vote on the AI omnibus not shown; March 2026 is inferred. Date of Lopez-Liguori's question n° 374 not shown; February 2025 is inferred from the AI Action Summit reference.",
     "RN MEPs' votes on the original AI Act (13 March 2024) beyond Bardella's own vote: Le Grand Continent's passage was truncated and HowTheyVote's ID-group figures did not match the official totals; not used.",
     "Per-MEP or per-party French breakdowns for the 26 March 2026 (569-45-23) and 16 June 2026 (423-57-174) omnibus votes not found.",
-    "No candidate or party statement found on France's national enforcement set-up (designated authorities such as the CNIL and DGCCRF) or on a French AI Act implementing law; Senate amendments to a 2025-2026 EU-law adaptation bill appeared in results but were not examined.",
-    "The shared web-search budget ran out mid-research, so coverage of Horizons and LR MEPs, Ruffin and the party programmes is incomplete; a follow-up search pass could fill these."
+    "No candidate or party statement found on France's national enforcement set-up (designated authorities such as the CNIL and DGCCRF) or on a French AI Act implementing law."
   ]
 }

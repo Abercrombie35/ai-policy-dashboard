@@ -1,10 +1,10 @@
 # Methods appendix
 
-Generated from the dashboard's data on 2026-12-02 (site version 2026-12-02.3, codebook 1.0) by `npm run appendix`. The Methodology page on the site is the readable version of the same definitions; this appendix adds the current counts, the reliability results (when available) and the limitations.
+Generated from the dashboard's data on 2026-12-02 (site version 2026-12-02.4, codebook 1.1) by `npm run appendix`. The Methodology page on the site is the readable version of the same definitions; this appendix adds the current counts, the reliability results (when available) and the limitations.
 
 ## 1. Scope and sample
 
-19 races (14 in the United States, 5 abroad), 60 candidates, 162 candidate records, 117 bills and announced proposals, 12 party-line positions and 15 election results.
+19 races (14 in the United States, 5 abroad), 60 candidates, 171 candidate records, 117 bills and announced proposals, 12 party-line positions and 15 election results.
 
 | Race | Place | Election | Candidates | Records |
 |---|---|---|---|---|
@@ -16,7 +16,7 @@ Generated from the dashboard's data on 2026-12-02 (site version 2026-12-02.3, co
 | Parliament (Eduskunta) | FI | 2027-04-18 | 7 | 18 |
 | Governor | FL | 2026-11-03 | 2 | 9 |
 | U.S. Senate (special) | FL | 2026-11-03 | 2 | 5 |
-| President | FR | 2027-04-18 / runoff 2027-05-02 | 8 | 10 |
+| President | FR | 2027-04-18 / runoff 2027-05-02 | 8 | 19 |
 | U.S. Senate | IA | 2026-11-03 | 2 | 1 |
 | Parliament | IT | 2027-12-22 | 6 | 14 |
 | U.S. Senate | KS | 2026-11-03 | 2 | 8 |
@@ -58,7 +58,7 @@ Every record has exactly one label type, a source, a publication date, a last-ve
 |---|---|---|
 | Direct quote | The speaker's exact words, from a cited source. | 0 |
 | Reported fact | A factual claim reported by a cited source. | 0 |
-| Source-based summary | A summary written by the project from cited sources. | 162 |
+| Source-based summary | A summary written by the project from cited sources. | 171 |
 | Model-generated analysis | Analysis produced with an AI model; not a statement by the candidate. | 0 |
 | Projection | A conditional, forward-looking estimate. Not a prediction or a fact. | 0 |
 | Editorial judgment | A judgment by the project team, with criteria disclosed in the methodology. | 0 |
@@ -66,15 +66,15 @@ Every record has exactly one label type, a source, a publication date, a last-ve
 | Confidence | Meaning | Records |
 |---|---|---|
 | High | Checked against a primary source; wording and date confirmed. | 26 |
-| Medium | Checked against a reliable secondary source. | 99 |
-| Low | Checked, but the source is weak or the context is incomplete. | 37 |
+| Medium | Checked against a reliable secondary source. | 102 |
+| Low | Checked, but the source is weak or the context is incomplete. | 43 |
 | Unverified draft | Not yet checked against any source. Hidden from the public view by default. | 0 |
 
 Two policy areas (Data centers; Everything else in AI) and two tracks (What is said; What is proposed) split every view; 22 policy categories group statements and proposals.
 
 ## 3. Coding scheme
 
-Codebook 1.0. Version 1.0 (Nov. 30, 2026), frozen: the scheme used for every record in the dataset, with the decision rules in documents/coding-review/coding-guide.md (revision rc2). Frozen after the coding check (AIPD-202: blind AI recode and AI adjudication; no person reviewed the codes) and the reliability test (AIPD-203: Krippendorff's alpha 0.90 to 1.0 on every dimension in round 2, between AI coders). Any later change is a new version, listed in documents/codebook/CHANGELOG.md.
+Codebook 1.1. Version 1.1 (Dec. 2, 2026): version 1.0 (frozen Nov. 30, 2026, after the coding check, AIPD-202, and the reliability test, AIPD-203: Krippendorff's alpha 0.90 to 1.0 on every dimension in round 2, between AI coders) plus one policy question for EU member states, EU AI Act implementation (AIPD-403), with its decision rule in documents/coding-review/coding-guide.md (revision rc3). No existing code changed. Any later change is a new version, listed in documents/codebook/CHANGELOG.md.
 
 | Dimension | Categories |
 |---|---|
@@ -85,7 +85,7 @@ Codebook 1.0. Version 1.0 (Nov. 30, 2026), frozen: the scheme used for every rec
 | Specificity | General rhetoric; Stated principle; Concrete proposal; Legislative action |
 | Evidence type | Direct quote; Reported; Voting record; Bill; Questionnaire response |
 
-Coding status: 162 of 162 candidate records carry AI-drafted coding not yet reviewed by a person (AIPD-202).
+Coding status: 171 of 171 candidate records carry AI-drafted coding not yet reviewed by a person (AIPD-202).
 
 ## 4. Verification
 
@@ -95,10 +95,10 @@ Primary-source checks: the build environment cannot open most source sites, so t
 
 | Check result | Claims |
 |---|---|
-| confirmed | 262 |
+| confirmed | 265 |
 | corrected | 74 |
+| not-checked | 38 |
 | not-confirmed | 36 |
-| not-checked | 32 |
 | partly-confirmed | 26 |
 | not-checkable | 14 |
 | contradicted | 3 |
@@ -106,9 +106,9 @@ Primary-source checks: the build environment cannot open most source sites, so t
 | Method of the latest check | Claims |
 |---|---|
 | primary source (relayed) | 223 |
-| web search, other reports | 224 |
+| web search, other reports | 233 |
 
-Of 433 checkable claims, 336 (78%) are confirmed or corrected, and 97 (22%) are at High confidence (wording and date checked against the primary source).
+Of 442 checkable claims, 339 (77%) are confirmed or corrected, and 97 (22%) are at High confidence (wording and date checked against the primary source).
 
 ## 5. Election results and certification
 
@@ -159,7 +159,7 @@ Words are records coded as general rhetoric, a stated principle or a concrete pr
 
 ## 8. Archived sources
 
-1 of 143 pages cited by candidate records has an archived copy (AIPD-101); 0 campaign pages are archived.
+1 of 152 pages cited by candidate records has an archived copy (AIPD-101); 0 campaign pages are archived.
 
 ## 9. Reliability
 
@@ -192,7 +192,7 @@ Inter-coder reliability, 2026-11-29: 2 coders, 37 items coded by both. Round 2: 
 ## 10. Limitations
 
 - Sample size: 19 races and 60 candidates; findings describe these races, not all 2026 contests.
-- Search-based checks: 224 claims were last checked by comparing other published reports on the web, not the primary source; these are at most Medium confidence.
+- Search-based checks: 233 claims were last checked by comparing other published reports on the web, not the primary source; these are at most Medium confidence.
 - Relayed primary-source checks: primary sources were opened by the project owner through ChatGPT, not directly by the build environment; each relay and decision is kept in documents/chatgpt-verification so it can be audited.
 - Coding: no person has reviewed the codes. By the project owner's decision the AI draft was checked by an independent, blind AI recode with AI adjudication of disagreements (documents/coding-review/adjudication-log.csv); agreement between two AI coders can overstate accuracy because their errors may be correlated.
 - Election results: 8 of 15 results still show unofficial figures until certified figures are entered.

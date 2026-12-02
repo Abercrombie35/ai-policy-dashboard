@@ -621,7 +621,7 @@ if (existsSync(join(root, 'race-variables.json'))) {
 const supersededFile = read('superseded.json');
 {
   const race = raceFiles.map((f) => read(`races/${f}`)).find((r) => r.id === supersededFile.raceId);
-  const itemIds = new Set((race?.items || []).map((i) => i.id));
+  const itemIds = new Set([...(race?.items || []), ...(race?.contextSignals || [])].map((i) => i.id));
   if (!race) fail('superseded.json', `raceId ${supersededFile.raceId} is not a race`);
   if (!DATE.test(supersededFile.decidedOn || '')) fail('superseded.json', 'decidedOn must be YYYY-MM-DD');
   supersededFile.items.forEach((it) => { if (!itemIds.has(it.id)) fail('superseded.json', `${it.id} is not an item of ${supersededFile.raceId}`); });

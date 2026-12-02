@@ -1,0 +1,66 @@
+You are fact-checking claims for a research dashboard on AI policy. Today is December 2, 2026. Use web browsing and open every page you rely on.
+
+For EACH claim below:
+1. Find the PRIMARY source: the official legislature or government page (bill text, bill status, roll call, press release), the politician's or campaign's own page or post, an official transcript or video, or the official election results page, or for polls the pollster's own release or topline. Use a news report only when no primary source exists, and say so.
+2. Open it and check every key fact: who, what, when (date), numbers, and for bills the CURRENT status as of today.
+3. Do not rely on search snippets, aggregators, AI summaries or Wikipedia. Only cite pages you actually opened. If a page is paywalled or will not open, say so. Never guess.
+
+Verdicts: "verified" (every key fact matches the primary source), "partly-verified" (main point matches, some detail does not or is missing), "contradicted" (a key fact is wrong; give the correct value), "not-found" (no source found).
+
+Reply with ONLY one JSON code block: an array with one object per claim, in the same order, exactly in this shape:
+{"id": "...", "verdict": "verified | partly-verified | contradicted | not-found", "source_type": "official | campaign | transcript | election-office | news | other", "source_url": "https://...", "source_title": "...", "source_date": "YYYY-MM-DD or null", "exact_quote": "up to 40 words copied verbatim from the source that support the verdict", "corrections": [{"field": "e.g. date, status, sponsors, text, vote share", "correct": "...", "evidence": "..."}], "not_confirmed": ["details you could not confirm"], "notes": "one sentence"}
+
+Claims:
+- id: cr-fr-attal-2
+  type: candidate statement or position
+  claim: Gabriel Attal (Renaissance), presidential candidate in France: CNews reported that Attal defended the creation of an international organisation to regulate artificial intelligence; a search-result summary said the report presented it as part of his programme and cited the nuclear sector as a model. The visible material did not mention the EU AI Act.
+  date given: 2026-09-24
+  source we cited (may be secondary): https://www.cnews.fr/france/2026-09-24/intelligence-artificielle-gabriel-attal-defend-la-creation-dune-organisation
+
+- id: cr-fr-bardella-2
+  type: candidate statement or position
+  claim: Jordan Bardella (Rassemblement National (RN)), presidential candidate in France: In a written explanation of vote as an MEP, Bardella said the Digital Omnibus revision of the AI Act went in a broadly welcome direction for businesses, lightening obligations and easing compliance deadlines, and welcomed the explicit ban on generating non-consensual nude images after the Grok scandal. He objected that the Commission's AI Office was taking supervisory powers it had not obtained when the Act was first agreed, but voted in favour.
+  date given: 2026 (the date of the explanation was not shown; it refers to the Grok scandal of January 2026)
+  source we cited (may be secondary): https://www.europarl.europa.eu/meps/fr/131580/JORDAN_BARDELLA/other-activities/written-explanations
+
+- id: cr-fr-bardella-3
+  type: candidate statement or position
+  claim: Jordan Bardella (Rassemblement National (RN)), presidential candidate in France: Euronews reported that when the European Parliament adopted the AI Act in March 2024 by 523 votes to 46 with 49 abstentions, Bardella, then an MEP, "was among those voting in favour".
+  date given: 2024-03-13
+  source we cited (may be secondary): https://www.euronews.com/my-europe/2024/08/26/how-has-jordan-bardella-voted-in-the-european-parliament
+
+- id: cr-fr-lepen-1
+  type: candidate statement or position
+  claim: Marine Le Pen (Rassemblement National (RN)), presidential candidate in France: Patriots for Europe, the European Parliament group in which RN MEPs sit, tabled a procedural motion to reject the provisional agreement on the Digital Omnibus on AI; it was defeated by 468 votes to 135 with 51 abstentions. In the final vote, which adopted the omnibus by 423 to 57 with 174 abstentions, HowTheyVote lists the group at 20 for, 6 against and 51 abstentions.
+  date given: 2026-06-16
+  source we cited (may be secondary): https://agenceurope.eu/en/bulletin/article/13889/23/european-parliament-gives-final-green-light-to-simplification-of-eu-rules-on-artificial-intelligence
+
+- id: cr-fr-lepen-2
+  type: candidate statement or position
+  claim: Marine Le Pen (Rassemblement National (RN)), presidential candidate in France: In a question to the government on AI sovereignty, RN deputy Aurélien Lopez-Liguori said strategic French companies should be able to derogate from the GDPR and the AI Act, which he described as a regulatory prison. Minister Marc Ferracci answered in place of the AI minister, who was at the AI Action Summit.
+  date given: Early 2025 (the session date was not shown; the answer refers to the AI Action Summit of Feb. 10-11, 2025)
+  source we cited (may be secondary): https://questions.assemblee-nationale.fr/dyn/17/questions/QANR5L17QG374.pdf
+
+- id: cr-fr-melenchon-3
+  type: candidate statement or position
+  claim: Jean-Luc Mélenchon (La France Insoumise (LFI)), presidential candidate in France: La France insoumise deputies led by René Pilato filed bill no. 3149 on ethical and secure AI, which, according to ActuIA, would require prior market authorisation for general-purpose AI models and certain high-risk systems, overseen by a new national AI authority (ANIA), with fines of up to 7% of worldwide annual turnover. ActuIA reported no Assembly vote on it as of 25 September 2026.
+  date given: 2026-09-15
+  source we cited (may be secondary): https://www.actuia.com/en/news/french-mps-propose-prior-authorisation-for-ai-models-and-7-fines/
+
+- id: cr-fr-philippe-3
+  type: candidate statement or position
+  claim: Édouard Philippe (Horizons), presidential candidate in France: In a question to the government on French and European AI, Horizons MP Xavier Albertini said that between no regulation at all and disorderly, ill-considered regulation, Europe can find a third way of smart AI regulation. The question did not refer to the AI Act or the Digital Omnibus by name.
+  date given: 2026-06
+  source we cited (may be secondary): https://questions.assemblee-nationale.fr/q17/17-1669QG.htm
+
+- id: cr-fr-philippe-4
+  type: candidate statement or position
+  claim: Édouard Philippe (Horizons), presidential candidate in France: At the Berlin summit on European digital sovereignty, Anne Le Hénanff, a Horizons deputy serving as France's minister for AI and digital affairs, backed the Franco-German call to postpone the AI Act's high-risk obligations by 12 months, saying "The AI Act now comes with too many uncertainties" and "We simply cannot afford to hinder our companies' ability to innovate."
+  date given: 2025-11-18
+  source we cited (may be secondary): https://www.euronews.com/2025/11/18/france-germany-support-simplification-push-for-digital-rules-as-commission-preps-revision-
+
+- id: cr-fr-tondelier-3
+  type: candidate statement or position
+  claim: Marine Tondelier (Les Écologistes), presidential candidate in France: Les Écologistes MEP David Cormand (Greens/EFA) abstained in the European Parliament's final vote on the Digital Omnibus on AI and called the adopted text a terrible step backwards, citing the extension of lighter rules to companies with 250 to 750 employees.
+  date given: 2026-06-16
+  source we cited (may be secondary): https://www.lalibre.be/economie/entreprises-startup/2026/06/16/strasbourg-vote-pour-mettre-fin-aux-deep-fakes-sexuels-QVAHYORDQBGSDNK73SSNUUDRDY/

@@ -86,6 +86,18 @@ DECISIONS = {
     # Marine Tondelier: Écologistes MEP David Cormand on the omnibus ("un terrible recul").
     'a6': {'coding': c('precautionary', ['international'], [], ['safety'], 'stated-principle', 'direct-quote'),
            'categories': ['ai-comprehensive']},
+    # Marine Le Pen: RN deputy Aurélien Lopez-Liguori's question to the government (date inferred from the answer).
+    'a7': {'dateNote': 'Early 2025 (the session date was not shown; the answer refers to the AI Action Summit of Feb. 10-11, 2025)',
+           'sortDate': '2025-02',
+           'coding': c('innovation-first', ['international'], [], ['innovation-competitiveness', 'privacy'], 'concrete-proposal', 'direct-quote'),
+           'categories': ['ai-comprehensive', 'ai-sovereignty']},
+    # Gabriel Attal: an international organisation to regulate AI (headline only; no AI Act stance).
+    'a8': {'stance': None,
+           'coding': c('unclear', ['international'], [], ['safety'], 'concrete-proposal', 'reported'),
+           'categories': ['ai-comprehensive']},
+    # Édouard Philippe: Horizons deputy Anne Le Hénanff, as France's AI minister, on delaying the high-risk obligations.
+    'a9': {'coding': c('innovation-first', ['international'], [], ['safety', 'innovation-competitiveness'], 'concrete-proposal', 'direct-quote'),
+           'categories': ['ai-comprehensive']},
 }
 
 # AIPD-403: existing records elsewhere in the EU that speak about the national law implementing the AI Act.

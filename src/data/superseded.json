@@ -3,7 +3,7 @@
   "story": "AIPD-104",
   "raceId": "mi-senate-2026",
   "decision": "superseded",
-  "note": "The 40 prototype drafts migrated from the first version of the dashboard (unsourced; 3 contradicted, 4 partly confirmed, 16 not confirmed, 14 not checkable, 3 confirmed) are superseded by the sourced records gathered for this race. They stay, unchanged, in src/data/races/mi-senate-2026.json, are left out of every view, count and analysis (even with unverified drafts shown), and are published in the full JSON download under supersededPrototypeDrafts.",
+  "note": "The 42 prototype drafts (40 records and 2 poll signals) migrated from the first version of the dashboard (unsourced; 3 contradicted, 4 partly confirmed, 16 not confirmed, 14 not checkable, 3 confirmed) are superseded by the sourced records gathered for this race. They stay, unchanged, in src/data/races/mi-senate-2026.json, are left out of every view, count and analysis (even with unverified drafts shown), and are published in the full JSON download under supersededPrototypeDrafts.",
   "replacedBy": [
     "cr-mi-sen-elsayed-1",
     "cr-mi-sen-elsayed-2",
@@ -251,6 +251,20 @@
       "candidateId": "mike-rogers",
       "check": "not-checkable",
       "reason": "no checkable source or claim"
+    },
+    {
+      "id": "mi-senate-2026-abdul-el-sayed-poll-21",
+      "candidateId": "abdul-el-sayed",
+      "check": null,
+      "reason": "prototype poll signal, not checked against a source",
+      "field": "contextSignals"
+    },
+    {
+      "id": "mi-senate-2026-mike-rogers-poll-42",
+      "candidateId": "mike-rogers",
+      "check": null,
+      "reason": "prototype poll signal, not checked against a source",
+      "field": "contextSignals"
     }
   ]
 }

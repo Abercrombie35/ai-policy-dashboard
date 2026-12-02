@@ -6749,6 +6749,87 @@
           "url": "https://cms.law/en/pol/legal-updates/poland-amends-energy-law-unlocking-grid-capacity-and-combating-zombie-projects"
         }
       ]
+    },
+    "cr-fr-lepen-1": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-02",
+      "note": "Confirmed by other published reports found by web search (HowTheyVote.eu, Electronlibre). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "HowTheyVote.eu: Simplification of the implementation of harmonised rules on artificial intelligence (Digital Omnibus on AI), vote on provisional agreement (16 June 2026)",
+          "url": "https://howtheyvote.eu/votes/193665"
+        },
+        {
+          "title": "Electronlibre: AI Omnibus: A Vote Less Consensus-Driven Than It Seems (2026-06-18)",
+          "url": "https://electronlibre.info/articles/106736-ai-omnibus-a-vote-less-consensus-driven-than-it-seems/"
+        }
+      ]
+    },
+    "cr-fr-bardella-2": {
+      "result": "not-checked",
+      "checkedOn": "2026-12-02",
+      "note": "Only the cited source was found by web search on 2026-12-02; this claim has not yet been checked against other reports.",
+      "sources": []
+    },
+    "cr-fr-bardella-3": {
+      "result": "not-checked",
+      "checkedOn": "2026-12-02",
+      "note": "Only the cited source was found by web search on 2026-12-02; this claim has not yet been checked against other reports.",
+      "sources": []
+    },
+    "cr-fr-philippe-3": {
+      "result": "not-checked",
+      "checkedOn": "2026-12-02",
+      "note": "Only the cited source was found by web search on 2026-12-02; this claim has not yet been checked against other reports.",
+      "sources": []
+    },
+    "cr-fr-melenchon-3": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-02",
+      "note": "Confirmed by other published reports found by web search (Assemblée nationale, Studeria). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Assemblée nationale: Proposition de loi n° 3149 (René Pilato and LFI deputies), registered 15 Sept. 2026",
+          "url": "https://www.assemblee-nationale.fr/dyn/opendata/PIONANR5L17B3149.html"
+        },
+        {
+          "title": "Studeria: PPL 3149 : la France veut autoriser l'IA avant sa mise sur le marché (2026)",
+          "url": "https://www.studeria.fr/articles-de-blog/ppl-3149-autorisation-prealable-modeles-ia-france-2026"
+        }
+      ]
+    },
+    "cr-fr-tondelier-3": {
+      "result": "not-checked",
+      "checkedOn": "2026-12-02",
+      "note": "Only the cited source was found by web search on 2026-12-02; this claim has not yet been checked against other reports.",
+      "sources": []
+    },
+    "cr-fr-lepen-2": {
+      "result": "not-checked",
+      "checkedOn": "2026-12-02",
+      "note": "Only the cited source was found by web search on 2026-12-02; this claim has not yet been checked against other reports.",
+      "sources": []
+    },
+    "cr-fr-attal-2": {
+      "result": "not-checked",
+      "checkedOn": "2026-12-02",
+      "note": "Only the cited source was found by web search on 2026-12-02; this claim has not yet been checked against other reports.",
+      "sources": []
+    },
+    "cr-fr-philippe-4": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-02",
+      "note": "Confirmed by other published reports found by web search (Élysée, MLex). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Élysée: Simplification of the EU digital rulebook (Franco-German statement, 2025-11-18)",
+          "url": "https://www.elysee.fr/en/emmanuel-macron/2025/11/18/simplification-of-the-eu-digital-rulebook"
+        },
+        {
+          "title": "MLex: 12-month delay for EU AI Act's high-risk regime backed by France and Germany (Nov. 2025)",
+          "url": "https://www.mlex.com/mlex/articles/2412331"
+        }
+      ]
     }
   },
   "relays": [

@@ -230,6 +230,7 @@ export const superseded = supersededData;
 const supersededIds = new Set(supersededData.items.map((i) => i.id));
 export const isSuperseded = (item) => supersededIds.has(item.id);
 export const supersededForRace = (raceId) => (supersededData.raceId === raceId ? supersededData : null);
+export const signalsForRace = (race) => (race.contextSignals || []).filter((s) => !isSuperseded(s));
 export const itemsForRace = (race) => [...(race.items || []).filter((i) => !isSuperseded(i)), ...researchRecords.filter((r) => r.raceId === race.id)];
 
 // Election results live in results.json, separate from the race files.
@@ -355,7 +356,7 @@ export function coverageForState(abbr) {
 export const datasetUpdated = (() => {
   const dates = [];
   for (const race of races) {
-    for (const rec of [...itemsForRace(race), ...race.contextSignals]) dates.push(...rec.history.map((h) => h.date));
+    for (const rec of [...itemsForRace(race), ...signalsForRace(race)]) dates.push(...rec.history.map((h) => h.date));
   }
   for (const rec of [...bills, ...results, ...partyLinesData.positions]) dates.push(...rec.history.map((h) => h.date));
   return dates.sort().pop() || null;
@@ -365,7 +366,7 @@ export const datasetUpdated = (() => {
 // checked at least once; "drafts" are unverified prototype records.
 export function countRecords() {
   const all = [...bills, ...partyLinesData.positions];
-  for (const race of races) all.push(...itemsForRace(race), ...race.contextSignals);
+  for (const race of races) all.push(...itemsForRace(race), ...signalsForRace(race));
   const byConfidence = {};
   for (const rec of all) byConfidence[rec.confidence] = (byConfidence[rec.confidence] || 0) + 1;
   const drafts = byConfidence.unverified || 0;

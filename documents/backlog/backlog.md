@@ -64,14 +64,14 @@ Built from the project proposal and the dashboard as deployed on Nov. 26, 2026 (
 | AIPD-506 | Analysis and paper | Paper draft | 13 | **Must** | To do | AIPD-501, AIPD-306, AIPD-503 |
 | AIPD-601 | Dashboard experience and context | Usability and comprehension testing | 5 | **Must** | In progress (Nov. 30; test kit ready in documents/usability: protocol, eight tasks, five comprehension questions, templates and a summary tool; needs 5-8 participants) | - |
 | AIPD-606 | Dashboard experience and context | Race details in a pop-up covering 80% of the screen | 5 | **Must** | Done (Nov. 27; tested in Chromium on desktop and phone, WebKit/Safari still to check) | - |
-| AIPD-104 | Track A: 2026 Senate candidates | Decide what happens to the Michigan Senate prototype drafts | 2 | **Should** | Done (Dec. 2; decision: superseded. The 40 prototype drafts are listed in src/data/superseded.json, left out of every view and count, and published in the full JSON; the race file is unchanged; the 5 sourced Michigan Senate records are the evidence) | - |
+| AIPD-104 | Track A: 2026 Senate candidates | Decide what happens to the Michigan Senate prototype drafts | 2 | **Should** | Done (Dec. 2; decision: superseded. The 42 prototype drafts (40 records, 2 poll signals) are listed in src/data/superseded.json, left out of every view and count, and published in the full JSON; the race file is unchanged; the 5 sourced Michigan Senate records are the evidence) | - |
 | AIPD-107 | Track A: 2026 Senate candidates | Race-level variables for deviation patterns | 5 | **Should** | Done (Dec. 2; src/data/race-variables.json and race-variables.csv: Cook ratings for all 14 U.S. races, seat, margin from the results (checked by the validator), EPRI data center share of state electricity 2023 (13 of 14; Alaska not in EPRI's table) and BLS computer and mathematical jobs per 1,000, May 2023; table on the Policy analysis page) | AIPD-102 |
 | AIPD-206 | Verification, coding and reliability | Corrections and right-of-reply process | 3 | **Should** | Done (Dec. 2; GitHub form .github/ISSUE_TEMPLATE/correction-or-reply.yml; acknowledge within 3 working days, decide within 10; public corrections log at #/corrections built from every record's version history, plus requests in src/data/corrections.json) | - |
 | AIPD-304 | Track B: officeholders and state legislation | AI legislation for all 50 states | 13 | **Should** | To do | AIPD-303 |
 | AIPD-305 | Track B: officeholders and state legislation | Voting records on key AI bills | 8 | **Should** | To do | AIPD-301, AIPD-303 |
 | AIPD-401 | Track C: elections outside the U.S. (2027) | Complete France candidate coverage | 5 | **Should** | To do | - |
-| AIPD-402 | Track C: elections outside the U.S. (2027) | Original-language quotes and translations | 3 | **Should** | To do | - |
-| AIPD-403 | Track C: elections outside the U.S. (2027) | EU AI Act implementation stance | 5 | **Should** | To do | - |
+| AIPD-402 | Track C: elections outside the U.S. (2027) | Original-language quotes and translations | 3 | **Should** | Done (Dec. 2; every record abroad names its sourceLanguage; the 14 French-language records keep the original words and a translation note in an original field, shown on hover or focus as an 'FR original' tag; the validator requires them; three English texts were corrected to match the French) | - |
+| AIPD-403 | Track C: elections outside the U.S. (2027) | EU AI Act implementation stance | 5 | **Should** | Done (Dec. 2; codebook 1.1 adds the EU-only question 'EU AI Act implementation'; 9 French records added; 5 of 8 French candidates coded (Le Pen, Bardella, Philippe: delay or simplify; Mélenchon: strengthen; Tondelier: implement as adopted; Bardella shifted from his 2024 vote for the Act); Attal, Retailleau and Ruffin: no evidence found; Poland's Konfederacja and KKP also coded; shown in 'where the candidates stand') | - |
 | AIPD-502 | Analysis and paper | RQ2 deviation patterns | 5 | **Should** | To do | AIPD-107 |
 | AIPD-505 | Analysis and paper | Versioned dataset release | 3 | **Should** | To do | AIPD-204, AIPD-302 |
 | AIPD-602 | Dashboard experience and context | Search for people, races and bills | 5 | **Should** | To do | AIPD-301 |
@@ -207,7 +207,7 @@ Acceptance criteria:
 Note: Repeat until 10-20 races (2-3 sprints). Round 1 (Nov. 27): Kansas, Maine, Ohio (special), Iowa, Alaska; 11 of their claims rest only on their own source (Low, to check). Next five from the published list: New Hampshire, Nebraska, South Carolina, Minnesota, North Carolina.
 
 #### AIPD-104: Decide what happens to the Michigan Senate prototype drafts
-*Should · 2 points · Done (Dec. 2; decision: superseded. The 40 prototype drafts are listed in src/data/superseded.json, left out of every view and count, and published in the full JSON; the race file is unchanged; the 5 sourced Michigan Senate records are the evidence) · Proposal: §4 (Michigan to full standard)*
+*Should · 2 points · Done (Dec. 2; decision: superseded. The 42 prototype drafts (40 records, 2 poll signals) are listed in src/data/superseded.json, left out of every view and count, and published in the full JSON; the race file is unchanged; the 5 sourced Michigan Senate records are the evidence) · Proposal: §4 (Michigan to full standard)*
 
 As the project owner, I want a decision on the 42 prototype drafts (unsourced; quotes not found; 3 contradicted) so that the pilot race reaches "full standard".
 
@@ -430,22 +430,22 @@ Acceptance criteria:
 - [ ] Every claim checked
 
 #### AIPD-402: Original-language quotes and translations
-*Should · 3 points · To do · Proposal: §8 (international cases)*
+*Should · 3 points · Done (Dec. 2; every record abroad names its sourceLanguage; the 14 French-language records keep the original words and a translation note in an original field, shown on hover or focus as an 'FR original' tag; the validator requires them; three English texts were corrected to match the French) · Proposal: §8 (international cases)*
 
 As a researcher, I want French statements stored in the original with a noted translation so that coding is faithful to what was said.
 
 Acceptance criteria:
-- [ ] Fields for original text, language and translation note
-- [ ] Original shown on hover; validator requires it for French records
+- [x] Fields for original text, language and translation note
+- [x] Original shown on hover; validator requires it for French records
 
 #### AIPD-403: EU AI Act implementation stance
-*Should · 5 points · To do · Proposal: §4 Track C (EU AI Act)*
+*Should · 5 points · Done (Dec. 2; codebook 1.1 adds the EU-only question 'EU AI Act implementation'; 9 French records added; 5 of 8 French candidates coded (Le Pen, Bardella, Philippe: delay or simplify; Mélenchon: strengthen; Tondelier: implement as adopted; Bardella shifted from his 2024 vote for the Act); Attal, Retailleau and Ruffin: no evidence found; Poland's Konfederacja and KKP also coded; shown in 'where the candidates stand') · Proposal: §4 Track C (EU AI Act)*
 
 As a researcher, I want French positions coded on how to implement and enforce the EU AI Act so that the comparison reflects that EU members do not decide whether to regulate.
 
 Acceptance criteria:
-- [ ] A policy question for EU AI Act implementation (scope: EU)
-- [ ] Each French candidate coded; shown in "where the candidates stand"
+- [x] A policy question for EU AI Act implementation (scope: EU)
+- [x] Each French candidate coded; shown in "where the candidates stand"
 
 #### AIPD-404: Record France's two-round result
 *Must · 3 points · In progress (two-round model built; results after Apr. 18 and May 2, 2027) · Proposal: §9 (Mar-May 2027)*

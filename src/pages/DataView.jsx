@@ -1,7 +1,7 @@
 import React from 'react';
 import { people, recordsForPerson } from '../lib/people';
 import { scenarios, senateSelection } from '../lib/data';
-import { codebook, races, bills, results, elections, filterDrafts, jurisdictionKey, placeOf, checkOf, verification, voterPriorities, publicOpinion, datasetUpdated, countRecords, raceById, itemsForRace, trackOf, domainsOf, partyLines, researchRecords, policyQuestions, categoriesOf, superseded, isSuperseded } from '../lib/data';
+import { codebook, races, bills, results, elections, filterDrafts, jurisdictionKey, placeOf, checkOf, verification, voterPriorities, publicOpinion, datasetUpdated, countRecords, raceById, itemsForRace, trackOf, domainsOf, partyLines, researchRecords, policyQuestions, categoriesOf, superseded, isSuperseded, signalsForRace } from '../lib/data';
 import { allCandidates, deviationCell } from '../lib/analysis';
 import { useDrafts } from '../lib/drafts';
 import { allSalience, SALIENCE_SIGNALS } from '../lib/salience';
@@ -21,7 +21,7 @@ const CODING_COLUMNS = codebook.dimensions.map((d) => d.id);
 function itemRows(includeDrafts) {
   const rows = [];
   for (const race of races) {
-    for (const item of filterDrafts([...itemsForRace(race), ...race.contextSignals], includeDrafts)) {
+    for (const item of filterDrafts([...itemsForRace(race), ...signalsForRace(race)], includeDrafts)) {
       const c = race.candidates.find((x) => x.id === item.candidateId);
       rows.push([
         item.id, race.id, race.state || race.country, race.office, race.cycle, item.candidateId, c?.name, c?.party,
@@ -129,7 +129,7 @@ function fullJson(includeDrafts) {
         ...r,
         items: filterDrafts((r.items || []).filter((i) => !isSuperseded(i)), includeDrafts),
         researchRecords: filterDrafts(researchRecords.filter((x) => x.raceId === r.id), includeDrafts),
-        contextSignals: filterDrafts(r.contextSignals, includeDrafts),
+        contextSignals: filterDrafts(signalsForRace(r), includeDrafts),
       })),
       electionResults: filterDrafts(results, includeDrafts),
       partyLines,
@@ -146,7 +146,7 @@ function fullJson(includeDrafts) {
       // Race-level variables for research question 2 (AIPD-107).
       raceVariables,
       // Prototype drafts superseded by sourced records (AIPD-104), published for the record only.
-      supersededPrototypeDrafts: { ...superseded, items: superseded.items.map((s) => ({ ...s, item: raceById(superseded.raceId)?.items?.find((i) => i.id === s.id) })) },
+      supersededPrototypeDrafts: { ...superseded, items: superseded.items.map((s) => ({ ...s, item: [...(raceById(superseded.raceId)?.items || []), ...(raceById(superseded.raceId)?.contextSignals || [])].find((i) => i.id === s.id) })) },
     },
     null,
     2,

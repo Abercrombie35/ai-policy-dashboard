@@ -8,7 +8,7 @@ import { RaceDeviation, RaceStances } from './Analysis';
 import { CheckNote } from './PolicyBox';
 import { VoterPriorities } from './OpinionCharts';
 import { RaceSalience } from './Salience';
-import { filterDrafts, placeOf, blocs, BLOC_IDS, supersededForRace, shortDate } from '../lib/data';
+import { filterDrafts, placeOf, blocs, BLOC_IDS, supersededForRace, shortDate, signalsForRace } from '../lib/data';
 import { useDrafts } from '../lib/drafts';
 import '../styles/RaceView.css';
 
@@ -62,7 +62,7 @@ function BlocLegend() {
 
 function RaceView({ race, onBack }) {
   const { includeDrafts } = useDrafts();
-  const allSignals = race.contextSignals || [];
+  const allSignals = signalsForRace(race);
   const signals = filterDrafts(allSignals, includeDrafts);
   const abroad = Boolean(race.country);
   const place = placeOf(race);

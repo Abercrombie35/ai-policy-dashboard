@@ -149,7 +149,7 @@ Built:
 - Corrections and replies (AIPD-206): a public GitHub form
   (.github/ISSUE_TEMPLATE/correction-or-reply.yml), a stated response time and a
   corrections log (#/corrections) built from every record's version history.
-  The 40 Michigan Senate prototype drafts are superseded by sourced records
+  The 42 Michigan Senate prototype drafts are superseded by sourced records
   (src/data/superseded.json; the race file is unchanged; AIPD-104).
 - Methodology page: labels, confidence levels, codebook, neutrality rules,
   corrections process, and privacy statement.

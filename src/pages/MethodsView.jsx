@@ -131,7 +131,7 @@ function MethodsView() {
           Anyone can ask for a correction, and a candidate, campaign or office can ask for a short reply to be published with a
           record, through a public form; requests are acknowledged within three working days and decided within ten. Every
           correction, whether requested or found by the project's own checks, gives the record a new version and is listed with
-          its date in the <a href="#/corrections">corrections log</a>. The 40 prototype drafts of the Michigan Senate race were
+          its date in the <a href="#/corrections">corrections log</a>. The 42 prototype drafts of the Michigan Senate race (40 records and 2 poll signals) were
           superseded by sourced records on Dec. 2, 2026; they stay unchanged in the race file but are left out of every view
           and count.
         </p>
