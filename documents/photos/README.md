@@ -18,16 +18,18 @@ python3 tools/fetch_photos.py
 ```
 
 Then commit `public/people/`, `src/data/photos.json` and `documents/photos/review.csv`. The tool waits a second
-between requests and backs off when Wikimedia rate-limits it (HTTP 429), so a full run takes a few minutes. Set
+between requests, reads Wikidata items 50 at a time and Commons licences 20 files at a time, and backs off when
+Wikimedia rate-limits it (HTTP 429), so a full run takes several minutes. Set
 `PHOTO_FETCH_CONTACT` to an email address or URL to add it to the tool's User-Agent, as Wikimedia asks of scripts.
 
 ## How a photo is chosen
 
 1. The person is found on Wikidata: a row in `wikidata-ids.csv` (`person_id,qid`, or `none` for no photo) wins;
-   otherwise a name search keeps a result only if it is a human politician (or office holder) with citizenship in the
-   person's country. For U.S. state races and bills, a result whose description names another state is dropped, and
-   one naming the person's own state is preferred. Anything other than exactly one match (for example two politicians with the same name) is listed
-   in `review.csv` and left without a photo until resolved in `wikidata-ids.csv`; nothing is guessed.
+   otherwise a name search (the top 20 Wikidata results) keeps a result only if it is a human politician (or office
+   holder) with citizenship in the person's country. For U.S. state races and bills, a result whose description names
+   another state is dropped, and one naming the person's own state is preferred. Anything other than exactly one match
+   (for example two politicians with the same name) is listed in `review.csv` and left without a photo until resolved
+   in `wikidata-ids.csv`; nothing is guessed.
 2. The person's Wikidata image is used only if its Wikimedia Commons licence is public domain, CC0, CC BY or CC BY-SA.
 3. A 120-pixel-wide copy is saved; the credit comes from the file's author field on Commons.
 
