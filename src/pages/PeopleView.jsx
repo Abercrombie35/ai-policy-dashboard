@@ -7,6 +7,11 @@ import { useDrafts } from '../lib/drafts';
 import { salienceFor } from '../lib/salience';
 import { SaliencePips } from '../components/Salience';
 import { usePartyFilter, groupOfPerson, FilteredOut } from '../lib/partyFilter';
+import Avatar, { PhotoCredits } from '../components/Avatar';
+import { groupOfPersonPlace } from '../lib/regions';
+
+const lastName = (name) => name.replace(/\(.*?\)/g, '').trim().split(/\s+/).slice(-1)[0];
+const byLastName = (a, b) => lastName(a.name).localeCompare(lastName(b.name)) || a.name.localeCompare(b.name);
 
 const partyClass = (p) => (p || '').toLowerCase().split(' ')[0];
 const raceLink = (race) => (race.country ? `#/country/${race.country}/${race.id}` : `#/state/${race.state}/${race.id}`);
@@ -64,7 +69,7 @@ export function PersonPage({ id }) {
     <div className="page people-page person-page">
       <p><a href="#/people">← Everyone</a></p>
       <header className="page-head">
-        <h2>{person.name} <PartyTag party={person.party} /></h2>
+        <h2 className="person-title"><Avatar id={person.id} name={person.name} size="large" /> {person.name} <PartyTag party={person.party} /></h2>
         <Roles person={person} />
       </header>
 
@@ -98,7 +103,26 @@ export function PersonPage({ id }) {
   );
 }
 
-// Everyone in the dataset: candidates in tracked races, then bill sponsors.
+// One line per person: photo, name, party and what they are in the dataset for.
+function PersonRow({ p }) {
+  return (
+    <li className="person-row">
+      <Avatar id={p.id} name={p.name} />
+      <span className="person-row-text">
+        <a href={`#/person/${p.id}`}>{p.name}</a> <PartyTag party={p.party} />
+        <span className="people-meta">
+          {' '}
+          {p.races.length > 0
+            ? p.races.map(({ race, outcome, title }) => title || `${race.office}, ${placeOf(race)}: ${outcome.label}`).join('; ')
+            : `${p.bills.length} bill${p.bills.length > 1 ? 's' : ''} (${[...new Set(p.bills.map(({ bill }) => placeOf(bill)))].join(', ')})`}
+        </span>
+      </span>
+    </li>
+  );
+}
+
+// Everyone in the dataset, grouped by U.S. region (federal figures as
+// National) and, outside the U.S., by country (AIPD-609).
 function PeopleView() {
   const [q, setQ] = useState('');
   const { matches } = usePartyFilter();
@@ -106,43 +130,59 @@ function PeopleView() {
   const candidates = useMemo(() => people.filter((p) => p.races.length > 0), []);
   const sponsors = useMemo(() => people.filter((p) => p.races.length === 0), []);
   const elected = candidates.filter((p) => p.races.some((r) => r.title));
+  const groups = useMemo(() => {
+    const map = new Map();
+    for (const p of people) {
+      const g = groupOfPersonPlace(p);
+      if (!map.has(g.id)) map.set(g.id, { ...g, people: [] });
+      map.get(g.id).people.push(p);
+    }
+    return [...map.values()]
+      .sort((a, b) => a.order - b.order || a.label.localeCompare(b.label))
+      .map((g) => ({ ...g, people: g.people.sort(byLastName) }));
+  }, []);
+  const shown = groups.map((g) => ({ ...g, list: g.people.filter(match) }));
+  const total = shown.reduce((n, g) => n + g.list.length, 0);
+  const us = shown.filter((g) => !g.abroad && g.list.length);
+  const abroad = shown.filter((g) => g.abroad && g.list.length);
+  const Group = ({ g }) => (
+    <details className="people-group" open>
+      <summary>
+        <h4>{g.label} <span className="people-group-count">({g.list.length})</span></h4>
+        {g.note && <span className="people-group-note"> {g.note}</span>}
+      </summary>
+      <ul className="people-list">{g.list.map((p) => <PersonRow key={p.id} p={p} />)}</ul>
+    </details>
+  );
   return (
     <div className="page people-page">
       <header className="page-head">
         <h2>People</h2>
         <p>
           A page for every candidate in a tracked race and every bill sponsor: what they said and proposed on AI, the bills
-          they sponsored and how their race turned out. {candidates.length} candidates (
-          {elected.length} elected in 2026) and {sponsors.length} other bill sponsors.
+          they sponsored and how their race turned out. {candidates.length} candidates ({elected.length} elected in 2026)
+          and {sponsors.length} other bill sponsors, grouped by U.S. region (<a href="#/methods#people-regions">which
+          states</a>) and, outside the U.S., by country.
         </p>
         <label className="people-search">
           <span>Find a person</span>{' '}
           <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Name" />
         </label>
       </header>
-      {candidates.filter(match).length + sponsors.filter(match).length === 0 && <FilteredOut what="No one matches the name and party filter" />}
-      <section>
-        <h3>Candidates ({candidates.filter(match).length})</h3>
-        <ul className="people-list">
-          {candidates.filter(match).map((p) => (
-            <li key={p.id}>
-              <a href={`#/person/${p.id}`}>{p.name}</a> <PartyTag party={p.party} />
-              <span className="people-meta"> {p.races.map(({ race, outcome, title }) => title || `${race.office}, ${placeOf(race)}: ${outcome.label}`).join('; ')}</span>
-            </li>
-          ))}
-        </ul>
-      </section>
-      <section>
-        <h3>Bill sponsors ({sponsors.filter(match).length})</h3>
-        <ul className="people-list">
-          {sponsors.filter(match).map((p) => (
-            <li key={p.id}>
-              <a href={`#/person/${p.id}`}>{p.name}</a> <PartyTag party={p.party} />
-              <span className="people-meta"> {p.bills.length} bill{p.bills.length > 1 ? 's' : ''} ({[...new Set(p.bills.map(({ bill }) => placeOf(bill)))].join(', ')})</span>
-            </li>
-          ))}
-        </ul>
-      </section>
+      {total === 0 && <FilteredOut what="No one matches the name and party filter" />}
+      {us.length > 0 && (
+        <section>
+          <h3>United States</h3>
+          {us.map((g) => <Group key={g.id} g={g} />)}
+        </section>
+      )}
+      {abroad.length > 0 && (
+        <section>
+          <h3>Outside the U.S.</h3>
+          {abroad.map((g) => <Group key={g.id} g={g} />)}
+        </section>
+      )}
+      <PhotoCredits people={people} />
     </div>
   );
 }

@@ -5,6 +5,7 @@ import { MATCH } from '../lib/rhetoric';
 // Written by the automated coding check (tools/coding_review.py); the section is hidden until it exists.
 const codingCheck = Object.values(import.meta.glob('../data/coding-check.json', { eager: true, import: 'default' }))[0] || null;
 import { codebook, dimensions, resultLabel, domains, categoryLabel, partyLines, verification, CHECK_RESULTS, blocs, BLOC_IDS, results, raceById, placeOf, resultStatuses, certificationStatuses, certificationText, figuresStatus } from '../lib/data';
+import { US_REGIONS, NATIONAL, regionStatesText } from '../lib/regions';
 
 // How many checks ended in each result.
 const checkCounts = () => {
@@ -122,6 +123,30 @@ function MethodsView() {
           not decide whether to regulate AI, races in EU member states are also compared on how the EU AI Act should be
           implemented and enforced (enforce fully or go further, implement as adopted, delay or simplify, reject), a
           question added in codebook 1.1.
+        </p>
+      </section>
+
+      <section id="people-regions">
+        <h3>People by region, and photos</h3>
+        <p>
+          The People page groups everyone by where they are tied to: the state of their race or, for bill sponsors, the
+          state where most of their bills are. Federal officials and sponsors of federal bills form a National group; people
+          in races or laws outside the U.S. are grouped by country (EU institutions as the European Union).
+        </p>
+        <div className="table-wrap" role="region" aria-label="U.S. regions and their states" tabIndex={0}>
+          <table className="data-table">
+            <thead><tr><th scope="col">Region</th><th scope="col">States</th></tr></thead>
+            <tbody>
+              {US_REGIONS.map((r) => <tr key={r.id}><th scope="row">{r.label}</th><td>{regionStatesText(r)}</td></tr>)}
+              <tr><th scope="row">{NATIONAL.label}</th><td>{NATIONAL.note}</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          Photos are used only when they are in the public domain or openly licensed (for example official congressional
+          portraits, or Wikimedia Commons files under CC0, CC BY or CC BY-SA). Each is stored with the site, with its
+          source, licence and credit listed under "Photo credits" on the People page. Anyone without such a photo is shown
+          with a neutral circle of their initials. Every person gets the same size and treatment, whatever their party.
         </p>
       </section>
 

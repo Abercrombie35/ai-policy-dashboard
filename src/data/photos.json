@@ -1,0 +1,5 @@
+{
+  "note": "Photos of people in the dataset (AIPD-609). Only public-domain or openly licensed images (for example official congressional portraits or Wikimedia Commons files under CC0, CC BY or CC BY-SA), stored with the site in public/people/, each with its source, licence and credit. Filled by tools/fetch_photos.py, which needs commons.wikimedia.org, upload.wikimedia.org and www.wikidata.org; people without a licensed photo show their initials.",
+  "allowedLicences": ["Public domain", "CC0", "CC BY", "CC BY-SA"],
+  "photos": {}
+}

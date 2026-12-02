@@ -66,7 +66,7 @@ Built from the project proposal and the dashboard as deployed on Nov. 26, 2026 (
 | AIPD-606 | Dashboard experience and context | Race details in a pop-up covering 80% of the screen | 5 | **Must** | Done (Nov. 27; tested in Chromium on desktop and phone, WebKit/Safari still to check) | - |
 | AIPD-607 | Dashboard experience and context | Party filter on every page | 8 | **Must** | Done (Dec. 2; colour-coded party labels at the top of each subpage, not the home page; every list, table, chart and CSV download follows them; kept across pages and in the address; definitions on the Methodology page) | - |
 | AIPD-608 | Dashboard experience and context | Built-in assistant that answers from the site's data | 13 | **Must** | To do (added Dec. 2, 2026; needs a decision on the AI model and its API key) | AIPD-602 |
-| AIPD-609 | Dashboard experience and context | People grouped by region and country, with photos | 8 | **Must** | To do (added Dec. 2, 2026) | AIPD-301 |
+| AIPD-609 | Dashboard experience and context | People grouped by region and country, with photos | 8 | **Must** | In progress (Dec. 2; grouping by U.S. region and by country done, with counts, collapsing, last-name order and the party filter; round photo spots with initials, credits list and licence checks built; the photos themselves wait for tools/fetch_photos.py, which needs www.wikidata.org, commons.wikimedia.org and upload.wikimedia.org allowed in the environment, or a run on your computer) | AIPD-301 |
 | AIPD-104 | Track A: 2026 Senate candidates | Decide what happens to the Michigan Senate prototype drafts | 2 | **Should** | Done (Dec. 2; decision: superseded. The 42 prototype drafts (40 records, 2 poll signals) are listed in src/data/superseded.json, left out of every view and count, and published in the full JSON; the race file is unchanged; the 5 sourced Michigan Senate records are the evidence) | - |
 | AIPD-107 | Track A: 2026 Senate candidates | Race-level variables for deviation patterns | 5 | **Should** | Done (Dec. 2; src/data/race-variables.json and race-variables.csv: Cook ratings for all 14 U.S. races, seat, margin from the results (checked by the validator), EPRI data center share of state electricity 2023 (13 of 14; Alaska not in EPRI's table) and BLS computer and mathematical jobs per 1,000, May 2023; table on the Policy analysis page) | AIPD-102 |
 | AIPD-206 | Verification, coding and reliability | Corrections and right-of-reply process | 3 | **Should** | Done (Dec. 2; GitHub form .github/ISSUE_TEMPLATE/correction-or-reply.yml; acknowledge within 3 working days, decide within 10; public corrections log at #/corrections built from every record's version history, plus requests in src/data/corrections.json) | - |
@@ -624,17 +624,17 @@ Acceptance criteria:
 Note: Needs your decision: which AI model and provider to use and who holds the API key and budget, or a first version without a model that answers from the site's search index only (AIPD-602).
 
 #### AIPD-609: People grouped by region and country, with photos
-*Must · 8 points · To do (added Dec. 2, 2026) · Proposal: §7 (dashboard) · Depends on: AIPD-301*
+*Must · 8 points · In progress (Dec. 2; grouping by U.S. region and by country done, with counts, collapsing, last-name order and the party filter; round photo spots with initials, credits list and licence checks built; the photos themselves wait for tools/fetch_photos.py, which needs www.wikidata.org, commons.wikimedia.org and upload.wikimedia.org allowed in the environment, or a run on your computer) · Proposal: §7 (dashboard) · Depends on: AIPD-301*
 
 As a reader, I want the People page grouped by where each person is from, with a small photo next to each name, so that I can find people quickly.
 
 Acceptance criteria:
-- [ ] U.S. people grouped by region (for example Northeast, Southeast, Midwest, Central, Mountain West, West Coast, Alaska and Hawaii), with national figures (federal officials and party leaders) in their own group; the region of every state is listed on the Methodology page
-- [ ] People in races abroad grouped by country (France, Spain, Finland, Italy, Poland, and any added later)
-- [ ] Each group shows its count and can be collapsed; people are sorted by last name within a group; the grouping works with the party filter (AIPD-607)
+- [x] U.S. people grouped by region (for example Northeast, Southeast, Midwest, Central, Mountain West, West Coast, Alaska and Hawaii), with national figures (federal officials and party leaders) in their own group; the region of every state is listed on the Methodology page
+- [x] People in races abroad grouped by country (France, Spain, Finland, Italy, Poland, and any added later)
+- [x] Each group shows its count and can be collapsed; people are sorted by last name within a group; the grouping works with the party filter (AIPD-607)
 - [ ] A small round photo next to each name on the People page and on each person's page, with the person's name as its alt text
-- [ ] Photos only from public-domain or openly licensed sources (for example official congressional portraits or Wikimedia Commons), stored with the site rather than linked from elsewhere, with the source, licence and credit recorded for each and shown in a credits list; the validator checks every photo has them
-- [ ] People without a licensed photo get a neutral placeholder with their initials; the same size and treatment for everyone, whatever their party
+- [x] Photos only from public-domain or openly licensed sources (for example official congressional portraits or Wikimedia Commons), stored with the site rather than linked from elsewhere, with the source, licence and credit recorded for each and shown in a credits list; the validator checks every photo has them
+- [x] People without a licensed photo get a neutral placeholder with their initials; the same size and treatment for everyone, whatever their party
 
 #### AIPD-605: One public address for the live site
 *Should · 1 points · To do · Proposal: §7*
