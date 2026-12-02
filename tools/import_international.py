@@ -179,6 +179,10 @@ for i, st in enumerate(pos_r.get('statements', [])):
         'stances': d.get('stances', {}), 'categories': d['categories'], 'version': 1,
         'history': [{'version': 1, 'date': TODAY, 'note': f'{SEARCH_NOTE} {note} {CODING_NOTE}' + (f' Source in {LANGUAGES[st["language"]]}; quotations are given in the original with an English translation.' if st.get('language') in LANGUAGES else '')}],
     }
+    rec['sourceLanguage'] = st.get('language') or 'en'
+    if st.get('original'):
+        rec['original'] = {'language': rec['sourceLanguage'], 'text': st['original'],
+                           'translationNote': st.get('translationNote') or 'Translation by the project.'}
     if not rec['stances']:
         del rec['stances']
     if not date:

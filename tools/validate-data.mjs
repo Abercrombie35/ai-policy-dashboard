@@ -2,7 +2,7 @@
 // project proposal (section 5): each item has a label type, source, dates,
 // confidence level and a version history; verified items cite a URL and a
 // last-verified date. Run with: npm run validate
-import { readFileSync, readdirSync } from 'node:fs';
+import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 
 const root = new URL('../src/data/', import.meta.url).pathname;
@@ -569,6 +569,52 @@ const researchRecords = read('candidate-research.json').records;
 const unarchived = researchRecords.filter((r) => r.source?.url && !archivedUrls.has(r.source.url) && !/^https:\/\/web\.archive\.org\/web\//.test(r.source.url));
 if (unarchived.length) {
   warnings.push(`${unarchived.length} of ${researchRecords.length} candidate records cite a page with no archived copy yet (AIPD-101), e.g. ${unarchived.slice(0, 3).map((r) => r.id).join(', ')}. See documents/archive/README.md.`);
+}
+
+// Original-language records (AIPD-402): every record from a race abroad names
+// its source language; French-language records keep the original words with a
+// translation note.
+{
+  const LANGS = /^[a-z]{2}$/;
+  const raceCountry = new Map(raceFiles.map((f) => read(`races/${f}`)).map((r) => [r.id, r.country || null]));
+  read('candidate-research.json').records.forEach((r) => {
+    const country = raceCountry.get(r.raceId);
+    const w = `candidate-research.json ${r.id}`;
+    if (country && !LANGS.test(r.sourceLanguage || '')) fail(w, 'a record from a race abroad needs sourceLanguage (two-letter code, e.g. fr)');
+    if (r.original) {
+      if (r.original.language !== r.sourceLanguage) fail(w, 'original.language must match sourceLanguage');
+      if (!r.original.text?.trim() || !r.original.translationNote?.trim()) fail(w, 'original needs its text and a translationNote');
+    }
+    if (country === 'FR' && r.sourceLanguage && r.sourceLanguage !== 'en' && !r.original) fail(w, 'a French-language record needs the original words (original.text) and a translation note');
+  });
+}
+
+// Race-level variables (AIPD-107): one entry per U.S. race; the seat matches the
+// race file and the margin matches the recorded result, so the file cannot drift.
+if (existsSync(join(root, 'race-variables.json'))) {
+  const rv = read('race-variables.json');
+  const usRaces = raceFiles.map((f) => read(`races/${f}`)).filter((r) => !r.country);
+  const resultsByRace = new Map(read('results.json').results.map((r) => [r.raceId, r]));
+  const RATINGS = /^(Solid|Likely|Lean|Safe) [DR]$|^Toss-?up$/i;
+  const byRace = new Map(rv.races.map((r) => [r.raceId, r]));
+  usRaces.forEach((race) => { if (!byRace.has(race.id)) fail('race-variables.json', `no entry for ${race.id}; re-run tools/build_race_variables.py`); });
+  rv.races.forEach((r) => {
+    const w = `race-variables.json ${r.raceId}`;
+    const race = usRaces.find((x) => x.id === r.raceId);
+    if (!race) { fail(w, 'not a U.S. race'); return; }
+    if (r.seat?.value !== race.seat?.type) fail(w, 'seat does not match the race file; re-run tools/build_race_variables.py');
+    if (r.rating?.value != null && !RATINGS.test(r.rating.value)) fail(w, `rating "${r.rating.value}" is not a Solid/Likely/Lean/Toss-up rating`);
+    for (const k of ['rating', 'dataCenters', 'techEmployment']) {
+      if (r[k]?.value != null && !/^https?:\/\//.test(r[k].source?.url || '')) fail(w, `${k} needs a source url`);
+      if (r[k]?.value == null && !r[k]?.note) fail(w, `${k} is missing: give a note on why`);
+    }
+    const res = resultsByRace.get(r.raceId);
+    if (res) {
+      const shares = res.candidates.map((c) => c.votePct).filter((x) => x != null).sort((a, b) => b - a);
+      const m = shares.length > 1 ? Math.round((shares[0] - shares[1]) * 100) / 100 : null;
+      if (r.margin?.value !== m || r.margin?.resultStatus !== res.resultStatus) fail(w, `margin ${r.margin?.value} (${r.margin?.resultStatus}) does not match the result (${m}, ${res.resultStatus}); re-run tools/build_race_variables.py`);
+    }
+  });
 }
 
 // Superseded prototype drafts (AIPD-104): an overlay; the race file is never edited.

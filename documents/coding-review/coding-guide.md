@@ -1,4 +1,4 @@
-# Coding guide (decision rules for codebook 1.0; guide revision rc2)
+# Coding guide (decision rules for codebook 1.1; guide revision rc3)
 
 The codebook lists each dimension's categories by label. This guide adds the decision rules a coder (person or model)
 applies to one item: a candidate record (what a candidate said, proposed or did) or a bill (a bill, law or official
@@ -161,3 +161,11 @@ Code a position on a question only when this record itself takes one. Bills carr
   harms to children, election deepfakes), `opposes-rules`.
 - `workers`: `retraining-led` (upskilling and retraining, no new protections), `active-protections` (job or union
   standards, surveillance limits, sharing AI gains with workers).
+- `eu-ai-act` (added in rc3, codebook 1.1; EU member states only, never coded for U.S. races): how the EU AI Act should
+  be implemented and enforced. `strengthen` (apply it fully and on time, enforce it strictly, or add bans or duties
+  beyond it), `implement-as-adopted` (apply it as adopted, with national authorities and support for firms, without
+  calling to change it), `delay-or-simplify` (postpone obligations, "stop the clock", narrow or simplify them, or back
+  the Commission's Digital Omnibus changes), `reject` (scrap the Act, refuse to apply it, or oppose the national law
+  implementing it). Code it only when the record speaks about the AI Act or its national implementation; general calls
+  for "less regulation" or "European sovereignty" are not enough. A party's MEPs' vote on the Act or its amendments
+  counts for the party when the record says so.

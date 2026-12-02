@@ -1,7 +1,7 @@
 import React from 'react';
 import { labelInfo, confidenceLevels, dimensions, categoryLabel, isVerified, trackOf, domainsOf, domains, stanceLabel, questionById, categoryById, categoriesOf } from '../lib/data';
 import { TrackTag } from './Analysis';
-import { CheckNote } from './PolicyBox';
+import { CheckNote, OriginalTag } from './PolicyBox';
 import { Cite } from '../lib/references';
 import { useDrafts } from '../lib/drafts';
 import '../styles/ItemCard.css';
@@ -116,6 +116,7 @@ function ItemCard({ item }) {
       ) : (
         <p className="item-text">{item.text}</p>
       )}
+      <OriginalTag record={item} />
       {item.dateNote && <p className="date-note">When: {item.dateNote}</p>}
       <Stances stances={item.stances} />
       <RecordMeta record={item} />

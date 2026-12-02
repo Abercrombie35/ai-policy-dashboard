@@ -3,6 +3,7 @@ import { AiRankSummary } from '../components/OpinionCharts';
 import { PartyLineCell, DeviationMatrix, DeviationTimeline, StatusTag } from '../components/Analysis';
 import CategoryBreakdown from '../components/CategoryBreakdown';
 import RhetoricAction from '../components/RhetoricAction';
+import RaceVariables from '../components/RaceVariables';
 import { partyLines, domains } from '../lib/data';
 import { allCandidates, questionsInDomain, deviationSummary, referenceActors } from '../lib/analysis';
 import { useDrafts } from '../lib/drafts';
@@ -130,6 +131,8 @@ function AnalysisPage() {
         <h3>Where deviation exists</h3>
         <WhereSummary />
       </section>
+
+      <RaceVariables />
 
       <AiRankSummary />
 

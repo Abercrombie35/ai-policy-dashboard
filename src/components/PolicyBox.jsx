@@ -43,6 +43,22 @@ function metaOf(record) {
   return record.publishedDate || record.dateNote || '';
 }
 
+const LANGUAGE_NAMES = { fr: 'French', es: 'Spanish', it: 'Italian', fi: 'Finnish', pl: 'Polish', sv: 'Swedish', de: 'German' };
+
+// AIPD-402: a record from a non-English source keeps the original words; the
+// tag shows them on hover or keyboard focus, with the translation note.
+export function OriginalTag({ record }) {
+  const o = record.original;
+  if (!o?.text) return null;
+  const lang = LANGUAGE_NAMES[o.language] || o.language;
+  const tip = `Original (${lang}): ${o.text} | ${o.translationNote}`;
+  return (
+    <span className="original-tag" tabIndex={0} data-tip={tip} aria-label={tip} title={tip}>
+      {o.language.toUpperCase()} original
+    </span>
+  );
+}
+
 // The tiny note on a claim that could not be fully confirmed (or was
 // corrected); nothing for confirmed claims.
 export function CheckNote({ id, className = 'policy-check' }) {
@@ -124,6 +140,7 @@ export function PolicyBox({ record, party, bloc, race, candidate, refNum, refPre
       )}
       <div className="policy-foot">
         <CheckNote id={record.id} />
+        <OriginalTag record={record} />
         <p className="policy-date">{metaOf(record)}</p>
       </div>
     </article>
