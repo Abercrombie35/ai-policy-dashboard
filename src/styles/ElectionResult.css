@@ -15,6 +15,7 @@
 .badge.type-election-result { background: rgba(45, 212, 191, 0.16); color: #7eeadb; }
 .badge.result-unofficial { background: rgba(251, 191, 36, 0.14); color: #fcd34d; }
 .badge.result-certified { background: rgba(74, 222, 128, 0.14); color: #86efac; }
+.badge.result-official { background: rgba(94, 234, 212, 0.14); color: #5eead4; }
 
 .result-winner { margin: 0; color: #e5edf7; }
 .result-call { color: #9eb7d7; font-size: 0.9rem; }
@@ -29,7 +30,7 @@
 .result-table td { color: #c7d8ee; }
 .result-table td:last-child { width: 45%; }
 .winner-mark { color: #7eeadb; font-weight: 600; font-size: 0.8rem; }
-.party-note { color: #7a8fa3; font-size: 0.78rem; }
+.party-note { display: block; color: #7a8fa3; font-size: 0.78rem; }
 .meter-fill.other { background: #8a9bb0; }
 
 .result-asof,

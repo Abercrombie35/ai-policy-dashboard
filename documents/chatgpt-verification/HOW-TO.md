@@ -70,11 +70,12 @@ from the state election office only. Paste its JSON reply back to Claude; it is 
 - stops without changing anything if the certified winner differs from the recorded one, a recorded candidate is
   missing from the official table, or the votes do not add up to the stated total.
 
-Run it again after each state certifies. As of Dec. 2, 2026: Michigan, Florida, Alaska, Maine, Iowa and Kansas have
-certified; Connecticut completed its canvass on Nov. 25 (statement of vote early 2027); Ohio and the Texas Senate race
-(state canvass by Dec. 7) are pending; California certifies by Dec. 11; the Texas Legislature canvasses the governor's
-race in January 2027. No certified vote counts are entered yet, so `certified-results.txt` (regenerated Dec. 2) still
-lists all 14 races. The Methodology page shows where each race stands.
+Run it again after each state certifies. Relay certified-01 (Dec. 2, 2026; reply in `results/certified-01.json`,
+decisions in `decisions/certified-01.py`) entered certified figures for Michigan (Senate and governor), Florida
+(governor and Senate), Kansas, Maine and Alaska, and official, not yet certified, figures for Connecticut (governor
+and the 4th District). Iowa is certified but its canvass file would not open; Ohio, the Texas Senate race (state
+canvass by Dec. 7), California (Dec. 11) and the Texas governor race (January 2027) are pending. `certified-results.txt`
+now lists only the races still without certified figures. The Methodology page shows where each race stands.
 
 Status-only checks made by Claude through web search (certification dates from official notices and news reports
 seen in search results, with no figures) are kept in `documents/research/certified-check-*.json` and applied with

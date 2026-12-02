@@ -4,7 +4,7 @@ import { SALIENCE_SIGNALS } from '../lib/salience';
 import { MATCH } from '../lib/rhetoric';
 // Written by the automated coding check (tools/coding_review.py); the section is hidden until it exists.
 const codingCheck = Object.values(import.meta.glob('../data/coding-check.json', { eager: true, import: 'default' }))[0] || null;
-import { codebook, dimensions, resultLabel, domains, categoryLabel, partyLines, verification, CHECK_RESULTS, blocs, BLOC_IDS, results, raceById, placeOf, resultStatuses, certificationStatuses, certificationText } from '../lib/data';
+import { codebook, dimensions, resultLabel, domains, categoryLabel, partyLines, verification, CHECK_RESULTS, blocs, BLOC_IDS, results, raceById, placeOf, resultStatuses, certificationStatuses, certificationText, figuresStatus } from '../lib/data';
 
 // How many checks ended in each result.
 const checkCounts = () => {
@@ -330,7 +330,9 @@ function MethodsView() {
           Where each state's official canvass stands. Certified figures come from the state's own results table and
           are relayed by the project owner, because this project's build environment cannot open state election sites.
           The AI research assistant also checks the status by web search (official notices and news reports seen in
-          search results); those checks update the certification status and date only, never the vote figures.
+          search results); those checks update the certification status and date only, never the vote figures. When a
+          state publishes official results before its certified statement of vote (Connecticut), they are entered at High
+          confidence and labelled "Official, not certified" until the certified figures arrive.
         </p>
         <div className="table-wrap" role="region" aria-label="Certification status of each election result" tabIndex={0}>
           <table className="data-table">
@@ -345,7 +347,7 @@ function MethodsView() {
                     <th scope="row">{race ? `${race.office}: ${placeOf(race)}` : r.raceId}</th>
                     <td>{certificationStatuses[r.certification?.status]?.label || 'Not recorded'}</td>
                     <td>{certificationText(r)}</td>
-                    <td>{resultStatuses[r.resultStatus]?.label}</td>
+                    <td>{figuresStatus(r).label}</td>
                   </tr>
                 );
               })}

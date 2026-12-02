@@ -2911,66 +2911,63 @@
     },
     "result-ct-governor-2026": {
       "result": "confirmed",
-      "checkedOn": "2026-11-27",
+      "checkedOn": "2026-12-02",
       "method": "chatgpt-primary-source",
-      "relay": "03",
-      "note": "Confirmed: Lamont won (AP call 9:18 p.m. on Nov. 3, per WFSB); unofficial shares 59.6% to 40.4% (MultiState). Connecticut completed its official canvass on Nov. 25, 2026; its statement of vote, with certified totals, is due in early 2027.",
+      "relay": "certified-01",
+      "note": "Official (not yet certified) figures from the official source (Election Center — 2026 General Election).",
       "sources": [
         {
-          "title": "Connecticut Completes Official Canvass of 2026 General Election Results",
-          "url": "https://portal.ct.gov/sots/press-releases/2026-press-releases/connecticut-completes-official-canvass-of-2026-general-election-results"
+          "title": "Election Center — 2026 General Election",
+          "url": "https://ctemspublic.tgstg.net/#/home"
         }
       ],
-      "quote": "The vote reports will go to the General Assembly for final acceptance in January.",
-      "level": "medium"
+      "quote": "Official Results",
+      "level": "high"
     },
     "result-ct-house-04-2026": {
-      "result": "corrected",
-      "checkedOn": "2026-11-27",
+      "result": "confirmed",
+      "checkedOn": "2026-12-02",
       "method": "chatgpt-primary-source",
-      "relay": "03",
-      "note": "Corrected: the Associated Press called the race for Himes at 9:58 p.m. on Nov. 3, 2026 (News 12, CT Insider), not Nov. 4. The unofficial figures are confirmed by Decision Desk HQ. Connecticut completed its canvass on Nov. 25; certified totals are due in early 2027.",
+      "relay": "certified-01",
+      "note": "Official (not yet certified) figures from the official source (Election Center — 2026 General Election — Representative in Congress 4).",
       "sources": [
         {
-          "title": "Connecticut Completes Official Canvass of 2026 General Election Results",
-          "url": "https://portal.ct.gov/sots/press-releases/2026-press-releases/connecticut-completes-official-canvass-of-2026-general-election-results"
+          "title": "Election Center — 2026 General Election — Representative in Congress 4",
+          "url": "https://ctemspublic.tgstg.net/#/home"
         }
       ],
-      "quote": "completes the state's formal canvass of congressional and legislative election results",
-      "level": "medium"
+      "quote": "Official Results",
+      "level": "high"
     },
     "result-mi-governor-2026": {
-      "result": "corrected",
-      "checkedOn": "2026-11-27",
+      "result": "confirmed",
+      "checkedOn": "2026-12-02",
       "method": "chatgpt-primary-source",
-      "relay": "03",
-      "note": "Updated to Decision Desk HQ's final count: Benson 2,615,251 (54.57%), James 2,094,566 (43.71%), Hudson 44,497 (0.93%); Decision Desk HQ called it at 10:45 p.m. on Nov. 3. Michigan certified its results on Nov. 23, 2026, but the certified figures could not be opened, so the result stays Unofficial here.",
+      "relay": "certified-01",
+      "note": "Certified figures from the official source (2026 Michigan Election Results).",
       "sources": [
         {
-          "title": "Michigan Board of State Canvassers certifies record-breaking 2026 General Election",
-          "url": "https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election"
+          "title": "2026 Michigan Election Results",
+          "url": "https://mvic.sos.state.mi.us/votehistory/Index?electionDate=11-3-2026&type=C"
         }
       ],
-      "unconfirmed": [
-        "Certified figures from the state's own results table"
-      ],
-      "quote": "the bipartisan Board of State Canvassers voted to certify Michigan’s 2026 General Election results",
-      "level": "medium"
+      "quote": "Type: STATE GENERAL, OFFICIAL",
+      "level": "high"
     },
     "result-mi-senate-2026": {
       "result": "confirmed",
-      "checkedOn": "2026-11-27",
+      "checkedOn": "2026-12-02",
       "method": "chatgpt-primary-source",
-      "relay": "03",
-      "note": "Confirmed: Fox's count (El-Sayed 52.54%, Rogers 45.46%, Christensen 1.04%) rounds to the shares shown; Fox and Decision Desk HQ called the race. Michigan certified its results on Nov. 23, 2026; the certified figures could not be opened.",
+      "relay": "certified-01",
+      "note": "Certified figures from the official source (2026 Michigan Election Results).",
       "sources": [
         {
-          "title": "Michigan Board of State Canvassers certifies record-breaking 2026 General Election",
-          "url": "https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election"
+          "title": "2026 Michigan Election Results",
+          "url": "https://mvic.sos.state.mi.us/votehistory/Index?electionDate=11-3-2026&type=C"
         }
       ],
-      "quote": "Certified election results are now available online",
-      "level": "medium"
+      "quote": "Type: STATE GENERAL, OFFICIAL",
+      "level": "high"
     },
     "result-tx-governor-2026": {
       "result": "confirmed",
@@ -3718,22 +3715,18 @@
     },
     "result-fl-governor-2026": {
       "result": "confirmed",
-      "checkedOn": "2026-11-27",
-      "note": "Confirmed by other published reports found by web search (Florida Phoenix, WPTV (AP), Florida Trend (News Service of Florida)). Not yet checked against the primary source.",
+      "checkedOn": "2026-12-02",
+      "method": "chatgpt-primary-source",
+      "relay": "certified-01",
+      "note": "Certified figures from the official source (Florida Election Watch — Governor).",
       "sources": [
         {
-          "title": "Florida Phoenix: Donalds defeats Jolly, becoming Florida's first Black governor (Nov. 3, 2026)",
-          "url": "https://floridaphoenix.com/2026/11/03/donalds-defeats-jolly-becoming-floridas-first-black-governor/"
-        },
-        {
-          "title": "WPTV (AP): Republican Byron Donalds wins election for governor in Florida (Nov. 3, 2026)",
-          "url": "https://www.wptv.com/news/political/elections-local/republican-byron-donalds-wins-election-for-governor-in-florida"
-        },
-        {
-          "title": "Florida Trend (News Service of Florida): Donalds fends off Jolly, Moody hangs on to U.S. Senate seat (Nov. 4, 2026)",
-          "url": "https://www.floridatrend.com/articles/2026/11/04/donalds-fends-off-jolly-moody-hangs-us-senate-seat/"
+          "title": "Florida Election Watch — Governor",
+          "url": "https://floridaelectionwatch.gov/StateOffices/Governor"
         }
-      ]
+      ],
+      "quote": "Official Election Results",
+      "level": "high"
     },
     "cr-fl-gov-donalds-1": {
       "result": "confirmed",
@@ -3942,22 +3935,18 @@
     },
     "result-fl-senate-2026": {
       "result": "confirmed",
-      "checkedOn": "2026-11-27",
-      "note": "Confirmed by other published reports found by web search (Scripps News (AP), Florida Phoenix via News From The States, Florida Trend (News Service of Florida)). Not yet checked against the primary source.",
+      "checkedOn": "2026-12-02",
+      "method": "chatgpt-primary-source",
+      "relay": "certified-01",
+      "note": "Certified figures from the official source (Florida Election Watch — U.S. Senator).",
       "sources": [
         {
-          "title": "Scripps News (AP): Republican Ashley Moody wins reelection to U.S. Senate from Florida (Nov. 3, 2026)",
-          "url": "https://www.scrippsnews.com/politics/america-votes/republican-ashley-moody-wins-reelection-to-us-senate-from-florida"
-        },
-        {
-          "title": "Florida Phoenix via News From The States: Florida U.S. Senate race results (Nov. 2026)",
-          "url": "https://www.newsfromthestates.com/node/436343"
-        },
-        {
-          "title": "Florida Trend (News Service of Florida): Donalds fends off Jolly, Moody hangs on to U.S. Senate seat (Nov. 4, 2026)",
-          "url": "https://www.floridatrend.com/articles/2026/11/04/donalds-fends-off-jolly-moody-hangs-us-senate-seat/"
+          "title": "Florida Election Watch — U.S. Senator",
+          "url": "https://floridaelectionwatch.gov/FederalOffices/USSenator"
         }
-      ]
+      ],
+      "quote": "Official Election Results",
+      "level": "high"
     },
     "cr-fl-sen-moody-1": {
       "result": "not-confirmed",
@@ -4232,22 +4221,18 @@
     },
     "result-ks-senate-2026": {
       "result": "confirmed",
-      "checkedOn": "2026-11-27",
-      "note": "Confirmed by other published reports found by web search (AP via FOX19, KCTV5, Ballotpedia News). Not yet checked against the primary source.",
+      "checkedOn": "2026-12-02",
+      "method": "chatgpt-primary-source",
+      "relay": "certified-01",
+      "note": "Certified figures from the official source (Kansas Secretary of State — 2026 General Election — Official Vote Totals).",
       "sources": [
         {
-          "title": "AP via FOX19: Adam Hamilton ousts GOP Sen. Roger Marshall, Democrats' 1st Senate win in Kansas in 94 years (Nov. 4, 2026)",
-          "url": "https://www.fox19.com/2026/11/04/kansas-democrats-hope-adam-hamilton-can-harness-trump-fatigue-oust-republican-sen-roger-marshall/"
-        },
-        {
-          "title": "KCTV5: Hamilton makes Democrat history in Kansas (Nov. 4, 2026)",
-          "url": "https://www.kctv5.com/2026/11/04/hamilton-makes-democrat-history-kansas-winning-us-senate-seat-first-time-nearly-century/"
-        },
-        {
-          "title": "Ballotpedia News: Kansas Senate result",
-          "url": "https://news.ballotpedia.org/?p=52425"
+          "title": "Kansas Secretary of State — 2026 General Election — Official Vote Totals",
+          "url": "https://www.sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf"
         }
-      ]
+      ],
+      "quote": "Official Vote Totals",
+      "level": "high"
     },
     "cr-ks-sen-marshall-1": {
       "result": "not-confirmed",
@@ -4389,22 +4374,18 @@
     },
     "result-me-senate-2026": {
       "result": "confirmed",
-      "checkedOn": "2026-11-27",
-      "note": "Confirmed by other published reports found by web search (NPR (via KUOW), AP via FOX19, Ballotpedia News). Not yet checked against the primary source.",
+      "checkedOn": "2026-12-02",
+      "method": "chatgpt-primary-source",
+      "relay": "certified-01",
+      "note": "Certified figures from the official source (U.S. Senate — FINAL).",
       "sources": [
         {
-          "title": "NPR (via KUOW): Troy Jackson wins Maine Senate race over Susan Collins (Nov. 3, 2026)",
-          "url": "https://www.kuow.org/npr-news/2026-11-03/troy-jackson-wins-maine-senate-race-over-susan-collins-in-major-coup-for-democrats"
-        },
-        {
-          "title": "AP via FOX19: Troy Jackson wins Maine US Senate race over GOP Sen. Susan Collins (Nov. 4, 2026)",
-          "url": "https://www.fox19.com/2026/11/04/maine-sen-susan-collins-concedes-democrat-troy-jackson-ending-her-run-sixth-term/"
-        },
-        {
-          "title": "Ballotpedia News: Maine Senate result",
-          "url": "https://news.ballotpedia.org/?p=52475"
+          "title": "U.S. Senate — FINAL",
+          "url": "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/US%20Senate%20-%20FINAL.xlsx"
         }
-      ]
+      ],
+      "quote": "Official results of November 2026 General Election",
+      "level": "high"
     },
     "cr-me-sen-collins-1": {
       "result": "corrected",
@@ -4832,22 +4813,18 @@
     },
     "result-ak-senate-2026": {
       "result": "confirmed",
-      "checkedOn": "2026-11-27",
-      "note": "Confirmed by other published reports found by web search (Alaska's News Source, Alaska Public Media, Alaska Beacon). Not yet checked against the primary source.",
+      "checkedOn": "2026-12-02",
+      "method": "chatgpt-primary-source",
+      "relay": "certified-01",
+      "note": "Certified figures from the official source (State of Alaska — 2026 General Election — Election Summary Report).",
       "sources": [
         {
-          "title": "Alaska's News Source: AP calls it: Peltola wins Alaska's US Senate seat over GOP incumbent Sullivan (Nov. 18, 2026)",
-          "url": "https://alaskasnewssource.com/2026/11/18/peltola-is-going-back-dc-after-ap-calls-last-senate-race-democratic-challenger/"
-        },
-        {
-          "title": "Alaska Public Media: Mary Peltola wins U.S. Senate seat in Alaska (Nov. 17, 2026)",
-          "url": "https://alaskapublic.org/news/politics/elections/2026-11-17/mary-peltola-wins-u-s-senate-seat-in-alaska"
-        },
-        {
-          "title": "Alaska Beacon: Peltola elected to fill Alaska US Senate seat, becomes Senate's 56th Democrat nationally",
-          "url": "https://alaskabeacon.com/?p=30829"
+          "title": "State of Alaska — 2026 General Election — Election Summary Report",
+          "url": "https://www.elections.alaska.gov/enr/26GENR/results/ElectionSummaryReportRPT.pdf"
         }
-      ]
+      ],
+      "quote": "OFFICIAL RESULTS",
+      "level": "high"
     },
     "cr-ak-sen-sullivan-1": {
       "result": "confirmed",
@@ -6884,6 +6861,13 @@
       "batch": "16",
       "date": "2026-11-29",
       "claims": 17,
+      "tool": "ChatGPT (web browsing)",
+      "relayedBy": "project owner"
+    },
+    {
+      "batch": "certified-01",
+      "date": "2026-12-02",
+      "claims": 14,
       "tool": "ChatGPT (web browsing)",
       "relayedBy": "project owner"
     }

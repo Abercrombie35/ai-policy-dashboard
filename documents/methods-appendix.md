@@ -1,6 +1,6 @@
 # Methods appendix
 
-Generated from the dashboard's data on 2026-12-02 (site version 2026-12-02.2, codebook 1.0) by `npm run appendix`. The Methodology page on the site is the readable version of the same definitions; this appendix adds the current counts, the reliability results (when available) and the limitations.
+Generated from the dashboard's data on 2026-12-02 (site version 2026-12-02.3, codebook 1.0) by `npm run appendix`. The Methodology page on the site is the readable version of the same definitions; this appendix adds the current counts, the reliability results (when available) and the limitations.
 
 ## 1. Scope and sample
 
@@ -91,12 +91,12 @@ Coding status: 162 of 162 candidate records carry AI-drafted coding not yet revi
 
 Each claim was searched on the web and compared with what reliable sources (official legislature and government sites, established news outlets, law-firm and policy analyses) report, in two rounds on 2026-11-24: a first pass over every claim, then a second pass over every claim not yet searched or only partly confirmed. The source pages themselves could not be opened from the build environment, so checks rest on search results and their summaries: confirmed claims are raised to Medium confidence, never High, which needs the primary source to be read. Claims are then checked against their primary source by the project owner using ChatGPT with web browsing, batch by batch, and relayed here with the source, a verbatim quote and the date: verified from a primary source with a confirmed date is High confidence; verified without a confirmed date, or only from news reports, is Medium.
 
-Primary-source checks: the build environment cannot open most source sites, so the project owner checks claims against the primary source with ChatGPT (web browsing) and relays the results, which are imported claim by claim with recorded decisions (documents/chatgpt-verification). Relays so far: 01 (12 claims, 2026-11-26); 02 (12 claims, 2026-11-27); 03 (12 claims, 2026-11-27); 04 (12 claims, 2026-11-27); 05 (12 claims, 2026-11-27); 06 (12 claims, 2026-11-27); 07 (12 claims, 2026-11-27); 08 (12 claims, 2026-11-27); 09 (12 claims, 2026-11-27); 10 (12 claims, 2026-11-27); 11 (12 claims, 2026-11-27); 12 (6 claims, 2026-11-27); 13 (21 claims, 2026-11-29); 14 (25 claims, 2026-11-29); 15 (17 claims, 2026-11-29); 16 (17 claims, 2026-11-29).
+Primary-source checks: the build environment cannot open most source sites, so the project owner checks claims against the primary source with ChatGPT (web browsing) and relays the results, which are imported claim by claim with recorded decisions (documents/chatgpt-verification). Relays so far: 01 (12 claims, 2026-11-26); 02 (12 claims, 2026-11-27); 03 (12 claims, 2026-11-27); 04 (12 claims, 2026-11-27); 05 (12 claims, 2026-11-27); 06 (12 claims, 2026-11-27); 07 (12 claims, 2026-11-27); 08 (12 claims, 2026-11-27); 09 (12 claims, 2026-11-27); 10 (12 claims, 2026-11-27); 11 (12 claims, 2026-11-27); 12 (6 claims, 2026-11-27); 13 (21 claims, 2026-11-29); 14 (25 claims, 2026-11-29); 15 (17 claims, 2026-11-29); 16 (17 claims, 2026-11-29); certified-01 (14 claims, 2026-12-02).
 
 | Check result | Claims |
 |---|---|
-| confirmed | 260 |
-| corrected | 76 |
+| confirmed | 262 |
+| corrected | 74 |
 | not-confirmed | 36 |
 | not-checked | 32 |
 | partly-confirmed | 26 |
@@ -105,10 +105,10 @@ Primary-source checks: the build environment cannot open most source sites, so t
 
 | Method of the latest check | Claims |
 |---|---|
-| primary source (relayed) | 218 |
-| web search, other reports | 229 |
+| primary source (relayed) | 223 |
+| web search, other reports | 224 |
 
-Of 433 checkable claims, 336 (78%) are confirmed or corrected, and 88 (20%) are at High confidence (wording and date checked against the primary source).
+Of 433 checkable claims, 336 (78%) are confirmed or corrected, and 97 (22%) are at High confidence (wording and date checked against the primary source).
 
 ## 5. Election results and certification
 
@@ -116,20 +116,20 @@ Results carry their own label and are stored apart from statements. Each records
 
 | Result | Status | Certification | Figures as of |
 |---|---|---|---|
-| result-mi-senate-2026 | unofficial | certified (2026-11-23) | Unofficial results as of 2:30 p.m., Nov. 4, 2026 (The Detroit News); Fox's later count rounds to the same shares. |
-| result-tx-senate-2026 | unofficial | pending | Unofficial returns from the Texas Secretary of State (last updated Nov. 4, 2026), including write-ins. |
-| result-mi-governor-2026 | unofficial | certified (2026-11-23) | Decision Desk HQ count (race called Nov. 3, 10:45 p.m.). |
+| result-mi-senate-2026 | certified | certified (2026-11-23) | Certified results from the Michigan Board of State Canvassers, Nov. 23, 2026; 4,798,403 votes cast in the race. |
+| result-tx-senate-2026 | unofficial | pending (expected State canvass window: November 21–December 7, 2026; exact date not confirmed.) | Unofficial returns from the Texas Secretary of State (last updated Nov. 4, 2026), including write-ins. |
+| result-mi-governor-2026 | certified | certified (2026-11-23) | Certified results from the Michigan Board of State Canvassers, Nov. 23, 2026; 4,792,122 votes cast in the race. |
 | result-tx-governor-2026 | unofficial | pending (expected January 2027) | Unofficial returns from the Texas Secretary of State (last updated Nov. 4, 2026), including write-ins. |
-| result-ct-governor-2026 | unofficial | canvass-complete (2026-11-25) | Unofficial shares as listed by MultiState (Nov. 16, 2026). |
-| result-ct-house-04-2026 | unofficial | canvass-complete (2026-11-25) | Unofficial results as listed by Decision Desk HQ. |
+| result-ct-governor-2026 | unofficial | pending (expected early 2027) | Official results published by the Connecticut Secretary of the State; not yet the certified statement of vote; 1,296,548 votes cast in the race. |
+| result-ct-house-04-2026 | unofficial | canvass-complete (2026-11-25) | Official results published by the Connecticut Board of Canvassers: Secretary of the State, Treasurer and Comptroller (official canvass completed Nov. 25, 2026); not yet the certified statement of vote; 240,057 votes cast in the race. |
 | result-ca-governor-2026 | unofficial | pending (expected 2026-12-11) | Unofficial results from the California Secretary of State's results file, Nov. 26, 2026. |
-| result-fl-governor-2026 | unofficial | certified (2026-11-17) | Unofficial AP-reported returns with about 99% of the vote counted, as reported by Newsweek on election night (Nov. 3-4, 2026); Florida Phoenix reported the same figures from state Division of Elections returns late on Nov. 3. |
-| result-fl-senate-2026 | unofficial | certified (2026-11-17) | Unofficial results as reported by Ballotpedia News after the Nov. 3, 2026 election (exact date of the figures not shown in search results). |
-| result-ks-senate-2026 | unofficial | certified (2026-12-01) | Unofficial totals as shown in Wikipedia's results table (seen via search, Nov. 2026); not yet certified. Graham's total not retrieved. |
-| result-me-senate-2026 | unofficial | certified (2026-11-23) | Unofficial first-choice totals as of 4:38 a.m. Nov. 4, 2026, as reported by AP and cited by FairVote; write-ins took the remainder. Final and ranked-choice tabulations not found. |
+| result-fl-governor-2026 | certified | certified (2026-11-17) | Certified results from the Florida Elections Canvassing Commission, Nov. 17, 2026; 8,271,627 votes cast in the race. |
+| result-fl-senate-2026 | certified | certified (2026-11-17) | Certified results from the Florida Elections Canvassing Commission, Nov. 17, 2026; 8,281,789 votes cast in the race. |
+| result-ks-senate-2026 | certified | certified (2026-12-01) | Certified results from the Kansas State Board of Canvassers, Dec. 1, 2026; 1,118,733 votes cast in the race. |
+| result-me-senate-2026 | certified | certified (2026-11-23) | Certified results from the Maine Secretary of State (official tabulation sent to the Governor), Nov. 23, 2026; 718,752 votes cast in the race. |
 | result-oh-senate-2026 | unofficial | pending | Unofficial totals as shown in Wikipedia's results table (seen via search, Nov. 2026); Redpath and Levy totals not retrieved. |
 | result-ia-senate-2026 | unofficial | certified (2026-11-24) | Partial count as of 11:38 p.m. ET on Nov. 3, 2026, as reported by CNN and cited by Newsweek; final unofficial totals from the Iowa Secretary of State were not found in search results. |
-| result-ak-senate-2026 | unofficial | certified (2026-11-23) | First-choice (round one) unofficial results with about 99% counted, as reported in AP coverage at the Nov. 17, 2026 call; one report put Peltola at 50.12%. Percentages and vote counts may come from slightly different snapshots. |
+| result-ak-senate-2026 | certified | certified (2026-11-23) | Certified results from the Alaska Division of Elections, Nov. 23, 2026; 288,365 votes cast in the race. |
 | result-es-general-2026 | unofficial | pending (expected Proclamation from Dec. 8, 2026; official results in the BOE within 40 days) | Provisional count of residents' votes with 99.98-100% counted (Interior Ministry provisional count as reported by Demócrata, Infobae/EFE and elDiario.es, Nov. 29-30, 2026). PP's 132 seats and 32.53% exclude the joint UPN-PP list in Navarre (2 seats, 0.41%). Several outlets report PP+UPN together as 134 seats and 32.95%. Shares for the other parties come from Demócrata's 100% table. Votes from abroad (CERA) are added in the general count from Dec. 4 and could shift close seats, such as Burgos (Vox vs PSOE) and a second BNG seat in A Coruña. |
 
 ## 6. Party lines and deviation
@@ -192,10 +192,10 @@ Inter-coder reliability, 2026-11-29: 2 coders, 37 items coded by both. Round 2: 
 ## 10. Limitations
 
 - Sample size: 19 races and 60 candidates; findings describe these races, not all 2026 contests.
-- Search-based checks: 229 claims were last checked by comparing other published reports on the web, not the primary source; these are at most Medium confidence.
+- Search-based checks: 224 claims were last checked by comparing other published reports on the web, not the primary source; these are at most Medium confidence.
 - Relayed primary-source checks: primary sources were opened by the project owner through ChatGPT, not directly by the build environment; each relay and decision is kept in documents/chatgpt-verification so it can be audited.
 - Coding: no person has reviewed the codes. By the project owner's decision the AI draft was checked by an independent, blind AI recode with AI adjudication of disagreements (documents/coding-review/adjudication-log.csv); agreement between two AI coders can overstate accuracy because their errors may be correlated.
-- Election results: 15 of 15 results still show unofficial figures until certified figures are entered.
+- Election results: 8 of 15 results still show unofficial figures until certified figures are entered.
 - Sparse coverage: candidates who said little about AI have few records; that sparseness is recorded rather than filled in, and is itself a finding about salience.
 - Party lines: built from leaders' statements and actions (the Trump administration; incoming Democratic congressional leaders), so they simplify parties with internal disagreement.
 - Trackers: a bill counts as covered by a tracker when it is named on the tracker's site or in its reports; the trackers' databases themselves could not be queried.

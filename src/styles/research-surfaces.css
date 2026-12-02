@@ -202,7 +202,7 @@
   color: var(--research-success);
 }
 .page-shell :is(.badge.confidence-medium, .badge.type-election-result,
-  .domain-tag.data-centers) {
+  .badge.result-official, .domain-tag.data-centers) {
   background: #e3eeed;
   color: #35666a;
 }
