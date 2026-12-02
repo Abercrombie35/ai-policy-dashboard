@@ -364,6 +364,7 @@ results.forEach((r, i) => {
     if (typeof cert.figuresEntered !== 'boolean') fail(w, 'certification.figuresEntered must be true or false');
     if (r.resultStatus === 'certified' && !(cert.status === 'certified' && cert.figuresEntered)) fail(w, 'status Certified needs a certified canvass with its figures entered');
     if (cert.figuresEntered && r.resultStatus !== 'certified') fail(w, 'certified figures are entered, so the result status should be Certified');
+    if (cert.canvassFigures && (cert.figuresEntered || r.resultStatus !== 'unofficial' || r.confidence !== 'high')) fail(w, 'official (not yet certified) figures need status Unofficial, High confidence and no certified figures');
   }
 });
 

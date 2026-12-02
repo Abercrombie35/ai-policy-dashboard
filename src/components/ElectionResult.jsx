@@ -2,7 +2,7 @@ import React from 'react';
 import { RecordMeta } from './ItemCard';
 import { CheckNote } from './PolicyBox';
 import { Cite } from '../lib/references';
-import { resultForRace, hasHiddenResult, resultLabel, resultStatuses, confidenceLevels, certificationText, shortDate } from '../lib/data';
+import { resultForRace, hasHiddenResult, resultLabel, resultStatuses, confidenceLevels, certificationText, shortDate, figuresStatus } from '../lib/data';
 import { useDrafts } from '../lib/drafts';
 import '../styles/ElectionResult.css';
 
@@ -22,12 +22,12 @@ const isOfficialSource = (source) => {
 // Badges for the separate election-result label: the label itself, whether
 // the figures are unofficial or certified, and the confidence level.
 export function ResultBadges({ result }) {
-  const status = resultStatuses[result.resultStatus];
+  const status = figuresStatus(result);
   const confidence = confidenceLevels[result.confidence];
   return (
     <div className="label-badges">
       <span className="badge type-election-result" title={resultLabel.description}>{resultLabel.label}</span>
-      <span className={`badge result-${result.resultStatus}`} title={status?.description}>{status?.label}</span>
+      <span className={`badge result-${status.id}`} title={status?.description}>{status?.label}</span>
       <span className={`badge confidence-${result.confidence}`} title={confidence?.description}>
         Confidence: {confidence?.label}
       </span>
@@ -43,7 +43,7 @@ export function ResultSummary({ raceId }) {
   const { includeDrafts } = useDrafts();
   const result = resultForRace(raceId, includeDrafts);
   if (!result) return <span className="result-summary pending">Result not yet recorded</span>;
-  const status = resultStatuses[result.resultStatus]?.label.toLowerCase();
+  const status = figuresStatus(result).label?.toLowerCase();
   if (result.system === 'parliamentary') {
     const top = result.candidates.find((c) => c.name === result.winner?.name);
     return (
@@ -87,9 +87,9 @@ function ResultTable({ candidates, winnerName, statusLabel, label, advancing = [
                 {c.name === winnerName && <span className="winner-mark"> · {parliamentary ? 'Largest party' : 'Winner'}</span>}
                 {advancing.includes(c.name) && <span className="winner-mark"> · To the runoff</span>}
               </th>
-              <td title={c.partyNote || undefined}>
+              <td>
                 {c.party}
-                {c.partyNote && <span className="party-note"> (to verify)</span>}
+                {c.partyNote && <span className="party-note">{c.partyNote}</span>}
               </td>
               <td>
                 {c.votePct == null ? (
@@ -132,7 +132,7 @@ function ElectionResult({ race }) {
   }
 
   const sources = [result.source, ...(result.additionalSources || [])].filter((s) => s?.url);
-  const statusLabel = resultStatuses[result.resultStatus]?.label.toLowerCase();
+  const statusLabel = figuresStatus(result).label?.toLowerCase();
   // Two-round elections (France) keep a table for each round; the deciding
   // round is also the result's main candidate list.
   const rounds = result.rounds?.length ? result.rounds : null;

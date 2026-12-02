@@ -102,6 +102,16 @@ export const shortDate = (s) => {
 };
 
 // One sentence on where a result's certification stands (AIPD-108).
+// How a result's figures are labelled: Unofficial or Certified (codebook), or
+// official but not yet certified when a state publishes official results
+// before its certified statement of vote (e.g. Connecticut's canvass).
+export function figuresStatus(result) {
+  if (result.resultStatus === 'unofficial' && result.certification?.canvassFigures) {
+    return { id: 'official', label: 'Official, not certified', description: "Figures from the state's official results; the certified statement of vote is still to come." };
+  }
+  return { id: result.resultStatus, ...resultStatuses[result.resultStatus] };
+}
+
 export function certificationText(result) {
   const c = result.certification;
   if (!c) return null;

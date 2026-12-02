@@ -5,7 +5,7 @@
       "id": "result-mi-senate-2026",
       "raceId": "mi-senate-2026",
       "labelType": "election-result",
-      "resultStatus": "unofficial",
+      "resultStatus": "certified",
       "winner": {
         "name": "Abdul El-Sayed",
         "party": "Democratic",
@@ -17,28 +17,63 @@
           "name": "Abdul El-Sayed",
           "party": "Democratic",
           "candidateId": "abdul-el-sayed",
-          "votePct": 52.5
+          "votes": 2521908,
+          "votePct": 52.56
         },
         {
           "name": "Mike Rogers",
           "party": "Republican",
           "candidateId": "mike-rogers",
-          "votePct": 45.5
+          "votes": 2180444,
+          "votePct": 45.44
         },
         {
           "name": "Lydia Christensen",
           "party": "Libertarian",
           "candidateId": null,
-          "votePct": 1.0
+          "votes": 49699,
+          "votePct": 1.04
+        },
+        {
+          "name": "Tim Long",
+          "party": "U.S. Taxpayers",
+          "candidateId": null,
+          "votes": 26535,
+          "votePct": 0.55
+        },
+        {
+          "name": "Douglas P. Marsh",
+          "party": "Green",
+          "candidateId": null,
+          "votes": 12554,
+          "votePct": 0.26
+        },
+        {
+          "name": "Walter P. Kristy",
+          "party": "Natural Law",
+          "candidateId": null,
+          "votes": 7253,
+          "votePct": 0.15
+        },
+        {
+          "name": "Write-in candidates (4)",
+          "party": "Write-in",
+          "candidateId": null,
+          "votes": 10,
+          "votePct": 0.0
         }
       ],
-      "figuresAsOf": "Unofficial results as of 2:30 p.m., Nov. 4, 2026 (The Detroit News); Fox's later count rounds to the same shares.",
+      "figuresAsOf": "Certified results from the Michigan Board of State Canvassers, Nov. 23, 2026; 4,798,403 votes cast in the race.",
       "context": "Open seat: Sen. Gary Peters (D) retired.",
       "source": {
-        "title": "The Detroit News: Abdul El-Sayed claims victory over Mike Rogers in Michigan Senate race",
-        "url": "https://www.detroitnews.com/story/news/politics/elections/2026/11/03/michigan-senate-election-results-abdul-el-sayed-mike-rogers/92466965007/"
+        "title": "2026 Michigan Election Results",
+        "url": "https://mvic.sos.state.mi.us/votehistory/Index?electionDate=11-3-2026&type=C"
       },
       "additionalSources": [
+        {
+          "title": "The Detroit News: Abdul El-Sayed claims victory over Mike Rogers in Michigan Senate race",
+          "url": "https://www.detroitnews.com/story/news/politics/elections/2026/11/03/michigan-senate-election-results-abdul-el-sayed-mike-rogers/92466965007/"
+        },
         {
           "title": "PBS NewsHour: Democrat Abdul El-Sayed wins election to U.S. Senate from Michigan",
           "url": "https://www.pbs.org/newshour/politics/democrat-abdul-el-sayed-wins-election-to-u-s-senate-from-michigan"
@@ -61,9 +96,9 @@
         }
       ],
       "publishedDate": "2026-11-03",
-      "lastVerified": "2026-11-27",
-      "confidence": "medium",
-      "version": 5,
+      "lastVerified": "2026-12-02",
+      "confidence": "high",
+      "version": 6,
       "history": [
         {
           "version": 1,
@@ -89,6 +124,11 @@
           "version": 5,
           "date": "2026-11-27",
           "note": "Certification status recorded in its own field (AIPD-108), moved out of the figures note. No figures changed."
+        },
+        {
+          "version": 6,
+          "date": "2026-12-02",
+          "note": "Certified figures from the official state source, checked with ChatGPT (web browsing) and relayed by the project owner on 2026-12-02 (certified results, relay 01): certified figures entered, High confidence. Previous unofficial shares: Abdul El-Sayed 52.5%; Mike Rogers 45.5%; Lydia Christensen 1.0%. Decision: Four write-in candidates (10 votes in all) are grouped in one row."
         }
       ],
       "certification": {
@@ -96,10 +136,10 @@
         "by": "Michigan Board of State Canvassers",
         "date": "2026-11-23",
         "expected": null,
-        "figuresEntered": false,
+        "figuresEntered": true,
         "source": {
-          "title": "Michigan Department of State: Board of State Canvassers certifies the 2026 general election (Nov. 23, 2026)",
-          "url": "https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election"
+          "title": "2026 Michigan Election Results",
+          "url": "https://mvic.sos.state.mi.us/votehistory/Index?electionDate=11-3-2026&type=C"
         }
       }
     },
@@ -154,7 +194,7 @@
       "publishedDate": null,
       "lastVerified": "2026-12-02",
       "confidence": "medium",
-      "version": 5,
+      "version": 6,
       "history": [
         {
           "version": 1,
@@ -180,23 +220,28 @@
           "version": 5,
           "date": "2026-12-02",
           "note": "Certification status checked by the AI research assistant (web search) on 2026-12-02 (certified results, check A1): pending; the official results page could not be opened from the build environment, so the figures are unchanged. Canvass window from the Texas Secretary of State's Advisory 2026-28 and Nov. 3, 2026 election law calendar, seen in search results."
+        },
+        {
+          "version": 6,
+          "date": "2026-12-02",
+          "note": "Certified figures from the official state source, checked with ChatGPT (web browsing) and relayed by the project owner on 2026-12-02 (certified results, relay 01): certification status updated to pending; figures unchanged. The official portal opened in the browser and labeled the selected election unofficial; no completed statewide certification was located as of December 2. Candidates shown here are the supplied list, not a verified complete official table. The canvass window is stated in https://txsos-prod.sos.texas.gov/elections/election-advisories/election-advisory-no-2026-28."
         }
       ],
       "certification": {
         "status": "pending",
         "date": null,
-        "expected": null,
+        "expected": "State canvass window: November 21–December 7, 2026; exact date not confirmed.",
         "figuresEntered": false,
         "source": null,
         "note": "The state canvass, at which the Governor certifies the U.S. Senate result, falls between Nov. 21 and Dec. 7, 2026 under the Secretary of State's election law calendar; no report that it had taken place was found as of Dec. 2.",
-        "by": "Governor of Texas (state canvass)"
+        "by": "Governor of Texas"
       }
     },
     {
       "id": "result-mi-governor-2026",
       "raceId": "mi-governor-2026",
       "labelType": "election-result",
-      "resultStatus": "unofficial",
+      "resultStatus": "certified",
       "winner": {
         "name": "Jocelyn Benson",
         "party": "Democratic",
@@ -208,31 +253,56 @@
           "name": "Jocelyn Benson",
           "party": "Democratic",
           "candidateId": "jocelyn-benson",
-          "votePct": 54.57,
-          "votes": 2615251
+          "votes": 2615251,
+          "votePct": 54.57
         },
         {
           "name": "John James",
           "party": "Republican",
           "candidateId": "john-james",
-          "votePct": 43.71,
-          "votes": 2094566
+          "votes": 2094566,
+          "votePct": 43.71
         },
         {
           "name": "Anthony Hudson",
           "party": "Libertarian",
           "candidateId": null,
-          "votePct": 0.93,
-          "votes": 44497
+          "votes": 44497,
+          "votePct": 0.93
+        },
+        {
+          "name": "Donna Brandenburg",
+          "party": "U.S. Taxpayers",
+          "candidateId": null,
+          "votes": 20140,
+          "votePct": 0.42
+        },
+        {
+          "name": "Douglas Campbell",
+          "party": "Green",
+          "candidateId": null,
+          "votes": 17624,
+          "votePct": 0.37
+        },
+        {
+          "name": "Write-in candidates (9)",
+          "party": "Write-in",
+          "candidateId": null,
+          "votes": 44,
+          "votePct": 0.0
         }
       ],
-      "figuresAsOf": "Decision Desk HQ count (race called Nov. 3, 10:45 p.m.).",
+      "figuresAsOf": "Certified results from the Michigan Board of State Canvassers, Nov. 23, 2026; 4,792,122 votes cast in the race.",
       "context": "Open seat: Gov. Gretchen Whitmer (D) was term-limited. Former Detroit mayor Mike Duggan ended his independent campaign in May 2026 and was not on the ballot.",
       "source": {
-        "title": "Decision Desk HQ: 2026 Michigan Governor General Election Results",
-        "url": "https://votes.decisiondeskhq.com/races/2026-11-03/michigan-governor-general-election"
+        "title": "2026 Michigan Election Results",
+        "url": "https://mvic.sos.state.mi.us/votehistory/Index?electionDate=11-3-2026&type=C"
       },
       "additionalSources": [
+        {
+          "title": "Decision Desk HQ: 2026 Michigan Governor General Election Results",
+          "url": "https://votes.decisiondeskhq.com/races/2026-11-03/michigan-governor-general-election"
+        },
         {
           "title": "NBC News: Michigan Governor Election 2026 Live Results",
           "url": "https://www.nbcnews.com/politics/2026-elections/michigan-governor-results"
@@ -251,9 +321,9 @@
         }
       ],
       "publishedDate": null,
-      "lastVerified": "2026-11-27",
-      "confidence": "medium",
-      "version": 4,
+      "lastVerified": "2026-12-02",
+      "confidence": "high",
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -274,6 +344,11 @@
           "version": 4,
           "date": "2026-11-27",
           "note": "Certification status recorded in its own field (AIPD-108), moved out of the figures note. No figures changed."
+        },
+        {
+          "version": 5,
+          "date": "2026-12-02",
+          "note": "Certified figures from the official state source, checked with ChatGPT (web browsing) and relayed by the project owner on 2026-12-02 (certified results, relay 01): certified figures entered, High confidence. Previous unofficial shares: Jocelyn Benson 54.57%; John James 43.71%; Anthony Hudson 0.93%. Decision: Nine write-in candidates (44 votes in all) are grouped in one row."
         }
       ],
       "certification": {
@@ -281,10 +356,10 @@
         "by": "Michigan Board of State Canvassers",
         "date": "2026-11-23",
         "expected": null,
-        "figuresEntered": false,
+        "figuresEntered": true,
         "source": {
-          "title": "Michigan Department of State: Board of State Canvassers certifies the 2026 general election (Nov. 23, 2026)",
-          "url": "https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election"
+          "title": "2026 Michigan Election Results",
+          "url": "https://mvic.sos.state.mi.us/votehistory/Index?electionDate=11-3-2026&type=C"
         }
       }
     },
@@ -339,7 +414,7 @@
       "publishedDate": null,
       "lastVerified": "2026-12-02",
       "confidence": "medium",
-      "version": 5,
+      "version": 6,
       "history": [
         {
           "version": 1,
@@ -365,6 +440,11 @@
           "version": 5,
           "date": "2026-12-02",
           "note": "Certification status checked by the AI research assistant (web search) on 2026-12-02 (certified results, check A1): pending; the official results page could not be opened from the build environment, so the figures are unchanged. Still pending: the Legislature canvasses the governor's race when it convenes in January 2027."
+        },
+        {
+          "version": 6,
+          "date": "2026-12-02",
+          "note": "Certified figures from the official state source, checked with ChatGPT (web browsing) and relayed by the project owner on 2026-12-02 (certified results, relay 01): certification status updated to pending; figures unchanged. The official portal labels this election unofficial; no certified figures are supplied. The candidates are the user's list, whose completeness was not confirmed. The opened SOS bulletin requires separate governor returns: https://content.govdelivery.com/accounts/TXSOS/bulletins/430b02e. The statute page opened only a navigation shell, so the January 2027 legislative canvass date was not independently confirmed."
         }
       ],
       "certification": {
@@ -393,24 +473,37 @@
           "name": "Ned Lamont",
           "party": "Democratic",
           "candidateId": "ned-lamont",
-          "votePct": 59.6,
-          "votes": 773348
+          "votes": 772250,
+          "votePct": 59.56,
+          "partyNote": "Includes 29,820 votes on the Working Families Party line."
         },
         {
           "name": "Ryan Fazio",
           "party": "Republican",
           "candidateId": "ryan-fazio",
-          "votePct": 40.4,
-          "votes": 524701
+          "votes": 524233,
+          "votePct": 40.43,
+          "partyNote": "Includes 27,767 votes on the Independent Party line."
+        },
+        {
+          "name": "Write-in candidates (3)",
+          "party": "Write-in",
+          "candidateId": null,
+          "votes": 65,
+          "votePct": 0.01
         }
       ],
-      "figuresAsOf": "Unofficial shares as listed by MultiState (Nov. 16, 2026).",
+      "figuresAsOf": "Official results published by the Connecticut Secretary of the State; not yet the certified statement of vote; 1,296,548 votes cast in the race.",
       "context": "Lamont won a third term; he defeated Bob Stefanowski in 2018 and 2022.",
       "source": {
-        "title": "MultiState: Connecticut Governor Election Results 2026",
-        "url": "https://www.multistate.us/elections/governor-race/connecticut-2026"
+        "title": "Election Center — 2026 General Election",
+        "url": "https://ctemspublic.tgstg.net/#/home"
       },
       "additionalSources": [
+        {
+          "title": "MultiState: Connecticut Governor Election Results 2026",
+          "url": "https://www.multistate.us/elections/governor-race/connecticut-2026"
+        },
         {
           "title": "CT News Junkie: Lamont wins third term as CT governor against Fazio",
           "url": "https://ctnewsjunkie.com/2026/11/03/ct-election-governor-lamont-fazio/"
@@ -425,9 +518,9 @@
         }
       ],
       "publishedDate": null,
-      "lastVerified": "2026-11-27",
-      "confidence": "medium",
-      "version": 4,
+      "lastVerified": "2026-12-02",
+      "confidence": "high",
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -448,19 +541,25 @@
           "version": 4,
           "date": "2026-11-27",
           "note": "Certification status recorded in its own field (AIPD-108), moved out of the figures note. No figures changed."
+        },
+        {
+          "version": 5,
+          "date": "2026-12-02",
+          "note": "Certified figures from the official state source, checked with ChatGPT (web browsing) and relayed by the project owner on 2026-12-02 (certified results, relay 01): official (not yet certified) figures entered, High confidence. Previous unofficial shares: Ned Lamont 59.6%; Ryan Fazio 40.4%. Decision: Official results from the Secretary of the State's election center, entered as official, not certified, figures: each ticket's ballot lines are added (Lamont: Democratic and Working Families; Fazio: Republican and Independent Party) and three write-in tickets (65 votes) are grouped. ChatGPT found that the Nov. 25 canvass announcement covers congressional and legislative races, so the governor's race is recorded as not yet certified until the statement of vote (early 2027)."
         }
       ],
       "certification": {
-        "status": "canvass-complete",
+        "status": "pending",
         "by": "Connecticut Secretary of the State",
-        "date": "2026-11-25",
+        "date": null,
         "expected": "early 2027",
         "figuresEntered": false,
         "source": {
           "title": "Connecticut Secretary of the State: official canvass of the 2026 general election completed (Nov. 25, 2026)",
           "url": "https://portal.ct.gov/sots/press-releases/2026-press-releases/connecticut-completes-official-canvass-of-2026-general-election-results"
         },
-        "note": "The official statement of vote, with certified totals, is due in early 2027."
+        "note": "The Secretary of the State's election center lists official results, but the Nov. 25 canvass announcement covers congressional and legislative races; the statement of vote, with certified totals, is due in early 2027.",
+        "canvassFigures": true
       }
     },
     {
@@ -479,31 +578,35 @@
           "name": "Jim Himes",
           "party": "Democratic",
           "candidateId": "jim-himes",
-          "votePct": 65.58,
-          "votes": 157485
+          "votes": 157412,
+          "votePct": 65.57
         },
         {
           "name": "Michael Goldstein",
           "party": "Republican",
           "candidateId": "michael-goldstein",
-          "votePct": 32.51,
-          "votes": 78059
+          "votes": 78052,
+          "votePct": 32.51
         },
         {
           "name": "Benjamin Wesley",
           "party": "Independent Party",
           "candidateId": null,
-          "votePct": 1.91,
-          "votes": 4594
+          "votes": 4593,
+          "votePct": 1.91
         }
       ],
-      "figuresAsOf": "Unofficial results as listed by Decision Desk HQ.",
+      "figuresAsOf": "Official results published by the Connecticut Board of Canvassers: Secretary of the State, Treasurer and Comptroller (official canvass completed Nov. 25, 2026); not yet the certified statement of vote; 240,057 votes cast in the race.",
       "context": "Himes, first elected in 2008, won a 10th term and is expected to chair the House Intelligence Committee in the new Democratic majority.",
       "source": {
-        "title": "Decision Desk HQ: Connecticut U.S. House District 4, general election",
-        "url": "https://votes.decisiondeskhq.com/races/2026-11-03/connecticut-us-house-4-general-election"
+        "title": "Election Center — 2026 General Election — Representative in Congress 4",
+        "url": "https://ctemspublic.tgstg.net/#/home"
       },
       "additionalSources": [
+        {
+          "title": "Decision Desk HQ: Connecticut U.S. House District 4, general election",
+          "url": "https://votes.decisiondeskhq.com/races/2026-11-03/connecticut-us-house-4-general-election"
+        },
         {
           "title": "Patch: Connecticut 4th District results 2026, Himes wins re-election (AP)",
           "url": "https://patch.com/connecticut/across-ct/connecticut-4th-district-election-results-2026-himes-wins-re-election-ap"
@@ -518,9 +621,9 @@
         }
       ],
       "publishedDate": null,
-      "lastVerified": "2026-11-27",
-      "confidence": "medium",
-      "version": 4,
+      "lastVerified": "2026-12-02",
+      "confidence": "high",
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -541,19 +644,25 @@
           "version": 4,
           "date": "2026-11-27",
           "note": "Certification status recorded in its own field (AIPD-108), moved out of the figures note. No figures changed."
+        },
+        {
+          "version": 5,
+          "date": "2026-12-02",
+          "note": "Certified figures from the official state source, checked with ChatGPT (web browsing) and relayed by the project owner on 2026-12-02 (certified results, relay 01): official (not yet certified) figures entered, High confidence. Previous unofficial shares: Jim Himes 65.58%; Michael Goldstein 32.51%; Benjamin Wesley 1.91%. Decision: Official canvass figures from the Secretary of the State's election center (canvass completed Nov. 25 by the Board of Canvassers), entered as official, not certified, figures until the statement of vote (early 2027). The official table names the Republican Michael Ted Goldstein."
         }
       ],
       "certification": {
         "status": "canvass-complete",
-        "by": "Connecticut Secretary of the State",
+        "by": "Connecticut Board of Canvassers: Secretary of the State, Treasurer and Comptroller",
         "date": "2026-11-25",
-        "expected": "early 2027",
+        "expected": "Statement of Vote publication: early 2027.",
         "figuresEntered": false,
         "source": {
-          "title": "Connecticut Secretary of the State: official canvass of the 2026 general election completed (Nov. 25, 2026)",
-          "url": "https://portal.ct.gov/sots/press-releases/2026-press-releases/connecticut-completes-official-canvass-of-2026-general-election-results"
+          "title": "Election Center — 2026 General Election — Representative in Congress 4",
+          "url": "https://ctemspublic.tgstg.net/#/home"
         },
-        "note": "The official statement of vote, with certified totals, is due in early 2027."
+        "note": "The official statement of vote, with certified totals, is due in early 2027.",
+        "canvassFigures": true
       }
     },
     {
@@ -602,7 +711,7 @@
       "publishedDate": null,
       "lastVerified": "2026-12-02",
       "confidence": "medium",
-      "version": 5,
+      "version": 6,
       "history": [
         {
           "version": 1,
@@ -628,6 +737,11 @@
           "version": 5,
           "date": "2026-12-02",
           "note": "Certification status checked by the AI research assistant (web search) on 2026-12-02 (certified results, check A1): pending; the official results page could not be opened from the build environment, so the figures are unchanged. Still pending: per the Secretary of State's key-dates page (seen in search results), counties certify by Dec. 3 and report by Dec. 4, 2026, and the Secretary of State certifies the Statement of Vote on Dec. 11."
+        },
+        {
+          "version": 6,
+          "date": "2026-12-02",
+          "note": "Certified figures from the official state source, checked with ChatGPT (web browsing) and relayed by the project owner on 2026-12-02 (certified results, relay 01): certification status updated to pending; figures unchanged. The opened official calendar places statewide certification on December 11, county certification on December 3 and transmission of county returns on December 4; no certified statewide figures are available for this December 2 check. Candidate names are the supplied list, not independently established by this calendar."
         }
       ],
       "certification": {
@@ -643,34 +757,89 @@
       "id": "result-fl-governor-2026",
       "raceId": "fl-governor-2026",
       "labelType": "election-result",
-      "resultStatus": "unofficial",
+      "resultStatus": "certified",
       "winner": {
         "name": "Byron Donalds",
         "party": "Republican",
         "candidateId": "byron-donalds"
       },
       "call": "Called by the AP for Donalds at 9:09 p.m. ET on election night, Nov. 3, 2026; Jolly conceded that night.",
-      "figuresAsOf": "Unofficial AP-reported returns with about 99% of the vote counted, as reported by Newsweek on election night (Nov. 3-4, 2026); Florida Phoenix reported the same figures from state Division of Elections returns late on Nov. 3.",
+      "figuresAsOf": "Certified results from the Florida Elections Canvassing Commission, Nov. 17, 2026; 8,271,627 votes cast in the race.",
       "context": "Open seat: Republican Gov. Ron DeSantis was term-limited; the winner takes office Jan. 5, 2027.",
       "candidates": [
         {
           "name": "Byron Donalds",
           "party": "Republican",
           "candidateId": "byron-donalds",
-          "votePct": 50.1
+          "votes": 4135955,
+          "votePct": 50.0
         },
         {
           "name": "David Jolly",
           "party": "Democratic",
           "candidateId": "david-jolly",
-          "votePct": 48.7
+          "votes": 4030579,
+          "votePct": 48.73
+        },
+        {
+          "name": "Scott Eckhard Jewett",
+          "party": "Libertarian",
+          "candidateId": null,
+          "votes": 37951,
+          "votePct": 0.46
+        },
+        {
+          "name": "Frank J. Russo",
+          "party": "No Party Affiliation",
+          "candidateId": null,
+          "votes": 23244,
+          "votePct": 0.28
+        },
+        {
+          "name": "Charles Burkett",
+          "party": "No Party Affiliation",
+          "candidateId": null,
+          "votes": 15261,
+          "votePct": 0.18
+        },
+        {
+          "name": "Dean Ocean Abrams",
+          "party": "No Party Affiliation",
+          "candidateId": null,
+          "votes": 12568,
+          "votePct": 0.15
+        },
+        {
+          "name": "Jeffrey Peter \"Dr. Jeff\" Datto",
+          "party": "No Party Affiliation",
+          "candidateId": null,
+          "votes": 8331,
+          "votePct": 0.1
+        },
+        {
+          "name": "Moliere \"Moe\" Dimanche",
+          "party": "No Party Affiliation",
+          "candidateId": null,
+          "votes": 7609,
+          "votePct": 0.09
+        },
+        {
+          "name": "Write-in candidates (2)",
+          "party": "Write-in",
+          "candidateId": null,
+          "votes": 129,
+          "votePct": 0.0
         }
       ],
       "source": {
-        "title": "Newsweek: Byron Donalds beats David Jolly, becoming Florida's first Black governor (Nov. 2026)",
-        "url": "https://newsweek.com/byron-donalds-beats-david-jolly-becoming-floridas-first-black-governor-12657167"
+        "title": "Florida Election Watch — Governor",
+        "url": "https://floridaelectionwatch.gov/StateOffices/Governor"
       },
       "additionalSources": [
+        {
+          "title": "Newsweek: Byron Donalds beats David Jolly, becoming Florida's first Black governor (Nov. 2026)",
+          "url": "https://newsweek.com/byron-donalds-beats-david-jolly-becoming-floridas-first-black-governor-12657167"
+        },
         {
           "title": "Florida Phoenix: Donalds defeats Jolly, becoming Florida's first Black governor (Nov. 3, 2026)",
           "url": "https://floridaphoenix.com/2026/11/03/donalds-defeats-jolly-becoming-floridas-first-black-governor/"
@@ -686,8 +855,8 @@
       ],
       "publishedDate": null,
       "lastVerified": "2026-12-02",
-      "confidence": "medium",
-      "version": 2,
+      "confidence": "high",
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -698,6 +867,11 @@
           "version": 2,
           "date": "2026-12-02",
           "note": "Certification status checked by the AI research assistant (web search) on 2026-12-02 (certified results, check A1): certified; the official results page could not be opened from the build environment, so the figures are unchanged. The state's election timeline and WFSU (Nov. 10, 2026) set the commission's certification meeting for Nov. 17; the Florida Conference of Catholic Bishops reports that it met that morning and certified the official returns. That is the only report after the meeting found by search; no Department of State notice was found."
+        },
+        {
+          "version": 3,
+          "date": "2026-12-02",
+          "note": "Certified figures from the official state source, checked with ChatGPT (web browsing) and relayed by the project owner on 2026-12-02 (certified results, relay 01): certified figures entered, High confidence. Previous unofficial shares: Byron Donalds 50.1%; David Jolly 48.7%. Decision: Tickets are listed by the candidate for governor; two write-in tickets (129 votes) are grouped. The commission met to certify on Nov. 17 per the state's timeline; ChatGPT could not open a record of the completed meeting, so the date rests on the timeline and one report."
         }
       ],
       "certification": {
@@ -705,10 +879,10 @@
         "by": "Florida Elections Canvassing Commission",
         "date": "2026-11-17",
         "expected": null,
-        "figuresEntered": false,
+        "figuresEntered": true,
         "source": {
-          "title": "Florida Conference of Catholic Bishops: General Election Results Certified (Nov. 19, 2026)",
-          "url": "https://flaccb.org/news/general-election-results-certified"
+          "title": "Florida Election Watch — Governor",
+          "url": "https://floridaelectionwatch.gov/StateOffices/Governor"
         }
       }
     },
@@ -716,34 +890,47 @@
       "id": "result-fl-senate-2026",
       "raceId": "fl-senate-2026",
       "labelType": "election-result",
-      "resultStatus": "unofficial",
+      "resultStatus": "certified",
       "winner": {
         "name": "Ashley Moody",
         "party": "Republican",
         "candidateId": "ashley-moody"
       },
       "call": "Called by the AP on election night, Nov. 3, 2026, shortly after 8:30 p.m. ET (one report gives 8:34 p.m.); Nixon conceded shortly before 9 p.m.",
-      "figuresAsOf": "Unofficial results as reported by Ballotpedia News after the Nov. 3, 2026 election (exact date of the figures not shown in search results).",
+      "figuresAsOf": "Certified results from the Florida Elections Canvassing Commission, Nov. 17, 2026; 8,281,789 votes cast in the race.",
       "context": "Special election for the rest of Marco Rubio's term (expires January 2029); Gov. DeSantis appointed Ashley Moody in January 2025 after Rubio resigned to become secretary of state.",
       "candidates": [
         {
           "name": "Ashley Moody",
           "party": "Republican",
           "candidateId": "ashley-moody",
-          "votePct": 50.9
+          "votes": 4211733,
+          "votePct": 50.86
         },
         {
           "name": "Angie Nixon",
           "party": "Democratic",
           "candidateId": "angie-nixon",
+          "votes": 3975375,
           "votePct": 48.0
+        },
+        {
+          "name": "Neil J. Gillespie",
+          "party": "No Party Affiliation",
+          "candidateId": null,
+          "votes": 94681,
+          "votePct": 1.14
         }
       ],
       "source": {
-        "title": "Ballotpedia News: Florida U.S. Senate special election results (Nov. 2026)",
-        "url": "https://news.ballotpedia.org/?p=52218"
+        "title": "Florida Election Watch — U.S. Senator",
+        "url": "https://floridaelectionwatch.gov/FederalOffices/USSenator"
       },
       "additionalSources": [
+        {
+          "title": "Ballotpedia News: Florida U.S. Senate special election results (Nov. 2026)",
+          "url": "https://news.ballotpedia.org/?p=52218"
+        },
         {
           "title": "Scripps News (AP): Republican Ashley Moody wins reelection to U.S. Senate from Florida (Nov. 3, 2026)",
           "url": "https://www.scrippsnews.com/politics/america-votes/republican-ashley-moody-wins-reelection-to-us-senate-from-florida"
@@ -759,8 +946,8 @@
       ],
       "publishedDate": null,
       "lastVerified": "2026-12-02",
-      "confidence": "medium",
-      "version": 2,
+      "confidence": "high",
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -771,6 +958,11 @@
           "version": 2,
           "date": "2026-12-02",
           "note": "Certification status checked by the AI research assistant (web search) on 2026-12-02 (certified results, check A1): certified; the official results page could not be opened from the build environment, so the figures are unchanged. The state's election timeline and WFSU (Nov. 10, 2026) set the commission's certification meeting for Nov. 17; the Florida Conference of Catholic Bishops reports that it met that morning and certified the official returns. That is the only report after the meeting found by search; no Department of State notice was found."
+        },
+        {
+          "version": 3,
+          "date": "2026-12-02",
+          "note": "Certified figures from the official state source, checked with ChatGPT (web browsing) and relayed by the project owner on 2026-12-02 (certified results, relay 01): certified figures entered, High confidence. Previous unofficial shares: Ashley Moody 50.9%; Angie Nixon 48.0%. Decision: The commission met to certify on Nov. 17 per the state's timeline; ChatGPT could not open a record of the completed meeting, so the date rests on the timeline and one report."
         }
       ],
       "certification": {
@@ -778,10 +970,10 @@
         "by": "Florida Elections Canvassing Commission",
         "date": "2026-11-17",
         "expected": null,
-        "figuresEntered": false,
+        "figuresEntered": true,
         "source": {
-          "title": "Florida Conference of Catholic Bishops: General Election Results Certified (Nov. 19, 2026)",
-          "url": "https://flaccb.org/news/general-election-results-certified"
+          "title": "Florida Election Watch — U.S. Senator",
+          "url": "https://floridaelectionwatch.gov/FederalOffices/USSenator"
         }
       }
     },
@@ -789,41 +981,47 @@
       "id": "result-ks-senate-2026",
       "raceId": "ks-senate-2026",
       "labelType": "election-result",
-      "resultStatus": "unofficial",
+      "resultStatus": "certified",
       "winner": {
         "name": "Adam Hamilton",
         "party": "Democratic",
         "candidateId": "adam-hamilton"
       },
       "call": "Called by AP on election night, Nov. 3, 2026; one AP-syndicated account says the call came around 10:25 p.m. with about 90% of the vote counted.",
-      "figuresAsOf": "Unofficial totals as shown in Wikipedia's results table (seen via search, Nov. 2026); not yet certified. Graham's total not retrieved.",
+      "figuresAsOf": "Certified results from the Kansas State Board of Canvassers, Dec. 1, 2026; 1,118,733 votes cast in the race.",
       "context": "Republican Sen. Roger Marshall sought a second term; Hamilton's win makes him the first Democrat elected to the U.S. Senate from Kansas since George McGill in 1932.",
       "candidates": [
         {
           "name": "Adam Hamilton",
           "party": "Democratic",
           "candidateId": "adam-hamilton",
-          "votePct": 51.18,
-          "votes": 571573
+          "votes": 572401,
+          "votePct": 51.17
         },
         {
           "name": "Roger Marshall",
           "party": "Republican",
           "candidateId": "roger-marshall",
-          "votePct": 45.79,
-          "votes": 511360
+          "votes": 512385,
+          "votePct": 45.8
         },
         {
           "name": "David Graham",
           "party": "Libertarian",
-          "candidateId": null
+          "candidateId": null,
+          "votes": 33947,
+          "votePct": 3.03
         }
       ],
       "source": {
-        "title": "KCUR: Hamilton wins: Kansans elect Democratic senator for the first time in nearly a century (Nov. 3, 2026)",
-        "url": "https://www.kcur.org/politics-elections-and-government/2026-11-03/hamilton-wins-kansans-elect-democratic-senator-for-the-first-time-in-nearly-a-century"
+        "title": "Kansas Secretary of State — 2026 General Election — Official Vote Totals",
+        "url": "https://www.sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf"
       },
       "additionalSources": [
+        {
+          "title": "KCUR: Hamilton wins: Kansans elect Democratic senator for the first time in nearly a century (Nov. 3, 2026)",
+          "url": "https://www.kcur.org/politics-elections-and-government/2026-11-03/hamilton-wins-kansans-elect-democratic-senator-for-the-first-time-in-nearly-a-century"
+        },
         {
           "title": "AP via FOX19: Adam Hamilton ousts GOP Sen. Roger Marshall, Democrats' 1st Senate win in Kansas in 94 years (Nov. 4, 2026)",
           "url": "https://www.fox19.com/2026/11/04/kansas-democrats-hope-adam-hamilton-can-harness-trump-fatigue-oust-republican-sen-roger-marshall/"
@@ -843,8 +1041,8 @@
       ],
       "publishedDate": null,
       "lastVerified": "2026-12-02",
-      "confidence": "medium",
-      "version": 2,
+      "confidence": "high",
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -855,6 +1053,11 @@
           "version": 2,
           "date": "2026-12-02",
           "note": "Certification status checked by the AI research assistant (web search) on 2026-12-02 (certified results, check A1): certified; the official results page could not be opened from the build environment, so the figures are unchanged. A recount of 60 precincts in Johnson, Shawnee and Wyandotte counties, requested by Libertarian David Graham, added two votes to Hamilton's total (Kansas Reflector)."
+        },
+        {
+          "version": 3,
+          "date": "2026-12-02",
+          "note": "Certified figures from the official state source, checked with ChatGPT (web browsing) and relayed by the project owner on 2026-12-02 (certified results, relay 01): certified figures entered, High confidence. Previous unofficial shares: Adam Hamilton 51.18%; Roger Marshall 45.79%; David Graham None%. Decision: The official table names the Libertarian David C Graham."
         }
       ],
       "certification": {
@@ -862,10 +1065,10 @@
         "by": "Kansas State Board of Canvassers",
         "date": "2026-12-01",
         "expected": null,
-        "figuresEntered": false,
+        "figuresEntered": true,
         "source": {
-          "title": "Kansas Reflector: Kansas officials certify November election outcomes after close-race audits tweak totals (Dec. 1, 2026)",
-          "url": "https://kansasreflector.com/2026/12/01/kansas-officials-certify-november-election-outcomes-after-close-race-audits-tweak-totals/"
+          "title": "Kansas Secretary of State — 2026 General Election — Official Vote Totals",
+          "url": "https://www.sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf"
         }
       }
     },
@@ -873,36 +1076,47 @@
       "id": "result-me-senate-2026",
       "raceId": "me-senate-2026",
       "labelType": "election-result",
-      "resultStatus": "unofficial",
+      "resultStatus": "certified",
       "winner": {
         "name": "Troy Jackson",
         "party": "Democratic",
         "candidateId": "troy-jackson"
       },
       "call": "Called by AP in the early hours of Nov. 4, 2026; Collins conceded later on Nov. 4.",
-      "figuresAsOf": "Unofficial first-choice totals as of 4:38 a.m. Nov. 4, 2026, as reported by AP and cited by FairVote; write-ins took the remainder. Final and ranked-choice tabulations not found.",
+      "figuresAsOf": "Certified results from the Maine Secretary of State (official tabulation sent to the Governor), Nov. 23, 2026; 718,752 votes cast in the race.",
       "context": "Republican Sen. Susan Collins sought a sixth term; the original Democratic nominee, Graham Platner, withdrew in July 2026 and Troy Jackson replaced him with about 100 days left.",
       "candidates": [
         {
           "name": "Troy Jackson",
           "party": "Democratic",
           "candidateId": "troy-jackson",
-          "votePct": 53.8,
-          "votes": 342661
+          "votes": 379629,
+          "votePct": 52.82
         },
         {
           "name": "Susan Collins",
           "party": "Republican",
           "candidateId": "susan-collins",
-          "votePct": 46.1,
-          "votes": 293629
+          "votes": 338596,
+          "votePct": 47.11
+        },
+        {
+          "name": "Others",
+          "party": "Other",
+          "candidateId": null,
+          "votes": 527,
+          "votePct": 0.07
         }
       ],
       "source": {
-        "title": "FairVote: Initial results from Maine's November 2026 RCV elections",
-        "url": "https://fairvote.org/initial-results-from-maines-november-2026-rcv-elections/"
+        "title": "U.S. Senate — FINAL",
+        "url": "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/US%20Senate%20-%20FINAL.xlsx"
       },
       "additionalSources": [
+        {
+          "title": "FairVote: Initial results from Maine's November 2026 RCV elections",
+          "url": "https://fairvote.org/initial-results-from-maines-november-2026-rcv-elections/"
+        },
         {
           "title": "NPR (via KUOW): Troy Jackson wins Maine Senate race over Susan Collins (Nov. 3, 2026)",
           "url": "https://www.kuow.org/npr-news/2026-11-03/troy-jackson-wins-maine-senate-race-over-susan-collins-in-major-coup-for-democrats"
@@ -918,8 +1132,8 @@
       ],
       "publishedDate": null,
       "lastVerified": "2026-12-02",
-      "confidence": "medium",
-      "version": 2,
+      "confidence": "high",
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -930,6 +1144,11 @@
           "version": 2,
           "date": "2026-12-02",
           "note": "Certification status checked by the AI research assistant (web search) on 2026-12-02 (certified results, check A1): certified; the official results page could not be opened from the build environment, so the figures are unchanged. Seen in search results with Maine Morning Star, Bangor Daily News and Maine Public reports of Nov. 23, 2026; the reported certified totals (Jackson 379,629, Collins 338,596) are well above the election-night figures shown and will replace them once the official file can be opened."
+        },
+        {
+          "version": 3,
+          "date": "2026-12-02",
+          "note": "Certified figures from the official state source, checked with ChatGPT (web browsing) and relayed by the project owner on 2026-12-02 (certified results, relay 01): certified figures entered, High confidence. Previous unofficial shares: Troy Jackson 53.8%; Susan Collins 46.1%. Decision: Percentages are of the 718,752 votes for candidates (12,734 blank ballots excluded; 731,486 ballots cast). The official table names Susan M. Collins and Troy D. Jackson. Jackson won a first-round majority, so no ranked-choice count was needed."
         }
       ],
       "certification": {
@@ -937,10 +1156,10 @@
         "by": "Maine Secretary of State (official tabulation sent to the Governor)",
         "date": "2026-11-23",
         "expected": null,
-        "figuresEntered": false,
+        "figuresEntered": true,
         "source": {
-          "title": "Maine Secretary of State: Official results of November 2026 General Election",
-          "url": "https://www.maine.gov/sos/news/official-results-november-2026-general-election"
+          "title": "U.S. Senate — FINAL",
+          "url": "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/US%20Senate%20-%20FINAL.xlsx"
         }
       }
     },
@@ -1008,7 +1227,7 @@
       "publishedDate": null,
       "lastVerified": "2026-12-02",
       "confidence": "medium",
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -1019,11 +1238,16 @@
           "version": 2,
           "date": "2026-12-02",
           "note": "Certification status checked by the AI research assistant (web search) on 2026-12-02 (certified results, check A1): pending; the official results page could not be opened from the build environment, so the figures are unchanged. No statewide certification release was found by search on Dec. 2, 2026."
+        },
+        {
+          "version": 3,
+          "date": "2026-12-02",
+          "note": "Certified figures from the official state source, checked with ChatGPT (web browsing) and relayed by the project owner on 2026-12-02 (certified results, relay 01): certification status updated to pending; figures unchanged. The opened November 27 official update says statewide certification is still being prepared; no later official certification announcement was located as of December 2. Directive 2026-48 confirms the November 24 county deadline but did not establish a statewide certification date in the reviewed text. Candidates are the supplied list, whose completeness was not verified; no statewide certified vote table was obtained."
         }
       ],
       "certification": {
         "status": "pending",
-        "by": "Ohio Secretary of State Frank LaRose (after county boards' official canvass)",
+        "by": "Ohio Secretary of State Frank LaRose",
         "date": null,
         "expected": null,
         "figuresEntered": false,
@@ -1084,7 +1308,7 @@
       "publishedDate": null,
       "lastVerified": "2026-12-02",
       "confidence": "medium",
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -1095,6 +1319,11 @@
           "version": 2,
           "date": "2026-12-02",
           "note": "Certification status checked by the AI research assistant (web search) on 2026-12-02 (certified results, check A1): certified; the official results page could not be opened from the build environment, so the figures are unchanged. Seen in search results with The Gazette, Western Iowa Today and KCCI reports; The Gazette reports no changes from the unofficial results. Only the governor's race waits for the Legislature (Jan. 12, 2027)."
+        },
+        {
+          "version": 3,
+          "date": "2026-12-02",
+          "note": "Certified figures from the official state source, checked with ChatGPT (web browsing) and relayed by the project owner on 2026-12-02 (certified results, relay 01): certification status updated to certified; figures unchanged. Certification is confirmed, but the official results index displayed the 2026 general canvass as unlinked text, and attempts to open the corresponding canvass PDF failed. Statewide figures therefore remain null; candidates are the supplied list, and additional entries or scattering votes could not be verified. Results index: https://sos.iowa.gov/iowans/election-results-statistics."
         }
       ],
       "certification": {
@@ -1104,7 +1333,7 @@
         "expected": null,
         "figuresEntered": false,
         "source": {
-          "title": "Iowa Secretary of State: Iowa State Board of Canvassers certifies 2026 Midterm Election results (Nov. 24, 2026)",
+          "title": "Iowa State Board of Canvassers certifies 2026 Midterm Election results",
           "url": "https://sos.iowa.gov/news-resources/iowa-state-board-canvassers-certifies-2026-midterm-election-results"
         }
       }
@@ -1113,50 +1342,61 @@
       "id": "result-ak-senate-2026",
       "raceId": "ak-senate-2026",
       "labelType": "election-result",
-      "resultStatus": "unofficial",
+      "resultStatus": "certified",
       "winner": {
         "name": "Mary Peltola",
         "party": "Democratic",
         "candidateId": "mary-peltola"
       },
       "call": "Called by AP on Nov. 17, 2026 (some outlets dated reports Nov. 18), after election officials confirmed Peltola held more than 50% of first-choice votes; no ranked-choice tabulation was needed.",
-      "figuresAsOf": "First-choice (round one) unofficial results with about 99% counted, as reported in AP coverage at the Nov. 17, 2026 call; one report put Peltola at 50.12%. Percentages and vote counts may come from slightly different snapshots.",
+      "figuresAsOf": "Certified results from the Alaska Division of Elections, Nov. 23, 2026; 288,365 votes cast in the race.",
       "context": "Republican Sen. Dan Sullivan sought re-election and lost to former U.S. Rep. Mary Peltola (D), the first Democrat to win an Alaska Senate race since 2008.",
       "candidates": [
         {
           "name": "Mary Peltola",
           "party": "Democratic",
           "candidateId": "mary-peltola",
-          "votePct": 50.1,
-          "votes": 144302
+          "votes": 144583,
+          "votePct": 50.14
         },
         {
           "name": "Dan Sullivan",
           "party": "Republican",
           "candidateId": "dan-sullivan",
-          "votePct": 45.8,
-          "votes": 131844
+          "votes": 132022,
+          "votePct": 45.78
         },
         {
           "name": "Gerald Heikes",
           "party": "Republican",
           "candidateId": null,
-          "votePct": 2.1,
-          "votes": 6105
+          "votes": 6107,
+          "votePct": 2.12
         },
         {
           "name": "Dan J. Sullivan",
           "party": "No Party Affiliation",
           "candidateId": null,
-          "votePct": 1.7,
-          "votes": 4760
+          "votes": 4767,
+          "votePct": 1.65
+        },
+        {
+          "name": "Write-in",
+          "party": "Write-in",
+          "candidateId": null,
+          "votes": 886,
+          "votePct": 0.31
         }
       ],
       "source": {
-        "title": "AP (via Anchorage Daily News): Democrat Mary Peltola wins US Senate race in Alaska, beating incumbent Republican Dan Sullivan (Nov. 17, 2026)",
-        "url": "https://www.adn.com/politics/2026/11/17/democrat-mary-peltola-wins-us-senate-race-in-alaska-beating-incumbent-republican-dan-sullivan/"
+        "title": "State of Alaska — 2026 General Election — Election Summary Report",
+        "url": "https://www.elections.alaska.gov/enr/26GENR/results/ElectionSummaryReportRPT.pdf"
       },
       "additionalSources": [
+        {
+          "title": "AP (via Anchorage Daily News): Democrat Mary Peltola wins US Senate race in Alaska, beating incumbent Republican Dan Sullivan (Nov. 17, 2026)",
+          "url": "https://www.adn.com/politics/2026/11/17/democrat-mary-peltola-wins-us-senate-race-in-alaska-beating-incumbent-republican-dan-sullivan/"
+        },
         {
           "title": "Alaska's News Source: AP calls it: Peltola wins Alaska's US Senate seat over GOP incumbent Sullivan (Nov. 18, 2026)",
           "url": "https://alaskasnewssource.com/2026/11/18/peltola-is-going-back-dc-after-ap-calls-last-senate-race-democratic-challenger/"
@@ -1172,8 +1412,8 @@
       ],
       "publishedDate": null,
       "lastVerified": "2026-12-02",
-      "confidence": "medium",
-      "version": 2,
+      "confidence": "high",
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -1184,6 +1424,11 @@
           "version": 2,
           "date": "2026-12-02",
           "note": "Certification status checked by the AI research assistant (web search) on 2026-12-02 (certified results, check A1): certified; the official results page could not be opened from the build environment, so the figures are unchanged. Certified two days ahead of the Nov. 25 target (Anchorage Daily News; Alaska Beacon, Nov. 24; Alaska Public Media, Nov. 23). Peltola won a first-round majority, so no ranked-choice count was needed; a Justice Department suit to stop certification had been dismissed."
+        },
+        {
+          "version": 3,
+          "date": "2026-12-02",
+          "note": "Certified figures from the official state source, checked with ChatGPT (web browsing) and relayed by the project owner on 2026-12-02 (certified results, relay 01): certified figures entered, High confidence. Previous unofficial shares: Mary Peltola 50.1%; Dan Sullivan 45.8%; Gerald Heikes 2.1%; Dan J. Sullivan 1.7%. Decision: First-choice results; no ranked-choice count was needed. The official table names Dan S. Sullivan (Republican) and Daniel J. Sullivan Jr. (no party shown). The state lists the election as certified; the Nov. 23 date rests on news reports and the summary report's timestamp."
         }
       ],
       "certification": {
@@ -1191,10 +1436,10 @@
         "by": "Alaska Division of Elections",
         "date": "2026-11-23",
         "expected": null,
-        "figuresEntered": false,
+        "figuresEntered": true,
         "source": {
-          "title": "Anchorage Daily News: Division of Elections certifies Alaska election results (Nov. 23, 2026)",
-          "url": "https://www.adn.com/politics/2026/11/23/division-of-elections-certifies-alaska-election-results/"
+          "title": "State of Alaska — 2026 General Election — Election Summary Report",
+          "url": "https://www.elections.alaska.gov/enr/26GENR/results/ElectionSummaryReportRPT.pdf"
         }
       }
     },

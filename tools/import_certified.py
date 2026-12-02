@@ -14,7 +14,13 @@ For each race:
   Certified, High confidence, the official source, the certified vote counts and shares, and its
   certification marked as entered. The previous figures stay in the record's history.
 - status "canvass-complete" or "pending" (or certified without usable figures): only the certification
-  status, authority, date or expected date are updated; the unofficial figures stay as they are.
+  status, authority, date or expected date are updated; the unofficial figures stay as they are, unless the decisions
+  mark the race "official_figures" (official results published before certification, such as Connecticut's canvass):
+  then the official figures are entered at High confidence, the result stays not certified, and the certification
+  records canvassFigures: true so the site labels them official, not certified.
+
+Optional fields added by a decisions file: "decision" (appended to the record's history), "cert_note" (replaces the
+certification note), "party_note" on a candidate (e.g. votes on a second ballot line).
 
 The import stops, changing nothing, if the certified winner differs from the recorded winner, a
 recorded candidate is missing from the official table, or the votes do not add up to the stated total.
@@ -81,7 +87,7 @@ for v in relayed:
     official = (v.get('source_url') or '').strip()
     if ASSISTANT and not v.get('official_page_opened'):
         cands = []
-    if status == 'certified' and cands and official:
+    if (status == 'certified' or v.get('official_figures')) and cands and official:
         total = v.get('total_votes') or sum(c['votes'] for c in cands)
         if v.get('total_votes') and abs(sum(c['votes'] for c in cands) - v['total_votes']) > 0:
             problems.append(f'{rid}: candidate votes add up to {sum(c["votes"] for c in cands)}, not the stated total {v["total_votes"]}')
@@ -108,6 +114,8 @@ if problems:
 for rec, v, cands, total in changes:
     cert = dict(rec.get('certification') or {})
     cert['status'] = v['status']
+    if v['status'] == 'pending':
+        cert['date'] = None
     if v.get('certified_by'):
         cert['by'] = v['certified_by']
     if v['status'] != 'pending' and v.get('certified_on'):
@@ -132,22 +140,33 @@ for rec, v, cands, total in changes:
             old = recorded.get(norm(c['name']), {})
             pct = c.get('vote_pct')
             pct = round(pct if pct is not None else 100 * c['votes'] / total, 2)
+            party_note = c.get('party_note') or old.get('partyNote')
             new_cands.append({'name': old.get('name', c['name']), 'party': old.get('party', c.get('party') or 'Other'),
                               'candidateId': old.get('candidateId'), 'votes': int(c['votes']), 'votePct': pct,
-                              **({'partyNote': old['partyNote']} if old.get('partyNote') else {})})
+                              **({'partyNote': party_note} if party_note else {})})
         previous = '; '.join(f"{c['name']} {c.get('votePct')}%" for c in rec['candidates'])
         rec['candidates'] = new_cands
-        rec['resultStatus'] = 'certified'
+        certified = v['status'] == 'certified'
+        rec['resultStatus'] = 'certified' if certified else 'unofficial'
         rec['confidence'] = 'high'
         if rec.get('source') and rec['source'].get('url') != official['url']:
             rec.setdefault('additionalSources', []).insert(0, rec['source'])
         rec['source'] = official
-        rec['figuresAsOf'] = f"Certified results from the {cert.get('by', 'state canvassing authority')}" + (
-            f", {short_date(cert['date'])}" if cert.get('date') else '') + f'; {total:,} votes cast in the race.'
-        cert['figuresEntered'] = True
-        note = f'{METHOD}: certified figures entered, High confidence. Previous unofficial shares: {previous}.'
+        if certified:
+            rec['figuresAsOf'] = f"Certified results from the {cert.get('by', 'state canvassing authority')}" + (
+                f", {short_date(cert['date'])}" if cert.get('date') else '') + f'; {total:,} votes cast in the race.'
+            cert['figuresEntered'] = True
+            cert.pop('canvassFigures', None)
+            note = f'{METHOD}: certified figures entered, High confidence. Previous unofficial shares: {previous}.'
+        else:
+            rec['figuresAsOf'] = (f"Official results published by the {cert.get('by', 'state election authority')}" +
+                                  (f" (official canvass completed {short_date(cert['date'])})" if v['status'] == 'canvass-complete' and cert.get('date') else '') +
+                                  f'; not yet the certified statement of vote; {total:,} votes cast in the race.')
+            cert['canvassFigures'] = True
+            note = f'{METHOD}: official (not yet certified) figures entered, High confidence. Previous unofficial shares: {previous}.'
         ver['checks'][rec['id']] = {'result': 'confirmed', 'checkedOn': TODAY, 'method': CHECK_METHOD, 'relay': f'certified-{LABEL}',
-                                    'note': f"Certified figures from the official source ({official['title']}).", 'sources': [official],
+                                    'note': f"{'Certified' if certified else 'Official (not yet certified)'} figures from the official source ({official['title']}).",
+                                    'sources': [official],
                                     **({'quote': v['exact_quote']} if v.get('exact_quote') else {}), 'level': 'high'}
     elif ASSISTANT:
         note = (f"Certification status checked by the AI research assistant (web search) on {TODAY} (certified results, check {LABEL}): "
@@ -155,6 +174,8 @@ for rec, v, cands, total in changes:
                 f"figures are unchanged." + (f" {v['notes']}" if v.get('notes') else ''))
     else:
         note = f"{METHOD}: certification status updated to {v['status'].replace('-', ' ')}; figures unchanged." + (f" {v['notes']}" if v.get('notes') else '')
+    if v.get('decision'):
+        note += f" Decision: {v['decision']}"
     rec['certification'] = cert
     rec['lastVerified'] = TODAY
     rec['version'] = rec.get('version', 1) + 1
