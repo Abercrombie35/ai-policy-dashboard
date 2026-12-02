@@ -1,12 +1,15 @@
 import React from 'react';
 import { categorizedRecords, categoriesInDomain, primaryCategory, stateName, domains } from '../lib/data';
 import { useDrafts } from '../lib/drafts';
+import { usePartyFilter, groupOf, FilteredOut } from '../lib/partyFilter';
 import '../styles/Analysis.css';
 
 const SAID_SIDES = ['Democratic', 'Republican'];
 const PROPOSED_SIDES = ['Democratic', 'Republican', 'Bipartisan', 'Other'];
 const sideOf = (party) => (['Democratic', 'Republican', 'Bipartisan'].includes(party) ? party : 'Other');
 const cell = (n) => n || '–';
+// The party-filter groups behind each column (bills with no recorded sponsor sit under Other).
+const SIDE_GROUPS = { Democratic: ['democratic'], Republican: ['republican'], Bipartisan: ['bipartisan'], Other: ['other', 'none'] };
 
 // Each record counts once, under its first category in this policy area.
 function rowsFor(records, domainId) {
@@ -19,10 +22,14 @@ function rowsFor(records, domainId) {
 // by party, and (without a state) by jurisdiction.
 function CategoryBreakdown({ domainId, state, showByState = !state }) {
   const { includeDrafts } = useDrafts();
+  const { matches, all } = usePartyFilter();
+  const saidSides = SAID_SIDES.filter((s) => SIDE_GROUPS[s].some(matches));
+  const proposedSides = PROPOSED_SIDES.filter((s) => SIDE_GROUPS[s].some(matches));
   const records = categorizedRecords(includeDrafts).filter(
-    (r) => r.domains.includes(domainId) && (!state || r.jurisdiction === state),
+    (r) => r.domains.includes(domainId) && (!state || r.jurisdiction === state) && matches(groupOf(r.record)),
   );
   const rows = rowsFor(records, domainId);
+  if (rows.length === 0 && !all) return <FilteredOut what={`Nothing in ${domains[domainId].label.toLowerCase()} matches the party filter`} />;
   if (rows.length === 0) {
     return <p className="empty-note">Nothing recorded in {domains[domainId].label.toLowerCase()}{state ? ` for ${stateName(state)}` : ''} yet.</p>;
   }
@@ -38,13 +45,13 @@ function CategoryBreakdown({ domainId, state, showByState = !state }) {
           <thead>
             <tr>
               <th scope="col" rowSpan={2}>Category</th>
-              <th scope="colgroup" colSpan={SAID_SIDES.length} className="group-head said">What is said</th>
-              <th scope="colgroup" colSpan={PROPOSED_SIDES.length} className="group-head proposed">What is proposed</th>
+              {saidSides.length > 0 && <th scope="colgroup" colSpan={saidSides.length} className="group-head said">What is said</th>}
+              {proposedSides.length > 0 && <th scope="colgroup" colSpan={proposedSides.length} className="group-head proposed">What is proposed</th>}
               <th scope="col" rowSpan={2}>Total</th>
             </tr>
             <tr>
-              {SAID_SIDES.map((s) => <th scope="col" key={`s-${s}`}>{s}</th>)}
-              {PROPOSED_SIDES.map((s) => <th scope="col" key={`p-${s}`}>{s}</th>)}
+              {saidSides.map((s) => <th scope="col" key={`s-${s}`}>{s}</th>)}
+              {proposedSides.map((s) => <th scope="col" key={`p-${s}`}>{s}</th>)}
             </tr>
           </thead>
           <tbody>
@@ -54,8 +61,8 @@ function CategoryBreakdown({ domainId, state, showByState = !state }) {
               return (
                 <tr key={cat.id}>
                   <th scope="row" title={cat.description}>{cat.label}</th>
-                  {SAID_SIDES.map((s) => <td key={`s-${s}`} className="num">{cell(said.filter((r) => sideOf(r.party) === s).length)}</td>)}
-                  {PROPOSED_SIDES.map((s) => <td key={`p-${s}`} className="num">{cell(proposed.filter((r) => sideOf(r.party) === s).length)}</td>)}
+                  {saidSides.map((s) => <td key={`s-${s}`} className="num">{cell(said.filter((r) => sideOf(r.party) === s).length)}</td>)}
+                  {proposedSides.map((s) => <td key={`p-${s}`} className="num">{cell(proposed.filter((r) => sideOf(r.party) === s).length)}</td>)}
                   <td className="num strong">{list.length}</td>
                 </tr>
               );

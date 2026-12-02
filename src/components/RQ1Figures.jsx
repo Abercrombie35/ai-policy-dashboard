@@ -1,5 +1,6 @@
 import React, { useMemo, useRef } from 'react';
 import { rq1Candidates, salienceByParty, stancesByParty, convergence, optionLabel, PARTIES } from '../lib/rq1';
+import { FilteredOut } from '../lib/partyFilter';
 import { SALIENCE_SIGNALS } from '../lib/salience';
 import '../styles/RQ1Figures.css';
 
@@ -139,11 +140,11 @@ function Svg({ height, label, children }) {
   );
 }
 
-function PartyLegend({ x, y, labels = { Democratic: 'Democratic', Republican: 'Republican' } }) {
+function PartyLegend({ x, y, parties = PARTIES, labels = { Democratic: 'Democratic', Republican: 'Republican' } }) {
   let cx = x;
   return (
     <g>
-      {PARTIES.map((p) => {
+      {parties.map((p) => {
         const g = (
           <g key={p}>
             <circle cx={cx + 6} cy={y - 4} r="6" fill={C[p]} />
@@ -159,8 +160,8 @@ function PartyLegend({ x, y, labels = { Democratic: 'Democratic', Republican: 'R
 
 // Figure 1: each candidate as a dot at their salience score, with the party
 // mean and its 95% interval underneath.
-function SalienceFigure({ rows }) {
-  const groups = salienceByParty(rows);
+function SalienceFigure({ rows, parties }) {
+  const groups = salienceByParty(rows).filter((g) => parties.includes(g.party));
   const x0 = 150;
   const unit = 80;
   const X = (s) => x0 + s * unit;
@@ -176,7 +177,7 @@ function SalienceFigure({ rows }) {
       csv={() =>
         toCsv(
           ['candidate', 'party', 'race', 'score', 'level', ...SALIENCE_SIGNALS.map((s) => s.id), 'records'],
-          rows.map((r) => [r.candidate.name, r.party, r.race.id, r.score, r.salience.level, ...SALIENCE_SIGNALS.map((s) => (r.salience.signals[s.id] === null ? 'not checked' : r.salience.signals[s.id] ? 'yes' : 'no')), r.records.length]),
+          rows.filter((r) => parties.includes(r.party)).map((r) => [r.candidate.name, r.party, r.race.id, r.score, r.salience.level, ...SALIENCE_SIGNALS.map((s) => (r.salience.signals[s.id] === null ? 'not checked' : r.salience.signals[s.id] ? 'yes' : 'no')), r.records.length]),
         )
       }
       table={{
@@ -185,7 +186,7 @@ function SalienceFigure({ rows }) {
       }}
     >
       <Svg height={height} label="Dot plot of AI salience scores by party with means and 95% confidence intervals">
-        <PartyLegend x={x0} y={18} labels={{ Democratic: 'Democratic candidate', Republican: 'Republican candidate' }} />
+        <PartyLegend x={x0} y={18} parties={parties} labels={{ Democratic: 'Democratic candidate', Republican: 'Republican candidate' }} />
         {[0, 1, 2, 3, 4].map((s) => (
           <g key={s}>
             <line x1={X(s)} x2={X(s)} y1={top} y2={height - 40} stroke={C.grid} strokeWidth="1" />
@@ -252,19 +253,19 @@ function legendLayout(items, x0, maxX) {
 
 // Figure 2: positions on the six policy questions. Bars are counted out of all
 // of the party's candidates, so "no recorded position" stays visible.
-function PositionsFigure({ rows }) {
-  const data = stancesByParty(rows);
+function PositionsFigure({ rows, parties }) {
+  const data = stancesByParty(rows).map((d) => ({ ...d, parties: d.parties.filter((pr) => parties.includes(pr.party)) }));
   const nParty = Object.fromEntries(PARTIES.map((p) => [p, rows.filter((r) => r.party === p).length]));
   const x0 = 112;
   const barW = 420;
-  const maxN = Math.max(...Object.values(nParty));
+  const maxN = Math.max(...parties.map((p) => nParty[p]));
   const unit = barW / maxN;
   const blocks = data.map((d) => {
     const opts = ordered(d.question, d.options);
     const items = [...opts.map((o, i) => ({ id: o, label: optionLabel(d.question, o), fill: shadeFor(i, opts.length) })), { id: 'mixed-records', label: 'Records take more than one position', fill: C.mixed }];
     const legend = legendLayout(items, x0, W - 10);
     const lines = Math.max(...legend.map((l) => l.line)) + 1;
-    return { ...d, opts, items, legend, height: 22 + 2 * 24 + lines * 18 + 18 };
+    return { ...d, opts, items, legend, height: 22 + parties.length * 24 + lines * 18 + 18 };
   });
   let y = 12;
   const placed = blocks.map((b) => {
@@ -278,11 +279,11 @@ function PositionsFigure({ rows }) {
       id="positions"
       number={2}
       title="Positions on the six policy questions, by party"
-      caption={`Each bar counts all ${nParty.Democratic} Democratic or ${nParty.Republican} Republican candidates. Shaded segments are candidates whose sourced records take a position; darker shades mean more government intervention. Grey means a candidate's records take more than one position; the empty track means no recorded position.`}
+      caption={`Each bar counts all ${parties.map((p) => `${nParty[p]} ${p}`).join(' or ')} candidates. Shaded segments are candidates whose sourced records take a position; darker shades mean more government intervention. Grey means a candidate's records take more than one position; the empty track means no recorded position.`}
       csv={() =>
         toCsv(
           ['question', 'party', 'position', 'candidates', 'of_party_candidates', 'names'],
-          data.flatMap((d) => PARTIES.flatMap((p) => {
+          data.flatMap((d) => parties.flatMap((p) => {
             const pr = d.parties.find((x) => x.party === p);
             return [...ordered(d.question, d.options), 'mixed-records'].map((o) => [d.question.id, p, o === 'mixed-records' ? 'more than one position' : o, pr.counts[o], nParty[p], pr.who[o].join('; ')]).concat([[d.question.id, p, 'no recorded position', nParty[p] - pr.n, nParty[p], '']]);
           })),
@@ -329,8 +330,8 @@ function PositionsFigure({ rows }) {
             })}
             {b.legend.map((l) => (
               <g key={l.id}>
-                <rect x={l.x} y={b.y + 24 + 48 + 6 + l.line * 18} width="12" height="12" rx="2" fill={l.fill} />
-                <text x={l.x + 17} y={b.y + 24 + 48 + 16 + l.line * 18} fontSize="11" fill={C.ink}>{l.label}</text>
+                <rect x={l.x} y={b.y + 24 + parties.length * 24 + 6 + l.line * 18} width="12" height="12" rx="2" fill={l.fill} />
+                <text x={l.x + 17} y={b.y + 24 + parties.length * 24 + 16 + l.line * 18} fontSize="11" fill={C.ink}>{l.label}</text>
               </g>
             ))}
           </g>
@@ -342,8 +343,9 @@ function PositionsFigure({ rows }) {
 
 // Figure 3: where the parties converge and diverge. Share of each party's
 // candidates with at least one record in a category, instrument or level.
-function ConvergenceFigure({ rows }) {
+function ConvergenceFigure({ rows, parties }) {
   const panels = convergence(rows);
+  const both = parties.length === 2;
   const nParty = Object.fromEntries(PARTIES.map((p) => [p, rows.filter((r) => r.party === p).length]));
   const xL = 236;
   const xR = 548;
@@ -365,20 +367,20 @@ function ConvergenceFigure({ rows }) {
       csv={() =>
         toCsv(
           ['panel', 'group', 'party', 'candidates_with_record', 'party_candidates', 'share', 'ci95_low', 'ci95_high', 'gap_d_minus_r'],
-          panels.flatMap((pn) => pn.rows.flatMap((r) => PARTIES.map((p) => [pn.id, r.label, p, r.by[p].k, r.by[p].n, num(r.by[p].p, 3), num(r.by[p].lo, 3), num(r.by[p].hi, 3), num(r.gap, 3)]))),
+          panels.flatMap((pn) => pn.rows.flatMap((r) => parties.map((p) => [pn.id, r.label, p, r.by[p].k, r.by[p].n, num(r.by[p].p, 3), num(r.by[p].lo, 3), num(r.by[p].hi, 3), both ? num(r.gap, 3) : '']))),
         )
       }
       table={{
-        head: ['Group', 'Democratic share (95% CI)', 'Republican share (95% CI)', 'Gap (D minus R, points)'],
+        head: ['Group', ...parties.map((p) => `${p} share (95% CI)`), ...(both ? ['Gap (D minus R, points)'] : [])],
         rows: panels.flatMap((pn) => pn.rows.map((r) => [
           `${pn.title}: ${r.label}`,
-          ...PARTIES.map((p) => `${r.by[p].k} of ${r.by[p].n}, ${pct(r.by[p].p)} (${pct(r.by[p].lo)} to ${pct(r.by[p].hi)})`),
-          Math.round(r.gap * 100),
+          ...parties.map((p) => `${r.by[p].k} of ${r.by[p].n}, ${pct(r.by[p].p)} (${pct(r.by[p].lo)} to ${pct(r.by[p].hi)})`),
+          ...(both ? [Math.round(r.gap * 100)] : []),
         ])),
       }}
     >
       <Svg height={height} label="Dumbbell chart of the share of each party's candidates addressing each policy category, instrument and level of government">
-        <PartyLegend x={xL} y={18} labels={{ Democratic: `Democratic candidates (n = ${nParty.Democratic})`, Republican: `Republican candidates (n = ${nParty.Republican})` }} />
+        <PartyLegend x={xL} y={18} parties={parties} labels={{ Democratic: `Democratic candidates (n = ${nParty.Democratic})`, Republican: `Republican candidates (n = ${nParty.Republican})` }} />
         {placed.map((pn) => (
           <g key={pn.id}>
             <text x="8" y={pn.y + 16} fontSize="13" fontWeight="600" fill={C.ink}>{pn.title}</text>
@@ -398,10 +400,10 @@ function ConvergenceFigure({ rows }) {
                   <title>{`${r.label}: Democratic ${d.k} of ${d.n} (${pct(d.p)}, 95% CI ${pct(d.lo)} to ${pct(d.hi)}); Republican ${rr.k} of ${rr.n} (${pct(rr.p)}, 95% CI ${pct(rr.lo)} to ${pct(rr.hi)})`}</title>
                   <rect x="0" y={cy - 11} width={W} height={rowH} fill="transparent" />
                   <text x={xL - 14} y={cy + 4} fontSize="12" fill={C.ink} textAnchor="end">{r.label}</text>
-                  <line x1={X(d.p)} x2={X(rr.p)} y1={cy} y2={cy} stroke={C.connector} strokeWidth="2" />
-                  <circle cx={X(rr.p)} cy={same ? cy + 3 : cy} r="6" fill={C.Republican} stroke={C.surface} strokeWidth="2" />
-                  <circle cx={X(d.p)} cy={same ? cy - 3 : cy} r="6" fill={C.Democratic} stroke={C.surface} strokeWidth="2" />
-                  <text x={xR + 18} y={cy + 4} fontSize="11" fill={C.ink2}>D {d.k}/{d.n} · R {rr.k}/{rr.n}</text>
+                  {both && <line x1={X(d.p)} x2={X(rr.p)} y1={cy} y2={cy} stroke={C.connector} strokeWidth="2" />}
+                  {parties.includes('Republican') && <circle cx={X(rr.p)} cy={both && same ? cy + 3 : cy} r="6" fill={C.Republican} stroke={C.surface} strokeWidth="2" />}
+                  {parties.includes('Democratic') && <circle cx={X(d.p)} cy={both && same ? cy - 3 : cy} r="6" fill={C.Democratic} stroke={C.surface} strokeWidth="2" />}
+                  <text x={xR + 18} y={cy + 4} fontSize="11" fill={C.ink2}>{parties.map((p) => `${p[0]} ${r.by[p].k}/${r.by[p].n}`).join(' · ')}</text>
                 </g>
               );
             })}
@@ -412,7 +414,7 @@ function ConvergenceFigure({ rows }) {
   );
 }
 
-export default function RQ1Figures() {
+export default function RQ1Figures({ parties = PARTIES }) {
   const rows = useMemo(() => rq1Candidates(), []);
   const races = new Set(rows.map((r) => r.race.id)).size;
   if (rows.length === 0) return null;
@@ -430,9 +432,18 @@ export default function RQ1Figures() {
         <a href="#/methods#coding-check">how</a>), and salience is a proxy (see{' '}
         <a href="#/methods#salience">how it is measured</a>).
       </div>
-      <SalienceFigure rows={rows} />
-      <PositionsFigure rows={rows} />
-      <ConvergenceFigure rows={rows} />
+      {parties.length < 2 && parties.length > 0 && (
+        <p className="fine-print">Party filter: showing {parties.join(' and ')} candidates only; the gap between the parties is shown when both are selected.</p>
+      )}
+      {parties.length === 0 ? (
+        <FilteredOut what="These figures compare Democratic and Republican candidates, and the party filter leaves neither" />
+      ) : (
+        <>
+          <SalienceFigure rows={rows} parties={parties} />
+          <PositionsFigure rows={rows} parties={parties} />
+          <ConvergenceFigure rows={rows} parties={parties} />
+        </>
+      )}
     </section>
   );
 }

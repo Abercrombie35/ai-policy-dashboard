@@ -3,10 +3,16 @@ import { useEffect, useState } from 'react';
 // Tiny hash router so every view has a shareable URL without a dependency.
 // Routes: #/  #/state/MI  #/state/MI/<raceId>  #/parties  #/legislation
 //         #/international  #/methods  #/data
-function parse() {
-  const parts = window.location.hash.replace(/^#\/?/, '').split('/').filter(Boolean);
-  return { page: parts[0] || 'map', params: parts.slice(1) };
+// A route can carry a section anchor (#/methods#salience) and a query
+// (?party=democratic, the party filter); neither is part of the page path.
+export function parseHash(hash) {
+  const raw = hash.replace(/^#\/?/, '');
+  const [pathAndAnchor] = raw.split('?');
+  const [path, anchor] = pathAndAnchor.split('#');
+  const parts = path.split('/').filter(Boolean);
+  return { page: parts[0] || 'map', params: parts.slice(1), anchor: anchor || null };
 }
+const parse = () => parseHash(window.location.hash);
 
 export function useHashRoute() {
   const [route, setRoute] = useState(parse);
@@ -24,7 +30,7 @@ export const navigate = (path) => {
 
 // The hash before the current one, so a layer opened from another view can
 // close by stepping back in history (keeping the back button honest).
-const key = (hash) => hash.replace(/^#\/?/, '').replace(/\/+$/, '').toLowerCase();
+const key = (hash) => hash.replace(/^#\/?/, '').split('?')[0].replace(/\/+$/, '').toLowerCase();
 let currentHash = window.location.hash;
 let previousHash = null;
 window.addEventListener('hashchange', () => {

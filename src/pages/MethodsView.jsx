@@ -125,6 +125,27 @@ function MethodsView() {
         </p>
       </section>
 
+      <section id="party-filter">
+        <h3>Party filter</h3>
+        <p>
+          The colour-coded labels at the top of each subpage (not the home page or its race pop-ups) filter everything on
+          the page by party. Several can be chosen at once; "All" clears them. The choice stays while moving between pages
+          and is written into the page address, so a filtered view can be shared. On the Data page the CSV downloads can
+          follow it; the full dataset is always complete.
+        </p>
+        <ul>
+          <li><strong>Democrats</strong> and <strong>Republicans</strong>: a candidate's party, a person's party, or a bill whose sponsors are all from that party (independents who co-sponsor do not change it).</li>
+          <li><strong>Bipartisan</strong>: a bill or official action with sponsors from both major parties.</li>
+          <li><strong>None or n/a</strong>: items with no party: polls, survey findings, election results and context, and bills or acts with no recorded sponsor.</li>
+          <li><strong>Other</strong>: independents and third parties in the U.S., and every party outside the U.S., which is compared by bloc (left to far right) instead.</li>
+        </ul>
+        <p>
+          Comparisons drawn party by party (the party lines, the research question 1 figures, the party comparison tables)
+          show only the parties chosen; the gap between the parties appears when both are chosen. Race-level variables
+          follow the winner's party.
+        </p>
+      </section>
+
       <section id="corrections">
         <h3>Corrections and replies</h3>
         <p>

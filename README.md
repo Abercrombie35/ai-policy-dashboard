@@ -146,6 +146,11 @@ Built:
   keep the original words with a translation note, shown on hover or keyboard
   focus (AIPD-402). EU races are also compared on how to implement the EU AI
   Act (codebook 1.1, AIPD-403).
+- Party filter (AIPD-607): colour-coded labels at the top of each subpage (not
+  the home page) for Democrats, Republicans, Bipartisan, None or n/a and Other;
+  every list, table, chart and CSV download on the page follows it, the choice
+  stays across pages and is part of the page address (?party=...), and the
+  definitions are on the Methodology page (#/methods#party-filter).
 - Corrections and replies (AIPD-206): a public GitHub form
   (.github/ISSUE_TEMPLATE/correction-or-reply.yml), a stated response time and a
   corrections log (#/corrections) built from every record's version history.

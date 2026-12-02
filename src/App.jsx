@@ -1,4 +1,4 @@
-import React, { useCallback, useState } from 'react';
+import React, { useCallback, useEffect, useState } from 'react';
 import { ReferencesProvider, ReferenceList } from './lib/references';
 import USMap from './components/USMap';
 import StateModal from './components/StateModal';
@@ -21,6 +21,8 @@ import { usRaces, usBills, results, geo, europeGeo, countRecords, datasetUpdated
 import { allCandidates, questionsInDomain, deviationCell } from './lib/analysis';
 import { useDrafts } from './lib/drafts';
 import { useHashRoute, navigate } from './lib/router';
+import { usePartyFilter, PartyFilterBar, FILTER_PAGES } from './lib/partyFilter';
+import { pageCounts } from './lib/pageParty';
 import './styles.css';
 import './styles/pages.css';
 import './styles/research.css';
@@ -170,8 +172,17 @@ function MapPage({ selectedState, selectedCountry, race = null }) {
 }
 
 function App() {
-  const { page, params } = useHashRoute();
+  const { page, params, anchor } = useHashRoute();
   const { includeDrafts, setIncludeDrafts } = useDrafts();
+  const party = usePartyFilter();
+  const filterPage = FILTER_PAGES.has(page);
+  const partyCounts = filterPage ? pageCounts(page, includeDrafts) : null;
+  // A section anchor in the address (#/methods#salience) scrolls to that section.
+  useEffect(() => {
+    if (!anchor) return;
+    const t = window.setTimeout(() => document.getElementById(anchor)?.scrollIntoView(), 0);
+    return () => window.clearTimeout(t);
+  }, [page, anchor]);
   const activeNav = ['state', 'country'].includes(page) ? 'map' : page === 'person' ? 'people' : page === 'scenarios' ? 'analysis' : page === 'corrections' ? 'methods' : page;
   const selectedState = page === 'state' && geo.states[params[0]?.toUpperCase()] ? params[0].toUpperCase() : null;
   const selectedCountry = page === 'country' && europeGeo.countries[params[0]?.toUpperCase()] ? params[0].toUpperCase() : null;
@@ -212,11 +223,14 @@ function App() {
 
       <nav className="main-nav" aria-label="Sections">
         {NAV.map((n) => (
-          <a key={n.id} href={`#${n.path}`} className={`chip ${activeNav === n.id ? 'active' : ''}`} aria-current={activeNav === n.id ? 'page' : undefined}>
+          <a key={n.id} href={`#${n.path}${FILTER_PAGES.has(n.id) ? party.query : ''}`} className={`chip ${activeNav === n.id ? 'active' : ''}`} aria-current={activeNav === n.id ? 'page' : undefined}>
             {n.label}
           </a>
         ))}
       </nav>
+
+      {/* AIPD-607: colour-coded party labels at the top of each subpage (not the home page). */}
+      {filterPage && <PartyFilterBar counts={partyCounts?.counts} unit={partyCounts?.unit} />}
 
       {includeDrafts && (
         <div className="drafts-banner" role="status">

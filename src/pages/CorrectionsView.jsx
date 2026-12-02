@@ -1,11 +1,13 @@
 import React from 'react';
 import { corrections, correctionsLog } from '../lib/corrections';
 import { shortDate } from '../lib/data';
+import { usePartyFilter, FilteredOut } from '../lib/partyFilter';
 
 // AIPD-206: how to ask for a correction or a reply, the response time, and the
 // public log of every change and its date.
 function CorrectionsView() {
-  const log = correctionsLog();
+  const { matches, all } = usePartyFilter();
+  const log = correctionsLog().filter((r) => matches(r.group));
   const requests = log.filter((r) => r.source === 'request').length;
   return (
     <div className="page">
@@ -29,10 +31,11 @@ function CorrectionsView() {
       <section>
         <h3 id="log">Corrections log</h3>
         <p>
-          {log.length} entries, newest first: {requests} from requests, the rest from the project's own checks against published
+          {log.length} entries{all ? '' : ' for the parties chosen'}, newest first: {requests} from requests, the rest from the project's own checks against published
           reports and primary sources and from the project owner's decisions. Each entry names the record, what changed and
           how the error was found; the record itself shows its full version history.
         </p>
+        {log.length === 0 && <FilteredOut what="No corrections match the party filter" />}
         <div className="table-wrap" role="region" aria-label="Corrections log" tabIndex={0}>
           <table className="data-table corrections-log">
             <thead>

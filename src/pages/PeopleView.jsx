@@ -6,6 +6,7 @@ import { filterDrafts, placeOf, domains, domainsOf, trackOf } from '../lib/data'
 import { useDrafts } from '../lib/drafts';
 import { salienceFor } from '../lib/salience';
 import { SaliencePips } from '../components/Salience';
+import { usePartyFilter, groupOfPerson, FilteredOut } from '../lib/partyFilter';
 
 const partyClass = (p) => (p || '').toLowerCase().split(' ')[0];
 const raceLink = (race) => (race.country ? `#/country/${race.country}/${race.id}` : `#/state/${race.state}/${race.id}`);
@@ -100,7 +101,8 @@ export function PersonPage({ id }) {
 // Everyone in the dataset: candidates in tracked races, then bill sponsors.
 function PeopleView() {
   const [q, setQ] = useState('');
-  const match = (p) => !q || p.name.toLowerCase().includes(q.toLowerCase());
+  const { matches } = usePartyFilter();
+  const match = (p) => (!q || p.name.toLowerCase().includes(q.toLowerCase())) && matches(groupOfPerson(p));
   const candidates = useMemo(() => people.filter((p) => p.races.length > 0), []);
   const sponsors = useMemo(() => people.filter((p) => p.races.length === 0), []);
   const elected = candidates.filter((p) => p.races.some((r) => r.title));
@@ -118,8 +120,9 @@ function PeopleView() {
           <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Name" />
         </label>
       </header>
+      {candidates.filter(match).length + sponsors.filter(match).length === 0 && <FilteredOut what="No one matches the name and party filter" />}
       <section>
-        <h3>Candidates</h3>
+        <h3>Candidates ({candidates.filter(match).length})</h3>
         <ul className="people-list">
           {candidates.filter(match).map((p) => (
             <li key={p.id}>
@@ -130,7 +133,7 @@ function PeopleView() {
         </ul>
       </section>
       <section>
-        <h3>Bill sponsors</h3>
+        <h3>Bill sponsors ({sponsors.filter(match).length})</h3>
         <ul className="people-list">
           {sponsors.filter(match).map((p) => (
             <li key={p.id}>
