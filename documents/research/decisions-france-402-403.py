@@ -24,6 +24,16 @@ ORIGINAL_DECISIONS = {
         'translationNote': ('English quotation marks translate «Oui, avec plusieurs précautions inscrites dans la loi que nous '
                             'préparons»; translation by the project.'),
         'why': 'the quotation marks around "non-sovereign" were not his words (the term is from Ruffin\'s resolution); his answer is now quoted.'},
+    'cr-fr-tondelier-1': {
+        'text': ('Her party\'s 2027 programme (Les Écologistes, July 2026) calls for planning data centers\' potential electricity '
+                 'use nationally and by territory, to anticipate conflicts with other sectors that are electrifying, such as '
+                 'industry and transport; a separate item sets maximum thresholds for building permits with regard to drinking '
+                 'water and land.'),
+        'translationNote': ('The English paraphrases «Planifier leur consommation électrique potentielle au niveau national et par '
+                            'territoire afin d\'anticiper sur les conflits d\'usages avec les autres secteurs en cours '
+                            'd\'électrification»; the item on drinking water and land was seen only in paraphrase; translation by the project.'),
+        'why': ('in the French, the conflicts of use are with other sectors being electrified (industry, transport); drinking water '
+                'and land come in a separate item on permit thresholds, and no French wording for "assessing the impact" was found.')},
     'cr-fr-melenchon-2': {
         'text': ('His movement\'s parliamentary groups (June 1, 2026) proposed "a large public hub for digital technology and AI" '
                  'and called data centers, computing and cloud sovereignty infrastructure "as important as" energy, transport '
@@ -32,13 +42,51 @@ ORIGINAL_DECISIONS = {
 }
 
 # AIPD-403: coding of the records in documents/research/france-ai-act-positions.json (filled in once gathered).
-DECISIONS = {}
 
 
 def c(orient, level, inst, areas, spec, ev):
     return {'regulatoryOrientation': orient, 'levelOfGovernment': level, 'instruments': inst, 'issueAreas': areas,
             'specificity': spec, 'evidenceType': ev}
 
+
+DECISIONS = {
+    # Marine Le Pen: the RN's European Parliament group (Patriots for Europe) on the Digital Omnibus on AI. The reason for
+    # its motion to reject is not shown, so no stance is coded.
+    'a0': {'kind': 'action', 'stance': None,
+           'coding': c('unclear', ['international'], [], ['safety'], 'legislative-action', 'voting-record'),
+           'categories': ['ai-comprehensive']},
+    # Jordan Bardella's written explanation of vote on the Digital Omnibus on AI (his own words, on the Parliament's site).
+    'a1': {'kind': 'action', 'dateNote': '2026 (the date of the explanation was not shown; it refers to the Grok scandal of January 2026)',
+           'sortDate': '2026-03', 'stances': {'harmful-content': 'supports-rules'},
+           'coding': c('balanced', ['international'], ['bans'], ['safety', 'deepfakes-elections', 'innovation-competitiveness'], 'legislative-action', 'direct-quote'),
+           'categories': ['ai-comprehensive', 'ai-deepfakes']},
+    # Bardella's vote for the AI Act in March 2024. The only "confirmation" is the same outlet's German edition, so it is
+    # not counted as an independent report (Low until checked).
+    'a2': {'kind': 'action', 'confirmedBy': [],
+           'coding': c('precautionary', ['international'], ['audits', 'liability'], ['safety'], 'legislative-action', 'voting-record'),
+           'categories': ['ai-comprehensive']},
+    # Gabriel Attal: the French Renew delegation's abstention is not broken down by party; too weak a link to Attal.
+    'a3': {'skip': True},
+    # Édouard Philippe: a Horizons MP's question on a European "third way" of smart AI regulation (no AI Act stance).
+    'a4': {'stance': None,
+           'coding': c('balanced', ['international'], [], ['safety', 'innovation-competitiveness'], 'stated-principle', 'direct-quote'),
+           'categories': ['ai-comprehensive']},
+    # Jean-Luc Mélenchon: LFI's bill no. 3149. The text reports ActuIA's account, so ActuIA is the cited source; the
+    # Assemblée page (no verbatim passage visible) and Studeria confirm the bill.
+    'a5': {'kind': 'action', 'language': 'en',
+           'source': {'title': 'ActuIA: French MPs propose prior authorisation for AI models and 7% fines (Sept. 2026)',
+                      'url': 'https://www.actuia.com/en/news/french-mps-propose-prior-authorisation-for-ai-models-and-7-fines/', 'type': 'news'},
+           'confirmedBy': [{'title': 'Assemblée nationale: Proposition de loi n° 3149 (René Pilato and LFI deputies), registered 15 Sept. 2026',
+                            'url': 'https://www.assemblee-nationale.fr/dyn/opendata/PIONANR5L17B3149.html'},
+                           {'title': "Studeria: PPL 3149 : la France veut autoriser l'IA avant sa mise sur le marché (2026)",
+                            'url': 'https://www.studeria.fr/articles-de-blog/ppl-3149-autorisation-prealable-modeles-ia-france-2026'}],
+           'stances': {'safety-rules': 'broad-binding'},
+           'coding': c('precautionary', ['federal', 'international'], ['licensing', 'liability'], ['safety'], 'legislative-action', 'bill'),
+           'categories': ['ai-frontier-safety', 'ai-comprehensive']},
+    # Marine Tondelier: Écologistes MEP David Cormand on the omnibus ("un terrible recul").
+    'a6': {'coding': c('precautionary', ['international'], [], ['safety'], 'stated-principle', 'direct-quote'),
+           'categories': ['ai-comprehensive']},
+}
 
 # AIPD-403: existing records elsewhere in the EU that speak about the national law implementing the AI Act.
 EXTRA_STANCES = {

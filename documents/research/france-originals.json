@@ -85,20 +85,26 @@
     {
       "id": "cr-fr-tondelier-1",
       "language": "fr",
-      "original": null,
-      "where": null,
-      "match": "not-found",
-      "translationNote": "Not verified: no French wording for this passage was found, so the translation cannot be checked.",
-      "notes": "No search snippet showed the text of the programme PDF (static1.squarespace.com) on assessing data center impact or planning their electricity use nationally and by territory. The search budget ran out before more targeted searches. A search summary of a Reporterre interview ('Marine Tondelier : « Ce qui se passe est trop grave pour abdiquer »') reports her proposing an immediate moratorium on any data center project that does not guarantee sovereignty. That is a different statement, not the original of this record."
+      "original": "Planifier leur consommation électrique potentielle au niveau national et par territoire afin d'anticiper sur les conflits d'usages avec les autres secteurs en cours d'électrification (industrie, transport…).",
+      "where": {
+        "title": "Les Écologistes: Pour une prospérité écologique, le nouveau programme des Écologistes (juillet 2026), copy on lesecologistes.fr",
+        "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf"
+      },
+      "match": "passage",
+      "translationNote": "The English paraphrases this passage, but it merges two separate items. In the French, the «conflits d'usages» are with 'les autres secteurs en cours d'électrification (industrie, transport…)', not with drinking water and land. Drinking water and land (soil artificialisation) come in a separate item, seen only in paraphrase. That item ties them to maximum thresholds for building permits. No French wording for 'assessing the impact of data centers' was found.",
+      "notes": "Verbatim sentence from a search snippet of the programme PDF. DCmag ('Datacenters : la « prospérité écologique » des Verts à l'épreuve des mégawatts', https://dcmag.fr/datacenters-la-prosperite-ecologique-des-verts-a-lepreuve-des-megawatts/) also quotes «conflits d'usages avec les autres secteurs en cours d'électrification (industrie, transport…)». The sentence was found in the lesecologistes.fr copy of the programme, not in the squarespace URL the record cites. The water and land item was seen only as search-summary paraphrase. That paraphrase reads 'identifier ... l'utilisation de l'eau potable et l'artificialisation des sols' and 'définir des seuils maximums conditionnant les permis de construire', and its exact wording is unverified. The same programme also says: «Supprimer la possibilité de labelliser des data centers « projet d'intérêt national majeur » (PINM) les exonérant d'études d'impact.» That measure concerns impact studies and may be what 'assessing the impact' refers to, but this is unconfirmed."
     },
     {
       "id": "cr-fr-tondelier-2",
       "language": "fr",
-      "original": null,
-      "where": null,
-      "match": "not-found",
-      "translationNote": "Not verified: the French words behind \"smaller, specialized models open to inspection\" were not found, so it is unconfirmed that the English quotation marks reflect a French phrase.",
-      "notes": "Next.ink's coverage of the carnet ('« Techno-diversités » : ce que les Écologistes envisagent pour le secteur du numérique', https://next.ink/252262/techno-diversites-ce-que-les-ecologistes-envisagent-pour-le-secteur-du-numerique/) quotes its criticism of the «gigantisme» of digital players and a decentralised «troisième voie». 'Giant, opaque systems' may paraphrase this, but no snippet showed the small-models wording. The PDF on lesecologistes.fr could not be fetched (host not in the session's allowed network domains), and the search budget ran out."
+      "original": "Appliquée à l'intelligence artificielle, cette exigence conduit à préférer des modèles plus petits, spécialisés et ouverts à l'inspection, plutôt qu'une poignée de systèmes géants et opaques.",
+      "where": {
+        "title": "Les Écologistes: Technodiversités, reprendre la main sur le numérique, carnet de doctrine (July 2026)",
+        "url": "https://lesecologistes.fr/document/3NmF2env1NMUuFuPynpd5t/livretnumerique.pdf"
+      },
+      "match": "exact-quote",
+      "translationNote": "English quotation marks translate «des modèles plus petits, spécialisés et ouverts à l'inspection»; translation by the project, and it is faithful. 'Favors' renders 'conduit à préférer' (leads to preferring), and 'a handful of giant, opaque systems' renders 'une poignée de systèmes géants et opaques'. Meaning matches.",
+      "notes": "The sentence is pieced together from two search snippets of the cited carnet PDF. One showed it from 'Appliquée à l'intelligence artificielle' to 'ouverts à l'inspection'. The other showed '...à l'intelligence artificielle, cette exigence conduit à préférer des modèles plus petits, spécialisés et ouverts à l'inspection, plutôt qu'une poignée de systèmes géants et opaques.' The 'exigence' refers to the carnet's diversity requirement; the preceding passage was not seen. A regional party post gives a variant without 'spécialisés' that adds 'rooted in territories': «Préférer la diversité à la démesure, enfin : des modèles plus petits, ouverts à l'inspection et ancrés dans les territoires». That post is 'Ni panique ni fascination : ce que les Ecologistes proposent face à l'IA' (https://normandie.lesecologistes.fr/posts/2kNk4HLfUwLg77y6V5zEsx/ni-panique-ni-fascination-ce-que-les-ecologistes-proposent-face-a-l-ia). The PDF itself could not be fetched, because lesecologistes.fr is not in the session's allowed network domains."
     },
     {
       "id": "cr-fr-ruffin-1",
@@ -114,13 +120,12 @@
     }
   ],
   "gaps": [
-    "cr-fr-tondelier-1: French wording of the 2027 programme passage on data center impact assessment and national/territorial electricity planning not found.",
-    "cr-fr-tondelier-2: French words behind \"smaller, specialized models open to inspection\" not found; the English quotation marks are unverified.",
+    "cr-fr-tondelier-1: no French wording found for 'assessing the impact of data centers'; the drinking-water and land item was seen only in paraphrase, so its exact wording is unverified.",
     "cr-fr-philippe-1: no French wording found for doubling \"our\" computing capacity in five years; the live pages were searched instead of the archived Sept. 26, 2026 page the record cites.",
     "cr-fr-retailleau-1: wording found comes from the July 7 interview, not the cited 56-page PDF; the €23bn, €11.6bn and €5bn figures and the nuclear-siting passage were not seen in French.",
     "cr-fr-melenchon-1: the English quotes \"non-sovereign\", but the interview snippets show no «non souverains»; check the full interview.",
     "cr-fr-bardella-1: the cited AFP/Fortuneo text was not seen verbatim; the French wording rests on Buzzarena's quotation of Bardella's X post.",
     "cr-fr-ruffin-1: five-year duration, electricity-tax criticism and Communist co-signers not checked in French.",
-    "Page fetching failed for bourse.fortuneo.fr and lesecologistes.fr (hosts not in the session's allowed network domains), and the web-search budget for this turn ran out before the Les Écologistes records could be searched further."
+    "Page fetching failed for bourse.fortuneo.fr and lesecologistes.fr (hosts not in the session's allowed network domains), so every original rests on search-result snippets, not on the full documents."
   ]
 }

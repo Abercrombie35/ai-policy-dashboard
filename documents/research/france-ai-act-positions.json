@@ -1,0 +1,194 @@
+{
+  "asOf": "2026-12-02",
+  "statements": [
+    {
+      "candidateId": "marine-le-pen",
+      "party": "Rassemblement National",
+      "language": "en",
+      "date": "2026-06-16",
+      "kind": "action",
+      "track": "proposed",
+      "domain": "ai-general",
+      "text": "Patriots for Europe, the European Parliament group in which RN MEPs sit, tabled a procedural motion to reject the provisional agreement on the Digital Omnibus on AI; it was defeated by 468 votes to 135 with 51 abstentions. In the final vote, which adopted the omnibus by 423 to 57 with 174 abstentions, HowTheyVote lists the group at 20 for, 6 against and 51 abstentions.",
+      "headline": "RN's EP group moved to reject AI omnibus deal, then mostly abstained",
+      "source": {
+        "title": "Agence Europe: European Parliament gives final green light to simplification of EU rules on artificial intelligence (June 2026)",
+        "url": "https://agenceurope.eu/en/bulletin/article/13889/23/european-parliament-gives-final-green-light-to-simplification-of-eu-rules-on-artificial-intelligence",
+        "type": "news"
+      },
+      "confirmedBy": [
+        {
+          "title": "HowTheyVote.eu: Simplification of the implementation of harmonised rules on artificial intelligence (Digital Omnibus on AI), vote on provisional agreement (16 June 2026)",
+          "url": "https://howtheyvote.eu/votes/193665"
+        },
+        {
+          "title": "Electronlibre: AI Omnibus: A Vote Less Consensus-Driven Than It Seems (2026-06-18)",
+          "url": "https://electronlibre.info/articles/106736-ai-omnibus-a-vote-less-consensus-driven-than-it-seems/"
+        }
+      ],
+      "aiActStance": "delay-or-simplify",
+      "original": null,
+      "translationNote": null,
+      "notes": "Group-level record for the RN's MEPs; no RN-only vote breakdown and no statement by Marine Le Pen on the AI Act or the omnibus was found. The stated reason for the motion was not visible. The stance label rests on a search-result summary of Agence Europe coverage saying the PfE, Renew Europe and ESN groups considered the simplification measures did not go far enough; which article and procedural stage that refers to was not confirmed. Electronlibre (paywalled, summary only) says the Patriots 'refused to support the final compromise'. Context: the omnibus was adopted by the Council on 29 June 2026 as Regulation (EU) 2026/1744."
+    },
+    {
+      "candidateId": "jordan-bardella",
+      "party": "Rassemblement National",
+      "language": "fr",
+      "date": "2026-03",
+      "kind": "action",
+      "track": "proposed",
+      "domain": "ai-general",
+      "text": "In a written explanation of vote as an MEP, Bardella said the Digital Omnibus revision of the AI Act went in a broadly welcome direction for businesses, lightening obligations and easing compliance deadlines, and welcomed the explicit ban on generating non-consensual nude images after the Grok scandal. He objected that the Commission's AI Office was taking supervisory powers it had not obtained when the Act was first agreed, but voted in favour.",
+      "headline": "Bardella backs AI Act simplification, criticises AI Office role",
+      "source": {
+        "title": "European Parliament: Jordan Bardella, Explications de vote écrites (MEP page)",
+        "url": "https://www.europarl.europa.eu/meps/fr/131580/JORDAN_BARDELLA/other-activities/written-explanations",
+        "type": "official"
+      },
+      "confirmedBy": [],
+      "aiActStance": "delay-or-simplify",
+      "original": "Ce texte révise le règlement sur l'intelligence artificielle dans un sens globalement bienvenu […] la Commission s'arroge des compétences qu'elle n'avait pas obtenues lors de l'adoption initiale du règlement en 2023.",
+      "translationNote": "Roughly: 'This text revises the AI regulation in a broadly welcome direction […] the Commission is claiming powers it had not obtained when the regulation was first adopted in 2023.'",
+      "notes": "Only extracts of the explanation were visible, and neither its date nor the exact plenary vote it refers to was shown. It cites the Grok scandal 'de janvier dernier' (so 2026) and says he voted in favour; this fits the 26 March 2026 first-reading vote (569-45-23) better than the 16 June 2026 final vote, where most Patriots for Europe MEPs abstained, so the month is inferred, not confirmed. Other points (lighter burden for companies, extension of simplification to mid-sized firms, wider regulatory sandboxes) come from search-result summaries. No independent report of this explanation was found."
+    },
+    {
+      "candidateId": "jordan-bardella",
+      "party": "Rassemblement National",
+      "language": "en",
+      "date": "2024-03-13",
+      "kind": "action",
+      "track": "proposed",
+      "domain": "ai-general",
+      "text": "Euronews reported that when the European Parliament adopted the AI Act in March 2024 by 523 votes to 46 with 49 abstentions, Bardella, then an MEP, \"was among those voting in favour\".",
+      "headline": "Bardella voted for the AI Act in March 2024",
+      "source": {
+        "title": "Euronews: How has Jordan Bardella voted in the European Parliament? (2024-08-26)",
+        "url": "https://www.euronews.com/my-europe/2024/08/26/how-has-jordan-bardella-voted-in-the-european-parliament",
+        "type": "news"
+      },
+      "confirmedBy": [
+        {
+          "title": "Euronews (German edition): Wie hat Jordan Bardella im Europäischen Parlament gestimmt? (2024-08-27)",
+          "url": "https://de.euronews.com/2024/08/27/wie-hat-jordan-bardella-im-europaischen-parlament-gestimmt"
+        }
+      ],
+      "aiActStance": "implement-as-adopted",
+      "original": null,
+      "translationNote": null,
+      "notes": "A vote to adopt the Act, not a statement on implementation; the stance label reflects support for the text as adopted at the time. The confirmation is the same outlet in another language, not an independent report. Le Grand Continent (13 Aug. 2026) appears to say RN MEPs did not vote against the Act and that only LFI MEPs did, but the passage was truncated and was not used."
+    },
+    {
+      "candidateId": "gabriel-attal",
+      "party": "Renaissance",
+      "language": "en",
+      "date": "2026-06-16",
+      "kind": "action",
+      "track": "proposed",
+      "domain": "ai-general",
+      "text": "Electronlibre reported that in the European Parliament's final vote on the Digital Omnibus on AI, the French Renew Europe delegation, where Renaissance MEPs sit, largely abstained, even though the Renew group held a co-rapporteur post on the file and welcomed the May 2026 deal. HowTheyVote lists French MEPs overall at 7 for, 9 against and 57 abstentions.",
+      "headline": "French Renew MEPs largely abstained on final AI omnibus vote",
+      "source": {
+        "title": "Electronlibre: AI Omnibus: A Vote Less Consensus-Driven Than It Seems (2026-06-18)",
+        "url": "https://electronlibre.info/articles/106736-ai-omnibus-a-vote-less-consensus-driven-than-it-seems/",
+        "type": "news"
+      },
+      "confirmedBy": [
+        {
+          "title": "HowTheyVote.eu: Simplification of the implementation of harmonised rules on artificial intelligence (Digital Omnibus on AI), vote on provisional agreement (16 June 2026)",
+          "url": "https://howtheyvote.eu/votes/193665"
+        }
+      ],
+      "aiActStance": null,
+      "original": null,
+      "translationNote": null,
+      "notes": "Delegation-level record; the source does not break the French Renew delegation down by party or say why it abstained, so no stance is assigned. The article is paywalled; only its summary was visible. The HowTheyVote France row covers all French MEPs, not Renew alone. Renew's co-rapporteur was Michael McNamara (Ireland). No statement by Gabriel Attal on the AI Act or the omnibus was found."
+    },
+    {
+      "candidateId": "edouard-philippe",
+      "party": "Horizons",
+      "language": "fr",
+      "date": "2026-06",
+      "kind": "statement",
+      "track": "said",
+      "domain": "ai-general",
+      "text": "In a question to the government on French and European AI, Horizons MP Xavier Albertini said that between no regulation at all and disorderly, ill-considered regulation, Europe can find a third way of smart AI regulation. The question did not refer to the AI Act or the Digital Omnibus by name.",
+      "headline": "Horizons MP calls for smart AI regulation as a European third way",
+      "source": {
+        "title": "Assemblée nationale: Question au Gouvernement n° 1669 (Xavier Albertini), Intelligence artificielle française et européenne (JO, 17 June 2026)",
+        "url": "https://questions.assemblee-nationale.fr/q17/17-1669QG.htm",
+        "type": "official"
+      },
+      "confirmedBy": [],
+      "aiActStance": null,
+      "original": "entre pas de régulation du tout – le Far West – et une régulation désordonnée et irréfléchie, l'Europe est capable de trouver une troisième voie, celle d'une régulation intelligente de l'intelligence artificielle.",
+      "translationNote": "Roughly: 'between no regulation at all (the Wild West) and disorderly, ill-considered regulation, Europe is able to find a third way, that of smart regulation of artificial intelligence.'",
+      "notes": "Spoken by a Horizons & Indépendants MP, not by Édouard Philippe; no statement by Philippe on the AI Act was found. The question followed a US decision requiring Anthropic to restrict its most advanced models to US nationals. Published in the Journal officiel on 17 June 2026; the session date and the government's answer were not visible. No independent report found."
+    },
+    {
+      "candidateId": "jean-luc-melenchon",
+      "party": "La France insoumise",
+      "language": "fr",
+      "date": "2026-09-15",
+      "kind": "action",
+      "track": "proposed",
+      "domain": "ai-general",
+      "text": "La France insoumise deputies led by René Pilato filed bill no. 3149 on ethical and secure AI, which, according to ActuIA, would require prior market authorisation for general-purpose AI models and certain high-risk systems, overseen by a new national AI authority (ANIA), with fines of up to 7% of worldwide annual turnover. ActuIA reported no Assembly vote on it as of 25 September 2026.",
+      "headline": "LFI bill: prior authorisation for AI models, fines up to 7%",
+      "source": {
+        "title": "Assemblée nationale: Proposition de loi n° 3149 (René Pilato and LFI deputies), registered 15 Sept. 2026",
+        "url": "https://www.assemblee-nationale.fr/dyn/opendata/PIONANR5L17B3149.html",
+        "type": "official"
+      },
+      "confirmedBy": [
+        {
+          "title": "ActuIA: French MPs propose prior authorisation for AI models and 7% fines (Sept. 2026)",
+          "url": "https://www.actuia.com/en/news/french-mps-propose-prior-authorisation-for-ai-models-and-7-fines/"
+        },
+        {
+          "title": "Studeria: PPL 3149 : la France veut autoriser l'IA avant sa mise sur le marché (2026)",
+          "url": "https://www.studeria.fr/articles-de-blog/ppl-3149-autorisation-prealable-modeles-ia-france-2026"
+        }
+      ],
+      "aiActStance": "strengthen",
+      "original": null,
+      "translationNote": "No verbatim passage of the bill was shown in search results; the summary relies on search extracts of the bill page and on the ActuIA and Studeria reports.",
+      "notes": "Filed by LFI deputies, not by Mélenchon, who is not an MP; sources give Pilato plus 69 co-signatories (70 deputies), including Manuel Bompard and Mathilde Panot. ActuIA says it is unclear how a national authorisation would fit the AI Act's harmonised EU market rules; Studeria notes the bill has no legal effect unless debated and adopted, and the two sources describe the national authority differently. Status after 25 Sept. 2026 not found."
+    },
+    {
+      "candidateId": "marine-tondelier",
+      "party": "Les Écologistes",
+      "language": "fr",
+      "date": "2026-06-16",
+      "kind": "statement",
+      "track": "said",
+      "domain": "ai-general",
+      "text": "Les Écologistes MEP David Cormand (Greens/EFA) abstained in the European Parliament's final vote on the Digital Omnibus on AI and called the adopted text a terrible step backwards, citing the extension of lighter rules to companies with 250 to 750 employees.",
+      "headline": "Écologiste MEP Cormand abstains, calls AI omnibus a step back",
+      "source": {
+        "title": "La Libre: Strasbourg vote pour mettre fin aux deep fakes sexuels mais assouplit sa régulation sur l'IA : \"C'est un terrible recul\" (2026-06-16)",
+        "url": "https://www.lalibre.be/economie/entreprises-startup/2026/06/16/strasbourg-vote-pour-mettre-fin-aux-deep-fakes-sexuels-QVAHYORDQBGSDNK73SSNUUDRDY/",
+        "type": "news"
+      },
+      "confirmedBy": [],
+      "aiActStance": "implement-as-adopted",
+      "original": "il s'est abstenu et estime que le texte adopté est \"un terrible recul\".",
+      "translationNote": "'He abstained and considers the adopted text \"a terrible step backwards\"' (La Libre's wording, quoting Cormand).",
+      "notes": "Spoken by an Écologistes MEP, not by Marine Tondelier; no statement by Tondelier on the AI Act was found. La Libre (Belgian) says French-speaking Greens MEPs abstained; the Greens/EFA group as a whole mostly voted in favour (35 for, 2 against, 9 abstentions per HowTheyVote) after securing the nudifier ban. Stance label: he objects to the changes made to the Act; no call to go beyond the Act was shown. A search-result summary of Agence Europe coverage said Greens/EFA and The Left considered there was no need to reopen the AI Act. In an undated LCP/Ici l'Europe debate, Cormand said EU digital regulation irritates Donald Trump and saw that as a further reason to keep it. No independent report of the quote was found."
+    }
+  ],
+  "gaps": [
+    "francois-ruffin (Debout!): nothing found. No Ruffin-specific search was run before the shared web-search budget ran out, and he did not appear in any other result.",
+    "bruno-retailleau (Les Républicains): no statement on the AI Act or the Digital Omnibus found. Next and Acteurs Publics report a 56-page AI document published 'en juillet' (year not shown; likely 2026) focused on investment (EUR 23bn over the term, EUR 1bn for a 'Marianne' state AI assistant) and AI in the civil service; no AI Act content was visible. No LR (EPP) MEP statement or French LR vote breakdown on the omnibus was found.",
+    "marine-le-pen: no personal statement on the AI Act. At VivaTech (19 June 2026) she said new technologies are not an absolute evil and argued for using AI to improve public policy and save money; nothing on regulation. Her record uses Patriots for Europe group behaviour.",
+    "gabriel-attal: no personal statement on the AI Act. His June 2026 BFM TV comments on US limits on Anthropic ('technological war', per Anadolu) concern investment and sovereignty, not the Act. No Renaissance programme text on the AI Act found.",
+    "edouard-philippe: no personal statement on the AI Act. An ElyseeScope page (Nov. 2026) attributing to him support for EU-level harmonised AI rules and a European AI agency was not used because it cites no statement, speech or date. His programme 'volume 1' (18 Nov. 2026, 142 proposals) reportedly includes AI-assisted video surveillance to identify rioters and criminals; how this relates to the AI Act's limits on biometric identification was not reported, and the wording was not verified.",
+    "jean-luc-melenchon: no personal statement on the AI Act. The LFI programme chapter 'Mettre l'intelligence artificielle au service de l'émancipation collective' (L'Avenir en commun) was found, but its content on EU rules was not visible. LFI MEPs' individual votes on the omnibus were not found (the 9 French votes against on 16 June 2026 are not attributed by party).",
+    "marine-tondelier: no personal statement on the AI Act. Les Écologistes' digital doctrine (early July) and the AI measures in their 2027 programme were not visible in results.",
+    "Date of Bardella's written explanation of vote on the AI omnibus not shown; March 2026 is inferred.",
+    "RN MEPs' votes on the original AI Act (13 March 2024) beyond Bardella's own vote: Le Grand Continent's passage was truncated and HowTheyVote's ID-group figures did not match the official totals; not used.",
+    "Per-MEP or per-party French breakdowns for the 26 March 2026 (569-45-23) and 16 June 2026 (423-57-174) omnibus votes not found.",
+    "No candidate or party statement found on France's national enforcement set-up (designated authorities such as the CNIL and DGCCRF) or on a French AI Act implementing law; Senate amendments to a 2025-2026 EU-law adaptation bill appeared in results but were not examined.",
+    "The shared web-search budget ran out mid-research, so coverage of Horizons and LR MEPs, Ruffin and the party programmes is incomplete; a follow-up search pass could fill these."
+  ]
+}

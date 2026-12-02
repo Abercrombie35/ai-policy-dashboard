@@ -74,6 +74,7 @@ for i, st in enumerate(pos['statements']):
         sys.exit(f'a{i}: no decision')
     if d.get('skip'):
         continue
+    st = {**st, **{k: d[k] for k in ('source', 'confirmedBy', 'language', 'original', 'translationNote') if k in d}}
     cid = st['candidateId']
     counters[cid] = counters.get(cid, 0) + 1
     rid = f'cr-fr-{slug(cid)}-{counters[cid]}'
@@ -89,7 +90,7 @@ for i, st in enumerate(pos['statements']):
         ver['checks'][rid] = {'result': 'not-checked', 'checkedOn': TODAY,
                               'note': f'Only the cited source was found by web search on {TODAY}; this claim has not yet been checked against other reports.', 'sources': []}
         conf, cnote = 'low', 'Only the cited source was found; not yet checked against other reports.'
-    date = st.get('date') if st.get('date') and len(st['date']) in (7, 10) else None
+    date = None if d.get('dateNote') else (st.get('date') if st.get('date') and len(st['date']) in (7, 10) else None)
     stance = d.get('stance', st.get('aiActStance'))
     rec = {
         'id': rid, 'raceId': RACE_ID, 'candidateId': cid, 'kind': d.get('kind') or st.get('kind', 'statement'),
@@ -105,8 +106,8 @@ for i, st in enumerate(pos['statements']):
     if st.get('original') and rec['sourceLanguage'] != 'en':
         rec['original'] = {'language': rec['sourceLanguage'], 'text': st['original'], 'translationNote': st.get('translationNote') or 'Translation by the project.'}
     if not date:
-        rec['dateNote'] = 'Date not reported in the sources found'
-        rec['sortDate'] = '2026-11'
+        rec['dateNote'] = d.get('dateNote') or 'Date not reported in the sources found'
+        rec['sortDate'] = d.get('sortDate') or '2026-11'
     db['records'].append(rec)
     heads['headlines'][rid] = d.get('headline') or st.get('headline') or rec['text'][:70]
     by_id[rid] = rec
