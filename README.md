@@ -137,6 +137,20 @@ Built:
   pilot), Spain's Nov. 29, 2026 general election (result in seats), and Finland's, Italy's and Poland's 2027
   parliamentary elections. Parliamentary races compare parties through their leaders and records; blocs follow each party's
   European Parliament group (AIPD-405).
+- Race-level variables for research question 2 (AIPD-107), on the Policy
+  analysis page and as race-variables.csv: each U.S. race's pre-election
+  rating, open seat or incumbent, result margin, and the state's data center
+  and tech-employment figures, each sourced; built by
+  tools/build_race_variables.py and checked against the results by the validator.
+- Records from races abroad name their source language; French-language records
+  keep the original words with a translation note, shown on hover or keyboard
+  focus (AIPD-402). EU races are also compared on how to implement the EU AI
+  Act (codebook 1.1, AIPD-403).
+- Corrections and replies (AIPD-206): a public GitHub form
+  (.github/ISSUE_TEMPLATE/correction-or-reply.yml), a stated response time and a
+  corrections log (#/corrections) built from every record's version history.
+  The 42 Michigan Senate prototype drafts are superseded by sourced records
+  (src/data/superseded.json; the race file is unchanged; AIPD-104).
 - Methodology page: labels, confidence levels, codebook, neutrality rules,
   corrections process, and privacy statement.
 - Downloadable dataset: full JSON, campaign-records CSV, bills CSV, and the
@@ -145,7 +159,7 @@ Built:
   labeling rules.
 
 Not built yet / needs people:
-- Verification. The prototype Michigan records are unverified drafts. The
+- Verification. The prototype Michigan records were unverified drafts (now superseded, AIPD-104). The
   records added on 2026-11-12 (candidate stances, party lines, bills and
   moratoriums) cite sources but came from web search summaries, so they are
   marked Low confidence and "To verify" until someone checks each one.

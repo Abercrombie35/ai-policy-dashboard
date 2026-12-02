@@ -95,3 +95,4 @@ not listed among the relays.
 | 26 | 17 | to send | Election context notes for Spain, Finland and Italy |
 | 27 | 16 | to send | Party records: Poland |
 | 28 | 15 | to send | Poland: laws and official acts, polls and election context notes |
+| 29 | 9 | to send | France: the candidates and their parties on the EU AI Act (AIPD-403) |

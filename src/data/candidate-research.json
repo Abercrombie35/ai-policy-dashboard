@@ -2818,12 +2818,12 @@
       "candidateId": "jordan-bardella",
       "kind": "statement",
       "labelType": "source-summary",
-      "text": "Called AI \"a major question of national sovereignty\", as reported by AFP.",
+      "text": "Called AI \"already a major issue of national sovereignty\", in a post on X reported by AFP.",
       "source": {
         "title": "Fortuneo (AFP): Guerre de l'IA, souveraineté: la suspension d'Anthropic s'invite dans la présidentielle française",
         "url": "https://bourse.fortuneo.fr/actualites-amp/-guerre-de-l-ia-souverainete-la-suspension-d-anthropic-s-invite-dans-la-presidentielle-francaise-5175598"
       },
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-12-02",
       "confidence": "medium",
       "coding": {
         "regulatoryOrientation": "unclear",
@@ -2847,7 +2847,7 @@
       "categories": [
         "ai-sovereignty"
       ],
-      "version": 5,
+      "version": 6,
       "history": [
         {
           "version": 1,
@@ -2873,10 +2873,21 @@
           "version": 5,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: levelOfGovernment: international -> federal; instruments: funding -> none; issueAreas: innovation-competitiveness -> national-security-china."
+        },
+        {
+          "version": 6,
+          "date": "2026-12-02",
+          "note": "Original French words added (AIPD-402), as shown in search results for Buzzarena: \"La guerre de l'IA a déjà commencé\" : de Bardella à Mélenchon, l'inquiétude monte après le coup de Washington d'interdire Fable 5 on 2026-12-02. English text corrected to match the original: the French says AI is \"already\" (déjà) such an issue, and the words come from his post on X."
         }
       ],
       "dateNote": "Reported by AFP during the 2026 campaign",
-      "sortDate": "2026-10"
+      "sortDate": "2026-10",
+      "sourceLanguage": "fr",
+      "original": {
+        "language": "fr",
+        "text": "Cette décision soudaine vient nous rappeler que l'intelligence artificielle est déjà un sujet de souveraineté nationale majeur",
+        "translationNote": "English quotation marks translate «déjà un sujet de souveraineté nationale majeur»; translation by the project. Wording as quoted from his post on X; the AFP text itself could not be opened."
+      }
     },
     {
       "id": "cr-fr-philippe-1",
@@ -2889,7 +2900,7 @@
         "title": "Philippe campaign: Pour une France plus conquérante (archived Sept. 26, 2026)",
         "url": "https://web.archive.org/web/20260926113413/https://www.edouardphilippe.fr/priorites/pour-une-france-plus-conquerante"
       },
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-12-02",
       "confidence": "high",
       "coding": {
         "regulatoryOrientation": "innovation-first",
@@ -2923,7 +2934,7 @@
         "ai-innovation",
         "ai-workers"
       ],
-      "version": 5,
+      "version": 6,
       "history": [
         {
           "version": 1,
@@ -2949,10 +2960,21 @@
           "version": 5,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: levelOfGovernment: international -> federal;international; issueAreas: innovation-competitiveness;labor;energy-data-centers -> innovation-competitiveness;labor; evidenceType: reported -> direct-quote; categories: dc-permitting;ai-sovereignty;ai-innovation;ai-workers -> ai-sovereignty;ai-innovation;ai-workers; stances: data-centers=accelerate; workers=retraining-led -> workers=retraining-led."
+        },
+        {
+          "version": 6,
+          "date": "2026-12-02",
+          "note": "Original French words added (AIPD-402), as shown in search results for Avec Édouard 2027: Intelligence artificielle — Le programme on 2026-12-02."
         }
       ],
       "dateNote": "In his campaign plan by Sept. 26, 2026 (archived copy)",
-      "sortDate": "2026-09"
+      "sortDate": "2026-09",
+      "sourceLanguage": "fr",
+      "original": {
+        "language": "fr",
+        "text": "bâtir une infrastructure d'IA européenne souveraine … Il propose un « Buy European Tech Act » et des achats technologiques groupés entre États membres, pour faire grandir nos propres entreprises. … Édouard Philippe veut faire passer le nombre d'ingénieurs formés chaque année de 40 000 à 100 000 en cinq ans.",
+        "translationNote": "The English text paraphrases these passages; «Buy European Tech Act» is in English in the French original too. No French wording was found for the quoted \"our\" (doubling 'our' computing capacity in five years). The snippets say only that France should become the European leader in computing power, so the quoted \"our\" and the doubling target are unconfirmed."
+      }
     },
     {
       "id": "cr-fr-philippe-2",
@@ -3012,7 +3034,8 @@
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: specificity: general-rhetoric -> stated-principle."
         }
-      ]
+      ],
+      "sourceLanguage": "en"
     },
     {
       "id": "cr-fr-attal-1",
@@ -3020,12 +3043,12 @@
       "candidateId": "gabriel-attal",
       "kind": "statement",
       "labelType": "source-summary",
-      "text": "Wants France to control the entire AI value chain, treats AI training as a basic skill, and lists AI among his four \"major projects\" alongside schools, wages and borders.",
+      "text": "Wants France to master \"the entire AI chain\", as nuclear deterrence once required mastery of the whole technology chain, adds AI skills to the fundamental knowledge taught in school, and lists AI among his four \"chantiers capitaux\" (key projects) alongside schools, wages and borders.",
       "source": {
         "title": "Attal campaign: Gabriel Attal et l'IA, souveraineté et formation",
         "url": "https://attalpresident.fr/programme/intelligence-artificielle"
       },
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-12-02",
       "confidence": "medium",
       "coding": {
         "regulatoryOrientation": "innovation-first",
@@ -3051,7 +3074,7 @@
         "ai-sovereignty",
         "ai-workers"
       ],
-      "version": 5,
+      "version": 6,
       "history": [
         {
           "version": 1,
@@ -3077,10 +3100,21 @@
           "version": 5,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: levelOfGovernment: international -> federal; evidenceType: reported -> direct-quote."
+        },
+        {
+          "version": 6,
+          "date": "2026-12-02",
+          "note": "Original French words added (AIPD-402), as shown in search results for Attal campaign: Gabriel Attal et l'IA : souveraineté et formation on 2026-12-02. English text corrected to match the original: the French says \"the entire AI chain\", not \"value chain\", and the campaign calls its priorities «chantiers capitaux»."
         }
       ],
       "dateNote": "Campaign programme page (undated; reported Oct. 5, 2026)",
-      "sortDate": "2026-10"
+      "sortDate": "2026-10",
+      "sourceLanguage": "fr",
+      "original": {
+        "language": "fr",
+        "text": "Tout comme la dissuasion nucléaire en son temps a exigé du pays la maîtrise totale de la chaîne technologique, nous devons maîtriser toute la chaîne de l'IA. … Intégrer la maîtrise de l'IA aux savoirs fondamentaux … « chantiers capitaux »",
+        "translationNote": "\"The entire AI chain\" translates «toute la chaîne de l'IA»; «chantiers capitaux» is the campaign's own label (literally \"capital undertakings\"); translation by the project."
+      }
     },
     {
       "id": "cr-fr-retailleau-1",
@@ -3094,7 +3128,7 @@
         "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf"
       },
       "publishedDate": "2026-07",
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-12-02",
       "confidence": "high",
       "coding": {
         "regulatoryOrientation": "innovation-first",
@@ -3124,7 +3158,7 @@
         "ai-sovereignty",
         "ai-workers"
       ],
-      "version": 5,
+      "version": 6,
       "history": [
         {
           "version": 1,
@@ -3150,8 +3184,19 @@
           "version": 5,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: levelOfGovernment: international -> federal; instruments: funding -> funding;procurement; issueAreas: innovation-competitiveness -> innovation-competitiveness;labor; evidenceType: reported -> direct-quote; categories: ai-sovereignty;ai-innovation -> ai-innovation;ai-sovereignty;ai-workers."
+        },
+        {
+          "version": 6,
+          "date": "2026-12-02",
+          "note": "Original French words added (AIPD-402), as shown in search results for Les Républicains: Sur l'IA, nous avons une fenêtre de tir de deux ans (July 7, 2026) on 2026-12-02."
         }
-      ]
+      ],
+      "sourceLanguage": "fr",
+      "original": {
+        "language": "fr",
+        "text": "Pour les Français, je propose un agent IA administratif unique, « Marianne », capable de simplifier toutes leurs démarches. … la moitié serait redéployée sur le terrain, l'autre non remplacée lors des départs à la retraite",
+        "translationNote": "The English text paraphrases this passage. The quoted \"Marianne\" is a proper name that also appears as «Marianne» in French. The interview gives the equivalent of 250,000 posts, half redeployed and half not replaced at retirement, which matches the English 125,000 + 125,000."
+      }
     },
     {
       "id": "cr-fr-melenchon-1",
@@ -3159,13 +3204,13 @@
       "candidateId": "jean-luc-melenchon",
       "kind": "position",
       "labelType": "source-summary",
-      "text": "Backs a moratorium on \"non-sovereign\" data centers built for foreign private companies subject to U.S. law. Asked whether he favours a moratorium and a slowdown of AI, he said yes, with safeguards written into a bill his movement is preparing.",
+      "text": "Backs a moratorium on building data centers for foreign private companies subject to U.S. law. Asked whether he favours a moratorium and a slowdown of AI, he said \"yes, with several safeguards written into the law we are preparing\".",
       "source": {
         "title": "Jean-Luc Mélenchon: Interview with Reporterre (July 22, 2026)",
         "url": "https://melenchon.fr/2026/07/22/une-nouvelle-gauche-daction-a-surgi-elle-est-faite-dinsoumis-et-de-verts-tous-ecologistes-interview-reporterre/"
       },
       "publishedDate": "2026-07-22",
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-12-02",
       "confidence": "high",
       "coding": {
         "regulatoryOrientation": "precautionary",
@@ -3201,7 +3246,7 @@
         "ai-sovereignty",
         "ai-frontier-safety"
       ],
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -3222,8 +3267,19 @@
           "version": 4,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: levelOfGovernment: international -> federal;international; issueAreas: energy-data-centers;national-security-china -> energy-data-centers;national-security-china;safety; evidenceType: reported -> direct-quote; categories: dc-moratorium;dc-security -> dc-moratorium;dc-security;ai-sovereignty;ai-frontier-safety; stances: data-centers=pause -> data-centers=pause; safety-rules=pause-or-public-control."
+        },
+        {
+          "version": 5,
+          "date": "2026-12-02",
+          "note": "Original French words added (AIPD-402), as shown in search results for Jean-Luc Mélenchon: « Une nouvelle gauche d'action a surgi, elle est faite d'insoumis et de verts, tous écologistes » - Interview Reporterre on 2026-12-02. English text corrected to match the original: the quotation marks around \"non-sovereign\" were not his words (the term is from Ruffin's resolution); his answer is now quoted."
         }
-      ]
+      ],
+      "sourceLanguage": "fr",
+      "original": {
+        "language": "fr",
+        "text": "« Oui, avec plusieurs précautions inscrites dans la loi que nous préparons. » … un moratoire sur la construction des centres de données destinés à des entreprises privées étrangères, soumises au droit américain",
+        "translationNote": "English quotation marks translate «Oui, avec plusieurs précautions inscrites dans la loi que nous préparons»; translation by the project."
+      }
     },
     {
       "id": "cr-fr-melenchon-2",
@@ -3231,13 +3287,13 @@
       "candidateId": "jean-luc-melenchon",
       "kind": "position",
       "labelType": "source-summary",
-      "text": "His movement's parliamentary groups (June 1, 2026) proposed \"a large public hub for digital technology and AI\" and described data centers, computing and cloud as infrastructure as strategic as energy, transport and telecoms; his own 2027 programme proposes a public cloud of interconnected public data centers.",
+      "text": "His movement's parliamentary groups (June 1, 2026) proposed \"a large public hub for digital technology and AI\" and called data centers, computing and cloud sovereignty infrastructure \"as important as\" energy, transport and telecoms; his own 2027 programme proposes a public cloud of interconnected public data centers.",
       "source": {
         "title": "La France insoumise: Choose France, Macron transforme la France en colonie numérique des géants de l'IA (June 1, 2026)",
         "url": "https://lafranceinsoumise.fr/2026/06/01/choose-france-macron-transforme-la-france-en-colonie-numerique-des-geants-mondiaux-de-lia/"
       },
       "publishedDate": "2026-06-01",
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-12-02",
       "confidence": "high",
       "coding": {
         "regulatoryOrientation": "precautionary",
@@ -3269,7 +3325,7 @@
         "ai-sovereignty",
         "ai-innovation"
       ],
-      "version": 5,
+      "version": 6,
       "history": [
         {
           "version": 1,
@@ -3295,8 +3351,19 @@
           "version": 5,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: levelOfGovernment: international -> federal; issueAreas: innovation-competitiveness -> energy-data-centers;national-security-china;innovation-competitiveness; evidenceType: reported -> direct-quote; stances: none -> safety-rules=pause-or-public-control."
+        },
+        {
+          "version": 6,
+          "date": "2026-12-02",
+          "note": "Original French words added (AIPD-402), as shown in search results for La France insoumise: Choose France : Macron transforme la France en colonie numérique des géants mondiaux de l'IA (June 1, 2026) on 2026-12-02. English text corrected to match the original: the French says \"aussi importantes que\" (as important as), not \"as strategic as\"."
         }
-      ]
+      ],
+      "sourceLanguage": "fr",
+      "original": {
+        "language": "fr",
+        "text": "grand pôle public du numérique et de l'intelligence artificielle … Les data centers, les capacités de calcul, les infrastructures cloud et les systèmes d'intelligence artificielle sont désormais des infrastructures de souveraineté aussi importantes que l'énergie, les transports ou les télécommunications. … Construire un cloud véritablement public, composé de data centers publics interconnectés",
+        "translationNote": "English quotation marks translate «grand pôle public du numérique et de l'intelligence artificielle» ('pôle' rendered as 'hub', 'intelligence artificielle' shortened to 'AI'); translation by the project. 'As strategic as' paraphrases 'infrastructures de souveraineté aussi importantes que' (sovereignty infrastructure as important as). The French list also includes AI systems."
+      }
     },
     {
       "id": "cr-fr-tondelier-1",
@@ -3304,13 +3371,13 @@
       "candidateId": "marine-tondelier",
       "kind": "position",
       "labelType": "source-summary",
-      "text": "Her party's 2027 programme (Les Écologistes, July 2026) calls for assessing the impact of data centers and for planning their electricity use nationally and by territory, to anticipate conflicts with other uses, drinking water and land.",
+      "text": "Her party's 2027 programme (Les Écologistes, July 2026) calls for planning data centers' potential electricity use nationally and by territory, to anticipate conflicts with other sectors that are electrifying, such as industry and transport; a separate item sets maximum thresholds for building permits with regard to drinking water and land.",
       "source": {
         "title": "Les Écologistes: Pour une prospérité écologique, programme 2027 (July 2026)",
         "url": "https://static1.squarespace.com/static/68b9a0c719c7a969b63b8a1a/t/6a967e020e8d32388db78eec/1788247554101/Programme%2B2027.pdf"
       },
       "publishedDate": "2026-07",
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-12-02",
       "confidence": "high",
       "coding": {
         "regulatoryOrientation": "precautionary",
@@ -3341,7 +3408,7 @@
         "dc-water-environment",
         "dc-transparency"
       ],
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -3362,8 +3429,19 @@
           "version": 4,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: levelOfGovernment: international -> federal;state; instruments: disclosure -> audits; evidenceType: reported -> direct-quote."
+        },
+        {
+          "version": 5,
+          "date": "2026-12-02",
+          "note": "Original French words added (AIPD-402), as shown in search results for Les Écologistes: Pour une prospérité écologique, le nouveau programme des Écologistes (juillet 2026), copy on lesecologistes.fr on 2026-12-02. English text corrected to match the original: in the French, the conflicts of use are with other sectors being electrified (industry, transport); drinking water and land come in a separate item on permit thresholds, and no French wording for \"assessing the impact\" was found."
         }
-      ]
+      ],
+      "sourceLanguage": "fr",
+      "original": {
+        "language": "fr",
+        "text": "Planifier leur consommation électrique potentielle au niveau national et par territoire afin d'anticiper sur les conflits d'usages avec les autres secteurs en cours d'électrification (industrie, transport…).",
+        "translationNote": "The English paraphrases «Planifier leur consommation électrique potentielle au niveau national et par territoire afin d'anticiper sur les conflits d'usages avec les autres secteurs en cours d'électrification»; the item on drinking water and land was seen only in paraphrase; translation by the project."
+      }
     },
     {
       "id": "cr-fr-tondelier-2",
@@ -3377,7 +3455,7 @@
         "url": "https://lesecologistes.fr/document/3NmF2env1NMUuFuPynpd5t/livretnumerique.pdf"
       },
       "publishedDate": "2026-07",
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-12-02",
       "confidence": "high",
       "coding": {
         "regulatoryOrientation": "precautionary",
@@ -3401,7 +3479,7 @@
       "categories": [
         "ai-frontier-safety"
       ],
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -3422,8 +3500,19 @@
           "version": 4,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: levelOfGovernment: international -> federal; issueAreas: innovation-competitiveness -> safety; evidenceType: reported -> direct-quote; categories: ai-sovereignty -> ai-frontier-safety."
+        },
+        {
+          "version": 5,
+          "date": "2026-12-02",
+          "note": "Original French words added (AIPD-402), as shown in search results for Les Écologistes: Technodiversités, reprendre la main sur le numérique, carnet de doctrine (July 2026) on 2026-12-02."
         }
-      ]
+      ],
+      "sourceLanguage": "fr",
+      "original": {
+        "language": "fr",
+        "text": "Appliquée à l'intelligence artificielle, cette exigence conduit à préférer des modèles plus petits, spécialisés et ouverts à l'inspection, plutôt qu'une poignée de systèmes géants et opaques.",
+        "translationNote": "English quotation marks translate «des modèles plus petits, spécialisés et ouverts à l'inspection»; translation by the project, and it is faithful. 'Favors' renders 'conduit à préférer' (leads to preferring), and 'a handful of giant, opaque systems' renders 'une poignée de systèmes géants et opaques'. Meaning matches."
+      }
     },
     {
       "id": "cr-fr-ruffin-1",
@@ -3437,7 +3526,7 @@
         "url": "https://www.assemblee-nationale.fr/dyn/opendata/PNREANR5L17B3293.pdf"
       },
       "publishedDate": "2026-10-13",
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-12-02",
       "confidence": "high",
       "coding": {
         "regulatoryOrientation": "precautionary",
@@ -3470,7 +3559,7 @@
         "dc-tax-incentives",
         "dc-security"
       ],
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -3491,8 +3580,19 @@
           "version": 4,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: levelOfGovernment: international -> federal; instruments: bans -> bans;funding; issueAreas: energy-data-centers -> energy-data-centers;national-security-china; specificity: concrete-proposal -> legislative-action; evidenceType: reported -> bill; categories: dc-moratorium;dc-tax-incentives -> dc-moratorium;dc-tax-incentives;dc-security."
+        },
+        {
+          "version": 5,
+          "date": "2026-12-02",
+          "note": "Original French words added (AIPD-402), as shown in search results for Assemblée nationale: Proposition de résolution n° 3293 (l17b3293) on 2026-12-02."
         }
-      ]
+      ],
+      "sourceLanguage": "fr",
+      "original": {
+        "language": "fr",
+        "text": "appelant à un moratoire sur les projets de centres de données non souverains … Pour faire le tri entre ceux qui renforcent notre souveraineté et ceux qui renforcent notre dépendance.",
+        "translationNote": "English quotation marks around \"non-sovereign\" translate «non souverains» in «centres de données non souverains»; translation by the project, and the meaning matches."
+      }
     },
     {
       "id": "cr-fl-gov-donalds-1",
@@ -6484,7 +6584,8 @@
           "date": "2026-12-01",
           "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Demócrata). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person. Source in Spanish; quotations are given in the original with an English translation."
         }
-      ]
+      ],
+      "sourceLanguage": "es"
     },
     {
       "id": "cr-es-gen-sanchez-2",
@@ -6529,7 +6630,8 @@
           "date": "2026-12-01",
           "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Demócrata). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person. Source in Spanish; quotations are given in the original with an English translation."
         }
-      ]
+      ],
+      "sourceLanguage": "es"
     },
     {
       "id": "cr-es-gen-sanchez-3",
@@ -6575,7 +6677,8 @@
           "date": "2026-12-01",
           "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (DatacenterDynamics, The Olive Press). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
         }
-      ]
+      ],
+      "sourceLanguage": "en"
     },
     {
       "id": "cr-es-gen-sanchez-4",
@@ -6618,7 +6721,8 @@
           "date": "2026-12-01",
           "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Ara, La República). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person. Source in Spanish; quotations are given in the original with an English translation."
         }
-      ]
+      ],
+      "sourceLanguage": "es"
     },
     {
       "id": "cr-es-gen-sanchez-5",
@@ -6664,7 +6768,8 @@
           "date": "2026-12-01",
           "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Demócrata). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person. Source in Spanish; quotations are given in the original with an English translation."
         }
-      ]
+      ],
+      "sourceLanguage": "es"
     },
     {
       "id": "cr-es-gen-sanchez-6",
@@ -6704,7 +6809,8 @@
           "date": "2026-12-01",
           "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Demócrata). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person. Source in Spanish; quotations are given in the original with an English translation."
         }
-      ]
+      ],
+      "sourceLanguage": "es"
     },
     {
       "id": "cr-es-gen-feijoo-1",
@@ -6751,7 +6857,8 @@
           "date": "2026-12-01",
           "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (iAgua, Energía Estratégica). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person. Source in Spanish; quotations are given in the original with an English translation."
         }
-      ]
+      ],
+      "sourceLanguage": "es"
     },
     {
       "id": "cr-es-gen-feijoo-2",
@@ -6799,7 +6906,8 @@
           "date": "2026-12-01",
           "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Only the cited source was found; not yet checked against other reports. Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
         }
-      ]
+      ],
+      "sourceLanguage": "en"
     },
     {
       "id": "cr-es-gen-feijoo-3",
@@ -6848,7 +6956,8 @@
           "date": "2026-12-01",
           "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Demócrata). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person. Source in Spanish; quotations are given in the original with an English translation."
         }
-      ]
+      ],
+      "sourceLanguage": "es"
     },
     {
       "id": "cr-es-gen-feijoo-4",
@@ -6888,7 +6997,8 @@
           "date": "2026-12-01",
           "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (RTVC, Diari de Tarragona). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
         }
-      ]
+      ],
+      "sourceLanguage": "en"
     },
     {
       "id": "cr-es-gen-abascal-1",
@@ -6928,7 +7038,8 @@
           "date": "2026-12-01",
           "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Only the cited source was found; not yet checked against other reports. Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
         }
-      ]
+      ],
+      "sourceLanguage": "en"
     },
     {
       "id": "cr-es-gen-colau-1",
@@ -6972,7 +7083,8 @@
           "date": "2026-12-01",
           "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Only the cited source was found; not yet checked against other reports. Coding, stance and categories were assigned by an AI model and have not been reviewed by a person. Source in Spanish; quotations are given in the original with an English translation."
         }
-      ]
+      ],
+      "sourceLanguage": "es"
     },
     {
       "id": "cr-es-gen-colau-2",
@@ -7017,7 +7129,8 @@
           "date": "2026-12-01",
           "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Only the cited source was found; not yet checked against other reports. Coding, stance and categories were assigned by an AI model and have not been reviewed by a person. Source in Spanish; quotations are given in the original with an English translation."
         }
-      ]
+      ],
+      "sourceLanguage": "es"
     },
     {
       "id": "cr-es-gen-colau-3",
@@ -7063,7 +7176,8 @@
           "date": "2026-12-01",
           "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Demócrata). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person. Source in Spanish; quotations are given in the original with an English translation."
         }
-      ]
+      ],
+      "sourceLanguage": "es"
     },
     {
       "id": "cr-es-gen-colau-4",
@@ -7108,7 +7222,8 @@
           "date": "2026-12-01",
           "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Vozpópuli). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
         }
-      ]
+      ],
+      "sourceLanguage": "en"
     },
     {
       "id": "cr-es-gen-colau-5",
@@ -7155,7 +7270,8 @@
           "date": "2026-12-01",
           "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Only the cited source was found; not yet checked against other reports. Coding, stance and categories were assigned by an AI model and have not been reviewed by a person. Source in Spanish; quotations are given in the original with an English translation."
         }
-      ]
+      ],
+      "sourceLanguage": "es"
     },
     {
       "id": "cr-it-gen-meloni-1",
@@ -7198,7 +7314,8 @@
           "date": "2026-12-01",
           "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (AGI, Il Foglio). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
         }
-      ]
+      ],
+      "sourceLanguage": "en"
     },
     {
       "id": "cr-it-gen-meloni-2",
@@ -7250,7 +7367,8 @@
           "date": "2026-12-01",
           "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Forbes Italia, Reuters (via AOL)). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
         }
-      ]
+      ],
+      "sourceLanguage": "it"
     },
     {
       "id": "cr-it-gen-meloni-3",
@@ -7295,7 +7413,8 @@
           "date": "2026-12-01",
           "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Agenda Digitale, Greenberg Traurig). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
         }
-      ]
+      ],
+      "sourceLanguage": "it"
     },
     {
       "id": "cr-it-gen-schlein-1",
@@ -7339,7 +7458,8 @@
           "date": "2026-12-01",
           "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (AGI, laRegione). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
         }
-      ]
+      ],
+      "sourceLanguage": "it"
     },
     {
       "id": "cr-it-gen-schlein-2",
@@ -7384,7 +7504,8 @@
           "date": "2026-12-01",
           "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Il Foglio). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
         }
-      ]
+      ],
+      "sourceLanguage": "it"
     },
     {
       "id": "cr-it-gen-schlein-3",
@@ -7430,7 +7551,8 @@
           "date": "2026-12-01",
           "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Corriere Comunicazioni, Pagella Politica). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
         }
-      ]
+      ],
+      "sourceLanguage": "it"
     },
     {
       "id": "cr-it-gen-conte-1",
@@ -7474,7 +7596,8 @@
           "date": "2026-12-01",
           "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Camera dei deputati, Pagella Politica). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
         }
-      ]
+      ],
+      "sourceLanguage": "it"
     },
     {
       "id": "cr-it-gen-conte-2",
@@ -7514,7 +7637,8 @@
           "date": "2026-12-01",
           "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Only the cited source was found; not yet checked against other reports. Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
         }
-      ]
+      ],
+      "sourceLanguage": "it"
     },
     {
       "id": "cr-it-gen-tajani-1",
@@ -7557,7 +7681,8 @@
           "date": "2026-12-01",
           "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Euronews, Ministero degli Esteri). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
         }
-      ]
+      ],
+      "sourceLanguage": "it"
     },
     {
       "id": "cr-it-gen-tajani-2",
@@ -7597,7 +7722,8 @@
           "date": "2026-12-01",
           "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Open, Agenzia Nova). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
         }
-      ]
+      ],
+      "sourceLanguage": "it"
     },
     {
       "id": "cr-it-gen-salvini-1",
@@ -7640,7 +7766,8 @@
           "date": "2026-12-01",
           "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Sky TG24, AGI, Open). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
         }
-      ]
+      ],
+      "sourceLanguage": "it"
     },
     {
       "id": "cr-it-gen-salvini-2",
@@ -7684,7 +7811,8 @@
           "date": "2026-12-01",
           "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Only the cited source was found; not yet checked against other reports. Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
         }
-      ]
+      ],
+      "sourceLanguage": "it"
     },
     {
       "id": "cr-it-gen-salvini-3",
@@ -7729,7 +7857,8 @@
           "date": "2026-12-01",
           "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Il Sole 24 Ore (English), Pagella Politica). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
         }
-      ]
+      ],
+      "sourceLanguage": "it"
     },
     {
       "id": "cr-it-gen-calenda-1",
@@ -7775,7 +7904,8 @@
           "date": "2026-12-01",
           "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Corriere Comunicazioni, Pagella Politica). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
         }
-      ]
+      ],
+      "sourceLanguage": "it"
     },
     {
       "id": "cr-fi-gen-orpo-1",
@@ -7815,7 +7945,8 @@
           "date": "2026-12-01",
           "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (City of Turku). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
         }
-      ]
+      ],
+      "sourceLanguage": "en"
     },
     {
       "id": "cr-fi-gen-orpo-2",
@@ -7857,7 +7988,8 @@
           "date": "2026-12-01",
           "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Verkkouutiset, STT Info (Kokoomuksen eduskuntaryhmä)). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
         }
-      ]
+      ],
+      "sourceLanguage": "fi"
     },
     {
       "id": "cr-fi-gen-orpo-3",
@@ -7900,7 +8032,8 @@
           "date": "2026-12-01",
           "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Suomen Yrittäjät, Verkkouutiset). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
         }
-      ]
+      ],
+      "sourceLanguage": "fi"
     },
     {
       "id": "cr-fi-gen-lindtman-1",
@@ -7940,7 +8073,8 @@
           "date": "2026-12-01",
           "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Only the cited source was found; not yet checked against other reports. Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
         }
-      ]
+      ],
+      "sourceLanguage": "fi"
     },
     {
       "id": "cr-fi-gen-lindtman-2",
@@ -7986,7 +8120,8 @@
           "date": "2026-12-01",
           "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Yle). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
         }
-      ]
+      ],
+      "sourceLanguage": "fi"
     },
     {
       "id": "cr-fi-gen-lindtman-3",
@@ -8029,7 +8164,8 @@
           "date": "2026-12-01",
           "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Capacity Global). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
         }
-      ]
+      ],
+      "sourceLanguage": "fi"
     },
     {
       "id": "cr-fi-gen-purra-1",
@@ -8074,7 +8210,8 @@
           "date": "2026-12-01",
           "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Bloomberg Law, Kaleva). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
         }
-      ]
+      ],
+      "sourceLanguage": "fi"
     },
     {
       "id": "cr-fi-gen-purra-2",
@@ -8118,7 +8255,8 @@
           "date": "2026-12-01",
           "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Only the cited source was found; not yet checked against other reports. Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
         }
-      ]
+      ],
+      "sourceLanguage": "fi"
     },
     {
       "id": "cr-fi-gen-purra-3",
@@ -8160,7 +8298,8 @@
           "date": "2026-12-01",
           "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Only the cited source was found; not yet checked against other reports. Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
         }
-      ]
+      ],
+      "sourceLanguage": "en"
     },
     {
       "id": "cr-fi-gen-kaikkonen-1",
@@ -8206,7 +8345,8 @@
           "date": "2026-12-01",
           "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Capacity Global, Reuters via KFGO). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
         }
-      ]
+      ],
+      "sourceLanguage": "en"
     },
     {
       "id": "cr-fi-gen-kaikkonen-2",
@@ -8252,7 +8392,8 @@
           "date": "2026-12-01",
           "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Only the cited source was found; not yet checked against other reports. Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
         }
-      ]
+      ],
+      "sourceLanguage": "fi"
     },
     {
       "id": "cr-fi-gen-kaikkonen-3",
@@ -8292,7 +8433,8 @@
           "date": "2026-12-01",
           "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Keskusta). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
         }
-      ]
+      ],
+      "sourceLanguage": "fi"
     },
     {
       "id": "cr-fi-gen-virta-1",
@@ -8339,7 +8481,8 @@
           "date": "2026-12-01",
           "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Only the cited source was found; not yet checked against other reports. Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
         }
-      ]
+      ],
+      "sourceLanguage": "fi"
     },
     {
       "id": "cr-fi-gen-virta-2",
@@ -8387,7 +8530,8 @@
           "date": "2026-12-01",
           "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (STT Info (Vihreät)). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
         }
-      ]
+      ],
+      "sourceLanguage": "fi"
     },
     {
       "id": "cr-fi-gen-virta-3",
@@ -8437,7 +8581,8 @@
           "date": "2026-12-01",
           "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Only the cited source was found; not yet checked against other reports. Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
         }
-      ]
+      ],
+      "sourceLanguage": "fi"
     },
     {
       "id": "cr-fi-gen-koskela-1",
@@ -8480,7 +8625,8 @@
           "date": "2026-12-01",
           "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Verkkouutiset). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
         }
-      ]
+      ],
+      "sourceLanguage": "fi"
     },
     {
       "id": "cr-fi-gen-adlercreutz-1",
@@ -8524,7 +8670,8 @@
           "date": "2026-12-01",
           "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Opetushallitus). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
         }
-      ]
+      ],
+      "sourceLanguage": "fi"
     },
     {
       "id": "cr-fi-gen-adlercreutz-2",
@@ -8565,7 +8712,8 @@
           "date": "2026-12-01",
           "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Only the cited source was found; not yet checked against other reports. Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
         }
-      ]
+      ],
+      "sourceLanguage": "en"
     },
     {
       "id": "cr-pl-gen-tusk-1",
@@ -8609,7 +8757,8 @@
           "date": "2026-12-02",
           "note": "Summarized from web search results citing this source on 2026-12-02; the page itself could not be opened from the build environment. Checked 2026-12-02 against other published reports: confirmed (XYZ.pl). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person. Source in Polish; quotations are given in the original with an English translation."
         }
-      ]
+      ],
+      "sourceLanguage": "pl"
     },
     {
       "id": "cr-pl-gen-tusk-2",
@@ -8654,7 +8803,8 @@
           "date": "2026-12-02",
           "note": "Summarized from web search results citing this source on 2026-12-02; the page itself could not be opened from the build environment. Checked 2026-12-02 against other published reports: confirmed (Polskie Radio, WBJ). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person. Source in Polish; quotations are given in the original with an English translation."
         }
-      ]
+      ],
+      "sourceLanguage": "pl"
     },
     {
       "id": "cr-pl-gen-tusk-3",
@@ -8695,7 +8845,8 @@
           "date": "2026-12-02",
           "note": "Summarized from web search results citing this source on 2026-12-02; the page itself could not be opened from the build environment. Checked 2026-12-02 against other published reports: confirmed (PAP, Bankier). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person. Source in Polish; quotations are given in the original with an English translation."
         }
-      ]
+      ],
+      "sourceLanguage": "pl"
     },
     {
       "id": "cr-pl-gen-kaczynski-1",
@@ -8735,7 +8886,8 @@
           "date": "2026-12-02",
           "note": "Summarized from web search results citing this source on 2026-12-02; the page itself could not be opened from the build environment. Checked 2026-12-02 against other published reports: confirmed (Sejm). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person. Source in Polish; quotations are given in the original with an English translation."
         }
-      ]
+      ],
+      "sourceLanguage": "pl"
     },
     {
       "id": "cr-pl-gen-kaczynski-2",
@@ -8777,7 +8929,8 @@
           "date": "2026-12-02",
           "note": "Summarized from web search results citing this source on 2026-12-02; the page itself could not be opened from the build environment. Checked 2026-12-02 against other published reports: confirmed (Interia, Bezprawnik). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person. Source in Polish; quotations are given in the original with an English translation."
         }
-      ]
+      ],
+      "sourceLanguage": "pl"
     },
     {
       "id": "cr-pl-gen-mentzen-1",
@@ -8810,14 +8963,23 @@
       "categories": [
         "ai-comprehensive"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-12-02",
           "note": "Summarized from web search results citing this source on 2026-12-02; the page itself could not be opened from the build environment. Checked 2026-12-02 against other published reports: confirmed (Sejm). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person. Source in Polish; quotations are given in the original with an English translation."
+        },
+        {
+          "version": 2,
+          "date": "2026-12-02",
+          "note": "Stance on EU AI Act implementation coded under codebook 1.1 (AIPD-403): implement-as-adopted. The record says Konfederacja called the implementing law needed while amending it. Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
         }
-      ]
+      ],
+      "sourceLanguage": "pl",
+      "stances": {
+        "eu-ai-act": "implement-as-adopted"
+      }
     },
     {
       "id": "cr-pl-gen-mentzen-2",
@@ -8859,7 +9021,8 @@
           "date": "2026-12-02",
           "note": "Summarized from web search results citing this source on 2026-12-02; the page itself could not be opened from the build environment. Checked 2026-12-02 against other published reports: confirmed (Bankier, Eska). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person. Source in Polish; quotations are given in the original with an English translation."
         }
-      ]
+      ],
+      "sourceLanguage": "pl"
     },
     {
       "id": "cr-pl-gen-mentzen-3",
@@ -8899,7 +9062,8 @@
           "date": "2026-12-02",
           "note": "Summarized from web search results citing this source on 2026-12-02; the page itself could not be opened from the build environment. Only the cited source was found; not yet checked against other reports. Coding, stance and categories were assigned by an AI model and have not been reviewed by a person. Source in Polish; quotations are given in the original with an English translation."
         }
-      ]
+      ],
+      "sourceLanguage": "pl"
     },
     {
       "id": "cr-pl-gen-braun-1",
@@ -8933,14 +9097,23 @@
       "categories": [
         "ai-comprehensive"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-12-02",
           "note": "Summarized from web search results citing this source on 2026-12-02; the page itself could not be opened from the build environment. Only the cited source was found; not yet checked against other reports. Coding, stance and categories were assigned by an AI model and have not been reviewed by a person. Source in Polish; quotations are given in the original with an English translation."
+        },
+        {
+          "version": 2,
+          "date": "2026-12-02",
+          "note": "Stance on EU AI Act implementation coded under codebook 1.1 (AIPD-403): reject. The record says KKP opposes adopting the bill implementing the AI Act in Poland. Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
         }
-      ]
+      ],
+      "sourceLanguage": "pl",
+      "stances": {
+        "eu-ai-act": "reject"
+      }
     },
     {
       "id": "cr-pl-gen-czarzasty-1",
@@ -8983,7 +9156,8 @@
           "date": "2026-12-02",
           "note": "Summarized from web search results citing this source on 2026-12-02; the page itself could not be opened from the build environment. Only the cited source was found; not yet checked against other reports. Coding, stance and categories were assigned by an AI model and have not been reviewed by a person. Source in Polish; quotations are given in the original with an English translation."
         }
-      ]
+      ],
+      "sourceLanguage": "pl"
     },
     {
       "id": "cr-pl-gen-czarzasty-2",
@@ -9031,7 +9205,8 @@
           "date": "2026-12-02",
           "note": "Summarized from web search results citing this source on 2026-12-02; the page itself could not be opened from the build environment. Checked 2026-12-02 against other published reports: confirmed (TVN24, Notes from Poland). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person. Source in Polish; quotations are given in the original with an English translation."
         }
-      ]
+      ],
+      "sourceLanguage": "pl"
     },
     {
       "id": "cr-pl-gen-czarzasty-3",
@@ -9079,7 +9254,8 @@
           "date": "2026-12-02",
           "note": "Summarized from web search results citing this source on 2026-12-02; the page itself could not be opened from the build environment. Only the cited source was found; not yet checked against other reports. Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
         }
-      ]
+      ],
+      "sourceLanguage": "en"
     },
     {
       "id": "cr-pl-gen-kamysz-1",
@@ -9122,7 +9298,8 @@
           "date": "2026-12-02",
           "note": "Summarized from web search results citing this source on 2026-12-02; the page itself could not be opened from the build environment. Checked 2026-12-02 against other published reports: confirmed (Polskie Radio, Bloomberg). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person. Source in Polish; quotations are given in the original with an English translation."
         }
-      ]
+      ],
+      "sourceLanguage": "pl"
     },
     {
       "id": "cr-pl-gen-kamysz-2",
@@ -9164,7 +9341,8 @@
           "date": "2026-12-02",
           "note": "Summarized from web search results citing this source on 2026-12-02; the page itself could not be opened from the build environment. Checked 2026-12-02 against other published reports: confirmed (Bankier, ITwiz). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person. Source in Polish; quotations are given in the original with an English translation."
         }
-      ]
+      ],
+      "sourceLanguage": "pl"
     },
     {
       "id": "cr-pl-gen-zandberg-1",
@@ -9207,7 +9385,8 @@
           "date": "2026-12-02",
           "note": "Summarized from web search results citing this source on 2026-12-02; the page itself could not be opened from the build environment. Checked 2026-12-02 against other published reports: confirmed (Super Express). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person. Source in Polish; quotations are given in the original with an English translation."
         }
-      ]
+      ],
+      "sourceLanguage": "pl"
     },
     {
       "id": "cr-pl-gen-zandberg-2",
@@ -9249,7 +9428,443 @@
           "date": "2026-12-02",
           "note": "Summarized from web search results citing this source on 2026-12-02; the page itself could not be opened from the build environment. Checked 2026-12-02 against other published reports: confirmed (Cryps.pl). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person. Source in Polish; quotations are given in the original with an English translation."
         }
-      ]
+      ],
+      "sourceLanguage": "pl"
+    },
+    {
+      "id": "cr-fr-lepen-1",
+      "raceId": "fr-president-2027",
+      "candidateId": "marine-le-pen",
+      "kind": "action",
+      "labelType": "source-summary",
+      "text": "Patriots for Europe, the European Parliament group in which RN MEPs sit, tabled a procedural motion to reject the provisional agreement on the Digital Omnibus on AI; it was defeated by 468 votes to 135 with 51 abstentions. In the final vote, which adopted the omnibus by 423 to 57 with 174 abstentions, HowTheyVote lists the group at 20 for, 6 against and 51 abstentions.",
+      "source": {
+        "title": "Agence Europe: European Parliament gives final green light to simplification of EU rules on artificial intelligence (June 2026)",
+        "url": "https://agenceurope.eu/en/bulletin/article/13889/23/european-parliament-gives-final-green-light-to-simplification-of-eu-rules-on-artificial-intelligence"
+      },
+      "publishedDate": "2026-06-16",
+      "lastVerified": "2026-12-02",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "unclear",
+        "levelOfGovernment": [
+          "international"
+        ],
+        "instruments": [],
+        "issueAreas": [
+          "safety"
+        ],
+        "specificity": "legislative-action",
+        "evidenceType": "voting-record",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "categories": [
+        "ai-comprehensive"
+      ],
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-02",
+          "note": "Summarized from web search results citing this source on 2026-12-02; the page itself could not be opened from the build environment. Checked 2026-12-02 against other published reports: confirmed (HowTheyVote.eu, Electronlibre). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person. Added for the EU AI Act question (AIPD-403, codebook 1.1)."
+        }
+      ],
+      "sourceLanguage": "en"
+    },
+    {
+      "id": "cr-fr-bardella-2",
+      "raceId": "fr-president-2027",
+      "candidateId": "jordan-bardella",
+      "kind": "action",
+      "labelType": "source-summary",
+      "text": "In a written explanation of vote as an MEP, Bardella said the Digital Omnibus revision of the AI Act went in a broadly welcome direction for businesses, lightening obligations and easing compliance deadlines, and welcomed the explicit ban on generating non-consensual nude images after the Grok scandal. He objected that the Commission's AI Office was taking supervisory powers it had not obtained when the Act was first agreed, but voted in favour.",
+      "source": {
+        "title": "European Parliament: Jordan Bardella, Explications de vote écrites (MEP page)",
+        "url": "https://www.europarl.europa.eu/meps/fr/131580/JORDAN_BARDELLA/other-activities/written-explanations"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-02",
+      "confidence": "low",
+      "coding": {
+        "regulatoryOrientation": "balanced",
+        "levelOfGovernment": [
+          "international"
+        ],
+        "instruments": [
+          "bans"
+        ],
+        "issueAreas": [
+          "safety",
+          "deepfakes-elections",
+          "innovation-competitiveness"
+        ],
+        "specificity": "legislative-action",
+        "evidenceType": "direct-quote",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "stances": {
+        "eu-ai-act": "delay-or-simplify",
+        "harmful-content": "supports-rules"
+      },
+      "categories": [
+        "ai-comprehensive",
+        "ai-deepfakes"
+      ],
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-02",
+          "note": "Summarized from web search results citing this source on 2026-12-02; the page itself could not be opened from the build environment. Only the cited source was found; not yet checked against other reports. Coding, stance and categories were assigned by an AI model and have not been reviewed by a person. Added for the EU AI Act question (AIPD-403, codebook 1.1)."
+        }
+      ],
+      "sourceLanguage": "fr",
+      "original": {
+        "language": "fr",
+        "text": "Ce texte révise le règlement sur l'intelligence artificielle dans un sens globalement bienvenu […] la Commission s'arroge des compétences qu'elle n'avait pas obtenues lors de l'adoption initiale du règlement en 2023.",
+        "translationNote": "Roughly: 'This text revises the AI regulation in a broadly welcome direction […] the Commission is claiming powers it had not obtained when the regulation was first adopted in 2023.'"
+      },
+      "dateNote": "2026 (the date of the explanation was not shown; it refers to the Grok scandal of January 2026)",
+      "sortDate": "2026-03"
+    },
+    {
+      "id": "cr-fr-bardella-3",
+      "raceId": "fr-president-2027",
+      "candidateId": "jordan-bardella",
+      "kind": "action",
+      "labelType": "source-summary",
+      "text": "Euronews reported that when the European Parliament adopted the AI Act in March 2024 by 523 votes to 46 with 49 abstentions, Bardella, then an MEP, \"was among those voting in favour\".",
+      "source": {
+        "title": "Euronews: How has Jordan Bardella voted in the European Parliament? (2024-08-26)",
+        "url": "https://www.euronews.com/my-europe/2024/08/26/how-has-jordan-bardella-voted-in-the-european-parliament"
+      },
+      "publishedDate": "2024-03-13",
+      "lastVerified": "2026-12-02",
+      "confidence": "low",
+      "coding": {
+        "regulatoryOrientation": "precautionary",
+        "levelOfGovernment": [
+          "international"
+        ],
+        "instruments": [
+          "audits",
+          "liability"
+        ],
+        "issueAreas": [
+          "safety"
+        ],
+        "specificity": "legislative-action",
+        "evidenceType": "voting-record",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "stances": {
+        "eu-ai-act": "implement-as-adopted"
+      },
+      "categories": [
+        "ai-comprehensive"
+      ],
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-02",
+          "note": "Summarized from web search results citing this source on 2026-12-02; the page itself could not be opened from the build environment. Only the cited source was found; not yet checked against other reports. Coding, stance and categories were assigned by an AI model and have not been reviewed by a person. Added for the EU AI Act question (AIPD-403, codebook 1.1)."
+        }
+      ],
+      "sourceLanguage": "en"
+    },
+    {
+      "id": "cr-fr-philippe-3",
+      "raceId": "fr-president-2027",
+      "candidateId": "edouard-philippe",
+      "kind": "statement",
+      "labelType": "source-summary",
+      "text": "In a question to the government on French and European AI, Horizons MP Xavier Albertini said that between no regulation at all and disorderly, ill-considered regulation, Europe can find a third way of smart AI regulation. The question did not refer to the AI Act or the Digital Omnibus by name.",
+      "source": {
+        "title": "Assemblée nationale: Question au Gouvernement n° 1669 (Xavier Albertini), Intelligence artificielle française et européenne (JO, 17 June 2026)",
+        "url": "https://questions.assemblee-nationale.fr/q17/17-1669QG.htm"
+      },
+      "publishedDate": "2026-06",
+      "lastVerified": "2026-12-02",
+      "confidence": "low",
+      "coding": {
+        "regulatoryOrientation": "balanced",
+        "levelOfGovernment": [
+          "international"
+        ],
+        "instruments": [],
+        "issueAreas": [
+          "safety",
+          "innovation-competitiveness"
+        ],
+        "specificity": "stated-principle",
+        "evidenceType": "direct-quote",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "categories": [
+        "ai-comprehensive"
+      ],
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-02",
+          "note": "Summarized from web search results citing this source on 2026-12-02; the page itself could not be opened from the build environment. Only the cited source was found; not yet checked against other reports. Coding, stance and categories were assigned by an AI model and have not been reviewed by a person. Added for the EU AI Act question (AIPD-403, codebook 1.1)."
+        }
+      ],
+      "sourceLanguage": "fr",
+      "original": {
+        "language": "fr",
+        "text": "entre pas de régulation du tout – le Far West – et une régulation désordonnée et irréfléchie, l'Europe est capable de trouver une troisième voie, celle d'une régulation intelligente de l'intelligence artificielle.",
+        "translationNote": "Roughly: 'between no regulation at all (the Wild West) and disorderly, ill-considered regulation, Europe is able to find a third way, that of smart regulation of artificial intelligence.'"
+      }
+    },
+    {
+      "id": "cr-fr-melenchon-3",
+      "raceId": "fr-president-2027",
+      "candidateId": "jean-luc-melenchon",
+      "kind": "action",
+      "labelType": "source-summary",
+      "text": "La France insoumise deputies led by René Pilato filed bill no. 3149 on ethical and secure AI, which, according to ActuIA, would require prior market authorisation for general-purpose AI models and certain high-risk systems, overseen by a new national AI authority (ANIA), with fines of up to 7% of worldwide annual turnover. ActuIA reported no Assembly vote on it as of 25 September 2026.",
+      "source": {
+        "title": "ActuIA: French MPs propose prior authorisation for AI models and 7% fines (Sept. 2026)",
+        "url": "https://www.actuia.com/en/news/french-mps-propose-prior-authorisation-for-ai-models-and-7-fines/"
+      },
+      "publishedDate": "2026-09-15",
+      "lastVerified": "2026-12-02",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "precautionary",
+        "levelOfGovernment": [
+          "federal",
+          "international"
+        ],
+        "instruments": [
+          "licensing",
+          "liability"
+        ],
+        "issueAreas": [
+          "safety"
+        ],
+        "specificity": "legislative-action",
+        "evidenceType": "bill",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "stances": {
+        "eu-ai-act": "strengthen",
+        "safety-rules": "broad-binding"
+      },
+      "categories": [
+        "ai-frontier-safety",
+        "ai-comprehensive"
+      ],
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-02",
+          "note": "Summarized from web search results citing this source on 2026-12-02; the page itself could not be opened from the build environment. Checked 2026-12-02 against other published reports: confirmed (Assemblée nationale, Studeria). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person. Added for the EU AI Act question (AIPD-403, codebook 1.1)."
+        }
+      ],
+      "sourceLanguage": "en"
+    },
+    {
+      "id": "cr-fr-tondelier-3",
+      "raceId": "fr-president-2027",
+      "candidateId": "marine-tondelier",
+      "kind": "statement",
+      "labelType": "source-summary",
+      "text": "Les Écologistes MEP David Cormand (Greens/EFA) abstained in the European Parliament's final vote on the Digital Omnibus on AI and called the adopted text a terrible step backwards, citing the extension of lighter rules to companies with 250 to 750 employees.",
+      "source": {
+        "title": "La Libre: Strasbourg vote pour mettre fin aux deep fakes sexuels mais assouplit sa régulation sur l'IA : \"C'est un terrible recul\" (2026-06-16)",
+        "url": "https://www.lalibre.be/economie/entreprises-startup/2026/06/16/strasbourg-vote-pour-mettre-fin-aux-deep-fakes-sexuels-QVAHYORDQBGSDNK73SSNUUDRDY/"
+      },
+      "publishedDate": "2026-06-16",
+      "lastVerified": "2026-12-02",
+      "confidence": "low",
+      "coding": {
+        "regulatoryOrientation": "precautionary",
+        "levelOfGovernment": [
+          "international"
+        ],
+        "instruments": [],
+        "issueAreas": [
+          "safety"
+        ],
+        "specificity": "stated-principle",
+        "evidenceType": "direct-quote",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "stances": {
+        "eu-ai-act": "implement-as-adopted"
+      },
+      "categories": [
+        "ai-comprehensive"
+      ],
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-02",
+          "note": "Summarized from web search results citing this source on 2026-12-02; the page itself could not be opened from the build environment. Only the cited source was found; not yet checked against other reports. Coding, stance and categories were assigned by an AI model and have not been reviewed by a person. Added for the EU AI Act question (AIPD-403, codebook 1.1)."
+        }
+      ],
+      "sourceLanguage": "fr",
+      "original": {
+        "language": "fr",
+        "text": "il s'est abstenu et estime que le texte adopté est \"un terrible recul\".",
+        "translationNote": "'He abstained and considers the adopted text \"a terrible step backwards\"' (La Libre's wording, quoting Cormand)."
+      }
+    },
+    {
+      "id": "cr-fr-lepen-2",
+      "raceId": "fr-president-2027",
+      "candidateId": "marine-le-pen",
+      "kind": "statement",
+      "labelType": "source-summary",
+      "text": "In a question to the government on AI sovereignty, RN deputy Aurélien Lopez-Liguori said strategic French companies should be able to derogate from the GDPR and the AI Act, which he described as a regulatory prison. Minister Marc Ferracci answered in place of the AI minister, who was at the AI Action Summit.",
+      "source": {
+        "title": "Assemblée nationale: Question au Gouvernement n° 374 (Aurélien Lopez-Liguori, RN, Hérault), Souveraineté en matière d'intelligence artificielle",
+        "url": "https://questions.assemblee-nationale.fr/dyn/17/questions/QANR5L17QG374.pdf"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-02",
+      "confidence": "low",
+      "coding": {
+        "regulatoryOrientation": "innovation-first",
+        "levelOfGovernment": [
+          "international"
+        ],
+        "instruments": [],
+        "issueAreas": [
+          "innovation-competitiveness",
+          "privacy"
+        ],
+        "specificity": "concrete-proposal",
+        "evidenceType": "direct-quote",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "stances": {
+        "eu-ai-act": "delay-or-simplify"
+      },
+      "categories": [
+        "ai-comprehensive",
+        "ai-sovereignty"
+      ],
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-02",
+          "note": "Summarized from web search results citing this source on 2026-12-02; the page itself could not be opened from the build environment. Only the cited source was found; not yet checked against other reports. Coding, stance and categories were assigned by an AI model and have not been reviewed by a person. Added for the EU AI Act question (AIPD-403, codebook 1.1)."
+        }
+      ],
+      "sourceLanguage": "fr",
+      "original": {
+        "language": "fr",
+        "text": "les entreprises françaises stratégiques doivent pouvoir déroger au RGPD et à l'AI Act […] « prison réglementaire »",
+        "translationNote": "Roughly: 'strategic French companies must be able to derogate from the GDPR and the AI Act […] \"regulatory prison\"'."
+      },
+      "dateNote": "Early 2025 (the session date was not shown; the answer refers to the AI Action Summit of Feb. 10-11, 2025)",
+      "sortDate": "2025-02"
+    },
+    {
+      "id": "cr-fr-attal-2",
+      "raceId": "fr-president-2027",
+      "candidateId": "gabriel-attal",
+      "kind": "position",
+      "labelType": "source-summary",
+      "text": "CNews reported that Attal defended the creation of an international organisation to regulate artificial intelligence; a search-result summary said the report presented it as part of his programme and cited the nuclear sector as a model. The visible material did not mention the EU AI Act.",
+      "source": {
+        "title": "CNews: Intelligence artificielle : Gabriel Attal défend la création d'une «organisation internationale» de régulation (2026-09-24)",
+        "url": "https://www.cnews.fr/france/2026-09-24/intelligence-artificielle-gabriel-attal-defend-la-creation-dune-organisation"
+      },
+      "publishedDate": "2026-09-24",
+      "lastVerified": "2026-12-02",
+      "confidence": "low",
+      "coding": {
+        "regulatoryOrientation": "unclear",
+        "levelOfGovernment": [
+          "international"
+        ],
+        "instruments": [],
+        "issueAreas": [
+          "safety"
+        ],
+        "specificity": "concrete-proposal",
+        "evidenceType": "reported",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "categories": [
+        "ai-comprehensive"
+      ],
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-02",
+          "note": "Summarized from web search results citing this source on 2026-12-02; the page itself could not be opened from the build environment. Only the cited source was found; not yet checked against other reports. Coding, stance and categories were assigned by an AI model and have not been reviewed by a person. Added for the EU AI Act question (AIPD-403, codebook 1.1)."
+        }
+      ],
+      "sourceLanguage": "fr",
+      "original": {
+        "language": "fr",
+        "text": "Intelligence artificielle : Gabriel Attal défend la création d'une «organisation internationale» de régulation",
+        "translationNote": "Headline: 'Artificial intelligence: Gabriel Attal defends the creation of an \"international organisation\" for regulation'; the article body was not visible."
+      }
+    },
+    {
+      "id": "cr-fr-philippe-4",
+      "raceId": "fr-president-2027",
+      "candidateId": "edouard-philippe",
+      "kind": "statement",
+      "labelType": "source-summary",
+      "text": "At the Berlin summit on European digital sovereignty, Anne Le Hénanff, a Horizons deputy serving as France's minister for AI and digital affairs, backed the Franco-German call to postpone the AI Act's high-risk obligations by 12 months, saying \"The AI Act now comes with too many uncertainties\" and \"We simply cannot afford to hinder our companies' ability to innovate.\"",
+      "source": {
+        "title": "Euronews: France, Germany support simplification push for digital rules as Commission preps revision (2025-11-18)",
+        "url": "https://www.euronews.com/2025/11/18/france-germany-support-simplification-push-for-digital-rules-as-commission-preps-revision-"
+      },
+      "publishedDate": "2025-11-18",
+      "lastVerified": "2026-12-02",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "innovation-first",
+        "levelOfGovernment": [
+          "international"
+        ],
+        "instruments": [],
+        "issueAreas": [
+          "safety",
+          "innovation-competitiveness"
+        ],
+        "specificity": "concrete-proposal",
+        "evidenceType": "direct-quote",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "stances": {
+        "eu-ai-act": "delay-or-simplify"
+      },
+      "categories": [
+        "ai-comprehensive"
+      ],
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-02",
+          "note": "Summarized from web search results citing this source on 2026-12-02; the page itself could not be opened from the build environment. Checked 2026-12-02 against other published reports: confirmed (Élysée, MLex). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person. Added for the EU AI Act question (AIPD-403, codebook 1.1)."
+        }
+      ],
+      "sourceLanguage": "en"
     }
   ]
 }

@@ -1,0 +1,10 @@
+{
+  "note": "Corrections and replies requested from outside the project (AIPD-206). Each request is answered in the open: add it here with the GitHub issue that raised it, what was changed (or why nothing was), and the date. Corrections found by the project's own checks are listed automatically from each record's version history.",
+  "responseTime": {
+    "acknowledge": "within three working days",
+    "decide": "within ten working days",
+    "text": "We acknowledge every request within three working days and publish the outcome (a correction, a reply, or the reasons for making no change) within ten working days."
+  },
+  "issueForm": "https://github.com/Abercrombie35/ai-policy-dashboard/issues/new?template=correction-or-reply.yml",
+  "requests": []
+}

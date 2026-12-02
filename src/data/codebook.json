@@ -1,6 +1,6 @@
 {
-  "version": "1.0",
-  "status": "Version 1.0 (Nov. 30, 2026), frozen: the scheme used for every record in the dataset, with the decision rules in documents/coding-review/coding-guide.md (revision rc2). Frozen after the coding check (AIPD-202: blind AI recode and AI adjudication; no person reviewed the codes) and the reliability test (AIPD-203: Krippendorff's alpha 0.90 to 1.0 on every dimension in round 2, between AI coders). Any later change is a new version, listed in documents/codebook/CHANGELOG.md.",
+  "version": "1.1",
+  "status": "Version 1.1 (Dec. 2, 2026): version 1.0 (frozen Nov. 30, 2026, after the coding check, AIPD-202, and the reliability test, AIPD-203: Krippendorff's alpha 0.90 to 1.0 on every dimension in round 2, between AI coders) plus one policy question for EU member states, EU AI Act implementation (AIPD-403), with its decision rule in documents/coding-review/coding-guide.md (revision rc3). No existing code changed. Any later change is a new version, listed in documents/codebook/CHANGELOG.md.",
   "dimensions": [
     {
       "id": "regulatoryOrientation",
@@ -452,6 +452,34 @@
           "description": "Job or union standards, surveillance limits, or sharing AI gains with workers."
         }
       ]
+    },
+    {
+      "id": "eu-ai-act",
+      "label": "EU AI Act implementation",
+      "question": "How should the EU AI Act be implemented and enforced?",
+      "options": [
+        {
+          "id": "strengthen",
+          "label": "Enforce fully or go further",
+          "description": "Apply the Act fully and on time, enforce it strictly, or add bans and duties beyond it."
+        },
+        {
+          "id": "implement-as-adopted",
+          "label": "Implement as adopted",
+          "description": "Apply the Act as adopted, with national authorities and support for firms, without calling to change it."
+        },
+        {
+          "id": "delay-or-simplify",
+          "label": "Delay or simplify",
+          "description": "Postpone obligations (\"stop the clock\"), narrow or simplify them, or back the Commission's Digital Omnibus changes."
+        },
+        {
+          "id": "reject",
+          "label": "Reject",
+          "description": "Scrap the Act, refuse to apply it, or oppose the national law implementing it."
+        }
+      ],
+      "scope": "eu"
     }
   ],
   "tracks": [
@@ -505,7 +533,8 @@
         "chip-sales-china",
         "safety-rules",
         "harmful-content",
-        "workers"
+        "workers",
+        "eu-ai-act"
       ]
     }
   ],
@@ -708,6 +737,11 @@
       "version": "1.0",
       "date": "2026-11-30",
       "summary": "Frozen as 1.0 with coding guide rc2: decision rules for regulatory orientation and evidence type tightened after round 1 of the reliability test; \"federal\" means the national government in any country; categories follow the record's policy area."
+    },
+    {
+      "version": "1.1",
+      "date": "2026-12-02",
+      "summary": "Added the policy question \"EU AI Act implementation\" (scope: EU member states; options: enforce fully or go further, implement as adopted, delay or simplify, reject), because EU members do not decide whether to regulate AI, only how to apply the Act (AIPD-403). Coding guide rc3 adds its decision rule. No existing code changed."
     }
   ]
 }

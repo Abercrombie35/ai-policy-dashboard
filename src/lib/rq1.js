@@ -66,7 +66,7 @@ export function salienceByParty(rows) {
 // Figure 2: each candidate's position on a question (one stance, or "mixed"
 // when their records take more than one), counted by party.
 export function stancesByParty(rows) {
-  return codebook.policyQuestions.map((q) => {
+  return codebook.policyQuestions.filter((q) => q.scope !== 'eu').map((q) => {
     const options = [...q.options.map((o) => o.id), 'mixed-records'];
     const parties = PARTIES.map((party) => {
       const counts = Object.fromEntries(options.map((o) => [o, 0]));

@@ -107,3 +107,35 @@
 .reference-list .source-list li { overflow-wrap: anywhere; scroll-margin-top: 80px; }
 .reference-list .source-list li.ref-flash { background: rgba(250, 204, 21, 0.22); transition: background 0.3s; }
 .result-sources { font-size: 0.8rem; }
+
+/* AIPD-402: the original-language words, on hover or keyboard focus. */
+.original-tag {
+  position: relative;
+  display: inline-block;
+  font-size: 0.72rem;
+  padding: 1px 6px;
+  border-radius: 4px;
+  border: 1px solid currentColor;
+  opacity: 0.8;
+  cursor: help;
+  white-space: nowrap;
+}
+.original-tag:hover::after,
+.original-tag:focus::after {
+  content: attr(data-tip);
+  position: absolute;
+  bottom: calc(100% + 6px);
+  left: 0;
+  z-index: 20;
+  width: max-content;
+  max-width: min(420px, 80vw);
+  white-space: normal;
+  padding: 8px 10px;
+  border-radius: 6px;
+  background: #1f2430;
+  color: #f4f5f7;
+  font-size: 0.8rem;
+  line-height: 1.4;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+}
+.original-tag:focus { outline: 2px solid currentColor; outline-offset: 2px; }

@@ -68,10 +68,11 @@ export function deviationCell(race, candidate, questionId, includeDrafts) {
 export const allCandidates = () => usRaces.flatMap((race) => (race.candidates || []).map((candidate) => ({ race, candidate })));
 
 // A policy area's questions. Outside the U.S. ("intl"), U.S.-only questions
-// such as federal preemption are left out.
+// such as federal preemption are left out; in the U.S., EU-only questions
+// (EU AI Act implementation) are.
 export const questionsInDomain = (domainId, region = 'us') => {
   const ids = codebook.domains.find((d) => d.id === domainId)?.policyQuestions || [];
-  return policyQuestions.filter((q) => ids.includes(q.id) && !(region === 'intl' && q.scope === 'us'));
+  return policyQuestions.filter((q) => ids.includes(q.id) && !(region === 'intl' && q.scope === 'us') && !(region === 'us' && q.scope === 'eu'));
 };
 
 // Every stance entry in a policy area, in date order, for the "when" view:
@@ -88,7 +89,7 @@ export function timeline(domainId, includeDrafts, candidates = allCandidates()) 
 // Where deviation exists: per question, how many candidates currently align,
 // deviate or have no evidence.
 export function deviationSummary(includeDrafts) {
-  return policyQuestions.map((q) => {
+  return policyQuestions.filter((q) => q.scope !== 'eu').map((q) => {
     const counts = { aligned: 0, deviates: 0, 'no-baseline': 0, 'no-evidence': 0, shifted: 0 };
     for (const { race, candidate } of allCandidates()) {
       const c = deviationCell(race, candidate, q.id, includeDrafts);

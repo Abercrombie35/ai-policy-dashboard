@@ -115,6 +115,26 @@ function MethodsView() {
           right; Razem, with no members, left). Blocs are for comparison only and say nothing about which approach is
           better.
         </p>
+        <p>
+          Every record from a race abroad names the language of its source. French-language records keep the original
+          words with a note on the translation, shown when you point at or tab to the "FR original" tag; for other
+          languages, quoted words appear in the original with an English translation in brackets. Because EU members do
+          not decide whether to regulate AI, races in EU member states are also compared on how the EU AI Act should be
+          implemented and enforced (enforce fully or go further, implement as adopted, delay or simplify, reject), a
+          question added in codebook 1.1.
+        </p>
+      </section>
+
+      <section id="corrections">
+        <h3>Corrections and replies</h3>
+        <p>
+          Anyone can ask for a correction, and a candidate, campaign or office can ask for a short reply to be published with a
+          record, through a public form; requests are acknowledged within three working days and decided within ten. Every
+          correction, whether requested or found by the project's own checks, gives the record a new version and is listed with
+          its date in the <a href="#/corrections">corrections log</a>. The 42 prototype drafts of the Michigan Senate race (40 records and 2 poll signals) were
+          superseded by sourced records on Dec. 2, 2026; they stay unchanged in the race file but are left out of every view
+          and count.
+        </p>
       </section>
 
       <section id="party-figures">

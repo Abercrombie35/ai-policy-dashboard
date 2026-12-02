@@ -1,0 +1,131 @@
+{
+  "asOf": "2026-12-02",
+  "records": [
+    {
+      "id": "cr-fr-bardella-1",
+      "language": "fr",
+      "original": "Cette décision soudaine vient nous rappeler que l'intelligence artificielle est déjà un sujet de souveraineté nationale majeur",
+      "where": {
+        "title": "Buzzarena: \"La guerre de l'IA a déjà commencé\" : de Bardella à Mélenchon, l'inquiétude monte après le coup de Washington d'interdire Fable 5",
+        "url": "https://www.buzzarena.com/la-guerre-de-lia-a-deja-commence-de-bardella-a-melenchon-linquietude-monte-apres-le-coup-de-washington-dinterdire-fable-5-4556229"
+      },
+      "match": "exact-quote",
+      "translationNote": "English quotation marks translate «un sujet de souveraineté nationale majeur» (literally 'a major national-sovereignty issue'); translation by the project. The meaning matches, but the English is not word for word: 'question' stands for 'sujet', and the English drops 'déjà' (AI is 'already' such an issue). The French is not «une question majeure de souveraineté nationale».",
+      "notes": "Bardella's post on X (June 13, 2026) about the U.S.-ordered suspension of Anthropic's Fable 5 and Mythos 5 models. The cited AFP piece (Fortuneo; also on Europe 1, LCP and Le Soleil) could not be fetched (bourse.fortuneo.fr is not in the session's allowed network domains), and search snippets of those AFP versions only paraphrased his words. The French wording comes from Buzzarena's direct quotation; a search summary said Euronews quotes the same sentence. Exact-phrase searches returned no hits, so the wording rests on one outlet's snippet. The same post also says France 'doit accélérer dans le soutien à la pépite Mistral AI' (seen only in a search summary)."
+    },
+    {
+      "id": "cr-fr-philippe-1",
+      "language": "fr",
+      "original": "bâtir une infrastructure d'IA européenne souveraine … Il propose un « Buy European Tech Act » et des achats technologiques groupés entre États membres, pour faire grandir nos propres entreprises. … Édouard Philippe veut faire passer le nombre d'ingénieurs formés chaque année de 40 000 à 100 000 en cinq ans.",
+      "where": {
+        "title": "Avec Édouard 2027: Intelligence artificielle — Le programme",
+        "url": "https://www.edouardphilippe.fr/programme/intelligence-artificielle"
+      },
+      "match": "passage",
+      "translationNote": "The English text paraphrases these passages; «Buy European Tech Act» is in English in the French original too. No French wording was found for the quoted \"our\" (doubling 'our' computing capacity in five years). The snippets say only that France should become the European leader in computing power, so the quoted \"our\" and the doubling target are unconfirmed.",
+      "notes": "The snippets come from the live programme pages, not from the archived Sept. 26, 2026 page that the record cites (web.archive.org cannot be searched). The live /priorites/pour-une-france-plus-conquerante page appeared in results, but its snippet showed no AI detail. The engineers sentence comes from the École page (https://www.edouardphilippe.fr/programme/ecole). The first fragment ('bâtir une infrastructure ...') and the right-to-retraining measure ('instaurer un droit à la reconversion des salariés exerçant des métiers menacés') appeared only in search-summary text, not in clearly quoted snippets. A 75secondes article paraphrases a pledge to double French and European computing power within five years, but no French wording for it was seen. Mistral support and 'un accès préférentiel à notre électricité décarbonée' appear on the AI page."
+    },
+    {
+      "id": "cr-fr-philippe-2",
+      "language": "en",
+      "original": null,
+      "where": null,
+      "match": "not-found",
+      "translationNote": "The cited source is in English (Ecostylia, English edition), so the record involves no translation.",
+      "notes": "No French original was sought, as instructed. 'not-found' here means not applicable, not a failed search."
+    },
+    {
+      "id": "cr-fr-attal-1",
+      "language": "fr",
+      "original": "Tout comme la dissuasion nucléaire en son temps a exigé du pays la maîtrise totale de la chaîne technologique, nous devons maîtriser toute la chaîne de l'IA. … Intégrer la maîtrise de l'IA aux savoirs fondamentaux … « chantiers capitaux »",
+      "where": {
+        "title": "Attal campaign: Gabriel Attal et l'IA : souveraineté et formation",
+        "url": "https://attalpresident.fr/programme/intelligence-artificielle"
+      },
+      "match": "exact-quote",
+      "translationNote": "English quotation marks around \"major projects\" translate «chantiers capitaux», the campaign's own label (literally 'capital undertakings'; 'major projects' slightly softens it); translation by the project. 'Entire AI value chain' renders 'toute la chaîne de l'IA': the French says 'chain', not 'value chain'. 'Basic skill' renders 'savoirs fondamentaux' (fundamental knowledge, put alongside reading, writing and arithmetic).",
+      "notes": "The nuclear-deterrence sentence and the 'savoirs fondamentaux' measure were seen in search snippets of the cited page. The four «chantiers capitaux» (école, salaires, frontières, IA) appear on the campaign page 'Mes chantiers capitaux' (https://attalpresident.fr/programme) and in Sud Radio's report on his Le Parisien interview ('École, salaires, frontières et IA : les quatre chantiers capitaux présidentiels de Gabriel Attal'). The same page calls AI training a new form of literacy, «universelle, obligatoire, exigeante». Search summaries, not raw snippets, linked the measure heading to this page."
+    },
+    {
+      "id": "cr-fr-retailleau-1",
+      "language": "fr",
+      "original": "Pour les Français, je propose un agent IA administratif unique, « Marianne », capable de simplifier toutes leurs démarches. … la moitié serait redéployée sur le terrain, l'autre non remplacée lors des départs à la retraite",
+      "where": {
+        "title": "Les Républicains: Sur l'IA, nous avons une fenêtre de tir de deux ans (July 7, 2026)",
+        "url": "https://republicains.fr/actualites/2026/07/07/sur-lia-nous-avons-une-fenetre-de-tir-de-deux-ans/"
+      },
+      "match": "passage",
+      "translationNote": "The English text paraphrases this passage. The quoted \"Marianne\" is a proper name that also appears as «Marianne» in French. The interview gives the equivalent of 250,000 posts, half redeployed and half not replaced at retirement, which matches the English 125,000 + 125,000.",
+      "notes": "This wording comes from Retailleau's July 7, 2026 interview, republished on republicains.fr, not from the cited 56-page PDF (LR_IA.pdf). No search snippet showed the PDF's text. These figures could not be checked in French: €23bn gross, €11.6bn of new AI investment, the €5bn public-administration envelope and the nuclear-siting passage. Acteurs Publics reports a 'plan IA chiffré à 5 milliards d'euros' for the civil-service part; Next reports '23 milliards d'euros sur le quinquennat'. Search summaries of the interview mention a roughly €25bn effort over five years and sovereign data-center capacity of 1 GW in 2030 and 4 GW in 2035, but no siting near nuclear plants."
+    },
+    {
+      "id": "cr-fr-melenchon-1",
+      "language": "fr",
+      "original": "« Oui, avec plusieurs précautions inscrites dans la loi que nous préparons. » … un moratoire sur la construction des centres de données destinés à des entreprises privées étrangères, soumises au droit américain",
+      "where": {
+        "title": "Jean-Luc Mélenchon: « Une nouvelle gauche d'action a surgi, elle est faite d'insoumis et de verts, tous écologistes » - Interview Reporterre",
+        "url": "https://melenchon.fr/2026/07/22/une-nouvelle-gauche-daction-a-surgi-elle-est-faite-dinsoumis-et-de-verts-tous-ecologistes-interview-reporterre/"
+      },
+      "match": "passage",
+      "translationNote": "The English paraphrases these passages faithfully ('bill' renders 'la loi que nous préparons'). The English quotation marks around \"non-sovereign\" do not match the French seen, which speaks of data centers «destinés à des entreprises privées étrangères, soumises au droit américain». No «non souverains» appeared in the snippets; that term comes from Ruffin's resolution. The quotation marks should be dropped or checked against the full interview.",
+      "notes": "Seen in search snippets of the melenchon.fr repost; the Reporterre original also appeared in results (https://reporterre.net/Jean-Luc-Melenchon-Une-nouvelle-gauche-d-action-a-surgi-elle-est-faite-d-insoumis-et-de). The interview links the moratorium to storing data sovereignly and to the energy and water use of data centers. The question he answers (a moratorium on data center projects and a slowdown of AI) was seen only in paraphrase."
+    },
+    {
+      "id": "cr-fr-melenchon-2",
+      "language": "fr",
+      "original": "grand pôle public du numérique et de l'intelligence artificielle … Les data centers, les capacités de calcul, les infrastructures cloud et les systèmes d'intelligence artificielle sont désormais des infrastructures de souveraineté aussi importantes que l'énergie, les transports ou les télécommunications. … Construire un cloud véritablement public, composé de data centers publics interconnectés",
+      "where": {
+        "title": "La France insoumise: Choose France : Macron transforme la France en colonie numérique des géants mondiaux de l'IA (June 1, 2026)",
+        "url": "https://lafranceinsoumise.fr/2026/06/01/choose-france-macron-transforme-la-france-en-colonie-numerique-des-geants-mondiaux-de-lia/"
+      },
+      "match": "exact-quote",
+      "translationNote": "English quotation marks translate «grand pôle public du numérique et de l'intelligence artificielle» ('pôle' rendered as 'hub', 'intelligence artificielle' shortened to 'AI'); translation by the project. 'As strategic as' paraphrases 'infrastructures de souveraineté aussi importantes que' (sovereignty infrastructure as important as). The French list also includes AI systems.",
+      "notes": "The 'aussi importantes' sentence was seen as a quoted snippet. The 'pôle public' phrase was seen in a search summary in quotation marks rather than in a raw snippet. The public-cloud sentence comes from LFI's programme page 'Garantir la souveraineté numérique de la France' (https://programme.lafranceinsoumise.fr/programme2025/livre/chapitre18/s5/), which is labelled programme 2025, while the record calls it his 2027 programme. A search summary says the June 1 statement was issued by the LFI group in the Assemblée nationale and the LFI delegation in the European Parliament."
+    },
+    {
+      "id": "cr-fr-tondelier-1",
+      "language": "fr",
+      "original": "Planifier leur consommation électrique potentielle au niveau national et par territoire afin d'anticiper sur les conflits d'usages avec les autres secteurs en cours d'électrification (industrie, transport…).",
+      "where": {
+        "title": "Les Écologistes: Pour une prospérité écologique, le nouveau programme des Écologistes (juillet 2026), copy on lesecologistes.fr",
+        "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf"
+      },
+      "match": "passage",
+      "translationNote": "The English paraphrases this passage, but it merges two separate items. In the French, the «conflits d'usages» are with 'les autres secteurs en cours d'électrification (industrie, transport…)', not with drinking water and land. Drinking water and land (soil artificialisation) come in a separate item, seen only in paraphrase. That item ties them to maximum thresholds for building permits. No French wording for 'assessing the impact of data centers' was found.",
+      "notes": "Verbatim sentence from a search snippet of the programme PDF. DCmag ('Datacenters : la « prospérité écologique » des Verts à l'épreuve des mégawatts', https://dcmag.fr/datacenters-la-prosperite-ecologique-des-verts-a-lepreuve-des-megawatts/) also quotes «conflits d'usages avec les autres secteurs en cours d'électrification (industrie, transport…)». The sentence was found in the lesecologistes.fr copy of the programme, not in the squarespace URL the record cites. The water and land item was seen only as search-summary paraphrase. That paraphrase reads 'identifier ... l'utilisation de l'eau potable et l'artificialisation des sols' and 'définir des seuils maximums conditionnant les permis de construire', and its exact wording is unverified. The same programme also says: «Supprimer la possibilité de labelliser des data centers « projet d'intérêt national majeur » (PINM) les exonérant d'études d'impact.» That measure concerns impact studies and may be what 'assessing the impact' refers to, but this is unconfirmed."
+    },
+    {
+      "id": "cr-fr-tondelier-2",
+      "language": "fr",
+      "original": "Appliquée à l'intelligence artificielle, cette exigence conduit à préférer des modèles plus petits, spécialisés et ouverts à l'inspection, plutôt qu'une poignée de systèmes géants et opaques.",
+      "where": {
+        "title": "Les Écologistes: Technodiversités, reprendre la main sur le numérique, carnet de doctrine (July 2026)",
+        "url": "https://lesecologistes.fr/document/3NmF2env1NMUuFuPynpd5t/livretnumerique.pdf"
+      },
+      "match": "exact-quote",
+      "translationNote": "English quotation marks translate «des modèles plus petits, spécialisés et ouverts à l'inspection»; translation by the project, and it is faithful. 'Favors' renders 'conduit à préférer' (leads to preferring), and 'a handful of giant, opaque systems' renders 'une poignée de systèmes géants et opaques'. Meaning matches.",
+      "notes": "The sentence is pieced together from two search snippets of the cited carnet PDF. One showed it from 'Appliquée à l'intelligence artificielle' to 'ouverts à l'inspection'. The other showed '...à l'intelligence artificielle, cette exigence conduit à préférer des modèles plus petits, spécialisés et ouverts à l'inspection, plutôt qu'une poignée de systèmes géants et opaques.' The 'exigence' refers to the carnet's diversity requirement; the preceding passage was not seen. A regional party post gives a variant without 'spécialisés' that adds 'rooted in territories': «Préférer la diversité à la démesure, enfin : des modèles plus petits, ouverts à l'inspection et ancrés dans les territoires». That post is 'Ni panique ni fascination : ce que les Ecologistes proposent face à l'IA' (https://normandie.lesecologistes.fr/posts/2kNk4HLfUwLg77y6V5zEsx/ni-panique-ni-fascination-ce-que-les-ecologistes-proposent-face-a-l-ia). The PDF itself could not be fetched, because lesecologistes.fr is not in the session's allowed network domains."
+    },
+    {
+      "id": "cr-fr-ruffin-1",
+      "language": "fr",
+      "original": "appelant à un moratoire sur les projets de centres de données non souverains … Pour faire le tri entre ceux qui renforcent notre souveraineté et ceux qui renforcent notre dépendance.",
+      "where": {
+        "title": "Assemblée nationale: Proposition de résolution n° 3293 (l17b3293)",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b3293_proposition-resolution.pdf"
+      },
+      "match": "exact-quote",
+      "translationNote": "English quotation marks around \"non-sovereign\" translate «non souverains» in «centres de données non souverains»; translation by the project, and the meaning matches.",
+      "notes": "Seen in a search summary drawing on the resolution (the l17b3293 PDF and the PNREANR5L17B3293 raw text) and on Banque des Territoires. The summary did not say which of these carried the phrase, though it reads like the resolution's title. Not checked in French: the five-year duration (seen only in English paraphrase), the reduced electricity tax criticism, and the Communist co-signers. Ecologist co-signers Cyrielle Chatelain, Lisa Belluco and Charles Fournier were named. Banque des Territoires describes the targets as «datacenters portés par des acteurs extra-européens» (non-European rather than merely foreign), a possible nuance against the English 'foreign developers or end users'. It also dates the presentation to Oct. 6, 2026, while the record has registration on Oct. 13."
+    }
+  ],
+  "gaps": [
+    "cr-fr-tondelier-1: no French wording found for 'assessing the impact of data centers'; the drinking-water and land item was seen only in paraphrase, so its exact wording is unverified.",
+    "cr-fr-philippe-1: no French wording found for doubling \"our\" computing capacity in five years; the live pages were searched instead of the archived Sept. 26, 2026 page the record cites.",
+    "cr-fr-retailleau-1: wording found comes from the July 7 interview, not the cited 56-page PDF; the €23bn, €11.6bn and €5bn figures and the nuclear-siting passage were not seen in French.",
+    "cr-fr-melenchon-1: the English quotes \"non-sovereign\", but the interview snippets show no «non souverains»; check the full interview.",
+    "cr-fr-bardella-1: the cited AFP/Fortuneo text was not seen verbatim; the French wording rests on Buzzarena's quotation of Bardella's X post.",
+    "cr-fr-ruffin-1: five-year duration, electricity-tax criticism and Communist co-signers not checked in French.",
+    "Page fetching failed for bourse.fortuneo.fr and lesecologistes.fr (hosts not in the session's allowed network domains), so every original rests on search-result snippets, not on the full documents."
+  ]
+}

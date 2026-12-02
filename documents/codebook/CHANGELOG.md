@@ -3,6 +3,15 @@
 The codebook is `src/data/codebook.json`. The Methodology page shows it, and the dataset downloads include it. Every
 record's coding uses the version listed here. The validator rejects any value that is not in the codebook.
 
+## 1.1 (2026-12-02): EU AI Act implementation
+
+One policy question added for EU member states (scope `eu`), because EU members do not decide whether to regulate AI,
+only how to implement and enforce the AI Act (AIPD-403): **EU AI Act implementation**, with the options enforce fully
+or go further (`strengthen`), implement as adopted (`implement-as-adopted`), delay or simplify (`delay-or-simplify`)
+and reject (`reject`). It sits in the "everything else in AI" area and is never shown for U.S. races. Coding guide rc3
+adds its decision rule. No existing dimension, category or code changed, so the reliability results for 1.0 still
+apply to everything else; the new question's codes have not been through a reliability test.
+
 ## 1.0 (2026-11-30): frozen
 
 Version 1.0 is the scheme every record in the dataset uses: the dimensions, categories, policy questions and policy

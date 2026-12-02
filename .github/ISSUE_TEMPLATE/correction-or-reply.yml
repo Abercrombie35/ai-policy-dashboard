@@ -1,0 +1,55 @@
+name: Correction or right of reply
+description: Ask for a factual correction, or send a reply from a candidate, campaign or office to a record on the dashboard.
+title: "[Correction] "
+labels: ["correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. We acknowledge every request within three working days and publish the outcome (a correction, a reply, or the reasons for making no change) within ten working days, in the public corrections log on the dashboard (#/corrections). This issue is public.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What are you asking for?
+      options:
+        - A factual correction (a date, quote, vote, status or figure is wrong)
+        - A reply to be published with a record (right of reply)
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where is it?
+      description: The page address, and the record or bill id if you can see it (for example cr-mi-sen-elsayed-1 or tx-2025-hb149).
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong, or your reply
+      description: For a correction, what the record says and what it should say. For a reply, the text you want published with the record (up to 150 words).
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Links to the official record, transcript, release or report that shows the correct fact.
+  - type: dropdown
+    id: who
+    attributes:
+      label: Who are you?
+      options:
+        - The candidate, campaign or office concerned
+        - A researcher or journalist
+        - A reader
+    validations:
+      required: true
+  - type: checkboxes
+    id: publish
+    attributes:
+      label: Publication
+      options:
+        - label: I understand that this request, and any reply, will be public.
+          required: true

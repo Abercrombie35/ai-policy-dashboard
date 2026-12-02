@@ -1,11 +1,12 @@
 import React from 'react';
 import { people, recordsForPerson } from '../lib/people';
 import { scenarios, senateSelection } from '../lib/data';
-import { codebook, races, bills, results, elections, filterDrafts, jurisdictionKey, placeOf, checkOf, verification, voterPriorities, publicOpinion, datasetUpdated, countRecords, raceById, itemsForRace, trackOf, domainsOf, partyLines, researchRecords, policyQuestions, categoriesOf } from '../lib/data';
+import { codebook, races, bills, results, elections, filterDrafts, jurisdictionKey, placeOf, checkOf, verification, voterPriorities, publicOpinion, datasetUpdated, countRecords, raceById, itemsForRace, trackOf, domainsOf, partyLines, researchRecords, policyQuestions, categoriesOf, superseded, isSuperseded, signalsForRace } from '../lib/data';
 import { allCandidates, deviationCell } from '../lib/analysis';
 import { useDrafts } from '../lib/drafts';
 import { allSalience, SALIENCE_SIGNALS } from '../lib/salience';
 import { rhetoricRows } from '../lib/rhetoric';
+import { raceVariables, raceVariableRows, RACE_VARIABLE_COLUMNS } from '../lib/raceVariables';
 
 // Quote every field and neutralise spreadsheet formulas (CSV injection).
 function csvCell(value) {
@@ -20,7 +21,7 @@ const CODING_COLUMNS = codebook.dimensions.map((d) => d.id);
 function itemRows(includeDrafts) {
   const rows = [];
   for (const race of races) {
-    for (const item of filterDrafts([...itemsForRace(race), ...race.contextSignals], includeDrafts)) {
+    for (const item of filterDrafts([...itemsForRace(race), ...signalsForRace(race)], includeDrafts)) {
       const c = race.candidates.find((x) => x.id === item.candidateId);
       rows.push([
         item.id, race.id, race.state || race.country, race.office, race.cycle, item.candidateId, c?.name, c?.party,
@@ -46,7 +47,7 @@ function itemRows(includeDrafts) {
 function deviationRows(includeDrafts) {
   const rows = [];
   for (const { race, candidate } of allCandidates()) {
-    for (const q of policyQuestions) {
+    for (const q of policyQuestions.filter((x) => x.scope !== 'eu')) {
       const cell = deviationCell(race, candidate, q.id, includeDrafts);
       rows.push([
         race.id, race.state, race.office, candidate.id, candidate.name, candidate.party, q.id,
@@ -126,9 +127,9 @@ function fullJson(includeDrafts) {
       codebook,
       races: races.map((r) => ({
         ...r,
-        items: filterDrafts(r.items, includeDrafts),
+        items: filterDrafts((r.items || []).filter((i) => !isSuperseded(i)), includeDrafts),
         researchRecords: filterDrafts(researchRecords.filter((x) => x.raceId === r.id), includeDrafts),
-        contextSignals: filterDrafts(r.contextSignals, includeDrafts),
+        contextSignals: filterDrafts(signalsForRace(r), includeDrafts),
       })),
       electionResults: filterDrafts(results, includeDrafts),
       partyLines,
@@ -142,6 +143,10 @@ function fullJson(includeDrafts) {
       // Conditional scenarios: labelled projections with their assumptions and evidence ids.
       scenarios: scenarios.scenarios,
       senateRaceSelection: senateSelection,
+      // Race-level variables for research question 2 (AIPD-107).
+      raceVariables,
+      // Prototype drafts superseded by sourced records (AIPD-104), published for the record only.
+      supersededPrototypeDrafts: { ...superseded, items: superseded.items.map((s) => ({ ...s, item: [...(raceById(superseded.raceId)?.items || []), ...(raceById(superseded.raceId)?.contextSignals || [])].find((i) => i.id === s.id) })) },
     },
     null,
     2,
@@ -184,6 +189,7 @@ function DataView() {
     { name: `party-line-deviation${suffix}.csv`, label: 'Party-line deviation (CSV)', desc: 'One row per candidate per policy question: party line, latest said and proposed stances, status and sources.', make: () => deviationRows(includeDrafts), type: 'text/csv' },
     { name: `ai-bills${suffix}.csv`, label: 'AI bills and moratoriums (CSV)', desc: 'One row per federal or state bill, with sponsors, status, policy area, labels and coding.', make: () => billRows(includeDrafts), type: 'text/csv' },
     { name: 'ai-salience.csv', label: 'AI salience (CSV)', desc: 'One row per candidate: the four salience signals, the 0-4 score and level, and the records and campaign pages behind them.', make: () => salienceRows(), type: 'text/csv' },
+    ...(raceVariables ? [{ name: 'race-variables.csv', label: 'Race-level variables (CSV)', desc: `One row per U.S. race, for research question 2: ${Object.values(raceVariables.definitions).join(' ')}`, make: () => toCsv(RACE_VARIABLE_COLUMNS, raceVariableRows()), type: 'text/csv' }] : []),
     { name: 'rhetoric-action.csv', label: 'Rhetoric versus action (CSV)', desc: 'One row per politician per policy question compared, plus a topic row: words and action records, sponsored bills, topic overlap, positions in words and in action, and the match.', make: () => rhetoricRows(), type: 'text/csv' },
     { name: 'codebook.json', label: 'Codebook (JSON)', desc: 'Dimensions, categories, label types and confidence levels.', make: () => JSON.stringify(codebook, null, 2), type: 'application/json' },
   ];
