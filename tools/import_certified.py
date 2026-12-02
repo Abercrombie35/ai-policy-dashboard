@@ -1,9 +1,13 @@
 """Import certified election results relayed from ChatGPT (AIPD-108).
 
 usage (from the repository root):
-  python3 tools/import_certified.py . documents/chatgpt-verification/results/certified-NN.json NN [YYYY-MM-DD]
+  python3 tools/import_certified.py . documents/chatgpt-verification/results/certified-NN.json NN [YYYY-MM-DD] [--assistant]
 
-The input is ChatGPT's JSON reply to documents/chatgpt-verification/certified-results.txt.
+The input is ChatGPT's JSON reply to documents/chatgpt-verification/certified-results.txt, in the same shape.
+With --assistant the input comes from the AI research assistant's own check of the official state pages
+(web browsing in the build session) rather than a ChatGPT relay; the records say so, figures are entered
+only for races whose official page was opened ("official_page_opened": true), and the check is not listed
+among the owner's relays.
 
 For each race:
 - status "certified" with figures from the official source: the result gets a new version with status
@@ -20,11 +24,19 @@ import datetime
 import json
 import sys
 
-REPO, BATCH, LABEL = sys.argv[1:4]
-TODAY = sys.argv[4] if len(sys.argv) > 4 else datetime.date.today().isoformat()
+ASSISTANT = '--assistant' in sys.argv
+ARGS = [a for a in sys.argv[1:] if a != '--assistant']
+REPO, BATCH, LABEL = ARGS[:3]
+TODAY = ARGS[3] if len(ARGS) > 3 else datetime.date.today().isoformat()
 D = f'{REPO}/src/data/'
-METHOD = (f'Certified figures from the official state source, checked with ChatGPT (web browsing) and relayed by the '
-          f'project owner on {TODAY} (certified results, relay {LABEL})')
+if ASSISTANT:
+    METHOD = (f'Checked against the official state source by the AI research assistant (web browsing) on {TODAY} '
+              f'(certified results, check {LABEL})')
+    CHECK_METHOD = 'assistant-official-source'
+else:
+    METHOD = (f'Certified figures from the official state source, checked with ChatGPT (web browsing) and relayed by the '
+              f'project owner on {TODAY} (certified results, relay {LABEL})')
+    CHECK_METHOD = 'chatgpt-primary-source'
 
 
 def load(p):
@@ -67,6 +79,8 @@ for v in relayed:
         continue
     cands = [c for c in (v.get('candidates') or []) if c.get('votes') is not None]
     official = (v.get('source_url') or '').strip()
+    if ASSISTANT and not v.get('official_page_opened'):
+        cands = []
     if status == 'certified' and cands and official:
         total = v.get('total_votes') or sum(c['votes'] for c in cands)
         if v.get('total_votes') and abs(sum(c['votes'] for c in cands) - v['total_votes']) > 0:
@@ -124,7 +138,7 @@ for rec, v, cands, total in changes:
             f", {short_date(cert['date'])}" if cert.get('date') else '') + f'; {total:,} votes cast in the race.'
         cert['figuresEntered'] = True
         note = f'{METHOD}: certified figures entered, High confidence. Previous unofficial shares: {previous}.'
-        ver['checks'][rec['id']] = {'result': 'confirmed', 'checkedOn': TODAY, 'method': 'chatgpt-primary-source', 'relay': f'certified-{LABEL}',
+        ver['checks'][rec['id']] = {'result': 'confirmed', 'checkedOn': TODAY, 'method': CHECK_METHOD, 'relay': f'certified-{LABEL}',
                                     'note': f"Certified figures from the official source ({official['title']}).", 'sources': [official],
                                     **({'quote': v['exact_quote']} if v.get('exact_quote') else {}), 'level': 'high'}
     else:
@@ -134,8 +148,9 @@ for rec, v, cands, total in changes:
     rec['version'] = rec.get('version', 1) + 1
     rec.setdefault('history', []).append({'version': rec['version'], 'date': TODAY, 'note': note})
 
-ver.setdefault('relays', []).append({'batch': f'certified-{LABEL}', 'date': TODAY, 'claims': len(changes), 'tool': 'ChatGPT (web browsing)',
-                                    'relayedBy': 'project owner'})
+if not ASSISTANT:
+    ver.setdefault('relays', []).append({'batch': f'certified-{LABEL}', 'date': TODAY, 'claims': len(changes), 'tool': 'ChatGPT (web browsing)',
+                                        'relayedBy': 'project owner'})
 save('results.json', results)
 save('verification.json', ver)
 print('imported', len(changes), 'results:', ', '.join(f"{r['id']} -> {v['status']}{' (figures entered)' if c else ''}" for r, v, c, _ in changes))
