@@ -571,6 +571,29 @@ if (unarchived.length) {
   warnings.push(`${unarchived.length} of ${researchRecords.length} candidate records cite a page with no archived copy yet (AIPD-101), e.g. ${unarchived.slice(0, 3).map((r) => r.id).join(', ')}. See documents/archive/README.md.`);
 }
 
+// Superseded prototype drafts (AIPD-104): an overlay; the race file is never edited.
+const supersededFile = read('superseded.json');
+{
+  const race = raceFiles.map((f) => read(`races/${f}`)).find((r) => r.id === supersededFile.raceId);
+  const itemIds = new Set((race?.items || []).map((i) => i.id));
+  if (!race) fail('superseded.json', `raceId ${supersededFile.raceId} is not a race`);
+  if (!DATE.test(supersededFile.decidedOn || '')) fail('superseded.json', 'decidedOn must be YYYY-MM-DD');
+  supersededFile.items.forEach((it) => { if (!itemIds.has(it.id)) fail('superseded.json', `${it.id} is not an item of ${supersededFile.raceId}`); });
+  const researchIds = new Set(read('candidate-research.json').records.map((r) => r.id));
+  (supersededFile.replacedBy || []).forEach((id) => { if (!researchIds.has(id)) fail('superseded.json', `replacedBy ${id} is not a research record`); });
+}
+
+// Corrections and replies requested from outside (AIPD-206).
+const correctionsFile = read('corrections.json');
+if (!correctionsFile.responseTime?.text) fail('corrections.json', 'a stated response time is required');
+(correctionsFile.requests || []).forEach((r, i) => {
+  const w = `corrections.json requests[${i}]`;
+  if (!DATE.test(r.date || '')) fail(w, 'date must be YYYY-MM-DD');
+  if (!['correction', 'reply'].includes(r.type)) fail(w, 'type must be correction or reply');
+  for (const k of ['recordId', 'what', 'change', 'from']) if (!r[k]) fail(w, `${k} is required`);
+  if (!/^https:\/\/github\.com\/.+\/issues\/\d+$/.test(r.issue || '')) fail(w, 'issue must link to the GitHub issue that raised it');
+});
+
 if (warnings.length) console.warn(`Warning:\n- ${warnings.join('\n- ')}`);
 if (errors.length) {
   console.error(`Data validation failed with ${errors.length} problem(s):\n- ${errors.join('\n- ')}`);

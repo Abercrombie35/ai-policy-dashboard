@@ -8,9 +8,21 @@ import { RaceDeviation, RaceStances } from './Analysis';
 import { CheckNote } from './PolicyBox';
 import { VoterPriorities } from './OpinionCharts';
 import { RaceSalience } from './Salience';
-import { filterDrafts, placeOf, blocs, BLOC_IDS } from '../lib/data';
+import { filterDrafts, placeOf, blocs, BLOC_IDS, supersededForRace, shortDate } from '../lib/data';
 import { useDrafts } from '../lib/drafts';
 import '../styles/RaceView.css';
+
+// AIPD-104: prototype drafts replaced by sourced records are named, not shown.
+function SupersededNote({ race }) {
+  const s = supersededForRace(race.id);
+  if (!s) return null;
+  return (
+    <p className="race-source">
+      The {s.items.length} prototype drafts from this dashboard's first version were superseded on {shortDate(s.decidedOn)} by the
+      sourced records below; they are kept unchanged in the dataset (full JSON download) but left out of every view and count.
+    </p>
+  );
+}
 
 const SEAT_LABELS = { open: 'Open seat', incumbent: 'Incumbent running', chamber: 'Whole chamber elected', 'to-verify': 'Seat status to verify' };
 
@@ -76,6 +88,7 @@ function RaceView({ race, onBack }) {
           <span title={race.seat?.note}>{SEAT_LABELS[race.seat?.type] || race.seat?.type}{abroad && race.seat?.note ? `: ${race.seat.note}` : ''}</span>
         </p>
         {race.nomineesSource && <p className="race-source">Candidates listed: {race.nomineesSource}</p>}
+        <SupersededNote race={race} />
         {abroad && <ContextNotes race={race} />}
         {abroad && <BlocLegend />}
       </div>

@@ -1,7 +1,7 @@
 import React from 'react';
 import { people, recordsForPerson } from '../lib/people';
 import { scenarios, senateSelection } from '../lib/data';
-import { codebook, races, bills, results, elections, filterDrafts, jurisdictionKey, placeOf, checkOf, verification, voterPriorities, publicOpinion, datasetUpdated, countRecords, raceById, itemsForRace, trackOf, domainsOf, partyLines, researchRecords, policyQuestions, categoriesOf } from '../lib/data';
+import { codebook, races, bills, results, elections, filterDrafts, jurisdictionKey, placeOf, checkOf, verification, voterPriorities, publicOpinion, datasetUpdated, countRecords, raceById, itemsForRace, trackOf, domainsOf, partyLines, researchRecords, policyQuestions, categoriesOf, superseded, isSuperseded } from '../lib/data';
 import { allCandidates, deviationCell } from '../lib/analysis';
 import { useDrafts } from '../lib/drafts';
 import { allSalience, SALIENCE_SIGNALS } from '../lib/salience';
@@ -126,7 +126,7 @@ function fullJson(includeDrafts) {
       codebook,
       races: races.map((r) => ({
         ...r,
-        items: filterDrafts(r.items, includeDrafts),
+        items: filterDrafts((r.items || []).filter((i) => !isSuperseded(i)), includeDrafts),
         researchRecords: filterDrafts(researchRecords.filter((x) => x.raceId === r.id), includeDrafts),
         contextSignals: filterDrafts(r.contextSignals, includeDrafts),
       })),
@@ -142,6 +142,8 @@ function fullJson(includeDrafts) {
       // Conditional scenarios: labelled projections with their assumptions and evidence ids.
       scenarios: scenarios.scenarios,
       senateRaceSelection: senateSelection,
+      // Prototype drafts superseded by sourced records (AIPD-104), published for the record only.
+      supersededPrototypeDrafts: { ...superseded, items: superseded.items.map((s) => ({ ...s, item: raceById(superseded.raceId)?.items?.find((i) => i.id === s.id) })) },
     },
     null,
     2,

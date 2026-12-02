@@ -9,6 +9,7 @@ import PartySummary from './pages/PartySummary';
 import LegislationView from './pages/LegislationView';
 import InternationalView from './pages/InternationalView';
 import MethodsView from './pages/MethodsView';
+import CorrectionsView from './pages/CorrectionsView';
 import DataView from './pages/DataView';
 import AnalysisPage from './pages/AnalysisPage';
 import PeopleView, { PersonPage } from './pages/PeopleView';
@@ -171,7 +172,7 @@ function MapPage({ selectedState, selectedCountry, race = null }) {
 function App() {
   const { page, params } = useHashRoute();
   const { includeDrafts, setIncludeDrafts } = useDrafts();
-  const activeNav = ['state', 'country'].includes(page) ? 'map' : page === 'person' ? 'people' : page === 'scenarios' ? 'analysis' : page;
+  const activeNav = ['state', 'country'].includes(page) ? 'map' : page === 'person' ? 'people' : page === 'scenarios' ? 'analysis' : page === 'corrections' ? 'methods' : page;
   const selectedState = page === 'state' && geo.states[params[0]?.toUpperCase()] ? params[0].toUpperCase() : null;
   const selectedCountry = page === 'country' && europeGeo.countries[params[0]?.toUpperCase()] ? params[0].toUpperCase() : null;
 
@@ -182,6 +183,7 @@ function App() {
     case 'legislation': content = <LegislationView />; break;
     case 'international': content = <InternationalView />; break;
     case 'methods': content = <MethodsView />; break;
+    case 'corrections': content = <CorrectionsView />; break;
     case 'data': content = <DataView />; break;
     case 'people': content = <PeopleView />; break;
     case 'scenarios': content = <ScenariosView />; break;
@@ -234,7 +236,8 @@ function App() {
 
       <footer className="site-footer">
         A research demonstration. Records are labeled by type and confidence. See the{' '}
-        <a href="#/methods">methodology</a> for how they are sourced and corrected. Version {APP_VERSION}.
+        <a href="#/methods">methodology</a> for how they are sourced, and <a href="#/corrections">corrections and replies</a> to
+        report an error or reply to a record. Version {APP_VERSION}.
       </footer>
     </div>
   );

@@ -17,6 +17,7 @@ import trackersData from '../data/trackers.json';
 import archivesData from '../data/archives.json';
 import senateSelectionData from '../data/senate-race-selection.json';
 import scenariosData from '../data/scenarios.json';
+import supersededData from '../data/superseded.json';
 
 const raceModules = import.meta.glob('../data/races/*.json', { eager: true, import: 'default' });
 
@@ -223,7 +224,13 @@ export const raceById = (id) => races.find((r) => r.id === id);
 
 // A race's records: the race file's own items plus researched records, which
 // are stored separately so the race files are never edited.
-export const itemsForRace = (race) => [...(race.items || []), ...researchRecords.filter((r) => r.raceId === race.id)];
+// Prototype drafts superseded by sourced records (AIPD-104): kept unchanged in
+// the race file, left out of every view, count and analysis.
+export const superseded = supersededData;
+const supersededIds = new Set(supersededData.items.map((i) => i.id));
+export const isSuperseded = (item) => supersededIds.has(item.id);
+export const supersededForRace = (raceId) => (supersededData.raceId === raceId ? supersededData : null);
+export const itemsForRace = (race) => [...(race.items || []).filter((i) => !isSuperseded(i)), ...researchRecords.filter((r) => r.raceId === race.id)];
 
 // Election results live in results.json, separate from the race files.
 export const results = resultsData.results;
