@@ -50,5 +50,47 @@
     "official_page_opened": false,
     "cert_note": "County boards had until Nov. 24, 2026 to finish their official canvass; the Secretary of State, who then has 10 days to certify, had not announced statewide certification as of Dec. 2.",
     "notes": "No statewide certification release was found by search on Dec. 2, 2026."
+  },
+  {
+    "id": "result-fl-governor-2026",
+    "status": "certified",
+    "certified_by": "Florida Elections Canvassing Commission",
+    "certified_on": "2026-11-17",
+    "official_page_opened": false,
+    "status_source_url": "https://flaccb.org/news/general-election-results-certified",
+    "status_source_title": "Florida Conference of Catholic Bishops: General Election Results Certified (Nov. 19, 2026)",
+    "cert_note": null,
+    "notes": "The state's election timeline and WFSU (Nov. 10, 2026) set the commission's certification meeting for Nov. 17; the Florida Conference of Catholic Bishops reports that it met that morning and certified the official returns. That is the only report after the meeting found by search; no Department of State notice was found."
+  },
+  {
+    "id": "result-fl-senate-2026",
+    "status": "certified",
+    "certified_by": "Florida Elections Canvassing Commission",
+    "certified_on": "2026-11-17",
+    "official_page_opened": false,
+    "status_source_url": "https://flaccb.org/news/general-election-results-certified",
+    "status_source_title": "Florida Conference of Catholic Bishops: General Election Results Certified (Nov. 19, 2026)",
+    "cert_note": null,
+    "notes": "The state's election timeline and WFSU (Nov. 10, 2026) set the commission's certification meeting for Nov. 17; the Florida Conference of Catholic Bishops reports that it met that morning and certified the official returns. That is the only report after the meeting found by search; no Department of State notice was found."
+  },
+  {
+    "id": "result-tx-senate-2026",
+    "status": "pending",
+    "certified_by": "Governor of Texas (state canvass)",
+    "official_page_opened": false,
+    "cert_note": "The state canvass, at which the Governor certifies the U.S. Senate result, falls between Nov. 21 and Dec. 7, 2026 under the Secretary of State's election law calendar; no report that it had taken place was found as of Dec. 2.",
+    "notes": "Canvass window from the Texas Secretary of State's Advisory 2026-28 and Nov. 3, 2026 election law calendar, seen in search results."
+  },
+  {
+    "id": "result-tx-governor-2026",
+    "status": "pending",
+    "official_page_opened": false,
+    "notes": "Still pending: the Legislature canvasses the governor's race when it convenes in January 2027."
+  },
+  {
+    "id": "result-ca-governor-2026",
+    "status": "pending",
+    "official_page_opened": false,
+    "notes": "Still pending: per the Secretary of State's key-dates page (seen in search results), counties certify by Dec. 3 and report by Dec. 4, 2026, and the Secretary of State certifies the Statement of Vote on Dec. 11."
   }
 ]

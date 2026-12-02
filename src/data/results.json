@@ -152,9 +152,9 @@
         }
       ],
       "publishedDate": null,
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-12-02",
       "confidence": "medium",
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -175,6 +175,11 @@
           "version": 4,
           "date": "2026-11-27",
           "note": "Certification status recorded in its own field (AIPD-108). No figures changed."
+        },
+        {
+          "version": 5,
+          "date": "2026-12-02",
+          "note": "Certification status checked by the AI research assistant (web search) on 2026-12-02 (certified results, check A1): pending; the official results page could not be opened from the build environment, so the figures are unchanged. Canvass window from the Texas Secretary of State's Advisory 2026-28 and Nov. 3, 2026 election law calendar, seen in search results."
         }
       ],
       "certification": {
@@ -183,7 +188,8 @@
         "expected": null,
         "figuresEntered": false,
         "source": null,
-        "note": "The date of the Texas state canvass for this race has not been confirmed."
+        "note": "The state canvass, at which the Governor certifies the U.S. Senate result, falls between Nov. 21 and Dec. 7, 2026 under the Secretary of State's election law calendar; no report that it had taken place was found as of Dec. 2.",
+        "by": "Governor of Texas (state canvass)"
       }
     },
     {
@@ -331,9 +337,9 @@
         }
       ],
       "publishedDate": null,
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-12-02",
       "confidence": "medium",
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -354,6 +360,11 @@
           "version": 4,
           "date": "2026-11-27",
           "note": "Certification status recorded in its own field (AIPD-108), moved out of the figures note. No figures changed."
+        },
+        {
+          "version": 5,
+          "date": "2026-12-02",
+          "note": "Certification status checked by the AI research assistant (web search) on 2026-12-02 (certified results, check A1): pending; the official results page could not be opened from the build environment, so the figures are unchanged. Still pending: the Legislature canvasses the governor's race when it convenes in January 2027."
         }
       ],
       "certification": {
@@ -589,9 +600,9 @@
         }
       ],
       "publishedDate": null,
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-12-02",
       "confidence": "medium",
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -612,6 +623,11 @@
           "version": 4,
           "date": "2026-11-27",
           "note": "Certification status recorded in its own field (AIPD-108), moved out of the figures note. No figures changed."
+        },
+        {
+          "version": 5,
+          "date": "2026-12-02",
+          "note": "Certification status checked by the AI research assistant (web search) on 2026-12-02 (certified results, check A1): pending; the official results page could not be opened from the build environment, so the figures are unchanged. Still pending: per the Secretary of State's key-dates page (seen in search results), counties certify by Dec. 3 and report by Dec. 4, 2026, and the Secretary of State certifies the Statement of Vote on Dec. 11."
         }
       ],
       "certification": {
@@ -669,24 +685,31 @@
         }
       ],
       "publishedDate": null,
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-12-02",
       "confidence": "medium",
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (Florida Phoenix, WPTV (AP), Florida Trend (News Service of Florida))."
+        },
+        {
+          "version": 2,
+          "date": "2026-12-02",
+          "note": "Certification status checked by the AI research assistant (web search) on 2026-12-02 (certified results, check A1): certified; the official results page could not be opened from the build environment, so the figures are unchanged. The state's election timeline and WFSU (Nov. 10, 2026) set the commission's certification meeting for Nov. 17; the Florida Conference of Catholic Bishops reports that it met that morning and certified the official returns. That is the only report after the meeting found by search; no Department of State notice was found."
         }
       ],
       "certification": {
-        "status": "pending",
-        "by": null,
-        "date": null,
+        "status": "certified",
+        "by": "Florida Elections Canvassing Commission",
+        "date": "2026-11-17",
         "expected": null,
         "figuresEntered": false,
-        "source": null,
-        "note": "The Elections Canvassing Commission was due to certify the results on Nov. 17, 2026; no report confirming that it did so was found."
+        "source": {
+          "title": "Florida Conference of Catholic Bishops: General Election Results Certified (Nov. 19, 2026)",
+          "url": "https://flaccb.org/news/general-election-results-certified"
+        }
       }
     },
     {
@@ -735,24 +758,31 @@
         }
       ],
       "publishedDate": null,
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-12-02",
       "confidence": "medium",
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (Scripps News (AP), Florida Phoenix via News From The States, Florida Trend (News Service of Florida))."
+        },
+        {
+          "version": 2,
+          "date": "2026-12-02",
+          "note": "Certification status checked by the AI research assistant (web search) on 2026-12-02 (certified results, check A1): certified; the official results page could not be opened from the build environment, so the figures are unchanged. The state's election timeline and WFSU (Nov. 10, 2026) set the commission's certification meeting for Nov. 17; the Florida Conference of Catholic Bishops reports that it met that morning and certified the official returns. That is the only report after the meeting found by search; no Department of State notice was found."
         }
       ],
       "certification": {
-        "status": "pending",
-        "by": null,
-        "date": null,
+        "status": "certified",
+        "by": "Florida Elections Canvassing Commission",
+        "date": "2026-11-17",
         "expected": null,
         "figuresEntered": false,
-        "source": null,
-        "note": "The Elections Canvassing Commission was due to certify the results on Nov. 17, 2026; no report confirming that it did so was found."
+        "source": {
+          "title": "Florida Conference of Catholic Bishops: General Election Results Certified (Nov. 19, 2026)",
+          "url": "https://flaccb.org/news/general-election-results-certified"
+        }
       }
     },
     {
@@ -812,24 +842,31 @@
         }
       ],
       "publishedDate": null,
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-12-02",
       "confidence": "medium",
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (AP via FOX19, KCTV5, Ballotpedia News)."
+        },
+        {
+          "version": 2,
+          "date": "2026-12-02",
+          "note": "Certification status checked by the AI research assistant (web search) on 2026-12-02 (certified results, check A1): certified; the official results page could not be opened from the build environment, so the figures are unchanged. A recount of 60 precincts in Johnson, Shawnee and Wyandotte counties, requested by Libertarian David Graham, added two votes to Hamilton's total (Kansas Reflector)."
         }
       ],
       "certification": {
-        "status": "pending",
+        "status": "certified",
         "by": "Kansas State Board of Canvassers",
-        "date": null,
+        "date": "2026-12-01",
         "expected": null,
         "figuresEntered": false,
-        "source": null,
-        "note": "The State Board of Canvassers has not yet certified; in 2024 it certified in early December."
+        "source": {
+          "title": "Kansas Reflector: Kansas officials certify November election outcomes after close-race audits tweak totals (Dec. 1, 2026)",
+          "url": "https://kansasreflector.com/2026/12/01/kansas-officials-certify-november-election-outcomes-after-close-race-audits-tweak-totals/"
+        }
       }
     },
     {
@@ -880,24 +917,31 @@
         }
       ],
       "publishedDate": null,
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-12-02",
       "confidence": "medium",
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (NPR (via KUOW), AP via FOX19, Ballotpedia News)."
+        },
+        {
+          "version": 2,
+          "date": "2026-12-02",
+          "note": "Certification status checked by the AI research assistant (web search) on 2026-12-02 (certified results, check A1): certified; the official results page could not be opened from the build environment, so the figures are unchanged. Seen in search results with Maine Morning Star, Bangor Daily News and Maine Public reports of Nov. 23, 2026; the reported certified totals (Jackson 379,629, Collins 338,596) are well above the election-night figures shown and will replace them once the official file can be opened."
         }
       ],
       "certification": {
-        "status": "pending",
-        "by": "Maine Secretary of State (tabulation, submitted to the Governor)",
-        "date": null,
+        "status": "certified",
+        "by": "Maine Secretary of State (official tabulation sent to the Governor)",
+        "date": "2026-11-23",
         "expected": null,
         "figuresEntered": false,
-        "source": null,
-        "note": "No state tabulation or certification was found as of Nov. 27, 2026."
+        "source": {
+          "title": "Maine Secretary of State: Official results of November 2026 General Election",
+          "url": "https://www.maine.gov/sos/news/official-results-november-2026-general-election"
+        }
       }
     },
     {
@@ -962,14 +1006,19 @@
         }
       ],
       "publishedDate": null,
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-12-02",
       "confidence": "medium",
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (OPB (AP), Spectrum News 1, Ballotpedia)."
+        },
+        {
+          "version": 2,
+          "date": "2026-12-02",
+          "note": "Certification status checked by the AI research assistant (web search) on 2026-12-02 (certified results, check A1): pending; the official results page could not be opened from the build environment, so the figures are unchanged. No statewide certification release was found by search on Dec. 2, 2026."
         }
       ],
       "certification": {
@@ -979,7 +1028,7 @@
         "expected": null,
         "figuresEntered": false,
         "source": null,
-        "note": "Not yet certified; counties had until Nov. 24, 2026 to finish their official canvass."
+        "note": "County boards had until Nov. 24, 2026 to finish their official canvass; the Secretary of State, who then has 10 days to certify, had not announced statewide certification as of Dec. 2."
       }
     },
     {
@@ -1033,24 +1082,31 @@
         }
       ],
       "publishedDate": null,
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-12-02",
       "confidence": "medium",
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (Newsweek, AP (via OPB), Ballotpedia News)."
+        },
+        {
+          "version": 2,
+          "date": "2026-12-02",
+          "note": "Certification status checked by the AI research assistant (web search) on 2026-12-02 (certified results, check A1): certified; the official results page could not be opened from the build environment, so the figures are unchanged. Seen in search results with The Gazette, Western Iowa Today and KCCI reports; The Gazette reports no changes from the unofficial results. Only the governor's race waits for the Legislature (Jan. 12, 2027)."
         }
       ],
       "certification": {
-        "status": "pending",
+        "status": "certified",
         "by": "Iowa State Board of Canvassers",
-        "date": null,
+        "date": "2026-11-24",
         "expected": null,
         "figuresEntered": false,
-        "source": null,
-        "note": "The State Board of Canvassers has not yet certified; it certified on Dec. 1 in 2022 and Dec. 2 in 2024."
+        "source": {
+          "title": "Iowa Secretary of State: Iowa State Board of Canvassers certifies 2026 Midterm Election results (Nov. 24, 2026)",
+          "url": "https://sos.iowa.gov/news-resources/iowa-state-board-canvassers-certifies-2026-midterm-election-results"
+        }
       }
     },
     {
@@ -1115,24 +1171,31 @@
         }
       ],
       "publishedDate": null,
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-12-02",
       "confidence": "medium",
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (Alaska's News Source, Alaska Public Media, Alaska Beacon)."
+        },
+        {
+          "version": 2,
+          "date": "2026-12-02",
+          "note": "Certification status checked by the AI research assistant (web search) on 2026-12-02 (certified results, check A1): certified; the official results page could not be opened from the build environment, so the figures are unchanged. Certified two days ahead of the Nov. 25 target (Anchorage Daily News; Alaska Beacon, Nov. 24; Alaska Public Media, Nov. 23). Peltola won a first-round majority, so no ranked-choice count was needed; a Justice Department suit to stop certification had been dismissed."
         }
       ],
       "certification": {
-        "status": "pending",
-        "by": "Director of the Alaska Division of Elections",
-        "date": null,
+        "status": "certified",
+        "by": "Alaska Division of Elections",
+        "date": "2026-11-23",
         "expected": null,
         "figuresEntered": false,
-        "source": null,
-        "note": "The Division of Elections targeted Nov. 25, 2026 for certification; it was not confirmed as of Nov. 27. Peltola won a first-round majority, so no ranked-choice count was needed."
+        "source": {
+          "title": "Anchorage Daily News: Division of Elections certifies Alaska election results (Nov. 23, 2026)",
+          "url": "https://www.adn.com/politics/2026/11/23/division-of-elections-certifies-alaska-election-results/"
+        }
       }
     },
     {

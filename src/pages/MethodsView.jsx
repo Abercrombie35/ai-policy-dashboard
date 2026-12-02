@@ -326,6 +326,8 @@ function MethodsView() {
         <p>
           Where each state's official canvass stands. Certified figures come from the state's own results table and
           are relayed by the project owner, because this project's build environment cannot open state election sites.
+          The AI research assistant also checks the status by web search (official notices and news reports seen in
+          search results); those checks update the certification status and date only, never the vote figures.
         </p>
         <div className="table-wrap" role="region" aria-label="Certification status of each election result" tabIndex={0}>
           <table className="data-table">

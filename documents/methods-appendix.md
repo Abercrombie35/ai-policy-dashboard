@@ -1,6 +1,6 @@
 # Methods appendix
 
-Generated from the dashboard's data on 2026-12-01 (site version 2026-12-01.1, codebook 1.0) by `npm run appendix`. The Methodology page on the site is the readable version of the same definitions; this appendix adds the current counts, the reliability results (when available) and the limitations.
+Generated from the dashboard's data on 2026-12-02 (site version undefined, codebook 1.0) by `npm run appendix`. The Methodology page on the site is the readable version of the same definitions; this appendix adds the current counts, the reliability results (when available) and the limitations.
 
 ## 1. Scope and sample
 
@@ -122,13 +122,13 @@ Results carry their own label and are stored apart from statements. Each records
 | result-ct-governor-2026 | unofficial | canvass-complete (2026-11-25) | Unofficial shares as listed by MultiState (Nov. 16, 2026). |
 | result-ct-house-04-2026 | unofficial | canvass-complete (2026-11-25) | Unofficial results as listed by Decision Desk HQ. |
 | result-ca-governor-2026 | unofficial | pending (expected 2026-12-11) | Unofficial results from the California Secretary of State's results file, Nov. 26, 2026. |
-| result-fl-governor-2026 | unofficial | pending | Unofficial AP-reported returns with about 99% of the vote counted, as reported by Newsweek on election night (Nov. 3-4, 2026); Florida Phoenix reported the same figures from state Division of Elections returns late on Nov. 3. |
-| result-fl-senate-2026 | unofficial | pending | Unofficial results as reported by Ballotpedia News after the Nov. 3, 2026 election (exact date of the figures not shown in search results). |
-| result-ks-senate-2026 | unofficial | pending | Unofficial totals as shown in Wikipedia's results table (seen via search, Nov. 2026); not yet certified. Graham's total not retrieved. |
-| result-me-senate-2026 | unofficial | pending | Unofficial first-choice totals as of 4:38 a.m. Nov. 4, 2026, as reported by AP and cited by FairVote; write-ins took the remainder. Final and ranked-choice tabulations not found. |
+| result-fl-governor-2026 | unofficial | certified (2026-11-17) | Unofficial AP-reported returns with about 99% of the vote counted, as reported by Newsweek on election night (Nov. 3-4, 2026); Florida Phoenix reported the same figures from state Division of Elections returns late on Nov. 3. |
+| result-fl-senate-2026 | unofficial | certified (2026-11-17) | Unofficial results as reported by Ballotpedia News after the Nov. 3, 2026 election (exact date of the figures not shown in search results). |
+| result-ks-senate-2026 | unofficial | certified (2026-12-01) | Unofficial totals as shown in Wikipedia's results table (seen via search, Nov. 2026); not yet certified. Graham's total not retrieved. |
+| result-me-senate-2026 | unofficial | certified (2026-11-23) | Unofficial first-choice totals as of 4:38 a.m. Nov. 4, 2026, as reported by AP and cited by FairVote; write-ins took the remainder. Final and ranked-choice tabulations not found. |
 | result-oh-senate-2026 | unofficial | pending | Unofficial totals as shown in Wikipedia's results table (seen via search, Nov. 2026); Redpath and Levy totals not retrieved. |
-| result-ia-senate-2026 | unofficial | pending | Partial count as of 11:38 p.m. ET on Nov. 3, 2026, as reported by CNN and cited by Newsweek; final unofficial totals from the Iowa Secretary of State were not found in search results. |
-| result-ak-senate-2026 | unofficial | pending | First-choice (round one) unofficial results with about 99% counted, as reported in AP coverage at the Nov. 17, 2026 call; one report put Peltola at 50.12%. Percentages and vote counts may come from slightly different snapshots. |
+| result-ia-senate-2026 | unofficial | certified (2026-11-24) | Partial count as of 11:38 p.m. ET on Nov. 3, 2026, as reported by CNN and cited by Newsweek; final unofficial totals from the Iowa Secretary of State were not found in search results. |
+| result-ak-senate-2026 | unofficial | certified (2026-11-23) | First-choice (round one) unofficial results with about 99% counted, as reported in AP coverage at the Nov. 17, 2026 call; one report put Peltola at 50.12%. Percentages and vote counts may come from slightly different snapshots. |
 | result-es-general-2026 | unofficial | pending (expected Proclamation from Dec. 8, 2026; official results in the BOE within 40 days) | Provisional count of residents' votes with 99.98-100% counted (Interior Ministry provisional count as reported by Demócrata, Infobae/EFE and elDiario.es, Nov. 29-30, 2026). PP's 132 seats and 32.53% exclude the joint UPN-PP list in Navarre (2 seats, 0.41%). Several outlets report PP+UPN together as 134 seats and 32.95%. Shares for the other parties come from Demócrata's 100% table. Votes from abroad (CERA) are added in the general count from Dec. 4 and could shift close seats, such as Burgos (Vox vs PSOE) and a second BNG seat in A Coruña. |
 
 ## 6. Party lines and deviation
