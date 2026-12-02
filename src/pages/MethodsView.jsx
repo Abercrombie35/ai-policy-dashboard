@@ -99,7 +99,7 @@ function MethodsView() {
         <h3>Races outside the U.S.</h3>
         <p>
           A presidential election (France) compares candidates, as the U.S. races do, with a table for each round. A
-          parliamentary election (Spain, Finland, Italy) elects a chamber, so the unit is the party: each tracked party is
+          parliamentary election (Spain, Finland, Italy, Poland) elects a chamber, so the unit is the party: each tracked party is
           listed with its leader, and its records cover the party's manifesto, leader, spokespeople, members of parliament
           and ministries, with the speaker named when it is not the leader. The result is recorded in seats, with the
           party that won the most seats shown as the largest party, not as a winner; forming a government is a separate
@@ -110,7 +110,10 @@ function MethodsView() {
           and Democrats, the Greens/European Free Alliance and The Left are left; Renew Europe is centre; the European
           People's Party and the European Conservatives and Reformists are right; Patriots for Europe and Europe of
           Sovereign Nations are far right. A party with no members of the European Parliament takes the group of its
-          European party. Blocs are for comparison only and say nothing about which approach is better.
+          European party. Where a party has neither, the coder places it and the party's note on the race page says so
+          (in Poland, Grzegorz Braun's Confederation of the Polish Crown, whose leader sits as a non-attached member, far
+          right; Razem, with no members, left). Blocs are for comparison only and say nothing about which approach is
+          better.
         </p>
       </section>
 

@@ -8307,6 +8307,329 @@
           "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Only the cited source was found; not yet checked against other reports. Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
         }
       ]
+    },
+    {
+      "id": "pl-2026-ai-systems-act",
+      "country": "PL",
+      "session": "Sejm X kadencja",
+      "billNumber": "UC71; Druk nr 2443 (committee report Druk nr 2614); Dz.U. 2026 poz. 1003",
+      "title": "Ustawa z dnia 3 lipca 2026 r. o systemach sztucznej inteligencji (Act of 3 July 2026 on Artificial Intelligence Systems)",
+      "sponsors": [
+        {
+          "name": "Council of Ministers, on a proposal from the Ministry of Digital Affairs (Deputy PM Krzysztof Gawkowski, Lewica)",
+          "party": "KO-PSL-Lewica-Polska 2050 coalition government",
+          "role": "sponsor",
+          "linkedCandidateId": null
+        }
+      ],
+      "status": "enacted",
+      "statusDate": "2026-08-11",
+      "statusNote": "Adopted by the Council of Ministers on 31 Mar. 2026; first reading 29 Apr. 2026; committee report 2 June 2026; passed by the Sejm on 11 June 2026 (421 for, 3 against, 18 abstaining); Senate adopted 25 amendments on 25 June; the Sejm accepted 24 of them on 3 July; signed by President Nawrocki on 24 July and published 27 July 2026; most provisions in force from 11 Aug. 2026, provisions on inspections, proceedings and penalties from 28 Oct. 2026.",
+      "categories": [
+        "ai-comprehensive"
+      ],
+      "summary": "Implements the EU AI Act (Regulation 2024/1689) by creating the Commission for the Development and Security of AI (KRiBSI) as market surveillance authority, able to receive complaints from individuals and impose penalties, with an advisory Social Council for AI and regulatory sandboxes that SMEs can join free of charge.",
+      "labelType": "source-summary",
+      "source": {
+        "title": "ELI / Dziennik Ustaw: Dz.U. 2026 poz. 1003, ustawa z dnia 3 lipca 2026 r. o systemach sztucznej inteligencji",
+        "url": "https://eli.gov.pl/eli/DU/2026/1003"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-02",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "balanced",
+        "levelOfGovernment": [
+          "federal",
+          "international"
+        ],
+        "instruments": [
+          "liability",
+          "audits"
+        ],
+        "issueAreas": [
+          "safety"
+        ],
+        "specificity": "legislative-action",
+        "evidenceType": "bill",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-02",
+          "note": "Summarized from web search results citing this source on 2026-12-02; the page itself could not be opened from the build environment. Checked 2026-12-02 against other published reports: confirmed (Gov.pl (Ministry of Digital Affairs), RMF24, Money.pl). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "pl-2026-ai-policy-2030",
+      "country": "PL",
+      "session": "Sejm X kadencja (Council of Ministers resolution)",
+      "billNumber": "Draft Council of Ministers resolution (no number)",
+      "title": "Polityka rozwoju sztucznej inteligencji w Polsce do 2030 roku (Policy for the Development of Artificial Intelligence in Poland until 2030)",
+      "sponsors": [
+        {
+          "name": "Council of Ministers, on a proposal from the Ministry of Digital Affairs (Deputy PM Krzysztof Gawkowski, Lewica)",
+          "party": "KO-PSL-Lewica-Polska 2050 coalition government",
+          "role": "sponsor",
+          "linkedCandidateId": null
+        }
+      ],
+      "status": "announced",
+      "statusDate": "2026-04-15",
+      "statusNote": "An updated version was announced on 17 Nov. 2025; a draft Council of Ministers resolution dated 15 Apr. 2026 went to inter-ministerial and public consultation in April-May 2026, and the Public Benefit Activity Council gave a positive opinion on 19 May 2026. No adoption by the Council of Ministers was found as of 2 Dec. 2026.",
+      "categories": [
+        "ai-innovation"
+      ],
+      "summary": "Would set a national AI policy to 2030 as an annex to a Council of Ministers resolution, replacing the 2020 AI policy (resolution no. 196 of 28 Dec. 2020).",
+      "labelType": "source-summary",
+      "source": {
+        "title": "Gov.pl (Ministry of Digital Affairs): Projekt uchwały Rady Ministrów w sprawie ustanowienia Polityki rozwoju sztucznej inteligencji w Polsce do 2030 roku",
+        "url": "https://www.gov.pl/web/cyfryzacja/projekt-uchwaly-rady-ministrow-w-sprawie-ustanowienia-polityki-rozwoju-sztucznej-inteligencji-w-polsce-do-2030-roku-id260"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-02",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "innovation-first",
+        "levelOfGovernment": [
+          "federal"
+        ],
+        "instruments": [],
+        "issueAreas": [
+          "innovation-competitiveness"
+        ],
+        "specificity": "legislative-action",
+        "evidenceType": "bill",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-02",
+          "note": "Summarized from web search results citing this source on 2026-12-02; the page itself could not be opened from the build environment. Checked 2026-12-02 against other published reports: confirmed (Gov.pl (Ministry of Digital Affairs)). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "pl-2026-state-digitalisation-strategy",
+      "country": "PL",
+      "session": "Sejm X kadencja (Council of Ministers resolution)",
+      "billNumber": "Uchwała nr 130 Rady Ministrów z dnia 9 czerwca 2026 r. (M.P. 2026 poz. 620)",
+      "title": "Strategia Cyfryzacji Państwa (State Digitalisation Strategy)",
+      "sponsors": [
+        {
+          "name": "Council of Ministers, on a proposal from the Ministry of Digital Affairs (Deputy PM Krzysztof Gawkowski, Lewica)",
+          "party": "KO-PSL-Lewica-Polska 2050 coalition government",
+          "role": "sponsor",
+          "linkedCandidateId": null
+        }
+      ],
+      "status": "enacted",
+      "statusDate": "2026-06-09",
+      "statusNote": "Adopted by Council of Ministers resolution no. 130 on 9 June 2026 and published in Monitor Polski as item 620 on 18 June 2026.",
+      "categories": [
+        "ai-innovation"
+      ],
+      "summary": "Digitalisation strategy to 2035 that replaces the Integrated State Informatisation Programme; it includes an AI chapter with the goal of making Poland the \"Sercem Kontynentu Sztucznej Inteligencji\" [heart of the AI continent] through deployments in key sectors.",
+      "labelType": "source-summary",
+      "source": {
+        "title": "Monitor Polski: M.P. 2026 poz. 620, uchwała nr 130 Rady Ministrów z dnia 9 czerwca 2026 r.",
+        "url": "https://api.sejm.gov.pl/eli/acts/MP/2026/620/text.pdf"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-02",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "innovation-first",
+        "levelOfGovernment": [
+          "federal"
+        ],
+        "instruments": [],
+        "issueAreas": [
+          "innovation-competitiveness"
+        ],
+        "specificity": "legislative-action",
+        "evidenceType": "bill",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-02",
+          "note": "Summarized from web search results citing this source on 2026-12-02; the page itself could not be opened from the build environment. Checked 2026-12-02 against other published reports: confirmed (Gov.pl (Ministry of Digital Affairs), Bankier). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "pl-2026-ai-gigafactory-resolution",
+      "country": "PL",
+      "session": "Sejm X kadencja (Council of Ministers resolution)",
+      "billNumber": "Uchwała nr 153 Rady Ministrów z dnia 14 lipca 2026 r. (M.P. 2026 poz. 716)",
+      "title": "Uchwała w sprawie gwarantowania zakupu czasu dostępu do gigafabryki AI (Resolution on guaranteeing the purchase of access time to an AI gigafactory)",
+      "sponsors": [
+        {
+          "name": "Council of Ministers, on a proposal from the Ministry of Digital Affairs (Deputy PM Krzysztof Gawkowski, Lewica)",
+          "party": "KO-PSL-Lewica-Polska 2050 coalition government",
+          "role": "sponsor",
+          "linkedCandidateId": null
+        }
+      ],
+      "status": "enacted",
+      "statusDate": "2026-07-18",
+      "statusNote": "Adopted on 14 July 2026 after the Standing Committee of the Council of Ministers; published in Monitor Polski on 17 July and in force the next day. EuroHPC opened the tender for seven AI gigafactories on 30 July 2026 with bids due 12 Nov. 2026; contracts are planned for 2027 and launch for 2028.",
+      "categories": [
+        "dc-economy-jobs"
+      ],
+      "summary": "Commits the state to buy computing time at an AI gigafactory to be designed, financed and built by a private consortium selected by the EuroHPC Joint Undertaking, as Poland's guaranteed-demand contribution; Poland is bidding in the medium-scale lot for a facility starting at no fewer than 25,000 AI accelerators and reaching at least 75,000 GPUs.",
+      "labelType": "source-summary",
+      "source": {
+        "title": "Monitor Polski: M.P. 2026 poz. 716 (uchwała nr 153 Rady Ministrów z dnia 14 lipca 2026 r.)",
+        "url": "https://eli.gov.pl/eli/MP/2026/716/ogl/pol/pdf"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-02",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "innovation-first",
+        "levelOfGovernment": [
+          "federal",
+          "international"
+        ],
+        "instruments": [
+          "funding",
+          "procurement"
+        ],
+        "issueAreas": [
+          "energy-data-centers",
+          "innovation-competitiveness"
+        ],
+        "specificity": "legislative-action",
+        "evidenceType": "bill",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-02",
+          "note": "Summarized from web search results citing this source on 2026-12-02; the page itself could not be opened from the build environment. Checked 2026-12-02 against other published reports: confirmed (Gov.pl (Ministry of Digital Affairs), Rzeczpospolita, Notes from Poland). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "pl-2026-deepfake-child-abuse-bill",
+      "country": "PL",
+      "session": "Sejm X kadencja",
+      "billNumber": "Sejm print 3268 (as reported in one legal commentary)",
+      "title": "Poselski projekt ustawy o zmianie ustawy – Kodeks karny (MPs' bill amending the Criminal Code on AI-generated pornographic deepfakes of children)",
+      "sponsors": [],
+      "sponsorsNote": "MPs' bill; the sponsoring MPs and their party were not found.",
+      "status": "introduced",
+      "statusDate": "2026-10-07",
+      "statusNote": "MPs' bill dated 7 Oct. 2026 and printed as Sejm print 3268; no committee or reading found.",
+      "categories": [
+        "ai-child-safety",
+        "ai-deepfakes"
+      ],
+      "summary": "Would make generating pornographic deepfakes depicting children a crime (proposed art. 202 § 4aa of the Criminal Code), reorganise penalties for offences involving material depicting minors, and use the EU AI Act's definition of a deepfake, noting Polish law has no established legal definition.",
+      "labelType": "source-summary",
+      "source": {
+        "title": "Sejm: Druk nr 3268, poselski projekt ustawy o zmianie ustawy – Kodeks karny (Oct. 7, 2026)",
+        "url": "https://api.sejm.gov.pl/sejm/term10/prints/3268/3268.pdf"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-02",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "balanced",
+        "levelOfGovernment": [
+          "federal"
+        ],
+        "instruments": [
+          "liability",
+          "bans"
+        ],
+        "issueAreas": [
+          "child-safety",
+          "deepfakes-elections"
+        ],
+        "specificity": "legislative-action",
+        "evidenceType": "bill",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-02",
+          "note": "Summarized from web search results citing this source on 2026-12-02; the page itself could not be opened from the build environment. Checked 2026-12-02 against other published reports: confirmed (Lege Artis). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "pl-2026-grid-connection-act",
+      "country": "PL",
+      "session": "Sejm X kadencja",
+      "billNumber": "UC84; Druk nr 2150 (committee report Druk nr 2152); Dz.U. 2026 poz. 516",
+      "title": "Ustawa z dnia 13 marca 2026 r. o zmianie ustawy – Prawo energetyczne oraz niektórych innych ustaw (Act amending the Energy Law and certain other acts, the 'Grid Act')",
+      "sponsors": [
+        {
+          "name": "Council of Ministers (Ministry of Energy)",
+          "party": "KO-PSL-Lewica-Polska 2050 coalition government",
+          "role": "sponsor",
+          "linkedCandidateId": null
+        }
+      ],
+      "status": "enacted",
+      "statusDate": "2026-04-30",
+      "statusNote": "The Sejm debated the committee report on 26 Feb. 2026 and passed the bill in late February; the act is dated 13 Mar. 2026, was published on 15 Apr. 2026 and mostly entered into force on 30 Apr. 2026. A follow-on act of 18 Sept. 2026 (Dz.U. 2026 poz. 1348) applies from 31 Oct. 2026; a July 2026 amendment clarifying the rules was vetoed by President Nawrocki at the end of August 2026 (28 Aug. per a law firm).",
+      "categories": [
+        "dc-ratepayer"
+      ],
+      "summary": "Tightens grid-connection rules to free capacity held by unbuilt 'zombie' projects, with advance payments, milestones such as timely building permits in connection agreements, re-verification of connection conditions and publication of available-capacity data; according to Garrigues, the advance-payment and milestone rules also apply to demand-side connections above 1 kV such as data centres.",
+      "labelType": "source-summary",
+      "source": {
+        "title": "ELI / Dziennik Ustaw: Dz.U. 2026 poz. 516",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/516/text.pdf"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-02",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "balanced",
+        "levelOfGovernment": [
+          "federal"
+        ],
+        "instruments": [
+          "licensing",
+          "disclosure"
+        ],
+        "issueAreas": [
+          "energy-data-centers"
+        ],
+        "specificity": "legislative-action",
+        "evidenceType": "bill",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-02",
+          "note": "Summarized from web search results citing this source on 2026-12-02; the page itself could not be opened from the build environment. Checked 2026-12-02 against other published reports: confirmed (Garrigues, CMS). Coding, stance and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
     }
   ]
 }

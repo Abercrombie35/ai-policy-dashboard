@@ -15,7 +15,7 @@ function statusOf(code, country) {
 
 const trackedText = (code) => {
   const list = racesForCountry(code);
-  return list.length ? `tracked race (${list.map((r) => `${r.cycle} ${r.office.toLowerCase()}`).join('; ')})` : 'tracked race';
+  return list.length ? `tracked race (${list.map((r) => `${r.cycle} ${r.office}`).join('; ')})` : 'tracked race';
 };
 const STATUS_TEXT = {
   pilot: 'tracked race',

@@ -2,7 +2,7 @@ import React from 'react';
 import { RecordMeta } from './ItemCard';
 import { CheckNote } from './PolicyBox';
 import { Cite } from '../lib/references';
-import { resultForRace, hasHiddenResult, resultLabel, resultStatuses, confidenceLevels, certificationText } from '../lib/data';
+import { resultForRace, hasHiddenResult, resultLabel, resultStatuses, confidenceLevels, certificationText, shortDate } from '../lib/data';
 import { useDrafts } from '../lib/drafts';
 import '../styles/ElectionResult.css';
 
@@ -122,7 +122,7 @@ function ElectionResult({ race }) {
         <h3>Election result</h3>
         <p className="empty-note">
           {race.status === 'upcoming'
-            ? `Not yet held. ${race.runoffDate ? 'First round' : 'Election day'}: ${race.electionDateNote ? `${race.electionDateNote} (${race.electionDate})` : race.electionDate}${race.runoffDate ? `; runoff: ${race.runoffDate}` : ''}.`
+            ? `Not yet held. ${race.runoffDate ? 'First round' : 'Election day'}: ${race.electionDateNote ? `${race.electionDateNote} (${shortDate(race.electionDate)})` : shortDate(race.electionDate)}${race.runoffDate ? `; runoff: ${shortDate(race.runoffDate)}` : ''}.`
             : hasHiddenResult(race.id, includeDrafts)
               ? 'An unverified draft result is hidden until it is checked.'
               : 'Result not yet recorded.'}

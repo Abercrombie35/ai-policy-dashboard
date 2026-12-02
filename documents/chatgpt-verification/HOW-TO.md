@@ -92,3 +92,5 @@ not listed among the relays.
 | 24 | 13 | to send | Laws and official actions, and Spain's provisional result in seats |
 | 25 | 12 | to send | Polls in Spain, Finland and Italy |
 | 26 | 17 | to send | Election context notes for Spain, Finland and Italy |
+| 27 | 16 | to send | Party records: Poland |
+| 28 | 15 | to send | Poland: laws and official acts, polls and election context notes |

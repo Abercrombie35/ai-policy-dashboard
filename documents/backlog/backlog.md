@@ -49,7 +49,7 @@ Built from the project proposal and the dashboard as deployed on Nov. 26, 2026 (
 | AIPD-106 | Track A: 2026 Senate candidates | Measure AI salience per candidate | 8 | **Must** | Done (Nov. 29; a 0-4 score from four signals per candidate, shown on every race page and People page, defined on the Methodology page, in ai-salience.csv) | AIPD-101 |
 | AIPD-108 | Track A: 2026 Senate candidates | Certified election results | 2 | **Must** | In progress (status checked Dec. 2, 2026: certified in Michigan (Nov. 23), Florida (Nov. 17), Alaska (Nov. 23), Maine (Nov. 23), Iowa (Nov. 24) and Kansas (Dec. 1); Connecticut canvass complete Nov. 25; Ohio, the Texas Senate race (state canvass by Dec. 7), California (Dec. 11) and the Texas governor race (January) pending. No certified vote counts entered yet: the build environment cannot open state election sites, so the figures need the ChatGPT relay of certified-results.txt or those sites allowed in the environment's network settings; tools/import_certified.py --assistant records status-only checks) | - |
 | AIPD-109 | Track A: 2026 Senate candidates | Build out Florida | 8 | **Must** | Done (Nov. 27; governor and Senate special races, 14 candidate records, 12 bills and actions, 5 polls) | AIPD-111 |
-| AIPD-201 | Verification, coding and reliability | Raise claims to High confidence from primary sources | 13 | **Must** | In progress (88 claims at High after 16 relays; batches 17-19 (51 claims) and 20-26 (103 claims from Spain, Finland and Italy) to relay) | AIPD-205 |
+| AIPD-201 | Verification, coding and reliability | Raise claims to High confidence from primary sources | 13 | **Must** | In progress (88 claims at High after 16 relays; batches 17-19 (51 claims) and 20-28 (134 claims from Spain, Finland, Italy and Poland) to relay) | AIPD-205 |
 | AIPD-202 | Verification, coding and reliability | Human review of AI-drafted coding | 8 | **Must** | Done by automation (Nov. 29, the project owner's decision): blind AI recode of all 184 items, AI adjudication of disagreements under a written coding guide, every change logged; no person reviewed the codes | - |
 | AIPD-203 | Verification, coding and reliability | Inter-coder reliability test | 8 | **Must** | Done with AI coders (Nov. 29): round 1 alpha 0.30-0.87, rules tightened, round 2 alpha 0.90-1.0 on the 20% sample; a ChatGPT cross-check (2 pastes) is prepared | AIPD-202 |
 | AIPD-204 | Verification, coding and reliability | Codebook version 1.0 | 3 | **Must** | Done (Nov. 30; frozen as 1.0 with coding guide rc2; any later change is a new version in documents/codebook/CHANGELOG.md) | AIPD-203 |
@@ -78,7 +78,7 @@ Built from the project proposal and the dashboard as deployed on Nov. 26, 2026 (
 | AIPD-605 | Dashboard experience and context | One public address for the live site | 1 | **Should** | To do | - |
 | AIPD-205 | Verification, coding and reliability | Let the cloud environment open source sites | 1 | **Could** | To do | - |
 | AIPD-307 | Track B: officeholders and state legislation | Notable officials beyond candidates | 8 | **Could** | To do | AIPD-301 |
-| AIPD-405 | Track C: elections outside the U.S. (2027) | Manifesto model for parliamentary elections | 8 | **Could** | In progress (Dec. 1, 2026: parliamentary model built: parties tracked through their leaders and records, results in seats, blocs from European Parliament groups; Spain (held Nov. 29, 2026), Finland (Apr. 18, 2027) and Italy (by Dec. 22, 2027) tracked; 103 claims in ChatGPT batches 20-26; Poland not started) | - |
+| AIPD-405 | Track C: elections outside the U.S. (2027) | Manifesto model for parliamentary elections | 8 | **Could** | In progress (Dec. 1, 2026: parliamentary model built: parties tracked through their leaders and records, results in seats, blocs from European Parliament groups; Spain (held Nov. 29, 2026), Finland (Apr. 18, 2027), Italy (by Dec. 22, 2027) and, from Dec. 2, Poland (by Nov. 11, 2027) tracked; 134 claims in ChatGPT batches 20-28) | - |
 | AIPD-406 | Track C: elections outside the U.S. (2027) | U.S. vs. European party comparison | 8 | **Could** | To do | AIPD-403, AIPD-405 |
 | AIPD-603 | Dashboard experience and context | Polling and prediction markets as labelled context | 8 | **Could** | To do | - |
 | AIPD-604 | Dashboard experience and context | Privacy-preserving usage analytics | 2 | **Could** | To do | - |
@@ -280,7 +280,7 @@ Note: Built Nov. 27: certification tracked per result (Michigan certified Nov. 2
 ### Epic: Verification, coding and reliability
 
 #### AIPD-201: Raise claims to High confidence from primary sources
-*Must · 13 points · In progress (88 claims at High after 16 relays; batches 17-19 (51 claims) and 20-26 (103 claims from Spain, Finland and Italy) to relay) · Proposal: §5, §10 item 4 · Depends on: AIPD-205*
+*Must · 13 points · In progress (88 claims at High after 16 relays; batches 17-19 (51 claims) and 20-28 (134 claims from Spain, Finland, Italy and Poland) to relay) · Proposal: §5, §10 item 4 · Depends on: AIPD-205*
 
 As a reader, I want key claims checked against their primary source so that I can cite them.
 
@@ -459,7 +459,7 @@ Acceptance criteria:
 Note: Due in April-May 2027.
 
 #### AIPD-405: Manifesto model for parliamentary elections
-*Could · 8 points · In progress (Dec. 1, 2026: parliamentary model built: parties tracked through their leaders and records, results in seats, blocs from European Parliament groups; Spain (held Nov. 29, 2026), Finland (Apr. 18, 2027) and Italy (by Dec. 22, 2027) tracked; 103 claims in ChatGPT batches 20-26; Poland not started) · Proposal: §4 Track C, §7 item 5, §9 (later 2027)*
+*Could · 8 points · In progress (Dec. 1, 2026: parliamentary model built: parties tracked through their leaders and records, results in seats, blocs from European Parliament groups; Spain (held Nov. 29, 2026), Finland (Apr. 18, 2027), Italy (by Dec. 22, 2027) and, from Dec. 2, Poland (by Nov. 11, 2027) tracked; 134 claims in ChatGPT batches 20-28) · Proposal: §4 Track C, §7 item 5, §9 (later 2027)*
 
 As a researcher, I want party manifestos as the unit of analysis so that parliamentary elections can be compared.
 

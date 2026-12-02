@@ -1,0 +1,108 @@
+You are fact-checking claims for a research dashboard on AI policy. Today is December 2, 2026. Use web browsing and open every page you rely on.
+
+For EACH claim below:
+1. Find the PRIMARY source: the official legislature or government page (bill text, bill status, roll call, press release), the politician's or campaign's own page or post, an official transcript or video, or the official election results page, or for polls the pollster's own release or topline. Use a news report only when no primary source exists, and say so.
+2. Open it and check every key fact: who, what, when (date), numbers, and for bills the CURRENT status as of today.
+3. Do not rely on search snippets, aggregators, AI summaries or Wikipedia. Only cite pages you actually opened. If a page is paywalled or will not open, say so. Never guess.
+
+Verdicts: "verified" (every key fact matches the primary source), "partly-verified" (main point matches, some detail does not or is missing), "contradicted" (a key fact is wrong; give the correct value), "not-found" (no source found).
+
+Reply with ONLY one JSON code block: an array with one object per claim, in the same order, exactly in this shape:
+{"id": "...", "verdict": "verified | partly-verified | contradicted | not-found", "source_type": "official | campaign | transcript | election-office | news | other", "source_url": "https://...", "source_title": "...", "source_date": "YYYY-MM-DD or null", "exact_quote": "up to 40 words copied verbatim from the source that support the verdict", "corrections": [{"field": "e.g. date, status, sponsors, text, vote share", "correct": "...", "evidence": "..."}], "not_confirmed": ["details you could not confirm"], "notes": "one sentence"}
+
+Claims:
+- id: cr-pl-gen-braun-1
+  type: candidate statement or position
+  claim: Grzegorz Braun (Konfederacja Korony Polskiej (KKP)), party leader in Poland's 2027 parliamentary election (the record covers the party): KKP MP Włodzimierz Skalik said in the second-reading debate on the AI systems bill that "Konfederacja Korony Polskiej jest przeciwna przyjęciu tych regulacji" [KKP is opposed to adopting these regulations], arguing that sovereignty must be protected and that the rest is an attack on economic freedom, competitiveness and the ordinary person.
+  date given: 2026-06-10
+  source we cited (may be secondary): https://api.sejm.gov.pl/sejm/term10/proceedings/59/2026-06-10/transcripts/147
+
+- id: cr-pl-gen-czarzasty-1
+  type: candidate statement or position
+  claim: Włodzimierz Czarzasty (Nowa Lewica (Lewica)), party leader in Poland's 2027 parliamentary election (the record covers the party): Deputy Minister of Digital Affairs Dariusz Standerski (Nowa Lewica) told Rzeczpospolita that, if choosing today, he would favour a separate law for data centres ("opowiadałbym się raczej za osobną ustawą"), because they are currently regulated only to a small extent and should have rules matching their importance.
+  date given: 2026-07-28
+  source we cited (may be secondary): https://www.rp.pl/prawo-dla-ciebie/art44883171-wiceminister-dariusz-standerski-same-regulacje-nie-dadza-europie-suwerennosci
+
+- id: cr-pl-gen-czarzasty-2
+  type: candidate statement or position
+  claim: Włodzimierz Czarzasty (Nowa Lewica (Lewica)), party leader in Poland's 2027 parliamentary election (the record covers the party): On a proposal from the Ministry of Digital Affairs led by Deputy PM Krzysztof Gawkowski (Lewica), the Council of Ministers adopted a resolution guaranteeing state purchase of computing time at an EU AI gigafactory, opening Poland's bid in the EU programme; Gawkowski said the project could become a development opportunity for whole sectors of the Polish economy.
+  date given: 2026-07-14
+  source we cited (may be secondary): https://www.gov.pl/web/cyfryzacja/uchwala-rzadu-droga-do-gigafabryki-ai-otwarta
+
+- id: cr-pl-gen-czarzasty-3
+  type: candidate statement or position
+  claim: Włodzimierz Czarzasty (Nowa Lewica (Lewica)), party leader in Poland's 2027 parliamentary election (the record covers the party): Digital Affairs Minister Krzysztof Gawkowski (Lewica) called on President Nawrocki to sign quickly the law implementing the EU Digital Services Act to speed up removal of illegal online content, citing the Grok chatbot's generation of sexually explicit images, including of minors. The president vetoed the law on 9 January 2026.
+  date given: 2026-01-05
+  source we cited (may be secondary): https://polskieradio.pl/395/7789/Artykul/3630012,polish-digital-minister-urges-swift-signature-of-online-content-law-after-grok-abuse-concerns
+
+- id: cr-pl-gen-kaczynski-1
+  type: candidate statement or position
+  claim: Jarosław Kaczyński (Prawo i Sprawiedliwość (PiS)), party leader in Poland's 2027 parliamentary election (the record covers the party): PiS MP Piotr Uściński presented the PiS club's opinion on the government's AI systems bill at second reading. In committee, PiS MPs including Uściński filed amendments, among them on the composition of the new AI supervisory commission (KRiBSI) and how its chair is chosen; the committee adopted 3 PiS amendments, and two rejected ones were resubmitted as minority motions.
+  date given: 2026-06-10
+  source we cited (may be secondary): https://api.sejm.gov.pl/sejm/term10/prints/2614/2614.pdf
+
+- id: cr-pl-gen-kaczynski-2
+  type: candidate statement or position
+  claim: Jarosław Kaczyński (Prawo i Sprawiedliwość (PiS)), party leader in Poland's 2027 parliamentary election (the record covers the party): At a PiS programme convention in Katowice, MPs Jacek Sasin and Janusz Kowalski presented the "AI TAX – Administracja Podatkowa 3.0" report, which proposes AI systems that automatically prepare draft VAT, PIT and CIT returns from data such as the KSeF e-invoicing system, banks and ZUS, with explainable-AI safeguards and state access to source code and models.
+  date given: 2025-10-24
+  source we cited (may be secondary): https://januszkowalski.pl/aktualnosci/raport-ai-tax
+
+- id: cr-pl-gen-kamysz-1
+  type: candidate statement or position
+  claim: Władysław Kosiniak-Kamysz (Polskie Stronnictwo Ludowe (PSL)), party leader in Poland's 2027 parliamentary election (the record covers the party): As defence minister, Kosiniak-Kamysz signed a letter of intent in Warsaw with Palantir Technologies chief executive Alexander Karp on cooperation in AI, information technology and cybersecurity, saying AI and data-analysis tools would be deployed faster in operational commands, the military AI Implementation Centre and logistics.
+  date given: 2025-10-27
+  source we cited (may be secondary): https://www.pap.pl/aktualnosci/mon-zaciesnia-wspolprace-z-firma-palantir-podpisano-list-intencyjny
+
+- id: cr-pl-gen-kamysz-2
+  type: candidate statement or position
+  claim: Władysław Kosiniak-Kamysz (Polskie Stronnictwo Ludowe (PSL)), party leader in Poland's 2027 parliamentary election (the record covers the party): At a briefing in Legionowo, Deputy PM and Defence Minister Kosiniak-Kamysz announced the creation of an Artificial Intelligence Implementation Centre (CISI) within the Cyberspace Defence Forces component, as part of the ministry's AI strategy to 2039, to serve as a competence centre for research and deployment of AI for military operations.
+  date given: 2025-03-03
+  source we cited (may be secondary): https://www.pap.pl/aktualnosci/szef-mon-w-wojsku-polskim-powstaje-centrum-implementacji-sztucznej-inteligencji
+
+- id: cr-pl-gen-mentzen-1
+  type: candidate statement or position
+  claim: Sławomir Mentzen (Konfederacja Wolność i Niepodległość (KWiN)), party leader in Poland's 2027 parliamentary election (the record covers the party): Speaking for Konfederacja at second reading of the AI systems bill, MP Bartłomiej Pejo called AI a challenge of our times that develops faster than politicians can deliberate, said the law was needed but called for more caution, and said Konfederacja had filed more than 20 amendments in committee, of which 6 were adopted.
+  date given: 2026-06-10
+  source we cited (may be secondary): https://api.sejm.gov.pl/sejm/term10/proceedings/59/2026-06-10/transcripts/143
+
+- id: cr-pl-gen-mentzen-2
+  type: candidate statement or position
+  claim: Sławomir Mentzen (Konfederacja Wolność i Niepodległość (KWiN)), party leader in Poland's 2027 parliamentary election (the record covers the party): Konfederacja MPs Bartłomiej Pejo, Michał Połuboczek and Krzysztof Szymański brought a humanoid robot, "Edward Warchocki", to a press conference in the Sejm; Pejo said "robot nie zastąpi człowieka" [a robot will not replace a human] and that "niezbyt wiele powinno być ingerencji z naszej strony" [there should not be much interference on our part].
+  date given: 2026-03-25
+  source we cited (may be secondary): https://www.tvp.info/92274293/sejm-w-konferencji-konfederacji-o-nowoczesnych-technologiach-udzial-wzial-robot-humanoidalny-edward-warchocki
+
+- id: cr-pl-gen-mentzen-3
+  type: candidate statement or position
+  claim: Sławomir Mentzen (Konfederacja Wolność i Niepodległość (KWiN)), party leader in Poland's 2027 parliamentary election (the record covers the party): In a post on X, Mentzen contrasted the United States and China, which he said create new technologies, with Poland, which he presented as producing paper and hiring officials, framing EU regulation as a substitute for investment; the fact-checker Demagog rated the post as manipulation, saying the US and China invest more in AI but also regulate it.
+  date given: 2024-04-20
+  source we cited (may be secondary): https://demagog.org.pl/wypowiedzi/sztuczna-inteligencja-ktore-kraje-najwiecej-w-nia-inwestuja/
+
+- id: cr-pl-gen-tusk-1
+  type: candidate statement or position
+  claim: Donald Tusk (Koalicja Obywatelska (KO)), party leader in Poland's 2027 parliamentary election (the record covers the party): Responding to an open letter from 59 European AI experts and business leaders, Prime Minister Tusk invited leading AI researchers and entrepreneurs to a high-level AI summit in Warsaw in early 2027, to discuss a European "Airbus for AI" consortium for industrial AI and joint European investment. He posted "Czas działać" [Time to act] on X.
+  date given: 2026-11
+  source we cited (may be secondary): https://money.pl/gospodarka/tusk-zaprasza-czolowych-inzynierow-rewolucja-nie-bedzie-czekac-7352673633306624a.html
+
+- id: cr-pl-gen-tusk-2
+  type: candidate statement or position
+  claim: Donald Tusk (Koalicja Obywatelska (KO)), party leader in Poland's 2027 parliamentary election (the record covers the party): At the European Financial Congress in Sopot, Tusk said the government will build technological sovereignty so that Poland can choose between competing technology suppliers, and announced a "sovereignty test" for significant state purchases of technology. He also announced a programme of about PLN 2 billion, mostly from EU funds, to equip schools with AI laboratories.
+  date given: 2026-06-02
+  source we cited (may be secondary): https://www.pap.pl/aktualnosci/premier-rzad-bedzie-budowac-suwerennosc-technologiczna-miec-wybor-miedzy-dostawcami
+
+- id: cr-pl-gen-tusk-3
+  type: candidate statement or position
+  claim: Donald Tusk (Koalicja Obywatelska (KO)), party leader in Poland's 2027 parliamentary election (the record covers the party): After meeting Microsoft president Brad Smith, Tusk announced that Microsoft would spend nearly PLN 3 billion on a data centre and AI development in Poland; press reports and Microsoft gave the figure as PLN 2.8 billion (about USD 700 million) for cloud and AI infrastructure in the Mazowieckie region.
+  date given: 2025-02-17
+  source we cited (may be secondary): https://www.gov.pl/web/premier/microsoft-wybuduje-w-polsce-centrum-danych-za-3-mld-zl
+
+- id: cr-pl-gen-zandberg-1
+  type: candidate statement or position
+  claim: Adrian Zandberg (Partia Razem (Razem)), party leader in Poland's 2027 parliamentary election (the record covers the party): Razem representatives joined neighbourhood groups, trade unions and environmental organisations at a protest outside the Sejm against what organisers called the uncontrolled growth of data centres, part of the European "Stop Dirty Data Centers" days of action; protesters chanted "prąd dla ludzi, nie dla botów" [electricity for people, not for bots] and called for a halt to new investments and a review of permits already issued.
+  date given: 2026-11-06
+  source we cited (may be secondary): https://www.tvp.info/96355910/centra-danych-w-polsce-warunki-budowy-ile-jest-centrow-gdzie-powstana-protesty-przeciwko-centrom-danych-w-polsce-planom-budowy-serwerowni-sprzeciwiaja-sie-mieszkancy-piaseczna
+
+- id: cr-pl-gen-zandberg-2
+  type: candidate statement or position
+  claim: Adrian Zandberg (Partia Razem (Razem)), party leader in Poland's 2027 parliamentary election (the record covers the party): On Polsat News's "Graffiti" programme, Zandberg warned that AI could hit office workers, translators and accountants, suggesting a task once done by four people might be done by one, and criticised the government for cutting PLN 1.5 billion from programmes against unemployment, including retraining.
+  date given: 2026-03-19
+  source we cited (may be secondary): https://www.polsatnews.pl/graffiti/2026-03-19/adrian-zandberg-alarmuje-w-zwiazku-z-rozwojem-ia-wymienil-zagrozone-branze/
