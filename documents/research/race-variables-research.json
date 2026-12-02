@@ -150,7 +150,7 @@
     "unit": "percent",
     "year": 2023,
     "source": {
-      "title": "EPRI, Powering Intelligence: Analyzing Artificial Intelligence and Data Center Energy Consumption (2024)",
+      "title": "EPRI, Powering Intelligence: Analyzing Artificial Intelligence and Data Center Energy Consumption (2024 white paper, product 3002028905)",
       "url": "https://restservice.epri.com/publicdownload/000000003002028905/0/Product"
     },
     "states": [
@@ -158,25 +158,34 @@
         "state": "AK",
         "value": null,
         "source": null,
-        "notes": "Not found in search results. EPRI covered 44 states for 2023, and it isn't known whether Alaska is among them."
+        "notes": "No Alaska row turned up in searches of the EPRI report's Table A1. That table covers only 'the 44 states that had significant data center load in 2023', so Alaska may be one of the states left out, but this is not confirmed. Leaving it null rather than assuming 0."
       },
       {
         "state": "CA",
-        "value": null,
-        "source": null,
-        "notes": "Percentage not visible. EPRI ranks California third nationally by data center load in 2023 (after VA and TX), but the share of state consumption was not shown."
+        "value": 3.7,
+        "source": {
+          "title": "Powering Intelligence: Analyzing Artificial Intelligence and Data Center Energy Consumption (EPRI, May 2024; copy hosted by WPR), Table A1 / Top-15 table",
+          "url": "https://www.wpr.org/wp-content/uploads/2024/06/3002028905_Powering-Intelligence_-Analyzing-Artificial-Intelligence-and-Data-Center-Energy-Consumption.pdf"
+        },
+        "notes": "2023 data center load 9,331,619 MWh/y = 3.70% of state electricity consumed (EPRI Top-15 table; California ranks 3rd nationally by load). Read from search-extracted text of the report's tables (the PDF text is messy, and the load column's unit is presumed MWh/y)."
       },
       {
         "state": "CT",
-        "value": null,
-        "source": null,
-        "notes": "Not found in search results."
+        "value": 0.95,
+        "source": {
+          "title": "Powering Intelligence: Analyzing Artificial Intelligence and Data Center Energy Consumption (EPRI, May 2024; copy hosted by WPR), Table A1 / Top-15 table",
+          "url": "https://www.wpr.org/wp-content/uploads/2024/06/3002028905_Powering-Intelligence_-Analyzing-Artificial-Intelligence-and-Data-Center-Energy-Consumption.pdf"
+        },
+        "notes": "2023 data center load 262,800 = 0.95% of state electricity consumed (Table A1). Read from search-extracted text of the report's tables (the PDF text is messy, and the load column's unit is presumed MWh/y)."
       },
       {
         "state": "FL",
-        "value": null,
-        "source": null,
-        "notes": "Not shown individually. Statista's chart of the EPRI 2023 shares (https://statista.com/statistics/1537743/us-data-center-electricity-use-share-by-state) reportedly puts Florida in its 'Others' group. One search summary called that group below 1%, which is unverified."
+        "value": 0.56,
+        "source": {
+          "title": "Powering Intelligence: Analyzing Artificial Intelligence and Data Center Energy Consumption (EPRI, May 2024; copy hosted by WPR), Table A1 / Top-15 table",
+          "url": "https://www.wpr.org/wp-content/uploads/2024/06/3002028905_Powering-Intelligence_-Analyzing-Artificial-Intelligence-and-Data-Center-Energy-Consumption.pdf"
+        },
+        "notes": "2023 data center load 1,384,080 = 0.56% of state electricity consumed (Table A1). Read from search-extracted text of the report's tables (the PDF text is messy, and the load column's unit is presumed MWh/y)."
       },
       {
         "state": "IA",
@@ -185,31 +194,43 @@
           "title": "Quartz: U.S. states' data center electricity use share (reporting EPRI 2023 state data)",
           "url": "https://qz.com/us-states-data-centers-electricity-use-share-ai-tech-1851708857"
         },
-        "notes": "6,193,320 MWh in 2023, 11.43% of state electricity consumption (EPRI 2023 data as reported). One of the highest shares in the U.S."
+        "notes": "6,193,320 MWh in 2023 = 11.43% of state electricity consumption (EPRI 2023 data as reported by Quartz). Not separately checked against the report's Table A1."
       },
       {
         "state": "KS",
-        "value": null,
-        "source": null,
-        "notes": "Not shown individually. Reportedly in Statista's 'Others' group (https://statista.com/statistics/1537743/us-data-center-electricity-use-share-by-state). One summary called that group below 1%, which is unverified."
+        "value": 0.02,
+        "source": {
+          "title": "Powering Intelligence: Analyzing Artificial Intelligence and Data Center Energy Consumption (EPRI, May 2024; copy hosted by WPR), Table A1 / Top-15 table",
+          "url": "https://www.wpr.org/wp-content/uploads/2024/06/3002028905_Powering-Intelligence_-Analyzing-Artificial-Intelligence-and-Data-Center-Energy-Consumption.pdf"
+        },
+        "notes": "2023 data center load 8,760 = 0.02% of state electricity consumed (Table A1 row 'Kansas | 8,760 | 0.02%'). One garbled extract paired Kansas with 3,959,520 / 11.70%, but those are Nebraska's figures (per Quartz), so they were not used. Read from search-extracted text of the report's tables (the PDF text is messy, and the load column's unit is presumed MWh/y)."
       },
       {
         "state": "ME",
-        "value": null,
-        "source": null,
-        "notes": "Not shown individually. Reportedly in Statista's 'Others' group (https://statista.com/statistics/1537743/us-data-center-electricity-use-share-by-state). One summary called that group below 1%, which is unverified."
+        "value": 0.22,
+        "source": {
+          "title": "Powering Intelligence: Analyzing Artificial Intelligence and Data Center Energy Consumption (EPRI, May 2024; copy hosted by WPR), Table A1 / Top-15 table",
+          "url": "https://www.wpr.org/wp-content/uploads/2024/06/3002028905_Powering-Intelligence_-Analyzing-Artificial-Intelligence-and-Data-Center-Energy-Consumption.pdf"
+        },
+        "notes": "2023 data center load 26,280 = 0.22% of state electricity consumed (Table A1 row 'Maine | 26,280 | 0.22%'). Read from search-extracted text of the report's tables (the PDF text is messy, and the load column's unit is presumed MWh/y)."
       },
       {
         "state": "MI",
-        "value": null,
-        "source": null,
-        "notes": "Not shown individually. Reportedly in Statista's 'Others' group (https://statista.com/statistics/1537743/us-data-center-electricity-use-share-by-state). One summary called that group below 1%, which is unverified."
+        "value": 0.52,
+        "source": {
+          "title": "Powering Intelligence: Analyzing Artificial Intelligence and Data Center Energy Consumption (EPRI, May 2024; copy hosted by WPR), Table A1 / Top-15 table",
+          "url": "https://www.wpr.org/wp-content/uploads/2024/06/3002028905_Powering-Intelligence_-Analyzing-Artificial-Intelligence-and-Data-Center-Energy-Consumption.pdf"
+        },
+        "notes": "2023 data center load 525,600 = 0.52% of state electricity consumed (Table A1). Read from search-extracted text of the report's tables (the PDF text is messy, and the load column's unit is presumed MWh/y)."
       },
       {
         "state": "OH",
-        "value": null,
-        "source": null,
-        "notes": "Not found. Ohio is not among EPRI's top-15 states by 2023 data center load, and no share figure was visible. Don't use the Ohio Consumers' Counsel comparison of 176 TWh, which is a national total."
+        "value": 1.58,
+        "source": {
+          "title": "Powering Intelligence: Analyzing Artificial Intelligence and Data Center Energy Consumption (EPRI, May 2024; copy hosted by WPR), Table A1 / Top-15 table",
+          "url": "https://www.wpr.org/wp-content/uploads/2024/06/3002028905_Powering-Intelligence_-Analyzing-Artificial-Intelligence-and-Data-Center-Energy-Consumption.pdf"
+        },
+        "notes": "2023 data center load 2,363,886 = 1.58% of state electricity consumed (Table A1). Ohio is not in EPRI's top-15 list by load. Read from search-extracted text of the report's tables (the PDF text is messy, and the load column's unit is presumed MWh/y)."
       },
       {
         "state": "TX",
@@ -218,91 +239,124 @@
           "title": "Quartz: U.S. states' data center electricity use share (reporting EPRI 2023 state data)",
           "url": "https://qz.com/us-states-data-centers-electricity-use-share-ai-tech-1851708857"
         },
-        "notes": "Nearly 22 million MWh in 2023, 4.59% of state electricity consumption (EPRI 2023 data as reported). Second-largest data center load after Virginia. Latitude Media also reports 4.59%."
+        "notes": "Nearly 22 million MWh in 2023 = 4.59% of state electricity consumption (EPRI 2023 data as reported by Quartz). Second-largest data center load after Virginia. Latitude Media also reports 4.59%."
       }
     ]
   },
   "techEmployment": {
-    "metric": "Not collected. Planned: computer and mathematical occupations (SOC 15-0000) as a share of total employment, BLS OEWS May 2024, or CompTIA tech-occupation share",
-    "unit": "percent",
-    "year": null,
-    "source": null,
+    "metric": "Computer and mathematical occupations (SOC 15-0000) employment per 1,000 jobs, BLS Occupational Employment and Wage Statistics (OEWS), May 2023",
+    "unit": "jobs per 1,000 total jobs (divide by 10 for percent of total employment); U.S. = 34.095",
+    "year": 2023,
+    "source": {
+      "title": "Computer and Mathematical Occupations (15-0000), May 2023 OEWS, U.S. Bureau of Labor Statistics",
+      "url": "https://www.bls.gov/oes/2023/may/oes150000.htm"
+    },
     "states": [
       {
         "state": "AK",
-        "value": null,
-        "count": null,
-        "source": null,
-        "notes": "Not researched: the web-search budget ran out before this variable was reached."
+        "value": 15.281,
+        "count": 4760,
+        "source": {
+          "title": "Alaska - May 2023 OEWS State Occupational Employment and Wage Estimates",
+          "url": "https://www.bls.gov/oes/2023/may/oes_ak.htm"
+        },
+        "notes": "Location quotient 0.45; mean annual wage $92,980."
       },
       {
         "state": "CA",
-        "value": null,
-        "count": null,
-        "source": null,
-        "notes": "Not researched: the web-search budget ran out before this variable was reached."
+        "value": 42.297,
+        "count": 759060,
+        "source": {
+          "title": "California - May 2023 OEWS State Occupational Employment and Wage Estimates",
+          "url": "https://www.bls.gov/oes/2023/may/oes_ca.htm"
+        },
+        "notes": "Location quotient 1.24; the national group page shows the same row rounded to 42.30."
       },
       {
         "state": "CT",
-        "value": null,
-        "count": null,
-        "source": null,
-        "notes": "Not researched: the web-search budget ran out before this variable was reached."
+        "value": 30.008,
+        "count": 49820,
+        "source": {
+          "title": "Connecticut - May 2023 OEWS State Occupational Employment and Wage Estimates",
+          "url": "https://www.bls.gov/oes/2023/may/oes_ct.htm"
+        },
+        "notes": "Location quotient 0.88."
       },
       {
         "state": "FL",
-        "value": null,
-        "count": null,
-        "source": null,
-        "notes": "Not researched: the web-search budget ran out before this variable was reached."
+        "value": 30.04,
+        "count": 287410,
+        "source": {
+          "title": "Computer and Mathematical Occupations (15-0000), May 2023 OEWS, U.S. Bureau of Labor Statistics",
+          "url": "https://www.bls.gov/oes/2023/may/oes150000.htm"
+        },
+        "notes": "From the state table on the national 15-0000 page (published to 2 decimals). Florida's own state page did not surface in search. Location quotient 0.88; mean annual wage $100,180."
       },
       {
         "state": "IA",
-        "value": null,
-        "count": null,
-        "source": null,
-        "notes": "Not researched: the web-search budget ran out before this variable was reached."
+        "value": 25.559,
+        "count": 39480,
+        "source": {
+          "title": "Iowa - May 2023 OEWS State Occupational Employment and Wage Estimates",
+          "url": "https://www.bls.gov/oes/2023/may/oes_ia.htm"
+        },
+        "notes": "Location quotient 0.75; mean annual wage $93,550."
       },
       {
         "state": "KS",
-        "value": null,
-        "count": null,
-        "source": null,
-        "notes": "Not researched: the web-search budget ran out before this variable was reached."
+        "value": 30.102,
+        "count": 42500,
+        "source": {
+          "title": "Kansas - May 2023 OEWS State Occupational Employment and Wage Estimates",
+          "url": "https://www.bls.gov/oes/2023/may/oes_ks.htm"
+        },
+        "notes": "Location quotient 0.88; mean annual wage $94,970."
       },
       {
         "state": "ME",
-        "value": null,
-        "count": null,
-        "source": null,
-        "notes": "Not researched: the web-search budget ran out before this variable was reached."
+        "value": 22.862,
+        "count": 14210,
+        "source": {
+          "title": "Maine - May 2023 OEWS State Occupational Employment and Wage Estimates",
+          "url": "https://www.bls.gov/oes/2023/may/oes_me.htm"
+        },
+        "notes": "Location quotient 0.67."
       },
       {
         "state": "MI",
-        "value": null,
-        "count": null,
-        "source": null,
-        "notes": "Not researched: the web-search budget ran out before this variable was reached."
+        "value": 28.604,
+        "count": 124370,
+        "source": {
+          "title": "Michigan - May 2023 OEWS State Occupational Employment and Wage Estimates",
+          "url": "https://www.bls.gov/oes/2023/may/oes_mi.htm"
+        },
+        "notes": "Location quotient 0.84; mean annual wage $93,980."
       },
       {
         "state": "OH",
-        "value": null,
-        "count": null,
-        "source": null,
-        "notes": "Not researched: the web-search budget ran out before this variable was reached."
+        "value": 27.81,
+        "count": 152100,
+        "source": {
+          "title": "Ohio - May 2023 OEWS State Occupational Employment and Wage Estimates",
+          "url": "https://www.bls.gov/oes/2023/may/oes_oh.htm"
+        },
+        "notes": "Employment RSE 1.0%."
       },
       {
         "state": "TX",
-        "value": null,
-        "count": null,
-        "source": null,
-        "notes": "Not researched: the web-search budget ran out before this variable was reached."
+        "value": 36.17,
+        "count": 490410,
+        "source": {
+          "title": "Computer and Mathematical Occupations (15-0000), May 2023 OEWS, U.S. Bureau of Labor Statistics",
+          "url": "https://www.bls.gov/oes/2023/may/oes150000.htm"
+        },
+        "notes": "From the state table on the national 15-0000 page (published to 2 decimals). Texas's own state page did not surface in search. Location quotient 1.06; mean annual wage $105,070."
       }
     ]
   },
   "gaps": [
-    "Tech employment: no values. The web-search limit (200 calls per turn, shared by all agents) was reached before this variable was searched. All ten states are null, and no metric source was confirmed. The next step is BLS OEWS May 2024 state tables (computer and mathematical occupations, SOC 15-0000, share of total employment) or CompTIA State of the Tech Workforce 2025/2026.",
-    "Data centers: only 2 of 10 states have values (TX 4.59%, IA 11.43%), and both come from Quartz's reporting of EPRI's 2023 state data, not the EPRI appendix itself. The EPRI 2024 state table (44 states) wasn't visible in search snippets, and page fetching is blocked. AK, CA, CT, FL, KS, ME, MI and OH are null. FL, KS, ME and MI reportedly fall in Statista's 'Others' group of small shares, which is not a usable value. The EPRI source URL appeared in search results for these queries; the product ID 3002028905 for the 2024 report is believed correct but should be checked.",
+    "Tech employment uses BLS OEWS May 2023, not the requested May 2024 or May 2025. The May 2024 and May 2025 state pages and the May 2024 15-0000 page did not appear in search results; only their index pages did. CompTIA State of the Tech Workforce 2025/2026 state shares could not be read reliably: only top states were visible (e.g., CA 7.5%), and one attempted state match (Kansas) gave figures that don't add up. May 2023 values are visible for all ten states, so the whole block uses May 2023 for consistency. FL and TX come from the national 15-0000 page's state table (2 decimals); the other eight come from the state pages (3 decimals).",
+    "Data centers: 9 of 10 states have EPRI 2023 values. Alaska is null: no Alaska row appeared in Table A1 searches, and EPRI's appendix covers only the 44 states with 'significant data center load in 2023' (Alaska's exclusion is not confirmed). CA, CT, FL, KS, ME, MI and OH were read from search-extracted text of a re-hosted copy of the EPRI PDF (wpr.org), not the EPRI-hosted original. The extracted table text is messy (one copy misaligned the Nebraska and Kansas rows), so these should be spot-checked against the original Table A1. TX and IA come from Quartz's reporting of the same EPRI data.",
     "Florida Senate special: Cook's final rating (Likely R) comes from Newsweek and Jacksonville Today reports of a late-October move from Solid R. The exact date wasn't visible (reported as a Friday days before Nov. 3, possibly Oct. 30, 2026, unconfirmed), so the date is null.",
     "Senate toss-ups (AK, IA, KS, ME, OH, TX): the latest explicit confirmation is NPR's Oct. 29-30, 2026 Cook-based list, plus Cook's Nov. 2 'final ratings' piece, which coverage says made one final change (Michigan to Lean D). The full text of Cook's late-October batch (Newsweek: 14 House/Senate and four governor races) wasn't visible. A further late move in one of these races can't be fully ruled out.",
     "Governors (CA, CT, FL, MI, TX): each date is when Cook last set the rating. Cook's '2026 final governors ratings' piece reportedly moved only Nebraska and Kansas, but its date and full list weren't visible. Cook's governor ratings page dated Oct. 23, 2026 couldn't be read. CA and CT Solid D rest on Cook race pages last updated Jan. 23, 2025 and an Aug. 27, 2026 print snapshot. The California race-page ID (479466) isn't confirmed.",

@@ -15,7 +15,8 @@ function RaceVariables() {
       <p className="section-note">
         What might explain why some candidates deviate from their party line: how competitive the race was, whether an
         incumbent ran, the result's margin, and the state's data center and tech workforce. {d.rating} {d.margin} Data centers:{' '}
-        {d.dataCenters} Tech employment: {d.techEmployment} The state figures describe the state, not the race. Download
+        {d.dataCenters} Tech employment: {d.techEmployment} The state figures describe the state, not the race; point at a
+        figure for its note. Download
         the table as race-variables.csv on the <a href="#/data">Data</a> page.
       </p>
       <div className="table-wrap" role="region" aria-label="Race-level variables" tabIndex={0}>
@@ -42,8 +43,8 @@ function RaceVariables() {
                     {r.margin.value != null ? `${r.margin.value.toFixed(2)} (${r.margin.winnerParty})` : 'n/a'}
                     {r.margin.resultStatus === 'certified' ? '' : <span className="fine-print"> {r.margin.resultStatus}</span>}
                   </td>
-                  <td>{r.dataCenters.value ?? <span className="fine-print">not found</span>}{r.dataCenters.source && <Cite source={r.dataCenters.source} />}</td>
-                  <td>{r.techEmployment.value ?? <span className="fine-print">not found</span>}{r.techEmployment.source && <Cite source={r.techEmployment.source} />}</td>
+                  <td title={r.dataCenters.note}>{r.dataCenters.value != null ? `${r.dataCenters.value}%` : <span className="fine-print">not in the source</span>}{r.dataCenters.source && <Cite source={r.dataCenters.source} />}</td>
+                  <td title={r.techEmployment.note}>{r.techEmployment.value != null ? `${Number(r.techEmployment.value).toFixed(1)} per 1,000 jobs` : <span className="fine-print">not found</span>}{r.techEmployment.source && <Cite source={r.techEmployment.source} />}</td>
                 </tr>
               );
             })}

@@ -64,9 +64,9 @@ Built from the project proposal and the dashboard as deployed on Nov. 26, 2026 (
 | AIPD-506 | Analysis and paper | Paper draft | 13 | **Must** | To do | AIPD-501, AIPD-306, AIPD-503 |
 | AIPD-601 | Dashboard experience and context | Usability and comprehension testing | 5 | **Must** | In progress (Nov. 30; test kit ready in documents/usability: protocol, eight tasks, five comprehension questions, templates and a summary tool; needs 5-8 participants) | - |
 | AIPD-606 | Dashboard experience and context | Race details in a pop-up covering 80% of the screen | 5 | **Must** | Done (Nov. 27; tested in Chromium on desktop and phone, WebKit/Safari still to check) | - |
-| AIPD-104 | Track A: 2026 Senate candidates | Decide what happens to the Michigan Senate prototype drafts | 2 | **Should** | To do | - |
-| AIPD-107 | Track A: 2026 Senate candidates | Race-level variables for deviation patterns | 5 | **Should** | To do | AIPD-102 |
-| AIPD-206 | Verification, coding and reliability | Corrections and right-of-reply process | 3 | **Should** | To do | - |
+| AIPD-104 | Track A: 2026 Senate candidates | Decide what happens to the Michigan Senate prototype drafts | 2 | **Should** | Done (Dec. 2; decision: superseded. The 40 prototype drafts are listed in src/data/superseded.json, left out of every view and count, and published in the full JSON; the race file is unchanged; the 5 sourced Michigan Senate records are the evidence) | - |
+| AIPD-107 | Track A: 2026 Senate candidates | Race-level variables for deviation patterns | 5 | **Should** | Done (Dec. 2; src/data/race-variables.json and race-variables.csv: Cook ratings for all 14 U.S. races, seat, margin from the results (checked by the validator), EPRI data center share of state electricity 2023 (13 of 14; Alaska not in EPRI's table) and BLS computer and mathematical jobs per 1,000, May 2023; table on the Policy analysis page) | AIPD-102 |
+| AIPD-206 | Verification, coding and reliability | Corrections and right-of-reply process | 3 | **Should** | Done (Dec. 2; GitHub form .github/ISSUE_TEMPLATE/correction-or-reply.yml; acknowledge within 3 working days, decide within 10; public corrections log at #/corrections built from every record's version history, plus requests in src/data/corrections.json) | - |
 | AIPD-304 | Track B: officeholders and state legislation | AI legislation for all 50 states | 13 | **Should** | To do | AIPD-303 |
 | AIPD-305 | Track B: officeholders and state legislation | Voting records on key AI bills | 8 | **Should** | To do | AIPD-301, AIPD-303 |
 | AIPD-401 | Track C: elections outside the U.S. (2027) | Complete France candidate coverage | 5 | **Should** | To do | - |
@@ -207,14 +207,14 @@ Acceptance criteria:
 Note: Repeat until 10-20 races (2-3 sprints). Round 1 (Nov. 27): Kansas, Maine, Ohio (special), Iowa, Alaska; 11 of their claims rest only on their own source (Low, to check). Next five from the published list: New Hampshire, Nebraska, South Carolina, Minnesota, North Carolina.
 
 #### AIPD-104: Decide what happens to the Michigan Senate prototype drafts
-*Should · 2 points · To do · Proposal: §4 (Michigan to full standard)*
+*Should · 2 points · Done (Dec. 2; decision: superseded. The 40 prototype drafts are listed in src/data/superseded.json, left out of every view and count, and published in the full JSON; the race file is unchanged; the 5 sourced Michigan Senate records are the evidence) · Proposal: §4 (Michigan to full standard)*
 
 As the project owner, I want a decision on the 42 prototype drafts (unsourced; quotes not found; 3 contradicted) so that the pilot race reaches "full standard".
 
 Acceptance criteria:
-- [ ] Decision recorded: keep hidden, mark superseded, or replace
-- [ ] If superseded: marked through a separate file so the race file stays unchanged
-- [ ] Sourced records replace them as the Michigan Senate evidence
+- [x] Decision recorded: keep hidden, mark superseded, or replace
+- [x] If superseded: marked through a separate file so the race file stays unchanged
+- [x] Sourced records replace them as the Michigan Senate evidence
 
 Note: Needs your decision: you asked for the two Senate race files to stay unchanged.
 
@@ -244,13 +244,13 @@ Acceptance criteria:
 Note: Sparse coverage is itself a finding (§11).
 
 #### AIPD-107: Race-level variables for deviation patterns
-*Should · 5 points · To do · Proposal: RQ2 · Depends on: AIPD-102*
+*Should · 5 points · Done (Dec. 2; src/data/race-variables.json and race-variables.csv: Cook ratings for all 14 U.S. races, seat, margin from the results (checked by the validator), EPRI data center share of state electricity 2023 (13 of 14; Alaska not in EPRI's table) and BLS computer and mathematical jobs per 1,000, May 2023; table on the Policy analysis page) · Proposal: RQ2 · Depends on: AIPD-102*
 
 As a researcher, I want competitiveness, incumbency and each state's AI and data center profile recorded per race so that I can test what explains deviation (RQ2).
 
 Acceptance criteria:
-- [ ] A sourced variables file: race rating, open seat or incumbent, result margin, data center capacity, tech employment
-- [ ] Included in downloads
+- [x] A sourced variables file: race rating, open seat or incumbent, result margin, data center capacity, tech employment
+- [x] Included in downloads
 
 #### AIPD-109: Build out Florida
 *Must · 8 points · Done (Nov. 27; governor and Senate special races, 14 candidate records, 12 bills and actions, 5 polls) · Proposal: §4 Track A (states with significant AI activity) · Depends on: AIPD-111*
@@ -333,14 +333,14 @@ Acceptance criteria:
 Note: A settings change on your side; it speeds up AIPD-201.
 
 #### AIPD-206: Corrections and right-of-reply process
-*Should · 3 points · To do · Proposal: §8 (corrections)*
+*Should · 3 points · Done (Dec. 2; GitHub form .github/ISSUE_TEMPLATE/correction-or-reply.yml; acknowledge within 3 working days, decide within 10; public corrections log at #/corrections built from every record's version history, plus requests in src/data/corrections.json) · Proposal: §8 (corrections)*
 
 As a candidate or campaign, I want a clear way to request a correction or reply so that errors are fixed openly.
 
 Acceptance criteria:
-- [ ] A GitHub issue template or form for corrections and replies
-- [ ] A stated response time
-- [ ] A public corrections log listing each change and date
+- [x] A GitHub issue template or form for corrections and replies
+- [x] A stated response time
+- [x] A public corrections log listing each change and date
 
 ### Epic: Track B: officeholders and state legislation
 

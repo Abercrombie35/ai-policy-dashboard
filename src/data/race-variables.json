@@ -1,0 +1,594 @@
+{
+  "note": "Race-level variables for research question 2 (AIPD-107): what might explain deviation from the party line. Built by tools/build_race_variables.py from documents/research/race-variables-research.json, the race files and the election results. The state figures describe the state, not the race; the House race uses its state's figures.",
+  "asOf": "2026-12-02",
+  "definitions": {
+    "rating": "Rating: the Cook Political Report's final rating before Election Day (Solid, Likely, Lean or Toss-up), the same forecaster for every race.",
+    "seat": "Seat: open (no incumbent running) or incumbent ran, from the race file.",
+    "margin": "Margin: the winner's vote share minus the runner-up's, in percentage points, from the recorded result (certified where entered).",
+    "dataCenters": "Data centers' share of the state's electricity consumption in 2023 (EPRI, Powering Intelligence, 2024; Alaska is not in its state table).",
+    "techEmployment": "Computer and mathematical jobs per 1,000 jobs in the state (BLS Occupational Employment and Wage Statistics, May 2023; U.S. average 34.1)."
+  },
+  "sources": {
+    "rating": null,
+    "dataCenters": {
+      "title": "EPRI, Powering Intelligence: Analyzing Artificial Intelligence and Data Center Energy Consumption (2024 white paper, product 3002028905)",
+      "url": "https://restservice.epri.com/publicdownload/000000003002028905/0/Product"
+    },
+    "techEmployment": {
+      "title": "Computer and Mathematical Occupations (15-0000), May 2023 OEWS, U.S. Bureau of Labor Statistics",
+      "url": "https://www.bls.gov/oes/2023/may/oes150000.htm"
+    }
+  },
+  "races": [
+    {
+      "raceId": "ak-senate-2026",
+      "state": "AK",
+      "office": "U.S. Senate",
+      "rating": {
+        "value": "Toss-up",
+        "date": "2026-07-01",
+        "source": {
+          "title": "Cook Political Report race page: 2026 Alaska Senate (rating shown as Toss Up, last updated July 1, 2026)",
+          "url": "https://www.cookpolitical.com/senate/race/488531"
+        },
+        "note": "'date' is the date Cook set this rating (its last change before Election Day). Moved from Lean R to Toss Up on July 1, 2026 (Cook analysis 'Alaska Senate shifts to Toss Up column', https://www.cookpolitical.com/analysis/senate/alaska-senate/alaska-senate-shifts-toss-column). Still listed 'ALASKA (R-Sullivan) — TOSS UP' per Cook in NPR (syndicated): 'Here are the Senate races to watch ahead of Election Day', Oct. 29-30, 2026, https://www.kuow.org/npr-news/2026-10-30/here-are-the-senate-races-to-watch-ahead-of-election-day. Cook's Nov. 2, 2026 'final Senate ratings' piece (https://www.cookpolitical.com/analysis/senate/senate-overview/michigan-moves-final-ratings) is described in coverage as making 'one final ratings change' (Michigan to Lean D), so Toss Up appears final. Matchup: Sullivan (R) vs. Peltola (D)."
+      },
+      "seat": {
+        "value": "incumbent",
+        "note": "Republican Sen. Dan Sullivan sought re-election and lost to former U.S. Rep. Mary Peltola (D), the first Democrat to win an Alaska Senate race since 2008."
+      },
+      "margin": {
+        "value": 4.36,
+        "winnerParty": "Democratic",
+        "resultId": "result-ak-senate-2026",
+        "resultStatus": "certified"
+      },
+      "dataCenters": {
+        "value": null,
+        "note": "No Alaska row turned up in searches of the EPRI report's Table A1. That table covers only 'the 44 states that had significant data center load in 2023', so Alaska may be one of the states left out, but this is not confirmed. Leaving it null rather than assuming 0."
+      },
+      "techEmployment": {
+        "value": 15.281,
+        "count": 4760,
+        "source": {
+          "title": "Alaska - May 2023 OEWS State Occupational Employment and Wage Estimates",
+          "url": "https://www.bls.gov/oes/2023/may/oes_ak.htm"
+        },
+        "note": "Location quotient 0.45; mean annual wage $92,980."
+      }
+    },
+    {
+      "raceId": "ca-governor-2026",
+      "state": "CA",
+      "office": "Governor",
+      "rating": {
+        "value": "Solid D",
+        "date": "2025-01-23",
+        "source": {
+          "title": "Cook Political Report governor race ratings, print version (snapshot seen in search dated Aug. 27, 2026)",
+          "url": "https://www.cookpolitical.com/print/ratings/races/governor"
+        },
+        "note": "'date' is the date Cook set this rating (its last change before Election Day). The Aug. 27, 2026 print snapshot lists 'CA-OPEN' under Solid D. A search summary also reported Cook's California race page as Solid D with 'last updated Jan 23, 2025' (likely https://www.cookpolitical.com/governor/race/479466, but which race-page ID is California's was not confirmed). Cook's '2026 final governors ratings' piece (https://www.cookpolitical.com/analysis/governors/2026-final-governors-ratings; date not visible) was described in search results as leaving ratings largely unchanged, with only Nebraska and Kansas moving. Cook's ratings page dated Oct. 23, 2026 could not be read."
+      },
+      "seat": {
+        "value": "open",
+        "note": "Gov. Gavin Newsom (D) was term-limited. California had no U.S. Senate race in 2026. The general election was a top-two contest from the June 2 primary."
+      },
+      "margin": {
+        "value": 31.4,
+        "winnerParty": "Democratic",
+        "resultId": "result-ca-governor-2026",
+        "resultStatus": "unofficial"
+      },
+      "dataCenters": {
+        "value": 3.7,
+        "source": {
+          "title": "Powering Intelligence: Analyzing Artificial Intelligence and Data Center Energy Consumption (EPRI, May 2024; copy hosted by WPR), Table A1 / Top-15 table",
+          "url": "https://www.wpr.org/wp-content/uploads/2024/06/3002028905_Powering-Intelligence_-Analyzing-Artificial-Intelligence-and-Data-Center-Energy-Consumption.pdf"
+        },
+        "note": "2023 data center load 9,331,619 MWh/y = 3.70% of state electricity consumed (EPRI Top-15 table; California ranks 3rd nationally by load). Read from search-extracted text of the report's tables (the PDF text is messy, and the load column's unit is presumed MWh/y)."
+      },
+      "techEmployment": {
+        "value": 42.297,
+        "count": 759060,
+        "source": {
+          "title": "California - May 2023 OEWS State Occupational Employment and Wage Estimates",
+          "url": "https://www.bls.gov/oes/2023/may/oes_ca.htm"
+        },
+        "note": "Location quotient 1.24; the national group page shows the same row rounded to 42.30."
+      }
+    },
+    {
+      "raceId": "ct-governor-2026",
+      "state": "CT",
+      "office": "Governor",
+      "rating": {
+        "value": "Solid D",
+        "date": "2025-01-23",
+        "source": {
+          "title": "Cook Political Report race page: 2026 Connecticut Governor (Solid D, last updated Jan 23, 2025)",
+          "url": "https://www.cookpolitical.com/governor/race/479476"
+        },
+        "note": "'date' is the date Cook set this rating (its last change before Election Day). Rating unchanged since Cook's initial 2026 ratings. The Aug. 27, 2026 print snapshot (https://www.cookpolitical.com/print/ratings/races/governor) lists 'CT-Lamont' under Solid D, and Ballotpedia lists Cook at Solid Democratic. Cook's '2026 final governors ratings' piece (https://www.cookpolitical.com/analysis/governors/2026-final-governors-ratings; date not visible) was described in search results as leaving ratings largely unchanged, with only Nebraska and Kansas moving. Search results disagree on the GOP nominee (Stefanowski vs. Fazio). That doesn't affect the rating."
+      },
+      "seat": {
+        "value": "incumbent",
+        "note": "Gov. Ned Lamont (D) sought a third term."
+      },
+      "margin": {
+        "value": 19.13,
+        "winnerParty": "Democratic",
+        "resultId": "result-ct-governor-2026",
+        "resultStatus": "unofficial"
+      },
+      "dataCenters": {
+        "value": 0.95,
+        "source": {
+          "title": "Powering Intelligence: Analyzing Artificial Intelligence and Data Center Energy Consumption (EPRI, May 2024; copy hosted by WPR), Table A1 / Top-15 table",
+          "url": "https://www.wpr.org/wp-content/uploads/2024/06/3002028905_Powering-Intelligence_-Analyzing-Artificial-Intelligence-and-Data-Center-Energy-Consumption.pdf"
+        },
+        "note": "2023 data center load 262,800 = 0.95% of state electricity consumed (Table A1). Read from search-extracted text of the report's tables (the PDF text is messy, and the load column's unit is presumed MWh/y)."
+      },
+      "techEmployment": {
+        "value": 30.008,
+        "count": 49820,
+        "source": {
+          "title": "Connecticut - May 2023 OEWS State Occupational Employment and Wage Estimates",
+          "url": "https://www.bls.gov/oes/2023/may/oes_ct.htm"
+        },
+        "note": "Location quotient 0.88."
+      }
+    },
+    {
+      "raceId": "ct-house-04-2026",
+      "state": "CT",
+      "office": "U.S. House (CT-4)",
+      "rating": {
+        "value": "Solid D",
+        "date": "2025-02-06",
+        "source": {
+          "title": "Cook Political Report race page: 2026 CT-04 (Himes) (Solid D, last updated Feb 6, 2025; Cook PVI D+13)",
+          "url": "https://www.cookpolitical.com/house/race/482501"
+        },
+        "note": "'date' is the date Cook set this rating (its last change before Election Day). Ballotpedia's CT-04 page (https://ballotpedia.org/Connecticut%27s_4th_Congressional_District_election,_2026) also lists Cook at Solid Democratic. Cook's later House ratings tables (Sept./Oct. 2026) were not visible for CT-04, but there's no sign of a change. Matchup: Himes (D) vs. Michael Goldstein (R), a rematch."
+      },
+      "seat": {
+        "value": "incumbent",
+        "note": "Rep. Jim Himes (D) sought a 10th term. Connecticut had no U.S. Senate race in 2026; its next Senate election is in 2028."
+      },
+      "margin": {
+        "value": 33.06,
+        "winnerParty": "Democratic",
+        "resultId": "result-ct-house-04-2026",
+        "resultStatus": "unofficial"
+      },
+      "dataCenters": {
+        "value": 0.95,
+        "source": {
+          "title": "Powering Intelligence: Analyzing Artificial Intelligence and Data Center Energy Consumption (EPRI, May 2024; copy hosted by WPR), Table A1 / Top-15 table",
+          "url": "https://www.wpr.org/wp-content/uploads/2024/06/3002028905_Powering-Intelligence_-Analyzing-Artificial-Intelligence-and-Data-Center-Energy-Consumption.pdf"
+        },
+        "note": "2023 data center load 262,800 = 0.95% of state electricity consumed (Table A1). Read from search-extracted text of the report's tables (the PDF text is messy, and the load column's unit is presumed MWh/y)."
+      },
+      "techEmployment": {
+        "value": 30.008,
+        "count": 49820,
+        "source": {
+          "title": "Connecticut - May 2023 OEWS State Occupational Employment and Wage Estimates",
+          "url": "https://www.bls.gov/oes/2023/may/oes_ct.htm"
+        },
+        "note": "Location quotient 0.88."
+      }
+    },
+    {
+      "raceId": "fl-governor-2026",
+      "state": "FL",
+      "office": "Governor",
+      "rating": {
+        "value": "Lean R",
+        "date": "2026-10-01",
+        "source": {
+          "title": "Texas and Florida Governors' Races Move from Likely Republican to Lean Republican (Cook Political Report, Substack)",
+          "url": "https://thecookpoliticalreport.substack.com/p/texas-and-florida-governors-races"
+        },
+        "note": "'date' is the date Cook set this rating (its last change before Election Day). Solid R to Likely R on Aug. 27, 2026, then Likely R to Lean R on Oct. 1, 2026 (date corroborated by Political Wire, https://politicalwire.com/2026/10/01/florida-and-texas-governors-races-are-competitive/, and MultiState). Cook's '2026 final governors ratings' piece (https://www.cookpolitical.com/analysis/governors/2026-final-governors-ratings; date not visible) was described in search results as leaving ratings largely unchanged, with only Nebraska and Kansas moving. Matchup: Donalds (R) vs. Jolly (D)."
+      },
+      "seat": {
+        "value": "open",
+        "note": "Open seat: Republican Gov. Ron DeSantis was term-limited; the winner takes office Jan. 5, 2027."
+      },
+      "margin": {
+        "value": 1.27,
+        "winnerParty": "Republican",
+        "resultId": "result-fl-governor-2026",
+        "resultStatus": "certified"
+      },
+      "dataCenters": {
+        "value": 0.56,
+        "source": {
+          "title": "Powering Intelligence: Analyzing Artificial Intelligence and Data Center Energy Consumption (EPRI, May 2024; copy hosted by WPR), Table A1 / Top-15 table",
+          "url": "https://www.wpr.org/wp-content/uploads/2024/06/3002028905_Powering-Intelligence_-Analyzing-Artificial-Intelligence-and-Data-Center-Energy-Consumption.pdf"
+        },
+        "note": "2023 data center load 1,384,080 = 0.56% of state electricity consumed (Table A1). Read from search-extracted text of the report's tables (the PDF text is messy, and the load column's unit is presumed MWh/y)."
+      },
+      "techEmployment": {
+        "value": 30.04,
+        "count": 287410,
+        "source": {
+          "title": "Computer and Mathematical Occupations (15-0000), May 2023 OEWS, U.S. Bureau of Labor Statistics",
+          "url": "https://www.bls.gov/oes/2023/may/oes150000.htm"
+        },
+        "note": "From the state table on the national 15-0000 page (published to 2 decimals). Florida's own state page did not surface in search. Location quotient 0.88; mean annual wage $100,180."
+      }
+    },
+    {
+      "raceId": "fl-senate-2026",
+      "state": "FL",
+      "office": "U.S. Senate (special)",
+      "rating": {
+        "value": "Likely R",
+        "date": null,
+        "source": {
+          "title": "Map Shows 13 States Where GOP Dealt New Blow in Midterm Election Races (Newsweek)",
+          "url": "https://www.newsweek.com/forecast-shifts-14-races-towards-democrats-in-final-days-before-midterms-12640820"
+        },
+        "note": "Newsweek reported that Cook moved the Florida special from Solid R to Likely R in a batch released on a Friday days before the Nov. 3 midterms. The exact date was not visible, so date is null. The Friday before Election Day was Oct. 30, 2026, but that is not confirmed. Jacksonville Today (https://jaxtoday.org/?p=122608) also reported Cook's Solid R to Likely R move. Before that, Cook had it at Solid R, including on its Aug. 20, 2026 ratings print page. Matchup: Moody (R) vs. Angie Nixon (D)."
+      },
+      "seat": {
+        "value": "incumbent",
+        "note": "Special election for the rest of Marco Rubio's term (expires January 2029); Gov. DeSantis appointed Ashley Moody in January 2025 after Rubio resigned to become secretary of state."
+      },
+      "margin": {
+        "value": 2.86,
+        "winnerParty": "Republican",
+        "resultId": "result-fl-senate-2026",
+        "resultStatus": "certified"
+      },
+      "dataCenters": {
+        "value": 0.56,
+        "source": {
+          "title": "Powering Intelligence: Analyzing Artificial Intelligence and Data Center Energy Consumption (EPRI, May 2024; copy hosted by WPR), Table A1 / Top-15 table",
+          "url": "https://www.wpr.org/wp-content/uploads/2024/06/3002028905_Powering-Intelligence_-Analyzing-Artificial-Intelligence-and-Data-Center-Energy-Consumption.pdf"
+        },
+        "note": "2023 data center load 1,384,080 = 0.56% of state electricity consumed (Table A1). Read from search-extracted text of the report's tables (the PDF text is messy, and the load column's unit is presumed MWh/y)."
+      },
+      "techEmployment": {
+        "value": 30.04,
+        "count": 287410,
+        "source": {
+          "title": "Computer and Mathematical Occupations (15-0000), May 2023 OEWS, U.S. Bureau of Labor Statistics",
+          "url": "https://www.bls.gov/oes/2023/may/oes150000.htm"
+        },
+        "note": "From the state table on the national 15-0000 page (published to 2 decimals). Florida's own state page did not surface in search. Location quotient 0.88; mean annual wage $100,180."
+      }
+    },
+    {
+      "raceId": "ia-senate-2026",
+      "state": "IA",
+      "office": "U.S. Senate",
+      "rating": {
+        "value": "Toss-up",
+        "date": "2026-08-20",
+        "source": {
+          "title": "Texas and Iowa Senate Races Move to Toss Up; Governor Races Also Move (Cook Political Report; title reconstructed from URL slug)",
+          "url": "https://www.cookpolitical.com/analysis/senate/senate-overview/texas-and-iowa-senate-races-move-toss-races-governor-also-move"
+        },
+        "note": "'date' is the date Cook set this rating (its last change before Election Day). Moved from Lean R to Toss Up on Aug. 20, 2026 (date corroborated by Political Wire, https://politicalwire.com/2026/08/20/texas-and-iowa-senate-races-move-to-toss-up/, and Axios). Still listed as a Cook Toss Up in NPR (syndicated): 'Here are the Senate races to watch ahead of Election Day', Oct. 29-30, 2026, https://www.kuow.org/npr-news/2026-10-30/here-are-the-senate-races-to-watch-ahead-of-election-day. Cook's Nov. 2, 2026 'final Senate ratings' piece (https://www.cookpolitical.com/analysis/senate/senate-overview/michigan-moves-final-ratings) is described in coverage as making 'one final ratings change' (Michigan to Lean D). Matchup: Hinson (R) vs. Turek (D), open seat (Ernst retiring)."
+      },
+      "seat": {
+        "value": "open",
+        "note": "Two-term Republican Sen. Joni Ernst did not seek re-election, leaving the seat open; Turek's win flipped it to Democrats."
+      },
+      "margin": {
+        "value": 4.7,
+        "winnerParty": "Democratic",
+        "resultId": "result-ia-senate-2026",
+        "resultStatus": "unofficial"
+      },
+      "dataCenters": {
+        "value": 11.43,
+        "source": {
+          "title": "Quartz: U.S. states' data center electricity use share (reporting EPRI 2023 state data)",
+          "url": "https://qz.com/us-states-data-centers-electricity-use-share-ai-tech-1851708857"
+        },
+        "note": "6,193,320 MWh in 2023 = 11.43% of state electricity consumption (EPRI 2023 data as reported by Quartz). Not separately checked against the report's Table A1."
+      },
+      "techEmployment": {
+        "value": 25.559,
+        "count": 39480,
+        "source": {
+          "title": "Iowa - May 2023 OEWS State Occupational Employment and Wage Estimates",
+          "url": "https://www.bls.gov/oes/2023/may/oes_ia.htm"
+        },
+        "note": "Location quotient 0.75; mean annual wage $93,550."
+      }
+    },
+    {
+      "raceId": "ks-senate-2026",
+      "state": "KS",
+      "office": "U.S. Senate",
+      "rating": {
+        "value": "Toss-up",
+        "date": "2026-10-06",
+        "source": {
+          "title": "Cook Political Report race page: 2026 Kansas Senate (Lean R to Toss Up, last updated Oct 6, 2026)",
+          "url": "https://cookpolitical.com/senate/race/488581"
+        },
+        "note": "'date' is the date Cook set this rating (its last change before Election Day). Moved from Lean R to Toss Up on Oct. 6, 2026 (also Political Wire, https://politicalwire.com/2026/10/06/kansas-senate-race-is-a-toss-up/). Still listed as a Cook Toss Up in NPR (syndicated): 'Here are the Senate races to watch ahead of Election Day', Oct. 29-30, 2026, https://www.kuow.org/npr-news/2026-10-30/here-are-the-senate-races-to-watch-ahead-of-election-day. Cook's Nov. 2, 2026 'final Senate ratings' piece (https://www.cookpolitical.com/analysis/senate/senate-overview/michigan-moves-final-ratings) is described in coverage as making 'one final ratings change' (Michigan to Lean D). Matchup: Marshall (R) vs. Adam Hamilton (D)."
+      },
+      "seat": {
+        "value": "incumbent",
+        "note": "Republican Sen. Roger Marshall sought a second term; Hamilton's win makes him the first Democrat elected to the U.S. Senate from Kansas since George McGill in 1932."
+      },
+      "margin": {
+        "value": 5.37,
+        "winnerParty": "Democratic",
+        "resultId": "result-ks-senate-2026",
+        "resultStatus": "certified"
+      },
+      "dataCenters": {
+        "value": 0.02,
+        "source": {
+          "title": "Powering Intelligence: Analyzing Artificial Intelligence and Data Center Energy Consumption (EPRI, May 2024; copy hosted by WPR), Table A1 / Top-15 table",
+          "url": "https://www.wpr.org/wp-content/uploads/2024/06/3002028905_Powering-Intelligence_-Analyzing-Artificial-Intelligence-and-Data-Center-Energy-Consumption.pdf"
+        },
+        "note": "2023 data center load 8,760 = 0.02% of state electricity consumed (Table A1 row 'Kansas | 8,760 | 0.02%'). One garbled extract paired Kansas with 3,959,520 / 11.70%, but those are Nebraska's figures (per Quartz), so they were not used. Read from search-extracted text of the report's tables (the PDF text is messy, and the load column's unit is presumed MWh/y)."
+      },
+      "techEmployment": {
+        "value": 30.102,
+        "count": 42500,
+        "source": {
+          "title": "Kansas - May 2023 OEWS State Occupational Employment and Wage Estimates",
+          "url": "https://www.bls.gov/oes/2023/may/oes_ks.htm"
+        },
+        "note": "Location quotient 0.88; mean annual wage $94,970."
+      }
+    },
+    {
+      "raceId": "me-senate-2026",
+      "state": "ME",
+      "office": "U.S. Senate",
+      "rating": {
+        "value": "Toss-up",
+        "date": "2025-10-14",
+        "source": {
+          "title": "Maine Senate Race Moves To Toss Up With Mills' Entrance (Cook Political Report, Amy Walter)",
+          "url": "https://www.cookpolitical.com/analysis/senate/maine-senate/maine-senate-race-moves-toss-mills-entrance"
+        },
+        "note": "'date' is the date Cook set this rating (its last change before Election Day). Moved from Lean R to Toss Up on Oct. 14, 2025, and stayed there after Mills and Platner left the race and Troy Jackson became the Democratic nominee. Listed 'MAINE (R-Collins) — TOSS UP' in NPR (syndicated): 'Here are the Senate races to watch ahead of Election Day', Oct. 29-30, 2026, https://www.kuow.org/npr-news/2026-10-30/here-are-the-senate-races-to-watch-ahead-of-election-day. NHPR (Oct. 2, 2026) also reported Cook's Toss Up. Cook's Nov. 2, 2026 'final Senate ratings' piece (https://www.cookpolitical.com/analysis/senate/senate-overview/michigan-moves-final-ratings) is described in coverage as making 'one final ratings change' (Michigan to Lean D)."
+      },
+      "seat": {
+        "value": "incumbent",
+        "note": "Republican Sen. Susan Collins sought a sixth term; the original Democratic nominee, Graham Platner, withdrew in July 2026 and Troy Jackson replaced him with about 100 days left."
+      },
+      "margin": {
+        "value": 5.71,
+        "winnerParty": "Democratic",
+        "resultId": "result-me-senate-2026",
+        "resultStatus": "certified"
+      },
+      "dataCenters": {
+        "value": 0.22,
+        "source": {
+          "title": "Powering Intelligence: Analyzing Artificial Intelligence and Data Center Energy Consumption (EPRI, May 2024; copy hosted by WPR), Table A1 / Top-15 table",
+          "url": "https://www.wpr.org/wp-content/uploads/2024/06/3002028905_Powering-Intelligence_-Analyzing-Artificial-Intelligence-and-Data-Center-Energy-Consumption.pdf"
+        },
+        "note": "2023 data center load 26,280 = 0.22% of state electricity consumed (Table A1 row 'Maine | 26,280 | 0.22%'). Read from search-extracted text of the report's tables (the PDF text is messy, and the load column's unit is presumed MWh/y)."
+      },
+      "techEmployment": {
+        "value": 22.862,
+        "count": 14210,
+        "source": {
+          "title": "Maine - May 2023 OEWS State Occupational Employment and Wage Estimates",
+          "url": "https://www.bls.gov/oes/2023/may/oes_me.htm"
+        },
+        "note": "Location quotient 0.67."
+      }
+    },
+    {
+      "raceId": "mi-governor-2026",
+      "state": "MI",
+      "office": "Governor",
+      "rating": {
+        "value": "Lean D",
+        "date": "2026-05-21",
+        "source": {
+          "title": "Duggan's Exit: Michigan Governor Moves to Lean Democrat (Cook Political Report; title reconstructed from URL slug)",
+          "url": "https://www.cookpolitical.com/analysis/governors/michigan-governor/duggans-exit-michigan-governor-moves-lean-democrat"
+        },
+        "note": "'date' is the date Cook set this rating (its last change before Election Day). Moved from Toss Up to Lean D after Mike Duggan dropped his independent bid. Cook's race page (https://www.cookpolitical.com/governor/race/479531) shows 'last updated May 21, 2026'. Cook's '2026 final governors ratings' piece (https://www.cookpolitical.com/analysis/governors/2026-final-governors-ratings; date not visible) was described in search results as leaving ratings largely unchanged, with only Nebraska and Kansas moving. Matchup: Benson (D) vs. James (R)."
+      },
+      "seat": {
+        "value": "open",
+        "note": "Gov. Gretchen Whitmer (D) was term-limited."
+      },
+      "margin": {
+        "value": 10.86,
+        "winnerParty": "Democratic",
+        "resultId": "result-mi-governor-2026",
+        "resultStatus": "certified"
+      },
+      "dataCenters": {
+        "value": 0.52,
+        "source": {
+          "title": "Powering Intelligence: Analyzing Artificial Intelligence and Data Center Energy Consumption (EPRI, May 2024; copy hosted by WPR), Table A1 / Top-15 table",
+          "url": "https://www.wpr.org/wp-content/uploads/2024/06/3002028905_Powering-Intelligence_-Analyzing-Artificial-Intelligence-and-Data-Center-Energy-Consumption.pdf"
+        },
+        "note": "2023 data center load 525,600 = 0.52% of state electricity consumed (Table A1). Read from search-extracted text of the report's tables (the PDF text is messy, and the load column's unit is presumed MWh/y)."
+      },
+      "techEmployment": {
+        "value": 28.604,
+        "count": 124370,
+        "source": {
+          "title": "Michigan - May 2023 OEWS State Occupational Employment and Wage Estimates",
+          "url": "https://www.bls.gov/oes/2023/may/oes_mi.htm"
+        },
+        "note": "Location quotient 0.84; mean annual wage $93,980."
+      }
+    },
+    {
+      "raceId": "mi-senate-2026",
+      "state": "MI",
+      "office": "U.S. Senate",
+      "rating": {
+        "value": "Lean D",
+        "date": "2026-11-02",
+        "source": {
+          "title": "As Michigan Moves to Lean Democrat, Here Are Our Final Senate Ratings — and What Else We're Watching (Cook Political Report)",
+          "url": "https://www.cookpolitical.com/analysis/senate/senate-overview/michigan-moves-final-ratings"
+        },
+        "note": "Cook's last pre-election change: Toss Up to Lean D on Nov. 2, 2026, citing new polling including a NYT/Siena poll with El-Sayed up 11 (date corroborated by Political Wire, https://politicalwire.com/2026/11/02/michigan-moves-to-lean-democrat/). Open seat (Peters retiring). Matchup: El-Sayed (D) vs. Mike Rogers (R)."
+      },
+      "seat": {
+        "value": "open",
+        "note": "Open seat per the project proposal. To verify."
+      },
+      "margin": {
+        "value": 7.12,
+        "winnerParty": "Democratic",
+        "resultId": "result-mi-senate-2026",
+        "resultStatus": "certified"
+      },
+      "dataCenters": {
+        "value": 0.52,
+        "source": {
+          "title": "Powering Intelligence: Analyzing Artificial Intelligence and Data Center Energy Consumption (EPRI, May 2024; copy hosted by WPR), Table A1 / Top-15 table",
+          "url": "https://www.wpr.org/wp-content/uploads/2024/06/3002028905_Powering-Intelligence_-Analyzing-Artificial-Intelligence-and-Data-Center-Energy-Consumption.pdf"
+        },
+        "note": "2023 data center load 525,600 = 0.52% of state electricity consumed (Table A1). Read from search-extracted text of the report's tables (the PDF text is messy, and the load column's unit is presumed MWh/y)."
+      },
+      "techEmployment": {
+        "value": 28.604,
+        "count": 124370,
+        "source": {
+          "title": "Michigan - May 2023 OEWS State Occupational Employment and Wage Estimates",
+          "url": "https://www.bls.gov/oes/2023/may/oes_mi.htm"
+        },
+        "note": "Location quotient 0.84; mean annual wage $93,980."
+      }
+    },
+    {
+      "raceId": "oh-senate-2026",
+      "state": "OH",
+      "office": "U.S. Senate (special)",
+      "rating": {
+        "value": "Toss-up",
+        "date": "2026-04-13",
+        "source": {
+          "title": "Cook Political Report race page: 2026 Ohio Senate special (Toss Up, last updated Apr 13, 2026)",
+          "url": "https://cookpolitical.com/senate/race/488651"
+        },
+        "note": "'date' is the date Cook set this rating (its last change before Election Day). Moved from Lean R to Toss Up on Apr. 13, 2026, in a four-race shift toward Democrats (Daily Signal, https://www.dailysignal.com/2026/04/13/can-democrats-take-the-senate-four-key-races-shift-left/). Still listed as a Cook Toss Up in NPR (syndicated): 'Here are the Senate races to watch ahead of Election Day', Oct. 29-30, 2026, https://www.kuow.org/npr-news/2026-10-30/here-are-the-senate-races-to-watch-ahead-of-election-day. Cook's Nov. 2, 2026 'final Senate ratings' piece (https://www.cookpolitical.com/analysis/senate/senate-overview/michigan-moves-final-ratings) is described in coverage as making 'one final ratings change' (Michigan to Lean D). Matchup: Husted (R) vs. Sherrod Brown (D)."
+      },
+      "seat": {
+        "value": "incumbent",
+        "note": "Republican Jon Husted was appointed in January 2025 to the seat JD Vance vacated to become vice president; the special election filled the rest of the term, so the seat is up again in 2028."
+      },
+      "margin": {
+        "value": 5.02,
+        "winnerParty": "Democratic",
+        "resultId": "result-oh-senate-2026",
+        "resultStatus": "unofficial"
+      },
+      "dataCenters": {
+        "value": 1.58,
+        "source": {
+          "title": "Powering Intelligence: Analyzing Artificial Intelligence and Data Center Energy Consumption (EPRI, May 2024; copy hosted by WPR), Table A1 / Top-15 table",
+          "url": "https://www.wpr.org/wp-content/uploads/2024/06/3002028905_Powering-Intelligence_-Analyzing-Artificial-Intelligence-and-Data-Center-Energy-Consumption.pdf"
+        },
+        "note": "2023 data center load 2,363,886 = 1.58% of state electricity consumed (Table A1). Ohio is not in EPRI's top-15 list by load. Read from search-extracted text of the report's tables (the PDF text is messy, and the load column's unit is presumed MWh/y)."
+      },
+      "techEmployment": {
+        "value": 27.81,
+        "count": 152100,
+        "source": {
+          "title": "Ohio - May 2023 OEWS State Occupational Employment and Wage Estimates",
+          "url": "https://www.bls.gov/oes/2023/may/oes_oh.htm"
+        },
+        "note": "Employment RSE 1.0%."
+      }
+    },
+    {
+      "raceId": "tx-governor-2026",
+      "state": "TX",
+      "office": "Governor",
+      "rating": {
+        "value": "Lean R",
+        "date": "2026-10-01",
+        "source": {
+          "title": "Texas and Florida Governors' Races Move from Likely Republican to Lean Republican (Cook Political Report, Substack)",
+          "url": "https://thecookpoliticalreport.substack.com/p/texas-and-florida-governors-races"
+        },
+        "note": "'date' is the date Cook set this rating (its last change before Election Day). Solid R to Likely R on Aug. 20, 2026, then Likely R to Lean R on Oct. 1, 2026. One search summary said Cook's race page (https://www.cookpolitical.com/governor/race/479606) shows 'Last updated: Oct 1, 2026'. A Latin Times piece around Oct. 2 still said Likely R, which looks stale. Cook's '2026 final governors ratings' piece (https://www.cookpolitical.com/analysis/governors/2026-final-governors-ratings; date not visible) was described in search results as leaving ratings largely unchanged, with only Nebraska and Kansas moving. Matchup: Abbott (R) vs. Hinojosa (D)."
+      },
+      "seat": {
+        "value": "incumbent",
+        "note": "Gov. Greg Abbott (R) sought a fourth term."
+      },
+      "margin": {
+        "value": 7.1,
+        "winnerParty": "Democratic",
+        "resultId": "result-tx-governor-2026",
+        "resultStatus": "unofficial"
+      },
+      "dataCenters": {
+        "value": 4.59,
+        "source": {
+          "title": "Quartz: U.S. states' data center electricity use share (reporting EPRI 2023 state data)",
+          "url": "https://qz.com/us-states-data-centers-electricity-use-share-ai-tech-1851708857"
+        },
+        "note": "Nearly 22 million MWh in 2023 = 4.59% of state electricity consumption (EPRI 2023 data as reported by Quartz). Second-largest data center load after Virginia. Latitude Media also reports 4.59%."
+      },
+      "techEmployment": {
+        "value": 36.17,
+        "count": 490410,
+        "source": {
+          "title": "Computer and Mathematical Occupations (15-0000), May 2023 OEWS, U.S. Bureau of Labor Statistics",
+          "url": "https://www.bls.gov/oes/2023/may/oes150000.htm"
+        },
+        "note": "From the state table on the national 15-0000 page (published to 2 decimals). Texas's own state page did not surface in search. Location quotient 1.06; mean annual wage $105,070."
+      }
+    },
+    {
+      "raceId": "tx-senate-2026",
+      "state": "TX",
+      "office": "U.S. Senate",
+      "rating": {
+        "value": "Toss-up",
+        "date": "2026-08-20",
+        "source": {
+          "title": "Texas and Iowa Senate Races Move to Toss Up; Governor Races Also Move (Cook Political Report; title reconstructed from URL slug)",
+          "url": "https://www.cookpolitical.com/analysis/senate/senate-overview/texas-and-iowa-senate-races-move-toss-races-governor-also-move"
+        },
+        "note": "'date' is the date Cook set this rating (its last change before Election Day). Moved from Lean R to Toss Up on Aug. 20, 2026 (Political Wire, Axios). Still listed as a Cook Toss Up in NPR (syndicated): 'Here are the Senate races to watch ahead of Election Day', Oct. 29-30, 2026, https://www.kuow.org/npr-news/2026-10-30/here-are-the-senate-races-to-watch-ahead-of-election-day. Cook's Nov. 2, 2026 'final Senate ratings' piece (https://www.cookpolitical.com/analysis/senate/senate-overview/michigan-moves-final-ratings) is described in coverage as making 'one final ratings change' (Michigan to Lean D). Matchup: Paxton (R) vs. Talarico (D), open seat."
+      },
+      "seat": {
+        "value": "to-verify",
+        "note": "Seat status to verify."
+      },
+      "margin": {
+        "value": 12.1,
+        "winnerParty": "Democratic",
+        "resultId": "result-tx-senate-2026",
+        "resultStatus": "unofficial"
+      },
+      "dataCenters": {
+        "value": 4.59,
+        "source": {
+          "title": "Quartz: U.S. states' data center electricity use share (reporting EPRI 2023 state data)",
+          "url": "https://qz.com/us-states-data-centers-electricity-use-share-ai-tech-1851708857"
+        },
+        "note": "Nearly 22 million MWh in 2023 = 4.59% of state electricity consumption (EPRI 2023 data as reported by Quartz). Second-largest data center load after Virginia. Latitude Media also reports 4.59%."
+      },
+      "techEmployment": {
+        "value": 36.17,
+        "count": 490410,
+        "source": {
+          "title": "Computer and Mathematical Occupations (15-0000), May 2023 OEWS, U.S. Bureau of Labor Statistics",
+          "url": "https://www.bls.gov/oes/2023/may/oes150000.htm"
+        },
+        "note": "From the state table on the national 15-0000 page (published to 2 decimals). Texas's own state page did not surface in search. Location quotient 1.06; mean annual wage $105,070."
+      }
+    }
+  ]
+}

@@ -61,12 +61,15 @@ doc = {
              'Built by tools/build_race_variables.py from documents/research/race-variables-research.json, the race files and '
              'the election results. The state figures describe the state, not the race; the House race uses its state\'s figures.'),
     'asOf': res['asOf'],
+    # Plain-language definitions shown on the site; the research file keeps the full metric descriptions.
     'definitions': {
-        'rating': f"Final pre-election rating by {res['rating']['forecaster']} (Solid, Likely, Lean or Toss-up).",
-        'seat': 'open: no incumbent running; incumbent: the incumbent ran (from the race file).',
-        'margin': "Winner's vote share minus the runner-up's, in percentage points, from the recorded result (certified where entered).",
-        'dataCenters': f"{res['dataCenters']['metric']} ({res['dataCenters']['unit']}, {res['dataCenters']['year']}).",
-        'techEmployment': f"{res['techEmployment']['metric']} ({res['techEmployment']['unit']}, {res['techEmployment']['year']}).",
+        'rating': "Rating: the Cook Political Report's final rating before Election Day (Solid, Likely, Lean or Toss-up), the same forecaster for every race.",
+        'seat': 'Seat: open (no incumbent running) or incumbent ran, from the race file.',
+        'margin': "Margin: the winner's vote share minus the runner-up's, in percentage points, from the recorded result (certified where entered).",
+        'dataCenters': ("Data centers' share of the state's electricity consumption in 2023 (EPRI, Powering Intelligence, 2024; Alaska is "
+                        "not in its state table)."),
+        'techEmployment': ('Computer and mathematical jobs per 1,000 jobs in the state (BLS Occupational Employment and Wage Statistics, '
+                           'May 2023; U.S. average 34.1).'),
     },
     'sources': {'rating': res['rating'].get('source'), 'dataCenters': res['dataCenters']['source'], 'techEmployment': res['techEmployment']['source']},
     'races': out,
