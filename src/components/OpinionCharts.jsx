@@ -289,10 +289,10 @@ export function AiRankSummary() {
 const PARTY_COLORS = { Democratic: 'var(--research-dem, #245f9f)', Republican: 'var(--research-rep, #a33d38)' };
 const PARTY_NAMES = { Democratic: 'Democrats', Republican: 'Republicans' };
 
-export function PartyOpinion() {
+export function PartyOpinion({ parties = ['Democratic', 'Republican'] }) {
   const { includeDrafts } = useDrafts();
   const findings = publicOpinion.findings.filter((f) => includeDrafts || isVerified(f));
-  if (findings.length === 0) return null;
+  if (findings.length === 0 || parties.length === 0) return null;
   const index = makeSourceIndex(findings);
   const refPrefix = 'src-opinion';
   return (
@@ -304,7 +304,7 @@ export function PartyOpinion() {
         the charts are drawn by this project. Party groups include independents who lean to a party where the source says so.
       </p>
       <ul className="chart-legend" aria-label="Legend">
-        {Object.entries(PARTY_NAMES).map(([p, n]) => (
+        {Object.entries(PARTY_NAMES).filter(([p]) => parties.includes(p)).map(([p, n]) => (
           <li key={p}><span className="legend-key" style={{ background: PARTY_COLORS[p] }} aria-hidden="true" />{n}</li>
         ))}
       </ul>
@@ -325,7 +325,7 @@ export function PartyOpinion() {
               </span>
             </figcaption>
             <div className="bars">
-              {Object.keys(PARTY_NAMES).map((p) =>
+              {Object.keys(PARTY_NAMES).filter((p) => parties.includes(p)).map((p) =>
                 f.byParty?.[p] != null ? (
                   <Bar key={p} label={PARTY_NAMES[p]} value={f.byParty[p]} max={100} color={PARTY_COLORS[p]} />
                 ) : null,

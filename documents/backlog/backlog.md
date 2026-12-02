@@ -64,7 +64,7 @@ Built from the project proposal and the dashboard as deployed on Nov. 26, 2026 (
 | AIPD-506 | Analysis and paper | Paper draft | 13 | **Must** | To do | AIPD-501, AIPD-306, AIPD-503 |
 | AIPD-601 | Dashboard experience and context | Usability and comprehension testing | 5 | **Must** | In progress (Nov. 30; test kit ready in documents/usability: protocol, eight tasks, five comprehension questions, templates and a summary tool; needs 5-8 participants) | - |
 | AIPD-606 | Dashboard experience and context | Race details in a pop-up covering 80% of the screen | 5 | **Must** | Done (Nov. 27; tested in Chromium on desktop and phone, WebKit/Safari still to check) | - |
-| AIPD-607 | Dashboard experience and context | Party filter on every page | 8 | **Must** | To do (added Dec. 2, 2026) | - |
+| AIPD-607 | Dashboard experience and context | Party filter on every page | 8 | **Must** | Done (Dec. 2; colour-coded party labels at the top of each subpage, not the home page; every list, table, chart and CSV download follows them; kept across pages and in the address; definitions on the Methodology page) | - |
 | AIPD-608 | Dashboard experience and context | Built-in assistant that answers from the site's data | 13 | **Must** | To do (added Dec. 2, 2026; needs a decision on the AI model and its API key) | AIPD-602 |
 | AIPD-609 | Dashboard experience and context | People grouped by region and country, with photos | 8 | **Must** | To do (added Dec. 2, 2026) | AIPD-301 |
 | AIPD-104 | Track A: 2026 Senate candidates | Decide what happens to the Michigan Senate prototype drafts | 2 | **Should** | Done (Dec. 2; decision: superseded. The 42 prototype drafts (40 records, 2 poll signals) are listed in src/data/superseded.json, left out of every view and count, and published in the full JSON; the race file is unchanged; the 5 sourced Michigan Senate records are the evidence) | - |
@@ -594,17 +594,17 @@ Acceptance criteria:
 Note: Races moved from a pop-up to full pages on Nov. 16 after the blank-screen report; this brings the pop-up back with those fixes built in.
 
 #### AIPD-607: Party filter on every page
-*Must · 8 points · To do (added Dec. 2, 2026) · Proposal: §7 (dashboard), RQ1 (party comparison)*
+*Must · 8 points · Done (Dec. 2; colour-coded party labels at the top of each subpage, not the home page; every list, table, chart and CSV download follows them; kept across pages and in the address; definitions on the Methodology page) · Proposal: §7 (dashboard), RQ1 (party comparison)*
 
 As a reader, I want one clear party filter on every page so that I can see only Democrats, only Republicans, bipartisan work, records with no party, or other parties.
 
 Acceptance criteria:
-- [ ] One filter row at the top of every page and race pop-up (Map, Policy analysis, Party comparison, Legislation, People, International, Data), with the options All (default), Democrats, Republicans, Bipartisan, None or n/a, and Other; several can be chosen at once
-- [ ] Definitions on the Methodology page: **Democrats** and **Republicans** by the candidate's or sponsor's party; **Bipartisan** for bills, actions and records with sponsors or backers from both major parties; **None or n/a** for records with no party (government agencies, courts, nonpartisan offices, polls, ballot measures); **Other** for independents, third parties and parties outside the U.S.
-- [ ] Every list, card, chart, table and map count on the page follows the filter, and each option shows how many items it matches; an empty result says so and offers to clear the filter
-- [ ] The choice stays when moving between pages and is part of the page address, so a filtered view can be shared
-- [ ] Downloads offer the current filter as well as the full dataset
-- [ ] Works with the keyboard and screen readers, on desktop and phone; page tests cover each option
+- [x] Colour-coded labels at the top of every subpage (Policy analysis, Party comparison, Legislation, People, International, Data, Corrections), not on the home page or its race pop-ups (the project owner's decision, Dec. 2), with the options All (default), Democrats, Republicans, Bipartisan, None or n/a, and Other; several can be chosen at once
+- [x] Definitions on the Methodology page: **Democrats** and **Republicans** by the candidate's or sponsor's party; **Bipartisan** for bills, actions and records with sponsors or backers from both major parties; **None or n/a** for records with no party (government agencies, courts, nonpartisan offices, polls, ballot measures); **Other** for independents, third parties and parties outside the U.S.
+- [x] Every list, card, chart, table and map count on the page follows the filter, and each option shows how many items it matches; an empty result says so and offers to clear the filter
+- [x] The choice stays when moving between pages and is part of the page address, so a filtered view can be shared
+- [x] Downloads offer the current filter as well as the full dataset
+- [x] Works with the keyboard and screen readers, on desktop and phone; page tests cover each option
 
 Note: Outside the U.S., parties are grouped by bloc (left to far right), so they fall under Other here; a bloc filter for races abroad can follow.
 

@@ -128,11 +128,11 @@ export function DeviationMatrix({ domainId, rows }) {
 }
 
 // When stances were taken, in date order, with their status against the line.
-export function DeviationTimeline({ domainId, raceId, race }) {
+export function DeviationTimeline({ domainId, raceId, race, candidates: given }) {
   const { includeDrafts } = useDrafts();
   // Abroad there is no party line: the timeline shows stances only.
   const abroad = Boolean(race?.country);
-  const candidates = race ? (race.candidates || []).map((candidate) => ({ race, candidate })) : undefined;
+  const candidates = race ? (race.candidates || []).map((candidate) => ({ race, candidate })) : given;
   const entries = timeline(domainId, includeDrafts, candidates).filter((e) => !raceId || e.race.id === raceId);
   if (entries.length === 0) return <p className="empty-note">No stances recorded in this area yet.</p>;
   const index = makeSourceIndex(entries.map((e) => e.record));

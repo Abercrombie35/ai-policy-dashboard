@@ -88,10 +88,10 @@ export function timeline(domainId, includeDrafts, candidates = allCandidates()) 
 
 // Where deviation exists: per question, how many candidates currently align,
 // deviate or have no evidence.
-export function deviationSummary(includeDrafts) {
+export function deviationSummary(includeDrafts, candidates = allCandidates()) {
   return policyQuestions.filter((q) => q.scope !== 'eu').map((q) => {
     const counts = { aligned: 0, deviates: 0, 'no-baseline': 0, 'no-evidence': 0, shifted: 0 };
-    for (const { race, candidate } of allCandidates()) {
+    for (const { race, candidate } of candidates) {
       const c = deviationCell(race, candidate, q.id, includeDrafts);
       counts[c.status] += 1;
       if (c.shifted) counts.shifted += 1;

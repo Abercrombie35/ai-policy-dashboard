@@ -2,13 +2,17 @@ import React from 'react';
 import { raceVariables } from '../lib/raceVariables';
 import { raceById, placeOf } from '../lib/data';
 import { Cite } from '../lib/references';
+import { usePartyFilter, groupOfParty, FilteredOut } from '../lib/partyFilter';
 
 const SEAT = { open: 'Open seat', incumbent: 'Incumbent ran' };
 
 // AIPD-107: the race-level variables behind research question 2, with sources.
 function RaceVariables() {
+  const { matches, all } = usePartyFilter();
   if (!raceVariables) return null;
   const d = raceVariables.definitions;
+  // A race follows the party filter by its winner's party.
+  const races = raceVariables.races.filter((r) => matches(groupOfParty(r.margin.winnerParty)));
   return (
     <section id="race-variables">
       <h3>Race-level variables (research question 2)</h3>
@@ -17,8 +21,9 @@ function RaceVariables() {
         incumbent ran, the result's margin, and the state's data center and tech workforce. {d.rating} {d.margin} Data centers:{' '}
         {d.dataCenters} Tech employment: {d.techEmployment} The state figures describe the state, not the race; point at a
         figure for its note. Download
-        the table as race-variables.csv on the <a href="#/data">Data</a> page.
+        the table as race-variables.csv on the <a href="#/data">Data</a> page.{!all && ' With the party filter on, races are listed by the winner\'s party.'}
       </p>
+      {races.length === 0 && <FilteredOut what="No race was won by the parties chosen" />}
       <div className="table-wrap" role="region" aria-label="Race-level variables" tabIndex={0}>
         <table className="data-table">
           <thead>
@@ -32,7 +37,7 @@ function RaceVariables() {
             </tr>
           </thead>
           <tbody>
-            {raceVariables.races.map((r) => {
+            {races.map((r) => {
               const race = raceById(r.raceId);
               return (
                 <tr key={r.raceId}>

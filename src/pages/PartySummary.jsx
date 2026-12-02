@@ -3,6 +3,7 @@ import { allCodedRecords, dimensions, countRecords } from '../lib/data';
 import { useDrafts } from '../lib/drafts';
 import { PartyOpinion } from '../components/OpinionCharts';
 import RQ1Figures from '../components/RQ1Figures';
+import { usePartyFilter, FilteredOut } from '../lib/partyFilter';
 
 const PARTIES = ['Democratic', 'Republican'];
 const SOURCES = [
@@ -13,7 +14,8 @@ const SOURCES = [
 
 const pct = (n, d) => (d ? Math.round((n / d) * 100) : 0);
 
-function DimensionBlock({ dim, records }) {
+function DimensionBlock({ dim, records, parties }) {
+  const PARTIES = parties;
   const totals = Object.fromEntries(PARTIES.map((p) => [p, records.filter((r) => r.party === p).length]));
   const rows = dim.categories.map((cat) => {
     const counts = {};
@@ -76,6 +78,7 @@ function DimensionBlock({ dim, records }) {
 function PartySummary() {
   const { includeDrafts, setIncludeDrafts } = useDrafts();
   const [source, setSource] = useState('all');
+  const { majorParties } = usePartyFilter();
 
   const records = useMemo(
     () => allCodedRecords(includeDrafts).filter((r) => source === 'all' || r.source === source),
@@ -94,9 +97,9 @@ function PartySummary() {
         </p>
       </header>
 
-      <RQ1Figures />
+      <RQ1Figures parties={majorParties} />
 
-      <PartyOpinion />
+      <PartyOpinion parties={majorParties} />
 
       <div className="filter-row">
         <label>
@@ -106,7 +109,7 @@ function PartySummary() {
           </select>
         </label>
         <ul className="legend" aria-label="Legend">
-          {PARTIES.map((p) => (
+          {majorParties.map((p) => (
             <li key={p}><span className={`legend-swatch ${p.toLowerCase()}`} /> {p}</li>
           ))}
         </ul>
@@ -131,9 +134,13 @@ function PartySummary() {
               It shows how the view works. It is not a finding.
             </div>
           )}
-          <div className="dimension-grid">
-            {dimensions.map((dim) => <DimensionBlock key={dim.id} dim={dim} records={records} />)}
-          </div>
+          {majorParties.length === 0 ? (
+            <FilteredOut what="The tables compare Democratic and Republican records, and the party filter leaves neither" />
+          ) : (
+            <div className="dimension-grid">
+              {dimensions.map((dim) => <DimensionBlock key={dim.id} dim={dim} records={records} parties={majorParties} />)}
+            </div>
+          )}
         </>
       )}
     </div>

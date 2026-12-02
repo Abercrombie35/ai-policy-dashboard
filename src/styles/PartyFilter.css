@@ -1,0 +1,72 @@
+/* AIPD-607: colour-coded party labels at the top of each subpage. Each group
+   keeps one colour: a light tint when off, filled when on (white text on the
+   filled colour passes WCAG AA). */
+.party-filter {
+  --pf-dem: var(--research-dem, #245f9f);
+  --pf-dem-tint: var(--research-dem-tint, #eaf2fb);
+  --pf-rep: var(--research-rep, #a33d38);
+  --pf-rep-tint: var(--research-rep-tint, #f9ece8);
+  --pf-bi: #64477f;
+  --pf-bi-tint: #f1ecf6;
+  --pf-none: #56656a;
+  --pf-none-tint: #eef1f2;
+  --pf-other: #2f6266;
+  --pf-other-tint: #e3eeed;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 4px 0 14px;
+  padding: 10px 12px;
+  border: 1px solid rgba(37, 62, 70, 0.14);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.7);
+}
+.party-filter-title {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--research-muted, #5b6d72);
+  margin-right: 4px;
+}
+.pf-chip {
+  --c: var(--research-ink, #253e46);
+  --t: #f2f4f5;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 32px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1.5px solid var(--c);
+  background: var(--t);
+  color: var(--c);
+  font: inherit;
+  font-size: 0.88rem;
+  font-weight: 600;
+  line-height: 1.2;
+  cursor: pointer;
+}
+.pf-chip.on { background: var(--c); color: #fff; }
+.pf-chip:focus-visible { outline: 3px solid var(--c); outline-offset: 2px; }
+.pf-count {
+  min-width: 1.4em;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.75);
+  color: var(--c);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-align: center;
+}
+.pf-chip.on .pf-count { background: rgba(255, 255, 255, 0.92); }
+.pf-democratic { --c: var(--pf-dem); --t: var(--pf-dem-tint); }
+.pf-republican { --c: var(--pf-rep); --t: var(--pf-rep-tint); }
+.pf-bipartisan { --c: var(--pf-bi); --t: var(--pf-bi-tint); }
+.pf-none { --c: var(--pf-none); --t: var(--pf-none-tint); }
+.pf-other { --c: var(--pf-other); --t: var(--pf-other-tint); }
+.pf-help { margin-left: auto; font-size: 0.82rem; color: var(--research-dem, #245f9f); }
+@media (max-width: 640px) {
+  .pf-help { margin-left: 0; width: 100%; }
+}

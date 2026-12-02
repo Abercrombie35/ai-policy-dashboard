@@ -1,11 +1,15 @@
 import React from 'react';
 import { elections, internationalNote, checkOf, racesForCountry } from '../lib/data';
 import { CheckNote } from '../components/PolicyBox';
+import { usePartyFilter, FilteredOut } from '../lib/partyFilter';
 
 const UNIT = { candidate: 'Candidates', 'party-manifesto': 'Party manifestos' };
 const COVERAGE = { 'not-started': 'Not started', 'in-progress': 'In progress', complete: 'Complete' };
 
 function InternationalView() {
+  const { matches } = usePartyFilter();
+  // Parties abroad are compared by bloc, so every election here counts as Other.
+  const shown = matches('other');
   return (
     <div className="page">
       <header className="page-head">
@@ -19,6 +23,9 @@ function InternationalView() {
         <p className="fine-print">{internationalNote}</p>
       </header>
 
+      {!shown ? (
+        <FilteredOut what="Elections outside the U.S. are listed under Other, which the party filter leaves out" />
+      ) : (
       <div className="table-wrap" role="region" aria-label="International election coverage" tabIndex={0}>
         <table className="data-table">
           <thead>
@@ -57,6 +64,7 @@ function InternationalView() {
           </tbody>
         </table>
       </div>
+      )}
       <p className="fine-print">Dates come from the project proposal and were checked against published reports; check them again closer to each election.</p>
     </div>
   );

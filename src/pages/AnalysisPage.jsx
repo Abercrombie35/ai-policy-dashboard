@@ -7,13 +7,22 @@ import RaceVariables from '../components/RaceVariables';
 import { partyLines, domains } from '../lib/data';
 import { allCandidates, questionsInDomain, deviationSummary, referenceActors } from '../lib/analysis';
 import { useDrafts } from '../lib/drafts';
+import { usePartyFilter, groupOfCandidate, FilteredOut } from '../lib/partyFilter';
+
+// The U.S. candidates the party filter leaves on the page.
+function useCandidates() {
+  const { matches } = usePartyFilter();
+  return allCandidates().filter(({ race, candidate }) => matches(groupOfCandidate(race, candidate)));
+}
 
 const PARTIES = ['Republican', 'Democratic'];
 
 function WhereSummary() {
   const { includeDrafts } = useDrafts();
-  const summary = deviationSummary(includeDrafts);
-  const total = allCandidates().length;
+  const candidates = useCandidates();
+  const summary = deviationSummary(includeDrafts, candidates);
+  const total = candidates.length;
+  if (total === 0) return <FilteredOut what="No candidates in the tracked U.S. races match the party filter" />;
   return (
     <div className="table-wrap">
       <table className="data-table where-table">
@@ -52,6 +61,8 @@ function WhereSummary() {
 
 function DomainSection({ domainId }) {
   const questions = questionsInDomain(domainId);
+  const candidates = useCandidates();
+  const { majorParties } = usePartyFilter();
   return (
     <section className={`domain-section ${domainId}`}>
       <h3 className={`domain-heading ${domainId}`}>{domains[domainId].label}</h3>
@@ -63,14 +74,14 @@ function DomainSection({ domainId }) {
           <thead>
             <tr>
               <th scope="col">Question</th>
-              {PARTIES.map((p) => <th scope="col" key={p}>{p} line</th>)}
+              {majorParties.map((p) => <th scope="col" key={p}>{p} line</th>)}
             </tr>
           </thead>
           <tbody>
             {questions.map((q) => (
               <tr key={q.id}>
                 <th scope="row">{q.label}<div className="q-text">{q.question}</div></th>
-                {PARTIES.map((p) => <td key={p}><PartyLineCell party={p} questionId={q.id} /></td>)}
+                {majorParties.map((p) => <td key={p}><PartyLineCell party={p} questionId={q.id} /></td>)}
               </tr>
             ))}
           </tbody>
@@ -89,15 +100,16 @@ function DomainSection({ domainId }) {
         Each cell separates what the candidate <strong>said</strong> from what they <strong>proposed</strong> (bills,
         moratoriums, plans, official actions), showing their latest stance in each.
       </p>
-      <DeviationMatrix domainId={domainId} rows={allCandidates()} />
+      {candidates.length ? <DeviationMatrix domainId={domainId} rows={candidates} /> : <FilteredOut what="No candidates match the party filter" />}
 
       <h4>When: timeline</h4>
-      <DeviationTimeline domainId={domainId} />
+      <DeviationTimeline domainId={domainId} candidates={candidates} />
     </section>
   );
 }
 
 function AnalysisPage() {
+  const { majorParties, matches } = usePartyFilter();
   return (
     <div className="page analysis-page">
       <header className="page-head">
@@ -112,7 +124,7 @@ function AnalysisPage() {
           a projection with its assumptions and evidence.
         </p>
         <div className="definition-grid">
-          {PARTIES.map((p) => (
+          {majorParties.map((p) => (
             <div key={p} className="definition">
               <span className="label">{p} line</span>
               <p>{referenceActors(p)}</p>
@@ -134,7 +146,8 @@ function AnalysisPage() {
 
       <RaceVariables />
 
-      <AiRankSummary />
+      {/* Polls have no party: shown with All or "None or n/a". */}
+      {matches('none') && <AiRankSummary />}
 
       <DomainSection domainId="data-centers" />
       <DomainSection domainId="ai-general" />

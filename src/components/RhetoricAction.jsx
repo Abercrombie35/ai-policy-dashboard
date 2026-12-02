@@ -1,6 +1,7 @@
 import React, { useMemo } from 'react';
 import { allRhetoric, rhetoricByState, rhetoricRows, MATCH, topicLabel } from '../lib/rhetoric';
 import '../styles/RhetoricAction.css';
+import { usePartyFilter, groupOfCandidate, FilteredOut } from '../lib/partyFilter';
 
 const pct = (x) => (x == null ? 'n/a' : `${Math.round(x * 100)}%`);
 const partyClass = (p) => (p || '').toLowerCase().split(' ')[0];
@@ -27,7 +28,9 @@ function MatchTag({ status }) {
 
 // Research question 3: each politician's words compared with their actions.
 export default function RhetoricAction() {
-  const rows = useMemo(() => allRhetoric(), []);
+  const { matches, all } = usePartyFilter();
+  const everyone = useMemo(() => allRhetoric(), []);
+  const rows = everyone.filter((r) => matches(groupOfCandidate(r.race, r.candidate)));
   const acted = rows.filter((r) => r.actions.length);
   const notActed = rows.filter((r) => !r.actions.length);
   const states = useMemo(() => rhetoricByState(rows), [rows]);
@@ -50,6 +53,7 @@ export default function RhetoricAction() {
         sourced. Of {rows.length} candidates in the tracked U.S. races, {acted.length} have at least one recorded action.
       </div>
 
+      {rows.length === 0 && !all && <FilteredOut what="No candidates here match the party filter" />}
       <p className="rhetoric-summary">
         Across those {acted.length}, words and actions could be compared on {comparisons.length} position
         {comparisons.length === 1 ? '' : 's'}: {n('consistent')} consistent, {n('partly')} partly consistent and{' '}

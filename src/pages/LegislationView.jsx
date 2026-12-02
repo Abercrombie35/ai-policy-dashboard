@@ -4,6 +4,7 @@ import { HiddenDraftsNotice } from '../components/ItemCard';
 import TrackerCoverage from '../components/TrackerCoverage';
 import { bills, billStatuses, filterDrafts, jurisdictionKey, jurisdictionLabel, blocOf, legislationNote, domainsOf, domains, DOMAIN_IDS, categoriesInDomain, primaryCategory, categoriesOf, billParty } from '../lib/data';
 import { useDrafts } from '../lib/drafts';
+import { usePartyFilter, groupOfBill } from '../lib/partyFilter';
 
 function LegislationView() {
   const { includeDrafts } = useDrafts();
@@ -11,6 +12,7 @@ function LegislationView() {
   const [status, setStatus] = useState('all');
   const [domain, setDomain] = useState('all');
   const [category, setCategory] = useState('all');
+  const { matches } = usePartyFilter();
 
   // U.S. jurisdictions first (federal, then states), then France and the EU.
   const states = useMemo(
@@ -25,7 +27,8 @@ function LegislationView() {
       (state === 'all' || jurisdictionKey(b) === state) &&
       (status === 'all' || b.status === status) &&
       (domain === 'all' || domainsOf(b).includes(domain)) &&
-      (category === 'all' || categoriesOf(b).includes(category)),
+      (category === 'all' || categoriesOf(b).includes(category)) &&
+      matches(groupOfBill(b)),
   );
   const shown = filterDrafts(inScope, includeDrafts);
   const areas = domain === 'all' ? DOMAIN_IDS : [domain];
@@ -81,7 +84,7 @@ function LegislationView() {
       </div>
 
       <HiddenDraftsNotice count={inScope.length - shown.length} />
-      {shown.length === 0 && inScope.length === 0 && <p className="empty-note">No bills match these filters.</p>}
+      {shown.length === 0 && inScope.length === 0 && <p className="empty-note">No bills match these filters (including the party filter at the top).</p>}
       {areas.map((d) => {
         // Group this area's bills by their first category in the area.
         const inArea = shown.filter((b) => domainsOf(b).includes(d));
