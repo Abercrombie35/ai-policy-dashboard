@@ -146,6 +146,13 @@ Built:
   keep the original words with a translation note, shown on hover or keyboard
   focus (AIPD-402). EU races are also compared on how to implement the EU AI
   Act (codebook 1.1, AIPD-403).
+- People grouped by region and country (AIPD-609): U.S. people by region
+  (Northeast, Southeast, Midwest, Central, Mountain West, West Coast, Alaska and
+  Hawaii, plus National for federal figures; states listed on the Methodology
+  page), people abroad by country; a small round photo next to each name, only
+  public-domain or openly licensed photos with credits (src/data/photos.json,
+  public/people/), initials otherwise. tools/fetch_photos.py fills the photos
+  from Wikimedia Commons where it can reach it: see documents/photos/README.md.
 - Party filter (AIPD-607): colour-coded labels at the top of each subpage (not
   the home page) for Democrats, Republicans, Bipartisan, None or n/a and Other;
   every list, table, chart and CSV download on the page follows it, the choice

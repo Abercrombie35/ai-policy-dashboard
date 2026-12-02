@@ -589,6 +589,20 @@ if (unarchived.length) {
   });
 }
 
+// Photos of people (AIPD-609): openly licensed only, stored with the site, credited.
+{
+  const ph = read('photos.json');
+  const allowed = /^(public domain|pd\b|cc0|cc by(-sa)? \d)/i;
+  Object.entries(ph.photos || {}).forEach(([id, p]) => {
+    const w = `photos.json ${id}`;
+    if (!p.file || !existsSync(join(root, '..', '..', 'public', p.file))) fail(w, `file ${p.file} is missing from public/`);
+    if (!allowed.test(p.license || '')) fail(w, `licence "${p.license}" is not public domain, CC0, CC BY or CC BY-SA`);
+    if (!/^https:\/\//.test(p.source || '')) fail(w, 'source must be the https page the photo comes from');
+    if (!p.credit?.trim()) fail(w, 'credit (author or source) is required');
+    if (!DATE.test(p.retrievedOn || '')) fail(w, 'retrievedOn must be YYYY-MM-DD');
+  });
+}
+
 // Race-level variables (AIPD-107): one entry per U.S. race; the seat matches the
 // race file and the margin matches the recorded result, so the file cannot drift.
 if (existsSync(join(root, 'race-variables.json'))) {
