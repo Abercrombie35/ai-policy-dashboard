@@ -361,7 +361,10 @@ On GitHub, every push and pull request runs the data checks and a build
 Vercel: the repository is connected to Vercel, which deploys every push to
 main (and a preview for every pull request). vercel.json pins the settings:
 install with npm, run "npm run validate" then "npm run build", publish the
-dist folder. A failing data check stops the deploy.
+dist folder. A failing data check stops the deploy. The build uses relative
+asset paths, and vercel.json also serves the site under /aipolicy/, so it can
+appear at hrishikayshap.com/aipolicy without any change to the site: see
+documents/deploy/custom-domain.md for the one setting needed in Vercel.
 
 GitHub Pages (second copy of the live site): every merge to main is checked and
 published automatically by .github/workflows/deploy-pages.yml to
