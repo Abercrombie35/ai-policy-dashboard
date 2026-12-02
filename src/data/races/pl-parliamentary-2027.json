@@ -1,0 +1,152 @@
+{
+  "id": "pl-parliamentary-2027",
+  "country": "PL",
+  "office": "Parliament (Sejm and Senate)",
+  "cycle": 2027,
+  "status": "upcoming",
+  "electionDate": "2027-11-11",
+  "electionDateNote": "No date set yet; latest possible date",
+  "seat": {
+    "type": "chamber",
+    "note": "All 460 seats in the Sejm and 100 in the Senate; Prime Minister Donald Tusk's coalition (KO, PSL, Lewica and Polska 2050) governs, in cohabitation with President Karol Nawrocki since Aug. 6, 2025."
+  },
+  "nomineesSource": "Party leaders as reported; Poland has no formal prime-ministerial candidacy (PiS named Przemysław Czarnek its candidate for prime minister in March 2026). Records cover each party's leader, ministers, MPs and programme. Not tracked: Polska 2050 (about 2% in a November 2026 poll; its chair was removed in October 2026) and Mateusz Morawiecki's Rozwój Plus, for which no AI or data center positions were found.",
+  "candidates": [
+    {
+      "id": "donald-tusk",
+      "name": "Donald Tusk",
+      "party": "Koalicja Obywatelska (KO)",
+      "bloc": "right",
+      "note": "In government; Tusk, Prime Minister since December 2023, leads the party, which Civic Platform formed by merging with Nowoczesna and Inicjatywa Polska in October 2025. Polled 31.83% in a Pollster poll for Super Express (18-19 Nov. 2026).",
+      "questionnaire": {
+        "status": "not-sent",
+        "deadline": null,
+        "asOf": null
+      }
+    },
+    {
+      "id": "jaroslaw-kaczynski",
+      "name": "Jarosław Kaczyński",
+      "party": "Prawo i Sprawiedliwość (PiS)",
+      "bloc": "right",
+      "note": "In opposition; party leader Kaczyński announced Przemysław Czarnek as the party's candidate for prime minister at a convention in Kraków (reported as 7 March 2026), and a faction led by former prime minister Mateusz Morawiecki left the party in July 2026. Polled 23.74% in a Pollster poll for Super Express (18-19 Nov. 2026).",
+      "questionnaire": {
+        "status": "not-sent",
+        "deadline": null,
+        "asOf": null
+      }
+    },
+    {
+      "id": "slawomir-mentzen",
+      "name": "Sławomir Mentzen",
+      "party": "Konfederacja Wolność i Niepodległość (KWiN)",
+      "bloc": "far-right",
+      "note": "In opposition; Mentzen (Nowa Nadzieja) leads the alliance with Krzysztof Bosak (Ruch Narodowy) and was its 2025 presidential candidate. Its MEPs are split: Anna Bryłka, Tomasz Buczek and, since March 2026, Ewa Zajączkowska-Hernik sit with Patriots for Europe, while Stanisław Tyszka and Marcin Sypniewski sit in Europe of Sovereign Nations (ESN). Polled 13.55% in a Pollster poll for Super Express (18-19 Nov. 2026).",
+      "questionnaire": {
+        "status": "not-sent",
+        "deadline": null,
+        "asOf": null
+      }
+    },
+    {
+      "id": "grzegorz-braun",
+      "name": "Grzegorz Braun",
+      "party": "Konfederacja Korony Polskiej (KKP)",
+      "bloc": "far-right",
+      "note": "In opposition; Braun, the party's founder and leader, sits in the European Parliament as a non-attached member. With no European Parliament group, it is placed in the far-right bloc by the coder (see Methods).",
+      "questionnaire": {
+        "status": "not-sent",
+        "deadline": null,
+        "asOf": null
+      }
+    },
+    {
+      "id": "wlodzimierz-czarzasty",
+      "name": "Włodzimierz Czarzasty",
+      "party": "Nowa Lewica (Lewica)",
+      "bloc": "left",
+      "note": "In government; Czarzasty became sole chair of Nowa Lewica at the party congress reported on 14 December 2025, after the party dropped its co-leadership with Robert Biedroń, and has been Sejm Marshal since 18 November 2025. Polled 8.53% in a Pollster poll for Super Express (18-19 Nov. 2026).",
+      "questionnaire": {
+        "status": "not-sent",
+        "deadline": null,
+        "asOf": null
+      }
+    },
+    {
+      "id": "wladyslaw-kosiniak-kamysz",
+      "name": "Władysław Kosiniak-Kamysz",
+      "party": "Polskie Stronnictwo Ludowe (PSL)",
+      "bloc": "right",
+      "note": "In government; Kosiniak-Kamysz, a deputy prime minister, was re-elected party leader at the 15 November 2025 congress, which announced that PSL will run on its own list in 2027 after the end of the Third Way alliance. Polled 5.04% in a Pollster poll for Super Express (18-19 Nov. 2026).",
+      "questionnaire": {
+        "status": "not-sent",
+        "deadline": null,
+        "asOf": null
+      }
+    },
+    {
+      "id": "adrian-zandberg",
+      "name": "Adrian Zandberg",
+      "party": "Partia Razem (Razem)",
+      "bloc": "left",
+      "note": "Outside the governing coalition; Adrian Zandberg co-chairs the party with Aleksandra Owca. It has no MEPs, so it is placed in the left bloc by the coder (see Methods).",
+      "questionnaire": {
+        "status": "not-sent",
+        "deadline": null,
+        "asOf": null
+      }
+    }
+  ],
+  "contextNotes": [
+    {
+      "text": "Poland's next elections to the Sejm (460 seats) and the Senate (100 seats) are due in autumn 2027. The current Sejm term began with the chamber's first sitting on 13 November 2023, after the election of 15 October 2023. Under Article 98 of the Constitution, the President orders the elections no later than 90 days before the end of the four-year term and sets polling day on a non-working day within the 30 days before the term ends. No order by President Karol Nawrocki setting the date was found in reporting up to November 2026. Wikipedia's article on the next Polish parliamentary election states that the vote must be held by 11 November 2027 at the latest (earlier if a snap election is called) and lists 17, 24 and 31 October, 1 November, 7 November and 11 November 2027 as possible dates.",
+      "source": {
+        "title": "Sejm RP: 10th term, 1st sitting, day 1 (13 Nov. 2023), transcript",
+        "url": "https://api.sejm.gov.pl/sejm/term10/proceedings/1/2023-11-13/transcripts/0"
+      },
+      "publishedDate": "2026-10-15"
+    },
+    {
+      "text": "Prime Minister Donald Tusk's government was sworn in by President Andrzej Duda on 13 December 2023, backed by the 'October 15 Coalition' of Civic Coalition (KO), Polska 2050, the Polish People's Party (PSL) and the Left (Lewica). After the opposition's win in the 2025 presidential election, Tusk announced a cabinet reshuffle on 23 July 2025: Foreign Minister Radosław Sikorski became a deputy prime minister, Finance Minister Andrzej Domański took charge of a merged finance and economy ministry, and Waldemar Żurek replaced Adam Bodnar as justice minister. On 25 October 2025 Civic Platform, Nowoczesna and Inicjatywa Polska announced their merger into a single party named Koalicja Obywatelska, and on 18 November 2025 the Sejm elected Włodzimierz Czarzasty (Nowa Lewica) as Marshal, replacing Szymon Hołownia under the coalition's rotation agreement.",
+      "source": {
+        "title": "Gov.pl (Chancellery of the Prime Minister): President Andrzej Duda appoints Prime Minister Donald Tusk and a new Council of Ministers (Dec. 13, 2023)",
+        "url": "https://www.gov.pl/web/primeminister/president-andrzej-duda-appoints-prime-minister-donald-tusk-and-a-new-council-of-ministers"
+      },
+      "publishedDate": "2023-12-13"
+    },
+    {
+      "text": "The coalition's centrist partner split in 2026. After Katarzyna Pełczyńska-Nałęcz narrowly won a repeated Polska 2050 leadership vote against Paulina Hennig-Kloska in January 2026, about half of the party's MPs left on 18 February 2026 to form a separate caucus, Centrum, led by Hennig-Kloska, which remained in the coalition; Hennig-Kloska and MEP Michał Kobosko later announced a new party, Unia Centrum. On 22 October 2026 Pełczyńska-Nałęcz announced that she was leaving the government and the party leadership after a PSL bill to abolish two-term limits for mayors failed by 213 votes to 215, with 15 coalition MPs voting against it; the party's board removed her from Polska 2050 on 24 October, and Szymon Hołownia said Polska 2050 remains in the governing coalition.",
+      "source": {
+        "title": "Notes from Poland: Leader of junior coalition partner quits Polish government (Oct. 23, 2026)",
+        "url": "https://notesfrompoland.com/2026/10/23/leader-of-junior-coalition-partner-quits-polish-government/"
+      },
+      "publishedDate": "2026-10-22"
+    },
+    {
+      "text": "Karol Nawrocki was sworn in as President on 6 August 2025, beginning a period of cohabitation with Tusk's government. Notes from Poland counted 37 vetoes by 11 June 2026, more than any previous president; the coalition lacks the three-fifths Sejm majority needed to override a veto. On digital policy, Nawrocki vetoed the government's bill implementing the EU Digital Services Act on 9 January 2026; the government then split the measure, a first part naming the head of the telecoms regulator UKE as digital services coordinator was signed in September, and on 13 November 2026 Nawrocki vetoed the second part, which would have let regulators order illegal online content blocked, saying: 'As president, I cannot sign a bill that effectively amounts to administrative censorship.' Digital Affairs Minister Krzysztof Gawkowski called the veto a blow to online security and said he would draft another bill. Nawrocki signed the law on artificial intelligence systems, which implements the EU AI Act, on 24 July 2026.",
+      "source": {
+        "title": "Notes from Poland: Polish president vetoes law on removing harmful online content, warning of censorship (Nov. 14, 2026)",
+        "url": "https://notesfrompoland.com/2026/11/14/polish-president-vetoes-law-on-removing-harmful-online-content-warning-of-censorship/"
+      },
+      "publishedDate": "2026-11-13"
+    },
+    {
+      "text": "Poland's law on artificial intelligence systems applies the EU AI Act and creates a market supervisor, the Commission for the Development and Safety of Artificial Intelligence (KRiBSI), with an advisory Social Council for AI; the Council of Ministers adopted the bill on 31 March 2026, President Nawrocki signed it on 24 July 2026, and KRiBSI was reported to start work in November 2026. A new 'AI Development Policy in Poland to 2030', replacing the 2020 AI policy, was published as a draft Council of Ministers resolution dated 15 April 2026; its adoption was not confirmed. On 14 July 2026 the Council of Ministers adopted a resolution guaranteeing a contribution of more than PLN 400 million toward an EU-backed AI gigafactory in Poland, and Deputy Digital Affairs Minister Dariusz Standerski signed the EuroHPC joint procurement agreement in late July; the EuroHPC tender for private consortia opened on 30 July 2026, with bids due by 12 November 2026 and contracts expected in early 2027.",
+      "source": {
+        "title": "Samorzad.gov.pl: Ustawa o systemach AI – bezpieczny rozwój sztucznej inteligencji w Polsce (July 2026)",
+        "url": "https://samorzad.gov.pl/web/gov/ustawa-o-systemach-ai---bezpieczny-rozwoj-sztucznej-inteligencji-w-polsce"
+      },
+      "publishedDate": "2026-07-24"
+    },
+    {
+      "text": "Large technology investments include Microsoft's PLN 2.8 billion plan for cloud and AI infrastructure, skills and cybersecurity, announced on 17 February 2025 after a meeting with Tusk and due to be spent by June 2026, which expands the data centre campuses of the Warsaw-area cloud region Microsoft opened in 2023; Google signed an AI memorandum with the state-owned Polish Development Fund (PFR) on 13 February 2025 covering energy, cybersecurity and health care, and opened a cloud hub in Warsaw in 2021. Grid access is a constraint: developers had requested about 130 GW of data centre connections from transmission operator PSE; after an Energy Law amendment in force since 30 April 2026, PSE's register showed about 9 GW of issued connection conditions and about 2 GW of pending applications on 30 September 2026, according to Gramwzielone, and PSE's draft network development plan sent to the energy regulator in April 2026 assumes about 3.5 GW of data centre load in 2036. The largest project, WBS Power's Baltic Data Center Campus in Lublewo (Choczewo municipality, Pomerania), reports grid connection conditions for 3.2 GW, with a first data centre expected in 2028-2029.",
+      "source": {
+        "title": "Gramwzielone.pl: Prawdziwych chętnych na centra danych w Polsce jest kilkanaście, nie setki (2026)",
+        "url": "https://www.gramwzielone.pl/?p=20373693"
+      },
+      "publishedDate": "2026-09-30"
+    }
+  ],
+  "items": [],
+  "contextSignals": []
+}

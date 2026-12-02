@@ -1,0 +1,102 @@
+You are fact-checking claims for a research dashboard on AI policy. Today is December 2, 2026. Use web browsing and open every page you rely on.
+
+For EACH claim below:
+1. Find the PRIMARY source: the official legislature or government page (bill text, bill status, roll call, press release), the politician's or campaign's own page or post, an official transcript or video, or the official election results page, or for polls the pollster's own release or topline. Use a news report only when no primary source exists, and say so.
+2. Open it and check every key fact: who, what, when (date), numbers, and for bills the CURRENT status as of today.
+3. Do not rely on search snippets, aggregators, AI summaries or Wikipedia. Only cite pages you actually opened. If a page is paywalled or will not open, say so. Never guess.
+
+Verdicts: "verified" (every key fact matches the primary source), "partly-verified" (main point matches, some detail does not or is missing), "contradicted" (a key fact is wrong; give the correct value), "not-found" (no source found).
+
+Reply with ONLY one JSON code block: an array with one object per claim, in the same order, exactly in this shape:
+{"id": "...", "verdict": "verified | partly-verified | contradicted | not-found", "source_type": "official | campaign | transcript | election-office | news | other", "source_url": "https://...", "source_title": "...", "source_date": "YYYY-MM-DD or null", "exact_quote": "up to 40 words copied verbatim from the source that support the verdict", "corrections": [{"field": "e.g. date, status, sponsors, text, vote share", "correct": "...", "evidence": "..."}], "not_confirmed": ["details you could not confirm"], "notes": "one sentence"}
+
+Claims:
+- id: pl-2026-ai-gigafactory-resolution
+  type: bill, law or official action
+  claim: Poland Uchwała nr 153 Rady Ministrów z dnia 14 lipca 2026 r. (M.P. 2026 poz. 716), "Uchwała w sprawie gwarantowania zakupu czasu dostępu do gigafabryki AI (Resolution on guaranteeing the purchase of access time to an AI gigafactory)" (Sejm X kadencja (Council of Ministers resolution)). Sponsors: Council of Ministers, on a proposal from the Ministry of Digital Affairs (Deputy PM Krzysztof Gawkowski, Lewica) (KO-PSL-Lewica-Polska 2050 coalition government). Status: enacted on 2026-07-18. Adopted on 14 July 2026 after the Standing Committee of the Council of Ministers; published in Monitor Polski on 17 July and in force the next day. EuroHPC opened the tender for seven AI gigafactories on 30 July 2026 with bids due 12 Nov. 2026; contracts are planned for 2027 and launch for 2028. What it does: Commits the state to buy computing time at an AI gigafactory to be designed, financed and built by a private consortium selected by the EuroHPC Joint Undertaking, as Poland's guaranteed-demand contribution; Poland is bidding in the medium-scale lot for a facility starting at no fewer than 25,000 AI accelerators and reaching at least 75,000 GPUs.
+  date given: 2026-07-18
+  source we cited (may be secondary): https://eli.gov.pl/eli/MP/2026/716/ogl/pol/pdf
+
+- id: pl-2026-ai-policy-2030
+  type: bill, law or official action
+  claim: Poland Draft Council of Ministers resolution (no number), "Polityka rozwoju sztucznej inteligencji w Polsce do 2030 roku (Policy for the Development of Artificial Intelligence in Poland until 2030)" (Sejm X kadencja (Council of Ministers resolution)). Sponsors: Council of Ministers, on a proposal from the Ministry of Digital Affairs (Deputy PM Krzysztof Gawkowski, Lewica) (KO-PSL-Lewica-Polska 2050 coalition government). Status: announced on 2026-04-15. An updated version was announced on 17 Nov. 2025; a draft Council of Ministers resolution dated 15 Apr. 2026 went to inter-ministerial and public consultation in April-May 2026, and the Public Benefit Activity Council gave a positive opinion on 19 May 2026. No adoption by the Council of Ministers was found as of 2 Dec. 2026. What it does: Would set a national AI policy to 2030 as an annex to a Council of Ministers resolution, replacing the 2020 AI policy (resolution no. 196 of 28 Dec. 2020).
+  date given: 2026-04-15
+  source we cited (may be secondary): https://www.gov.pl/web/cyfryzacja/projekt-uchwaly-rady-ministrow-w-sprawie-ustanowienia-polityki-rozwoju-sztucznej-inteligencji-w-polsce-do-2030-roku-id260
+
+- id: pl-2026-ai-systems-act
+  type: bill, law or official action
+  claim: Poland UC71; Druk nr 2443 (committee report Druk nr 2614); Dz.U. 2026 poz. 1003, "Ustawa z dnia 3 lipca 2026 r. o systemach sztucznej inteligencji (Act of 3 July 2026 on Artificial Intelligence Systems)" (Sejm X kadencja). Sponsors: Council of Ministers, on a proposal from the Ministry of Digital Affairs (Deputy PM Krzysztof Gawkowski, Lewica) (KO-PSL-Lewica-Polska 2050 coalition government). Status: enacted on 2026-08-11. Adopted by the Council of Ministers on 31 Mar. 2026; first reading 29 Apr. 2026; committee report 2 June 2026; passed by the Sejm on 11 June 2026 (421 for, 3 against, 18 abstaining); Senate adopted 25 amendments on 25 June; the Sejm accepted 24 of them on 3 July; signed by President Nawrocki on 24 July and published 27 July 2026; most provisions in force from 11 Aug. 2026, provisions on inspections, proceedings and penalties from 28 Oct. 2026. What it does: Implements the EU AI Act (Regulation 2024/1689) by creating the Commission for the Development and Security of AI (KRiBSI) as market surveillance authority, able to receive complaints from individuals and impose penalties, with an advisory Social Council for AI and regulatory sandboxes that SMEs can join free of charge.
+  date given: 2026-08-11
+  source we cited (may be secondary): https://eli.gov.pl/eli/DU/2026/1003
+
+- id: pl-2026-deepfake-child-abuse-bill
+  type: bill, law or official action
+  claim: Poland Sejm print 3268 (as reported in one legal commentary), "Poselski projekt ustawy o zmianie ustawy – Kodeks karny (MPs' bill amending the Criminal Code on AI-generated pornographic deepfakes of children)" (Sejm X kadencja). Sponsors: MPs' bill; the sponsoring MPs and their party were not found.. Status: introduced on 2026-10-07. MPs' bill dated 7 Oct. 2026 and printed as Sejm print 3268; no committee or reading found. What it does: Would make generating pornographic deepfakes depicting children a crime (proposed art. 202 § 4aa of the Criminal Code), reorganise penalties for offences involving material depicting minors, and use the EU AI Act's definition of a deepfake, noting Polish law has no established legal definition.
+  date given: 2026-10-07
+  source we cited (may be secondary): https://api.sejm.gov.pl/sejm/term10/prints/3268/3268.pdf
+
+- id: pl-2026-grid-connection-act
+  type: bill, law or official action
+  claim: Poland UC84; Druk nr 2150 (committee report Druk nr 2152); Dz.U. 2026 poz. 516, "Ustawa z dnia 13 marca 2026 r. o zmianie ustawy – Prawo energetyczne oraz niektórych innych ustaw (Act amending the Energy Law and certain other acts, the 'Grid Act')" (Sejm X kadencja). Sponsors: Council of Ministers (Ministry of Energy) (KO-PSL-Lewica-Polska 2050 coalition government). Status: enacted on 2026-04-30. The Sejm debated the committee report on 26 Feb. 2026 and passed the bill in late February; the act is dated 13 Mar. 2026, was published on 15 Apr. 2026 and mostly entered into force on 30 Apr. 2026. A follow-on act of 18 Sept. 2026 (Dz.U. 2026 poz. 1348) applies from 31 Oct. 2026; a July 2026 amendment clarifying the rules was vetoed by President Nawrocki at the end of August 2026 (28 Aug. per a law firm). What it does: Tightens grid-connection rules to free capacity held by unbuilt 'zombie' projects, with advance payments, milestones such as timely building permits in connection agreements, re-verification of connection conditions and publication of available-capacity data; according to Garrigues, the advance-payment and milestone rules also apply to demand-side connections above 1 kV such as data centres.
+  date given: 2026-04-30
+  source we cited (may be secondary): https://api.sejm.gov.pl/eli/acts/DU/2026/516/text.pdf
+
+- id: pl-2026-state-digitalisation-strategy
+  type: bill, law or official action
+  claim: Poland Uchwała nr 130 Rady Ministrów z dnia 9 czerwca 2026 r. (M.P. 2026 poz. 620), "Strategia Cyfryzacji Państwa (State Digitalisation Strategy)" (Sejm X kadencja (Council of Ministers resolution)). Sponsors: Council of Ministers, on a proposal from the Ministry of Digital Affairs (Deputy PM Krzysztof Gawkowski, Lewica) (KO-PSL-Lewica-Polska 2050 coalition government). Status: enacted on 2026-06-09. Adopted by Council of Ministers resolution no. 130 on 9 June 2026 and published in Monitor Polski as item 620 on 18 June 2026. What it does: Digitalisation strategy to 2035 that replaces the Integrated State Informatisation Programme; it includes an AI chapter with the goal of making Poland the "Sercem Kontynentu Sztucznej Inteligencji" [heart of the AI continent] through deployments in key sectors.
+  date given: 2026-06-09
+  source we cited (may be secondary): https://api.sejm.gov.pl/eli/acts/MP/2026/620/text.pdf
+
+- id: vp-pl-cbos-ai-qu-3
+  type: poll (question about AI or data centers), Poland
+  claim: CBOS; fielded 2026-05-07 to 2026-05-17; published 2026-06-24; 1041 adults; margin of error None; question: As reported: whether respondents use generative AI tools (CBOS report 64/2026, 'Korzystanie ze sztucznej inteligencji'); the same May 2026 survey asked whether respondents fear losing their job or work orders because of AI (CBOS report 59/2026).; figures: Use generative AI tools 36%; Do not use generative AI tools 64%; Fear losing their job or work orders because of AI 7%; Do not fear losing their job or work orders because of AI 91%
+  date given: 2026-06-24
+  source we cited (may be secondary): https://cbos.pl/PL/publikacje/raporty/open_file.php?id=7224
+
+- id: vp-pl-instytut-badań-pollster-ai-qu-4
+  type: poll (question about AI or data centers), Poland
+  claim: Instytut Badań Pollster; fielded 2026-03 to 2026-03; 1021 adults; margin of error None; question: As reported: support for an obligation to inform users about the environmental footprint of queries sent to AI, and (asked of 595 AI users) willingness to limit AI use if its high environmental cost were confirmed (CAWI).; figures: Support an obligation to disclose the environmental footprint of AI queries 68%; AI users who would limit their AI use if a high environmental cost were confirmed (n=595) 67%
+  date given: 2026-03
+  source we cited (may be secondary): https://www.eska.pl/wiadomosci/polacy-korzystaja-z-ai-ale-nie-wiedza-co-zostawia-po-sobie-wyniki-badania-zaskakuja-aa-R9iW-ZFb9-t8MG.html
+
+- id: vp-pl-ipsos--ai-monitor-2026-ai-qu-5
+  type: poll (question about AI or data centers), Poland
+  claim: Ipsos (AI Monitor 2026); fielded 2026-03-20 to 2026-04-03; 500 adults; margin of error None; question: As reported: Polish results of the Ipsos AI Monitor 2026, an online survey of people aged 16-74 in 32 countries (23,532 in total), on understanding of AI and feelings about it.; figures: Say they understand well what artificial intelligence is 72%; Feel excited about AI 44%; Feel stressed about AI 37%; Women who feel nervous about AI 43%; Men who feel nervous about AI 30%; Expect AI to bring major changes to their lives in the near future 63%; Say AI has changed their daily life in recent years 51%
+  date given: 2026-04-03
+  source we cited (may be secondary): https://www.ipsos.com/pl-pl/ai-bardziej-niepokoi-polki-niz-polakow
+
+- id: pl-parliamentary-2027#context0
+  type: election context, Poland
+  claim: Poland's next elections to the Sejm (460 seats) and the Senate (100 seats) are due in autumn 2027. The current Sejm term began with the chamber's first sitting on 13 November 2023, after the election of 15 October 2023. Under Article 98 of the Constitution, the President orders the elections no later than 90 days before the end of the four-year term and sets polling day on a non-working day within the 30 days before the term ends. No order by President Karol Nawrocki setting the date was found in reporting up to November 2026. Wikipedia's article on the next Polish parliamentary election states that the vote must be held by 11 November 2027 at the latest (earlier if a snap election is called) and lists 17, 24 and 31 October, 1 November, 7 November and 11 November 2027 as possible dates.
+  date given: 2026-10-15
+  source we cited (may be secondary): https://api.sejm.gov.pl/sejm/term10/proceedings/1/2023-11-13/transcripts/0
+
+- id: pl-parliamentary-2027#context1
+  type: election context, Poland
+  claim: Prime Minister Donald Tusk's government was sworn in by President Andrzej Duda on 13 December 2023, backed by the 'October 15 Coalition' of Civic Coalition (KO), Polska 2050, the Polish People's Party (PSL) and the Left (Lewica). After the opposition's win in the 2025 presidential election, Tusk announced a cabinet reshuffle on 23 July 2025: Foreign Minister Radosław Sikorski became a deputy prime minister, Finance Minister Andrzej Domański took charge of a merged finance and economy ministry, and Waldemar Żurek replaced Adam Bodnar as justice minister. On 25 October 2025 Civic Platform, Nowoczesna and Inicjatywa Polska announced their merger into a single party named Koalicja Obywatelska, and on 18 November 2025 the Sejm elected Włodzimierz Czarzasty (Nowa Lewica) as Marshal, replacing Szymon Hołownia under the coalition's rotation agreement.
+  date given: 2023-12-13
+  source we cited (may be secondary): https://www.gov.pl/web/primeminister/president-andrzej-duda-appoints-prime-minister-donald-tusk-and-a-new-council-of-ministers
+
+- id: pl-parliamentary-2027#context2
+  type: election context, Poland
+  claim: The coalition's centrist partner split in 2026. After Katarzyna Pełczyńska-Nałęcz narrowly won a repeated Polska 2050 leadership vote against Paulina Hennig-Kloska in January 2026, about half of the party's MPs left on 18 February 2026 to form a separate caucus, Centrum, led by Hennig-Kloska, which remained in the coalition; Hennig-Kloska and MEP Michał Kobosko later announced a new party, Unia Centrum. On 22 October 2026 Pełczyńska-Nałęcz announced that she was leaving the government and the party leadership after a PSL bill to abolish two-term limits for mayors failed by 213 votes to 215, with 15 coalition MPs voting against it; the party's board removed her from Polska 2050 on 24 October, and Szymon Hołownia said Polska 2050 remains in the governing coalition.
+  date given: 2026-10-22
+  source we cited (may be secondary): https://notesfrompoland.com/2026/10/23/leader-of-junior-coalition-partner-quits-polish-government/
+
+- id: pl-parliamentary-2027#context3
+  type: election context, Poland
+  claim: Karol Nawrocki was sworn in as President on 6 August 2025, beginning a period of cohabitation with Tusk's government. Notes from Poland counted 37 vetoes by 11 June 2026, more than any previous president; the coalition lacks the three-fifths Sejm majority needed to override a veto. On digital policy, Nawrocki vetoed the government's bill implementing the EU Digital Services Act on 9 January 2026; the government then split the measure, a first part naming the head of the telecoms regulator UKE as digital services coordinator was signed in September, and on 13 November 2026 Nawrocki vetoed the second part, which would have let regulators order illegal online content blocked, saying: 'As president, I cannot sign a bill that effectively amounts to administrative censorship.' Digital Affairs Minister Krzysztof Gawkowski called the veto a blow to online security and said he would draft another bill. Nawrocki signed the law on artificial intelligence systems, which implements the EU AI Act, on 24 July 2026.
+  date given: 2026-11-13
+  source we cited (may be secondary): https://notesfrompoland.com/2026/11/14/polish-president-vetoes-law-on-removing-harmful-online-content-warning-of-censorship/
+
+- id: pl-parliamentary-2027#context4
+  type: election context, Poland
+  claim: Poland's law on artificial intelligence systems applies the EU AI Act and creates a market supervisor, the Commission for the Development and Safety of Artificial Intelligence (KRiBSI), with an advisory Social Council for AI; the Council of Ministers adopted the bill on 31 March 2026, President Nawrocki signed it on 24 July 2026, and KRiBSI was reported to start work in November 2026. A new 'AI Development Policy in Poland to 2030', replacing the 2020 AI policy, was published as a draft Council of Ministers resolution dated 15 April 2026; its adoption was not confirmed. On 14 July 2026 the Council of Ministers adopted a resolution guaranteeing a contribution of more than PLN 400 million toward an EU-backed AI gigafactory in Poland, and Deputy Digital Affairs Minister Dariusz Standerski signed the EuroHPC joint procurement agreement in late July; the EuroHPC tender for private consortia opened on 30 July 2026, with bids due by 12 November 2026 and contracts expected in early 2027.
+  date given: 2026-07-24
+  source we cited (may be secondary): https://samorzad.gov.pl/web/gov/ustawa-o-systemach-ai---bezpieczny-rozwoj-sztucznej-inteligencji-w-polsce
+
+- id: pl-parliamentary-2027#context5
+  type: election context, Poland
+  claim: Large technology investments include Microsoft's PLN 2.8 billion plan for cloud and AI infrastructure, skills and cybersecurity, announced on 17 February 2025 after a meeting with Tusk and due to be spent by June 2026, which expands the data centre campuses of the Warsaw-area cloud region Microsoft opened in 2023; Google signed an AI memorandum with the state-owned Polish Development Fund (PFR) on 13 February 2025 covering energy, cybersecurity and health care, and opened a cloud hub in Warsaw in 2021. Grid access is a constraint: developers had requested about 130 GW of data centre connections from transmission operator PSE; after an Energy Law amendment in force since 30 April 2026, PSE's register showed about 9 GW of issued connection conditions and about 2 GW of pending applications on 30 September 2026, according to Gramwzielone, and PSE's draft network development plan sent to the energy regulator in April 2026 assumes about 3.5 GW of data centre load in 2036. The largest project, WBS Power's Baltic Data Center Campus in Lublewo (Choczewo municipality, Pomerania), reports grid connection conditions for 3.2 GW, with a first data centre expected in 2028-2029.
+  date given: 2026-09-30
+  source we cited (may be secondary): https://www.gramwzielone.pl/?p=20373693

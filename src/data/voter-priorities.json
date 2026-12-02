@@ -2296,6 +2296,181 @@
           "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (EY)."
         }
       ]
+    },
+    {
+      "id": "vp-pl-cbos-ai-qu-3",
+      "country": "PL",
+      "races": [
+        "pl-parliamentary-2027"
+      ],
+      "kind": "ai-question",
+      "pollster": "CBOS",
+      "sponsor": null,
+      "fieldStart": "2026-05-07",
+      "fieldEnd": "2026-05-17",
+      "population": "adults",
+      "sampleSize": 1041,
+      "marginOfError": null,
+      "question": "As reported: whether respondents use generative AI tools (CBOS report 64/2026, 'Korzystanie ze sztucznej inteligencji'); the same May 2026 survey asked whether respondents fear losing their job or work orders because of AI (CBOS report 59/2026).",
+      "figures": [
+        {
+          "label": "Use generative AI tools",
+          "pct": 36
+        },
+        {
+          "label": "Do not use generative AI tools",
+          "pct": 64
+        },
+        {
+          "label": "Fear losing their job or work orders because of AI",
+          "pct": 7
+        },
+        {
+          "label": "Do not fear losing their job or work orders because of AI",
+          "pct": 91
+        }
+      ],
+      "labelType": "reported-fact",
+      "source": {
+        "title": "CBOS: Korzystanie ze sztucznej inteligencji, Komunikat z badań nr 64/2026 (June 24, 2026)",
+        "url": "https://cbos.pl/PL/publikacje/raporty/open_file.php?id=7224"
+      },
+      "additionalSources": [
+        {
+          "title": "CBOS: Czy sztuczna inteligencja (AI) jest zagrożeniem dla rynku pracy?, Komunikat z badań nr 59/2026 (June 2026)",
+          "url": "https://cbos.pl/PL/publikacje/raporty/open_file.php?id=7216"
+        },
+        {
+          "title": "Telepolis: Polacy coraz bardziej boją się AI. Młodzi zmienili zdanie (2026)",
+          "url": "https://www.telepolis.pl/tech/dane-statystyki-badanie-ai-sztuczna-inteligencja-rynek-pracy"
+        },
+        {
+          "title": "Polsat News: Seniorzy znaleźli nietypowe zastosowanie dla AI. Badanie CBOS mówi jasno (Aug. 18, 2026)",
+          "url": "https://www.polsatnews.pl/ciekawostki/2026-08-18/seniorzy-znalezli-nietypowe-zastosowanie-dla-ai-badanie-cbos-mowi-jasno/"
+        }
+      ],
+      "publishedDate": "2026-06-24",
+      "lastVerified": "2026-12-02",
+      "confidence": "medium",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-02",
+          "note": "Summarized from web search results citing this source on 2026-12-02; the page itself could not be opened from the build environment. Checked 2026-12-02 against other published reports: confirmed (CBOS, Telepolis, Polsat News)."
+        }
+      ]
+    },
+    {
+      "id": "vp-pl-instytut-badań-pollster-ai-qu-4",
+      "country": "PL",
+      "races": [
+        "pl-parliamentary-2027"
+      ],
+      "kind": "ai-question",
+      "pollster": "Instytut Badań Pollster",
+      "sponsor": null,
+      "fieldStart": "2026-03",
+      "fieldEnd": "2026-03",
+      "population": "adults",
+      "sampleSize": 1021,
+      "marginOfError": null,
+      "question": "As reported: support for an obligation to inform users about the environmental footprint of queries sent to AI, and (asked of 595 AI users) willingness to limit AI use if its high environmental cost were confirmed (CAWI).",
+      "figures": [
+        {
+          "label": "Support an obligation to disclose the environmental footprint of AI queries",
+          "pct": 68
+        },
+        {
+          "label": "AI users who would limit their AI use if a high environmental cost were confirmed (n=595)",
+          "pct": 67
+        }
+      ],
+      "labelType": "reported-fact",
+      "source": {
+        "title": "Eska: Polacy korzystają z AI, ale nie wiedzą, co zostawia po sobie. Wyniki badania zaskakują (2026)",
+        "url": "https://www.eska.pl/wiadomosci/polacy-korzystaja-z-ai-ale-nie-wiedza-co-zostawia-po-sobie-wyniki-badania-zaskakuja-aa-R9iW-ZFb9-t8MG.html"
+      },
+      "additionalSources": [],
+      "publishedDate": null,
+      "lastVerified": "2026-12-02",
+      "confidence": "low",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-02",
+          "note": "Summarized from web search results citing this source on 2026-12-02; the page itself could not be opened from the build environment. Only the cited source was found; not yet checked against other reports."
+        }
+      ]
+    },
+    {
+      "id": "vp-pl-ipsos--ai-monitor-2026-ai-qu-5",
+      "country": "PL",
+      "races": [
+        "pl-parliamentary-2027"
+      ],
+      "kind": "ai-question",
+      "pollster": "Ipsos (AI Monitor 2026)",
+      "sponsor": null,
+      "fieldStart": "2026-03-20",
+      "fieldEnd": "2026-04-03",
+      "population": "adults",
+      "sampleSize": 500,
+      "marginOfError": null,
+      "question": "As reported: Polish results of the Ipsos AI Monitor 2026, an online survey of people aged 16-74 in 32 countries (23,532 in total), on understanding of AI and feelings about it.",
+      "figures": [
+        {
+          "label": "Say they understand well what artificial intelligence is",
+          "pct": 72
+        },
+        {
+          "label": "Feel excited about AI",
+          "pct": 44
+        },
+        {
+          "label": "Feel stressed about AI",
+          "pct": 37
+        },
+        {
+          "label": "Women who feel nervous about AI",
+          "pct": 43
+        },
+        {
+          "label": "Men who feel nervous about AI",
+          "pct": 30
+        },
+        {
+          "label": "Expect AI to bring major changes to their lives in the near future",
+          "pct": 63
+        },
+        {
+          "label": "Say AI has changed their daily life in recent years",
+          "pct": 51
+        }
+      ],
+      "labelType": "reported-fact",
+      "source": {
+        "title": "Ipsos Polska: AI bardziej niepokoi Polki niż Polaków (2026)",
+        "url": "https://www.ipsos.com/pl-pl/ai-bardziej-niepokoi-polki-niz-polakow"
+      },
+      "additionalSources": [
+        {
+          "title": "Ipsos: Ipsos AI Monitor 2026 (global report)",
+          "url": "https://www.ipsos.com/en/node/1076651"
+        }
+      ],
+      "publishedDate": null,
+      "lastVerified": "2026-12-02",
+      "confidence": "medium",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-02",
+          "note": "Summarized from web search results citing this source on 2026-12-02; the page itself could not be opened from the build environment. Checked 2026-12-02 against other published reports: confirmed (Ipsos)."
+        }
+      ]
     }
   ]
 }

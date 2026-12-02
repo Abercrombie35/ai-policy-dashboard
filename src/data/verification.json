@@ -6329,6 +6329,449 @@
       "checkedOn": "2026-12-01",
       "note": "Only the cited source was found by web search on 2026-12-01; this bill has not yet been checked against other reports.",
       "sources": []
+    },
+    "pl-parliamentary-2027#context0": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-02",
+      "note": "Confirmed by other published reports found by web search (Lexlege, Infor.pl, Notes from Poland). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Lexlege: Konstytucja Rzeczypospolitej Polskiej, art. 98 (text current as of 1 July 2026)",
+          "url": "https://lexlege.pl/konstytucja-rzeczypospolitej-polskiej/art-98/"
+        },
+        {
+          "title": "Infor.pl: Pierwsze posiedzenia Sejmu X kadencji i Senatu XI kadencji (13 Nov. 2023)",
+          "url": "https://www.infor.pl/prawo/nowosci-prawne/6358732,pierwsze-posiedzenia-sejmu-x-kadencji-i-senatu-xi-kadencji-prezydent.html"
+        },
+        {
+          "title": "Notes from Poland: Everything you need to know one year ahead of Poland's parliamentary elections (Oct. 15, 2026)",
+          "url": "https://notesfrompoland.com/2026/10/15/everything-you-need-to-know-one-year-ahead-of-polands-parliamentary-elections/"
+        }
+      ]
+    },
+    "pl-parliamentary-2027#context1": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-02",
+      "note": "Confirmed by other published reports found by web search (Notes from Poland, Notes from Poland, Gov.pl (Chancellery of the Prime Minister)). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Notes from Poland: Tusk's new Polish government sworn in by President Duda (Dec. 13, 2023)",
+          "url": "https://notesfrompoland.com/2023/12/13/tusks-new-polish-government-sworn-in-by-president-duda/"
+        },
+        {
+          "title": "Notes from Poland: Tusk reshuffles Polish government, replacing justice and interior ministers, creating two 'super ministries' (July 23, 2025)",
+          "url": "https://notesfrompoland.com/2025/07/23/tusk-reshuffles-polish-government-replacing-justice-and-interior-ministers-creating-two-super-ministries/"
+        },
+        {
+          "title": "Gov.pl (Chancellery of the Prime Minister): Prime Minister Donald Tusk presents his new cabinet (July 2025)",
+          "url": "https://www.gov.pl/web/primeminister/prime-minister-donald-tusk-presents-his-new-cabinet"
+        }
+      ]
+    },
+    "pl-parliamentary-2027#context2": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-02",
+      "note": "Confirmed by other published reports found by web search (Notes from Poland, PAP, TVP Info). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Notes from Poland: Polish junior ruling party splits amid fallout from leadership election (Feb. 18, 2026)",
+          "url": "https://notesfrompoland.com/2026/02/18/polish-junior-ruling-party-splits-amid-fallout-from-leadership-election/"
+        },
+        {
+          "title": "PAP: Powstała nowa partia polityczna w Polsce. Na czele Hennig-Kloska (2026)",
+          "url": "https://www.pap.pl/aktualnosci/powstala-nowa-partia-polityczna-w-polsce-na-czele-hennig-kloska"
+        },
+        {
+          "title": "TVP Info: Katarzyna Pełczyńska-Nałęcz poza Polską 2050. Szymon Hołownia o usunięciu Pełczyńskiej-Nałęcz (Oct. 2026)",
+          "url": "https://www.tvp.info/96108334/katarzyna-pelczynska-nalecz-poza-polska-2050-szymon-holownia-o-usunieciu-pelczynskiej-nalecz"
+        }
+      ]
+    },
+    "pl-parliamentary-2027#context3": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-02",
+      "note": "Confirmed by other published reports found by web search (Reuters via Internazionale, Brussels Signal, Notes from Poland). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Reuters via Internazionale: Polish President Nawrocki vetoes digital content bill for second time (Nov. 13, 2026)",
+          "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/11/13/polish-president-nawrocki-vetoes-digital-content-bill-for-second-time"
+        },
+        {
+          "title": "Brussels Signal: Poland's President Nawrocki blocks government legislation to 'censor the internet' (Nov. 2026)",
+          "url": "https://brusselssignal.eu/2026/11/polands-president-nawrocki-blocks-government-legislation-to-censor-the-internet/"
+        },
+        {
+          "title": "Notes from Poland: Polish president vetoes 'Orwellian' law allowing blocking of online content (Jan. 10, 2026)",
+          "url": "https://notesfrompoland.com/2026/01/10/polish-president-vetoes-orwellian-law-allowing-blocking-of-online-content/"
+        }
+      ]
+    },
+    "pl-parliamentary-2027#context4": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-02",
+      "note": "Confirmed by other published reports found by web search (Prawo.pl, ITwiz, Ministry of Digital Affairs (gov.pl)). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Prawo.pl: Prezydent podpisał ustawę o systemach AI (July 2026)",
+          "url": "https://www.prawo.pl/biznes/prezydent-podpisal-ustawe-o-systemach-ai,1541891.html"
+        },
+        {
+          "title": "ITwiz: Prezydent podpisał ustawę o systemach AI. Ruszają piaskownice regulacyjne i nowy system nadzoru (2026)",
+          "url": "https://itwiz.pl/prezydent-podpisal-ustawe-o-systemach-ai-ruszaja-piaskownice-regulacyjne-i-nowy-system-nadzoru/"
+        },
+        {
+          "title": "Ministry of Digital Affairs (gov.pl): Koniec ery nieuchwytnych algorytmów – projekt ustawy o systemach sztucznej inteligencji przyjęty przez Radę Ministrów (Mar. 2026)",
+          "url": "https://www.gov.pl/web/cyfryzacja/koniec-ery-nieuchwytnych-algorytmow--projekt-ustawy-o-systemach-sztucznej-inteligencji-przyjety-przez-rade-ministrow"
+        }
+      ]
+    },
+    "pl-parliamentary-2027#context5": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-02",
+      "note": "Confirmed by other published reports found by web search (Microsoft, PAP Biznes, Gov.pl (Chancellery of the Prime Minister)). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Microsoft: Microsoft announces a PLN 2.8 billion investment in cloud and AI infrastructure, skilling and cybersecurity in Poland (Feb. 17, 2025)",
+          "url": "https://news.microsoft.com/pl-pl/2025/02/17/microsoft-announces-a-pln-2-8-billion-investment-in-cloud-and-ai-infrastructure-skilling-and-cybersecurity-in-poland/"
+        },
+        {
+          "title": "PAP Biznes: Microsoft to invest PLN 2.8 bln in Poland in data centres, cloud and AI, says PM (Feb. 2025)",
+          "url": "https://biznes.pap.pl/wiadomosci/gospodarka/microsoft-invest-pln-28-bln-poland-data-centres-cloud-and-ai-says-pm"
+        },
+        {
+          "title": "Gov.pl (Chancellery of the Prime Minister): Google invests billions in Poland's digital future (Feb. 2025)",
+          "url": "https://www.gov.pl/web/primeminister/google-invests-billions-in-polands-digital-future"
+        }
+      ]
+    },
+    "pl-parliamentary-2027#candidates": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-02",
+      "note": "Confirmed by other published reports found by web search (Polskie Radio, PAP, Notes from Poland). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Polskie Radio: Poland's main opposition party names candidate for prime minister ahead of 2027 elections (Mar. 2026)",
+          "url": "https://polskieradio.pl/395/7784/Artykul/3657083,poland’s-main-opposition-party-names-candidate-for-prime-minister-ahead-of-2027-elections"
+        },
+        {
+          "title": "PAP: Sławomir Mentzen kandydatem Konfederacji na prezydenta",
+          "url": "https://www.pap.pl/aktualnosci/slawomir-mentzen-kandydatem-konfederacji-na-prezydenta"
+        },
+        {
+          "title": "Notes from Poland: European Parliament strips Polish far-right leader of immunity to face Holocaust denial charge (Sept. 16, 2026)",
+          "url": "https://notesfrompoland.com/2026/09/16/european-parliament-strips-polish-far-right-leader-of-immunity-to-face-holocaust-denial-charge"
+        }
+      ]
+    },
+    "cr-pl-gen-tusk-1": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-02",
+      "note": "Confirmed by other published reports found by web search (XYZ.pl). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "XYZ.pl: Premier zapowiada szczyt AI w Warszawie. Chce „Airbusa dla AI” (Nov. 2026)",
+          "url": "https://xyz.pl/?p=278146"
+        }
+      ]
+    },
+    "cr-pl-gen-tusk-2": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-02",
+      "note": "Confirmed by other published reports found by web search (Polskie Radio, WBJ). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Polskie Radio: Polish PM pledges technological sovereignty, AI investment (June 2026)",
+          "url": "https://www.polskieradio.pl/395/7786/artykul/3694482,polish-pm-pledges-technological-sovereignty-ai-investment"
+        },
+        {
+          "title": "WBJ: PM: government will build technological sovereignty to have choice in tech providers (June 2026)",
+          "url": "https://wbj.pl/pm-government-will-build-technological-sovereignty-to-have-choice-in-tech-providers/post/150046"
+        }
+      ]
+    },
+    "cr-pl-gen-tusk-3": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-02",
+      "note": "Confirmed by other published reports found by web search (PAP, Bankier). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "PAP: Premier: Microsoft zainwestuje 2,8 mld zł w centrum danych na Mazowszu (Feb. 2025)",
+          "url": "https://www.pap.pl/aktualnosci/premier-microsoft-zainwestuje-28-mld-zl-w-centrum-danych-na-mazowszu-0"
+        },
+        {
+          "title": "Bankier: Microsoft zainwestuje w Polsce 2,8 mld zł w centra danych, chmurę i AI - premier (Feb. 2025)",
+          "url": "https://www.bankier.pl/wiadomosc/Microsoft-zainwestuje-w-Polsce-2-8-mld-zl-w-centra-danych-chmure-i-AI-premier-8893371"
+        }
+      ]
+    },
+    "cr-pl-gen-kaczynski-1": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-02",
+      "note": "Confirmed by other published reports found by web search (Sejm). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Sejm: 10. kadencja, 59. posiedzenie, 2. dzień (10-06-2026), wystąpienie posła Piotra Uścińskiego",
+          "url": "https://api.sejm.gov.pl/sejm/term10/proceedings/59/2026-06-10/transcripts/139"
+        }
+      ]
+    },
+    "cr-pl-gen-kaczynski-2": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-02",
+      "note": "Confirmed by other published reports found by web search (Interia, Bezprawnik). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Interia: Automatyzacja podatkowa w Polsce. PiS prezentuje strategię AI TAX (Oct. 2025)",
+          "url": "https://wydarzenia.interia.pl/kraj/news-pis-rzuca-wyzwanie-konfederacji-chodzi-o-podatki,nId,22435351"
+        },
+        {
+          "title": "Bezprawnik: AI Tax. Na czym polega propozycja automatycznego rozliczania podatków w Polsce",
+          "url": "https://bezprawnik.pl/ai-tax/"
+        }
+      ]
+    },
+    "cr-pl-gen-mentzen-1": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-02",
+      "note": "Confirmed by other published reports found by web search (Sejm). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Sejm: Druk nr 2614 (committee report listing rejected Konfederacja amendments, June 2, 2026)",
+          "url": "https://api.sejm.gov.pl/sejm/term10/prints/2614/2614.pdf"
+        }
+      ]
+    },
+    "cr-pl-gen-mentzen-2": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-02",
+      "note": "Confirmed by other published reports found by web search (Bankier, Eska). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Bankier: Robot humanoidalny w polskim Sejmie. Nazywa się Edward Warchocki i wygłosił orędzie (Mar. 2026)",
+          "url": "https://www.bankier.pl/wiadomosc/Robot-humanoidalny-w-polskim-Sejmie-Nazywa-sie-Edward-Warchocki-i-wyglosil-oredzie-9104007"
+        },
+        {
+          "title": "Eska: Robot w polskim Sejmie. Konfederacja zaprosiła nietypowego gościa (Mar. 2026)",
+          "url": "https://www.eska.pl/news/polityka/robot-w-polskim-sejmie-konfederacja-zaprosila-nietypowego-goscia-aa-2fL1-dYBF-Ax6J.html"
+        }
+      ]
+    },
+    "cr-pl-gen-mentzen-3": {
+      "result": "not-checked",
+      "checkedOn": "2026-12-02",
+      "note": "Only the cited source was found by web search on 2026-12-02; this claim has not yet been checked against other reports.",
+      "sources": []
+    },
+    "cr-pl-gen-braun-1": {
+      "result": "not-checked",
+      "checkedOn": "2026-12-02",
+      "note": "Only the cited source was found by web search on 2026-12-02; this claim has not yet been checked against other reports.",
+      "sources": []
+    },
+    "cr-pl-gen-czarzasty-1": {
+      "result": "not-checked",
+      "checkedOn": "2026-12-02",
+      "note": "Only the cited source was found by web search on 2026-12-02; this claim has not yet been checked against other reports.",
+      "sources": []
+    },
+    "cr-pl-gen-czarzasty-2": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-02",
+      "note": "Confirmed by other published reports found by web search (TVN24, Notes from Poland). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "TVN24: Gawkowski: ten obiekt będzie fundamentem polskiej gospodarki (July 2026)",
+          "url": "https://tvn24.pl/biznes/tech/gigafabryka-ai-w-polsce-coraz-blizej-jest-decyzja-rzadu-st9142482"
+        },
+        {
+          "title": "Notes from Poland: Poland enters race to host EU-backed AI gigafactory (July 28, 2026)",
+          "url": "https://notesfrompoland.com/2026/07/28/poland-enters-race-to-host-eu-backed-ai-gigafactory/"
+        }
+      ]
+    },
+    "cr-pl-gen-czarzasty-3": {
+      "result": "not-checked",
+      "checkedOn": "2026-12-02",
+      "note": "Only the cited source was found by web search on 2026-12-02; this claim has not yet been checked against other reports.",
+      "sources": []
+    },
+    "cr-pl-gen-kamysz-1": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-02",
+      "note": "Confirmed by other published reports found by web search (Polskie Radio, Bloomberg). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Polskie Radio: Poland signs intent letter with controversial US firm Palantir on AI and cyber (Oct. 2025)",
+          "url": "https://polskieradio.pl/395/7784/Artykul/3600454,poland-signs-intent-letter-with-controversial-us-firm-palantir-on-ai-and-cyber"
+        },
+        {
+          "title": "Bloomberg: Palantir to Sign Letter of Intent With Polish Defense Ministry (Oct. 26, 2025)",
+          "url": "https://www.bloomberg.com/news/articles/2025-10-26/palantir-to-sign-letter-of-intent-with-polish-defense-ministry"
+        }
+      ]
+    },
+    "cr-pl-gen-kamysz-2": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-02",
+      "note": "Confirmed by other published reports found by web search (Bankier, ITwiz). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Bankier: Armia AI. W Wojsku Polskim powstaje Centrum Implementacji Sztucznej Inteligencji (Mar. 2025)",
+          "url": "https://www.bankier.pl/wiadomosc/Armia-AI-W-Wojsku-Polskim-powstaje-Centrum-Implementacji-Sztucznej-Inteligencji-8901107"
+        },
+        {
+          "title": "ITwiz: Wojsko Polskie powołuje Centrum Implementacji Sztucznej Inteligencji (2025)",
+          "url": "https://itwiz.pl/wojsko-polskie-powoluje-centrum-implementacji-sztucznej-inteligencji/"
+        }
+      ]
+    },
+    "cr-pl-gen-zandberg-1": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-02",
+      "note": "Confirmed by other published reports found by web search (Super Express). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Super Express: Protest przed Sejmem. Nie chcą gigantycznych serwerowni obok domów. Zwrócili się do Tuska (Nov. 2026)",
+          "url": "https://www.se.pl/warszawa/protest-przed-sejmem-mieszkancy-nie-chca-gigantycznych-serwerowni-obok-swoich-domow-aa-rCXY-ApPV-E1kh.html"
+        }
+      ]
+    },
+    "cr-pl-gen-zandberg-2": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-02",
+      "note": "Confirmed by other published reports found by web search (Cryps.pl). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Cryps.pl: Adrian Zandberg atakuje rząd w sprawie AI. Ilu ludzi straci pracę? (Mar. 2026)",
+          "url": "https://cryps.pl/adrian-zandberg-atakuje-rzad-w-sprawie-ai-ilu-ludzi-straci-prace/"
+        }
+      ]
+    },
+    "vp-pl-cbos-ai-qu-3": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-02",
+      "note": "Confirmed by other published reports found by web search (CBOS, Telepolis, Polsat News). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "CBOS: Czy sztuczna inteligencja (AI) jest zagrożeniem dla rynku pracy?, Komunikat z badań nr 59/2026 (June 2026)",
+          "url": "https://cbos.pl/PL/publikacje/raporty/open_file.php?id=7216"
+        },
+        {
+          "title": "Telepolis: Polacy coraz bardziej boją się AI. Młodzi zmienili zdanie (2026)",
+          "url": "https://www.telepolis.pl/tech/dane-statystyki-badanie-ai-sztuczna-inteligencja-rynek-pracy"
+        },
+        {
+          "title": "Polsat News: Seniorzy znaleźli nietypowe zastosowanie dla AI. Badanie CBOS mówi jasno (Aug. 18, 2026)",
+          "url": "https://www.polsatnews.pl/ciekawostki/2026-08-18/seniorzy-znalezli-nietypowe-zastosowanie-dla-ai-badanie-cbos-mowi-jasno/"
+        }
+      ]
+    },
+    "vp-pl-instytut-badań-pollster-ai-qu-4": {
+      "result": "not-checked",
+      "checkedOn": "2026-12-02",
+      "note": "Only the cited source was found by web search on 2026-12-02; this poll has not yet been checked against other reports.",
+      "sources": []
+    },
+    "vp-pl-ipsos--ai-monitor-2026-ai-qu-5": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-02",
+      "note": "Confirmed by other published reports found by web search (Ipsos). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Ipsos: Ipsos AI Monitor 2026 (global report)",
+          "url": "https://www.ipsos.com/en/node/1076651"
+        }
+      ]
+    },
+    "pl-2026-ai-systems-act": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-02",
+      "note": "Confirmed by other published reports found by web search (Gov.pl (Ministry of Digital Affairs), RMF24, Money.pl). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Gov.pl (Ministry of Digital Affairs): Koniec ery nieuchwytnych algorytmów – projekt ustawy o systemach sztucznej inteligencji przyjęty przez Radę Ministrów (Mar. 31, 2026)",
+          "url": "https://www.gov.pl/web/cyfryzacja/koniec-ery-nieuchwytnych-algorytmow--projekt-ustawy-o-systemach-sztucznej-inteligencji-przyjety-przez-rade-ministrow"
+        },
+        {
+          "title": "RMF24: Co dalej z AI w Polsce? Ustawa o sztucznej inteligencji przyjęta (June 2026)",
+          "url": "https://www.rmf24.pl/fakty/polska/news-co-dalej-z-ai-w-polsce-ustawa-o-sztucznej-inteligencji-przyj,nId,8089990"
+        },
+        {
+          "title": "Money.pl: Jest podpis pod ustawą. Nawrocki zwrócił uwagę na bezpieczeństwo (July 2026)",
+          "url": "https://www.money.pl/gospodarka/jest-podpis-pod-ustawa-nawrocki-zwrocil-uwage-na-bezpieczenstwo-7310976013810016a.html"
+        }
+      ]
+    },
+    "pl-2026-ai-policy-2030": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-02",
+      "note": "Confirmed by other published reports found by web search (Gov.pl (Ministry of Digital Affairs)). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Gov.pl (Ministry of Digital Affairs): Polityka rozwoju sztucznej inteligencji w Polsce do 2030 roku – bezpieczne i odpowiedzialne wykorzystanie sztucznej inteligencji (Nov. 17, 2025)",
+          "url": "https://www.gov.pl/web/cyfryzacja/polityka-rozwoju-sztucznej-inteligencji-w-polsce-do-2030-roku--bezpieczne-i-odpowiedzialne-wykorzystanie-sztucznej-inteligencji"
+        }
+      ]
+    },
+    "pl-2026-state-digitalisation-strategy": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-02",
+      "note": "Confirmed by other published reports found by web search (Gov.pl (Ministry of Digital Affairs), Bankier). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Gov.pl (Ministry of Digital Affairs): Strategia Cyfryzacji Państwa",
+          "url": "https://www.gov.pl/web/cyfryzacja/strategia-cyfryzacji-panstwa"
+        },
+        {
+          "title": "Bankier: Strategia Cyfryzacji Państwa. 100 mld zł rocznie na transformację cyfrową (June 2026)",
+          "url": "https://www.bankier.pl/wiadomosc/Strategia-Cyfryzacji-Panstwa-100-mld-zl-rocznie-na-transformacje-cyfrowa-9149029"
+        }
+      ]
+    },
+    "pl-2026-ai-gigafactory-resolution": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-02",
+      "note": "Confirmed by other published reports found by web search (Gov.pl (Ministry of Digital Affairs), Rzeczpospolita, Notes from Poland). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Gov.pl (Ministry of Digital Affairs): Uchwała rządu: droga do gigafabryki AI otwarta (July 2026)",
+          "url": "https://www.gov.pl/web/cyfryzacja/uchwala-rzadu-droga-do-gigafabryki-ai-otwarta"
+        },
+        {
+          "title": "Rzeczpospolita: Polska walczy o Gigafabrykę AI. Jest uchwała rządu i 100 mln euro (July 2026)",
+          "url": "https://cyfrowa.rp.pl/ai/art44822691-polska-w-grze-o-gigafabryke-ai-rzad-zapalil-zielone-swiatlo"
+        },
+        {
+          "title": "Notes from Poland: Poland enters race to host EU-backed AI gigafactory (July 28, 2026)",
+          "url": "https://notesfrompoland.com/2026/07/28/poland-enters-race-to-host-eu-backed-ai-gigafactory/"
+        }
+      ]
+    },
+    "pl-2026-deepfake-child-abuse-bill": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-02",
+      "note": "Confirmed by other published reports found by web search (Lege Artis). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Lege Artis: Karalność pornograficznego deepfake wytworzonego przy użyciu sztucznej inteligencji (projekt) (Oct. 2026)",
+          "url": "https://czasopismo.legeartis.org/2026/10/pornograficzny-deepfake-wytworzony-przy-uzyciu-sztucznej-inteligencji-tresci-pedofilskie-projekt-nowelizacji-kodeksu-karnego/"
+        }
+      ]
+    },
+    "pl-2026-grid-connection-act": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-02",
+      "note": "Confirmed by other published reports found by web search (Garrigues, CMS). Not yet checked against the primary source.",
+      "sources": [
+        {
+          "title": "Garrigues: Poland's grid connection reform: new costs, shorter deadlines and new obligations from 31 October (2026)",
+          "url": "https://www.garrigues.com/en_GB/new/polands-grid-connection-reform-new-costs-shorter-deadlines-and-new-obligations-31-october"
+        },
+        {
+          "title": "CMS: Poland amends Energy Law, unlocking grid capacity and combating 'zombie projects' (2026)",
+          "url": "https://cms.law/en/pol/legal-updates/poland-amends-energy-law-unlocking-grid-capacity-and-combating-zombie-projects"
+        }
+      ]
     }
   },
   "relays": [

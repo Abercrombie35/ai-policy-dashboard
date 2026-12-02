@@ -134,8 +134,8 @@ Built:
   sponsored bills), by topic and by position, per politician and per state;
   rhetoric-action.csv on the Data page.
 - International page listing the elections from the proposal. Tracked races: France 2027 (presidential, the
-  pilot), Spain's Nov. 29, 2026 general election (result in seats), and Finland's and Italy's 2027 parliamentary
-  elections. Parliamentary races compare parties through their leaders and records; blocs follow each party's
+  pilot), Spain's Nov. 29, 2026 general election (result in seats), and Finland's, Italy's and Poland's 2027
+  parliamentary elections. Parliamentary races compare parties through their leaders and records; blocs follow each party's
   European Parliament group (AIPD-405).
 - Methodology page: labels, confidence levels, codebook, neutrality rules,
   corrections process, and privacy statement.

@@ -1,0 +1,745 @@
+{
+  "asOf": "2026-12-02",
+  "statements": [
+    {
+      "candidateId": "donald-tusk",
+      "party": "KO",
+      "language": "pl",
+      "date": "2026-11",
+      "kind": "statement",
+      "track": "proposed",
+      "domain": "ai-general",
+      "text": "Responding to an open letter from 59 European AI experts and business leaders, Prime Minister Tusk invited leading AI researchers and entrepreneurs to a high-level AI summit in Warsaw in early 2027, to discuss a European \"Airbus for AI\" consortium for industrial AI and joint European investment. He posted \"Czas działać\" [Time to act] on X.",
+      "headline": "Tusk invites AI experts to Warsaw summit, backs 'Airbus for AI'",
+      "source": {
+        "title": "Money.pl: 59 ekspertów od AI alarmuje. Tusk zaprasza ich do Warszawy (Nov. 18, 2026)",
+        "url": "https://money.pl/gospodarka/tusk-zaprasza-czolowych-inzynierow-rewolucja-nie-bedzie-czekac-7352673633306624a.html",
+        "type": "news"
+      },
+      "confirmedBy": [
+        {
+          "title": "XYZ.pl: Premier zapowiada szczyt AI w Warszawie. Chce „Airbusa dla AI” (Nov. 2026)",
+          "url": "https://xyz.pl/?p=278146"
+        }
+      ],
+      "notes": "Money.pl is dated 18 Nov. 2026 and says Tusk posted 'on Thursday'; the exact day of the post was not confirmed. Sources differ on timing ('early 2027' vs 'January'). No official KPRM release or the X post itself was seen. Reports also mention a second pillar, an 'EMBL for AI' research centre."
+    },
+    {
+      "candidateId": "donald-tusk",
+      "party": "KO",
+      "language": "pl",
+      "date": "2026-06-02",
+      "kind": "statement",
+      "track": "proposed",
+      "domain": "ai-general",
+      "text": "At the European Financial Congress in Sopot, Tusk said the government will build technological sovereignty so that Poland can choose between competing technology suppliers, and announced a \"sovereignty test\" for significant state purchases of technology. He also announced a programme of about PLN 2 billion, mostly from EU funds, to equip schools with AI laboratories.",
+      "headline": "Tusk: 'sovereignty test' for state tech purchases, AI school labs",
+      "source": {
+        "title": "PAP: Premier: rząd będzie budować suwerenność technologiczną, mieć wybór między dostawcami (June 2026)",
+        "url": "https://www.pap.pl/aktualnosci/premier-rzad-bedzie-budowac-suwerennosc-technologiczna-miec-wybor-miedzy-dostawcami",
+        "type": "news"
+      },
+      "confirmedBy": [
+        {
+          "title": "Polskie Radio: Polish PM pledges technological sovereignty, AI investment (June 2026)",
+          "url": "https://www.polskieradio.pl/395/7786/artykul/3694482,polish-pm-pledges-technological-sovereignty-ai-investment"
+        },
+        {
+          "title": "WBJ: PM: government will build technological sovereignty to have choice in tech providers (June 2026)",
+          "url": "https://wbj.pl/pm-government-will-build-technological-sovereignty-to-have-choice-in-tech-providers/post/150046"
+        }
+      ],
+      "notes": "Funding figures differ: about PLN 2bn (Interia), about EUR 500m (TVP World), and PLN 1.86bn gross from the KPO and state budget (Ministry of Digital Affairs). PAP also reports Tusk saying the only chance is to use AI skilfully so it does not become a tool against people. Annual progress reports on IT independence were also mentioned."
+    },
+    {
+      "candidateId": "donald-tusk",
+      "party": "KO",
+      "language": "pl",
+      "date": "2025-02-17",
+      "kind": "statement",
+      "track": "said",
+      "domain": "data-centers",
+      "text": "After meeting Microsoft president Brad Smith, Tusk announced that Microsoft would spend nearly PLN 3 billion on a data centre and AI development in Poland; press reports and Microsoft gave the figure as PLN 2.8 billion (about USD 700 million) for cloud and AI infrastructure in the Mazowieckie region.",
+      "headline": "Tusk announces Microsoft data centre investment in Mazovia",
+      "source": {
+        "title": "Gov.pl (Prime Minister): Microsoft wybuduje w Polsce centrum danych za 3 mld zł (Feb. 17, 2025)",
+        "url": "https://www.gov.pl/web/premier/microsoft-wybuduje-w-polsce-centrum-danych-za-3-mld-zl",
+        "type": "official"
+      },
+      "confirmedBy": [
+        {
+          "title": "PAP: Premier: Microsoft zainwestuje 2,8 mld zł w centrum danych na Mazowszu (Feb. 2025)",
+          "url": "https://www.pap.pl/aktualnosci/premier-microsoft-zainwestuje-28-mld-zl-w-centrum-danych-na-mazowszu-0"
+        },
+        {
+          "title": "Bankier: Microsoft zainwestuje w Polsce 2,8 mld zł w centra danych, chmurę i AI - premier (Feb. 2025)",
+          "url": "https://www.bankier.pl/wiadomosc/Microsoft-zainwestuje-w-Polsce-2-8-mld-zl-w-centra-danych-chmure-i-AI-premier-8893371"
+        }
+      ],
+      "notes": "A private investment announced by the prime minister, not a government programme. Microsoft said the spending would be made by the end of June 2026; PAP reported that security, including cybersecurity cooperation with the armed forces, was the main topic of the talks. Critics cited by Capacity Media raised digital-sovereignty concerns."
+    },
+    {
+      "candidateId": "jaroslaw-kaczynski",
+      "party": "PiS",
+      "language": "en",
+      "date": "2026-11",
+      "kind": "statement",
+      "track": "said",
+      "domain": "ai-general",
+      "text": "PiS deputy leader Przemysław Czarnek praised President Nawrocki's 13 November veto of the government bill allowing authorities to block illegal online content under the EU Digital Services Act, telling TV Trwam that the measures were intended to \"fight the opposition\" rather than hate speech.",
+      "headline": "PiS's Czarnek welcomes veto of online content-blocking law",
+      "source": {
+        "title": "Notes from Poland: Polish president vetoes law on removing harmful online content, warning of censorship (Nov. 14, 2026)",
+        "url": "https://notesfrompoland.com/2026/11/14/polish-president-vetoes-law-on-removing-harmful-online-content-warning-of-censorship/",
+        "type": "news"
+      },
+      "confirmedBy": [
+        {
+          "title": "Brussels Signal: Poland's President Nawrocki blocks government legislation to 'censor' the internet (Nov. 2026)",
+          "url": "https://brusselssignal.eu/2026/11/polands-president-nawrocki-blocks-government-legislation-to-censor-the-internet/"
+        }
+      ],
+      "notes": "Statement by Czarnek, whom Brussels Signal describes as PiS's candidate for prime minister in 2027, not by Kaczyński. The bill concerns platform and illegal-content rules (DSA), not AI as such; included for online safety. The quoted words are Notes from Poland's English rendering; the exact day of the TV Trwam remark was not shown. XYZ.pl reported that former digital minister Janusz Cieszyński (PiS) called the government's DSA bill a 'machina cenzorska' [censorship machine]; date not confirmed."
+    },
+    {
+      "candidateId": "jaroslaw-kaczynski",
+      "party": "PiS",
+      "language": "pl",
+      "date": "2026-06-10",
+      "kind": "action",
+      "track": "proposed",
+      "domain": "ai-general",
+      "text": "PiS MP Piotr Uściński presented the PiS club's opinion on the government's AI systems bill at second reading. In committee, PiS MPs including Uściński filed amendments, among them on the composition of the new AI supervisory commission (KRiBSI) and how its chair is chosen; the committee adopted 3 PiS amendments, and two rejected ones were resubmitted as minority motions.",
+      "headline": "PiS seeks changes to AI supervisor's make-up in AI bill",
+      "source": {
+        "title": "Sejm: Druk nr 2614, sprawozdanie Komisji Cyfryzacji, Innowacyjności i Nowoczesnych Technologii o rządowym projekcie ustawy o systemach sztucznej inteligencji (June 2, 2026)",
+        "url": "https://api.sejm.gov.pl/sejm/term10/prints/2614/2614.pdf",
+        "type": "official"
+      },
+      "confirmedBy": [
+        {
+          "title": "Sejm: 10. kadencja, 59. posiedzenie, 2. dzień (10-06-2026), wystąpienie posła Piotra Uścińskiego",
+          "url": "https://api.sejm.gov.pl/sejm/term10/proceedings/59/2026-06-10/transcripts/139"
+        }
+      ],
+      "notes": "Rapporteur Grzegorz Napieralski reported 27 committee amendments adopted: 24 from KO and 3 from PiS. Only fragments of Uściński's speeches were visible: at first reading (29 Apr. 2026) he said Poland could become a leader in safe AI in Europe; a fragment criticising the omission of state oversight of high-risk systems could not be attributed with certainty. The transcript number for his 10 June speech is inferred from search listings. How PiS voted on final passage (11 June: 421 for, 3 against, 18 abstaining) was not found."
+    },
+    {
+      "candidateId": "jaroslaw-kaczynski",
+      "party": "PiS",
+      "language": "pl",
+      "date": "2025-10-24",
+      "kind": "position",
+      "track": "proposed",
+      "domain": "ai-general",
+      "text": "At a PiS programme convention in Katowice, MPs Jacek Sasin and Janusz Kowalski presented the \"AI TAX – Administracja Podatkowa 3.0\" report, which proposes AI systems that automatically prepare draft VAT, PIT and CIT returns from data such as the KSeF e-invoicing system, banks and ZUS, with explainable-AI safeguards and state access to source code and models.",
+      "headline": "PiS 'AI TAX' plan: AI-drafted tax returns",
+      "source": {
+        "title": "Janusz Kowalski: Raport AI TAX (Oct. 2025)",
+        "url": "https://januszkowalski.pl/aktualnosci/raport-ai-tax",
+        "type": "campaign"
+      },
+      "confirmedBy": [
+        {
+          "title": "Interia: Automatyzacja podatkowa w Polsce. PiS prezentuje strategię AI TAX (Oct. 2025)",
+          "url": "https://wydarzenia.interia.pl/kraj/news-pis-rzuca-wyzwanie-konfederacji-chodzi-o-podatki,nId,22435351"
+        },
+        {
+          "title": "Bezprawnik: AI Tax. Na czym polega propozycja automatycznego rozliczania podatków w Polsce",
+          "url": "https://bezprawnik.pl/ai-tax/"
+        }
+      ],
+      "notes": "Authored by Sasin and Kowalski, not Kaczyński. Wikipedia lists Kowalski as independent from 2026, so he has since left PiS. The authors' claimed savings differ between reports (PLN 8.22bn vs about PLN 15bn a year); these are proponents' figures and were left out. Whether the plan is in PiS's 2027 programme was not confirmed. Date from a search summary of the convention."
+    },
+    {
+      "candidateId": "slawomir-mentzen",
+      "party": "KWiN",
+      "language": "pl",
+      "date": "2026-06-10",
+      "kind": "statement",
+      "track": "said",
+      "domain": "ai-general",
+      "text": "Speaking for Konfederacja at second reading of the AI systems bill, MP Bartłomiej Pejo called AI a challenge of our times that develops faster than politicians can deliberate, said the law was needed but called for more caution, and said Konfederacja had filed more than 20 amendments in committee, of which 6 were adopted.",
+      "headline": "Konfederacja urges caution on AI law; 6 of 20+ amendments adopted",
+      "source": {
+        "title": "Sejm: 10. kadencja, 59. posiedzenie, 2. dzień (10-06-2026), wystąpienie posła Bartłomieja Pejo",
+        "url": "https://api.sejm.gov.pl/sejm/term10/proceedings/59/2026-06-10/transcripts/143",
+        "type": "transcript"
+      },
+      "confirmedBy": [
+        {
+          "title": "Sejm: Druk nr 2614 (committee report listing rejected Konfederacja amendments, June 2, 2026)",
+          "url": "https://api.sejm.gov.pl/sejm/term10/prints/2614/2614.pdf"
+        }
+      ],
+      "notes": "Speaker is Pejo, not Mentzen. The committee report confirms rejected Konfederacja amendments but the 20/6 count was not checked against it. A search summary says Konfederacja wanted the commission's chair chosen without political influence. At first reading (29 Apr. 2026) a Konfederacja speaker said the club would support further work, adding that a human must always have the final say; that speaker was not identified with certainty. Sejm vote record 59/59 (11 June 2026) shows 15 of 16 Konfederacja MPs abstaining, but the subject of that vote was not confirmed."
+    },
+    {
+      "candidateId": "slawomir-mentzen",
+      "party": "KWiN",
+      "language": "pl",
+      "date": "2026-03-25",
+      "kind": "statement",
+      "track": "said",
+      "domain": "ai-general",
+      "text": "Konfederacja MPs Bartłomiej Pejo, Michał Połuboczek and Krzysztof Szymański brought a humanoid robot, \"Edward Warchocki\", to a press conference in the Sejm; Pejo said \"robot nie zastąpi człowieka\" [a robot will not replace a human] and that \"niezbyt wiele powinno być ingerencji z naszej strony\" [there should not be much interference on our part].",
+      "headline": "Konfederacja hosts humanoid robot in Sejm; 'won't replace humans'",
+      "source": {
+        "title": "TVP Info: Sejm. W konferencji Konfederacji o nowoczesnych technologiach udział wziął robot humanoidalny Edward Warchocki (Mar. 2026)",
+        "url": "https://www.tvp.info/92274293/sejm-w-konferencji-konfederacji-o-nowoczesnych-technologiach-udzial-wzial-robot-humanoidalny-edward-warchocki",
+        "type": "news"
+      },
+      "confirmedBy": [
+        {
+          "title": "Bankier: Robot humanoidalny w polskim Sejmie. Nazywa się Edward Warchocki i wygłosił orędzie (Mar. 2026)",
+          "url": "https://www.bankier.pl/wiadomosc/Robot-humanoidalny-w-polskim-Sejmie-Nazywa-sie-Edward-Warchocki-i-wyglosil-oredzie-9104007"
+        },
+        {
+          "title": "Eska: Robot w polskim Sejmie. Konfederacja zaprosiła nietypowego gościa (Mar. 2026)",
+          "url": "https://www.eska.pl/news/polityka/robot-w-polskim-sejmie-konfederacja-zaprosila-nietypowego-goscia-aa-2fL1-dYBF-Ax6J.html"
+        }
+      ],
+      "notes": "Reports describe Pejo as chair of the Sejm digital affairs committee. An English summary said Pejo announced the committee would draft rules on robots and AI; not confirmed in a Polish source. Eska reports the robot is a Chinese-made Unitree G1; PAP reported expert doubts about data recording, and the Chancellery of the Sejm said the Marshal's Guard checked it."
+    },
+    {
+      "candidateId": "slawomir-mentzen",
+      "party": "KWiN",
+      "language": "pl",
+      "date": "2024-04-20",
+      "kind": "statement",
+      "track": "said",
+      "domain": "ai-general",
+      "text": "In a post on X, Mentzen contrasted the United States and China, which he said create new technologies, with Poland, which he presented as producing paper and hiring officials, framing EU regulation as a substitute for investment; the fact-checker Demagog rated the post as manipulation, saying the US and China invest more in AI but also regulate it.",
+      "headline": "Mentzen: US and China build tech while EU regulates",
+      "source": {
+        "title": "Demagog: Sztuczna inteligencja. Które kraje najwięcej w nią inwestują?",
+        "url": "https://demagog.org.pl/wypowiedzi/sztuczna-inteligencja-ktore-kraje-najwiecej-w-nia-inwestuja/",
+        "type": "news"
+      },
+      "confirmedBy": [],
+      "notes": "Paraphrased from a fact-check; the original X post was not seen. Date taken from Demagog per search summary. A separate, undated Comparic.pl report says Mentzen criticised the EU for producing AI rules rather than large technology firms."
+    },
+    {
+      "candidateId": "grzegorz-braun",
+      "party": "KKP",
+      "language": "pl",
+      "date": "2026-06-10",
+      "kind": "statement",
+      "track": "said",
+      "domain": "ai-general",
+      "text": "KKP MP Włodzimierz Skalik said in the second-reading debate on the AI systems bill that \"Konfederacja Korony Polskiej jest przeciwna przyjęciu tych regulacji\" [KKP is opposed to adopting these regulations], arguing that sovereignty must be protected and that the rest is an attack on economic freedom, competitiveness and the ordinary person.",
+      "headline": "KKP's Skalik: party opposes AI regulations",
+      "source": {
+        "title": "Sejm: 10. kadencja, 59. posiedzenie, 2. dzień (10-06-2026), wystąpienie posła Włodzimierza Skalika",
+        "url": "https://api.sejm.gov.pl/sejm/term10/proceedings/59/2026-06-10/transcripts/147",
+        "type": "transcript"
+      },
+      "confirmedBy": [],
+      "notes": "Statement by Skalik, not Braun (an MEP). The transcript number is inferred from search listings. The excerpt did not show which regulations he meant beyond the bill under debate. KKP's vote on final passage was not found (3 MPs voted against on 11 June; not attributed). No independent coverage found."
+    },
+    {
+      "candidateId": "wlodzimierz-czarzasty",
+      "party": "Lewica",
+      "language": "pl",
+      "date": "2026-07-28",
+      "kind": "statement",
+      "track": "proposed",
+      "domain": "data-centers",
+      "text": "Deputy Minister of Digital Affairs Dariusz Standerski (Nowa Lewica) told Rzeczpospolita that, if choosing today, he would favour a separate law for data centres (\"opowiadałbym się raczej za osobną ustawą\"), because they are currently regulated only to a small extent and should have rules matching their importance.",
+      "headline": "Lewica deputy minister favours separate data centre law",
+      "source": {
+        "title": "Rzeczpospolita: Standerski: gigafabryka AI to jeden z najlepszych sposobów na suwerenność technologiczną (July 28, 2026)",
+        "url": "https://www.rp.pl/prawo-dla-ciebie/art44883171-wiceminister-dariusz-standerski-same-regulacje-nie-dadza-europie-suwerennosci",
+        "type": "news"
+      },
+      "confirmedBy": [],
+      "notes": "Statement by Standerski, not by Czarzasty (Marshal of the Sejm). His Nowa Lewica membership is per Money.pl and a Warsaw Security Forum profile. No draft data centre law or UC number was found; this is separate from the AI gigafactory special act the ministry has also floated. In the same interview he said the ministry had not decided whether a special law is needed to manage the state's share of gigafactory computing capacity."
+    },
+    {
+      "candidateId": "wlodzimierz-czarzasty",
+      "party": "Lewica",
+      "language": "pl",
+      "date": "2026-07-14",
+      "kind": "action",
+      "track": "proposed",
+      "domain": "data-centers",
+      "text": "On a proposal from the Ministry of Digital Affairs led by Deputy PM Krzysztof Gawkowski (Lewica), the Council of Ministers adopted a resolution guaranteeing state purchase of computing time at an EU AI gigafactory, opening Poland's bid in the EU programme; Gawkowski said the project could become a development opportunity for whole sectors of the Polish economy.",
+      "headline": "Gawkowski wins cabinet backing for AI gigafactory bid",
+      "source": {
+        "title": "Gov.pl (Ministry of Digital Affairs): Uchwała rządu: droga do gigafabryki AI otwarta (July 2026)",
+        "url": "https://www.gov.pl/web/cyfryzacja/uchwala-rzadu-droga-do-gigafabryki-ai-otwarta",
+        "type": "official"
+      },
+      "confirmedBy": [
+        {
+          "title": "TVN24: Gawkowski: ten obiekt będzie fundamentem polskiej gospodarki (July 2026)",
+          "url": "https://tvn24.pl/biznes/tech/gigafabryka-ai-w-polsce-coraz-blizej-jest-decyzja-rzadu-st9142482"
+        },
+        {
+          "title": "Notes from Poland: Poland enters race to host EU-backed AI gigafactory (July 28, 2026)",
+          "url": "https://notesfrompoland.com/2026/07/28/poland-enters-race-to-host-eu-backed-ai-gigafactory/"
+        }
+      ],
+      "notes": "Ministerial action by Gawkowski, not by Czarzasty. The 'foundation of the Polish economy' wording appears only in TVN24's headline. See bill pl-2026-ai-gigafactory-resolution for amounts and status. A critical XYZ.pl piece called the project so far 'GigaPR'."
+    },
+    {
+      "candidateId": "wlodzimierz-czarzasty",
+      "party": "Lewica",
+      "language": "en",
+      "date": "2026-01-05",
+      "kind": "statement",
+      "track": "said",
+      "domain": "ai-general",
+      "text": "Digital Affairs Minister Krzysztof Gawkowski (Lewica) called on President Nawrocki to sign quickly the law implementing the EU Digital Services Act to speed up removal of illegal online content, citing the Grok chatbot's generation of sexually explicit images, including of minors. The president vetoed the law on 9 January 2026.",
+      "headline": "Gawkowski cites Grok in urging signature of online content law",
+      "source": {
+        "title": "Polskie Radio: Polish digital minister urges swift signature of online content law after Grok abuse concerns (Jan. 5, 2026)",
+        "url": "https://polskieradio.pl/395/7789/Artykul/3630012,polish-digital-minister-urges-swift-signature-of-online-content-law-after-grok-abuse-concerns",
+        "type": "news"
+      },
+      "confirmedBy": [],
+      "notes": "Statement by Gawkowski, not Czarzasty. No second report of the Grok-related appeal was found; the subsequent veto is confirmed by the ministry (see bill pl-2026-dsa-implementation-veto-january). Gawkowski had earlier asked the EU to examine Grok over offensive posts about Polish politicians (2025)."
+    },
+    {
+      "candidateId": "wladyslaw-kosiniak-kamysz",
+      "party": "PSL",
+      "language": "pl",
+      "date": "2025-10-27",
+      "kind": "action",
+      "track": "proposed",
+      "domain": "ai-general",
+      "text": "As defence minister, Kosiniak-Kamysz signed a letter of intent in Warsaw with Palantir Technologies chief executive Alexander Karp on cooperation in AI, information technology and cybersecurity, saying AI and data-analysis tools would be deployed faster in operational commands, the military AI Implementation Centre and logistics.",
+      "headline": "Kosiniak-Kamysz signs AI letter of intent with Palantir",
+      "source": {
+        "title": "PAP: MON zacieśnia współpracę z firmą Palantir; podpisano list intencyjny (Oct. 27, 2025)",
+        "url": "https://www.pap.pl/aktualnosci/mon-zaciesnia-wspolprace-z-firma-palantir-podpisano-list-intencyjny",
+        "type": "news"
+      },
+      "confirmedBy": [
+        {
+          "title": "Polskie Radio: Poland signs intent letter with controversial US firm Palantir on AI and cyber (Oct. 2025)",
+          "url": "https://polskieradio.pl/395/7784/Artykul/3600454,poland-signs-intent-letter-with-controversial-us-firm-palantir-on-ai-and-cyber"
+        },
+        {
+          "title": "Bloomberg: Palantir to Sign Letter of Intent With Polish Defense Ministry (Oct. 26, 2025)",
+          "url": "https://www.bloomberg.com/news/articles/2025-10-26/palantir-to-sign-letter-of-intent-with-polish-defense-ministry"
+        }
+      ],
+      "notes": "Non-binding; a memorandum was signed in December 2024. In autumn 2026 the minister said no decision on a binding agreement had been made and a military analysis was pending. Gawkowski asked MON for an audit before signing; the Ombudsman wrote to MON on 8 Oct. 2026 after a complaint by the 'Nasze Dane' initiative, which held a protest on 8 Nov. 2026."
+    },
+    {
+      "candidateId": "wladyslaw-kosiniak-kamysz",
+      "party": "PSL",
+      "language": "pl",
+      "date": "2025-03-03",
+      "kind": "action",
+      "track": "proposed",
+      "domain": "ai-general",
+      "text": "At a briefing in Legionowo, Deputy PM and Defence Minister Kosiniak-Kamysz announced the creation of an Artificial Intelligence Implementation Centre (CISI) within the Cyberspace Defence Forces component, as part of the ministry's AI strategy to 2039, to serve as a competence centre for research and deployment of AI for military operations.",
+      "headline": "Defence ministry sets up military AI Implementation Centre",
+      "source": {
+        "title": "PAP: Szef MON: w Wojsku Polskim powstaje Centrum Implementacji Sztucznej Inteligencji (Mar. 2025)",
+        "url": "https://www.pap.pl/aktualnosci/szef-mon-w-wojsku-polskim-powstaje-centrum-implementacji-sztucznej-inteligencji",
+        "type": "news"
+      },
+      "confirmedBy": [
+        {
+          "title": "Bankier: Armia AI. W Wojsku Polskim powstaje Centrum Implementacji Sztucznej Inteligencji (Mar. 2025)",
+          "url": "https://www.bankier.pl/wiadomosc/Armia-AI-W-Wojsku-Polskim-powstaje-Centrum-Implementacji-Sztucznej-Inteligencji-8901107"
+        },
+        {
+          "title": "ITwiz: Wojsko Polskie powołuje Centrum Implementacji Sztucznej Inteligencji (2025)",
+          "url": "https://itwiz.pl/wojsko-polskie-powoluje-centrum-implementacji-sztucznej-inteligencji/"
+        }
+      ],
+      "notes": "Briefing date from a search summary of an Altair report; sources differ on when the centre started operating. The ministry's AI strategy to 2039 is dated August 2024. No PSL statement on data centres was confirmed (see gaps)."
+    },
+    {
+      "candidateId": "katarzyna-pelczynska-nalecz",
+      "party": "PL2050",
+      "language": "pl",
+      "date": "2026-06-24",
+      "kind": "statement",
+      "track": "said",
+      "domain": "ai-general",
+      "text": "Visiting a school in Zwonowice (Silesia) renovated with Recovery Plan (KPO) funds, Minister of Funds and Regional Policy and Polska 2050 chair Katarzyna Pełczyńska-Nałęcz said 12,000 schools across Poland, including many in Silesia, would receive new AI laboratories.",
+      "headline": "Pełczyńska-Nałęcz: 12,000 schools to get AI labs",
+      "source": {
+        "title": "Gov.pl (Ministry of Funds and Regional Policy): Razem z KPO zmieniamy polskie szkoły (June 2026)",
+        "url": "https://www.gov.pl/web/fundusze-regiony/razem-z-kpo-zmieniamy-polskie-szkoly",
+        "type": "official"
+      },
+      "confirmedBy": [
+        {
+          "title": "Notes from Poland: Poland to equip 12,000 schools with AI labs (June 19, 2026)",
+          "url": "https://notesfrompoland.com/2026/06/19/poland-to-equip-12000-schools-with-ai-labs/"
+        }
+      ],
+      "notes": "Chair confirmed from PAP and TVP Info reports that she won the repeated run-off for party chair on 31 Jan. 2026 (350 to 309 against Paulina Hennig-Kloska), succeeding Szymon Hołownia; no later change of chair was found, but no October-November 2026 report confirming her in office was found either. The visit was mainly about thermal modernisation; the AI lab programme (PLN 1.864bn from the KPO, 8,000 primary and 4,000 secondary schools) is run by the Ministry of Digital Affairs and NASK. Date from a search summary of the ministry page. The party renamed itself 'Polska 2050 Rzeczpospolitej Polskiej' in 2026; after a February 2026 split, 15 MPs left to form the Centrum club."
+    },
+    {
+      "candidateId": "katarzyna-pelczynska-nalecz",
+      "party": "PL2050",
+      "language": "pl",
+      "date": "2026-06-10",
+      "kind": "statement",
+      "track": "said",
+      "domain": "ai-general",
+      "text": "Speaking for the Polska 2050 club at second reading, MP Piotr Górnikiewicz said the AI systems bill would set the rules of the game for the Polish economy for decades, called regulatory sandboxes \"strzał w dziesiątkę\" [a bullseye] for Polish firms, and said the club would vote in favour.",
+      "headline": "Polska 2050 backs AI bill, praises regulatory sandboxes",
+      "source": {
+        "title": "Sejm: 10. kadencja, 59. posiedzenie, 2. dzień (10-06-2026), wystąpienie posła Piotra Górnikiewicza",
+        "url": "https://api.sejm.gov.pl/sejm/term10/proceedings/59/2026-06-10/transcripts/146",
+        "type": "transcript"
+      },
+      "confirmedBy": [],
+      "notes": "Statement by an MP, not by the chair (chair confirmed as in the record above). His individual vote was not confirmed. Górnikiewicz also filed interpellation no. 12352 on AI research, deployment and regulation (date not found). No independent coverage found."
+    },
+    {
+      "candidateId": "adrian-zandberg",
+      "party": "Razem",
+      "language": "pl",
+      "date": "2026-11-06",
+      "kind": "statement",
+      "track": "said",
+      "domain": "data-centers",
+      "text": "Razem representatives joined neighbourhood groups, trade unions and environmental organisations at a protest outside the Sejm against what organisers called the uncontrolled growth of data centres, part of the European \"Stop Dirty Data Centers\" days of action; protesters chanted \"prąd dla ludzi, nie dla botów\" [electricity for people, not for bots] and called for a halt to new investments and a review of permits already issued.",
+      "headline": "Razem joins Sejm protest against data centre growth",
+      "source": {
+        "title": "TVP Info: Centra danych w Polsce. Protesty przeciwko planom budowy serwerowni, sprzeciwiają się mieszkańcy Piaseczna (Nov. 2026)",
+        "url": "https://www.tvp.info/96355910/centra-danych-w-polsce-warunki-budowy-ile-jest-centrow-gdzie-powstana-protesty-przeciwko-centrom-danych-w-polsce-planom-budowy-serwerowni-sprzeciwiaja-sie-mieszkancy-piaseczna",
+        "type": "news"
+      },
+      "confirmedBy": [
+        {
+          "title": "Super Express: Protest przed Sejmem. Nie chcą gigantycznych serwerowni obok domów. Zwrócili się do Tuska (Nov. 2026)",
+          "url": "https://www.se.pl/warszawa/protest-przed-sejmem-mieszkancy-nie-chca-gigantycznych-serwerowni-obok-swoich-domow-aa-rCXY-ApPV-E1kh.html"
+        }
+      ],
+      "notes": "The demands are the organisers' (initiated by Magdalena Potocka of 'Stop serwerowni Piaseczno'); Razem's own position beyond taking part was not found, and the Razem participants were not named. Super Express confirms the protest but its mention of Razem was not seen. Date is the Friday 6 November given in reports."
+    },
+    {
+      "candidateId": "adrian-zandberg",
+      "party": "Razem",
+      "language": "pl",
+      "date": "2026-03-19",
+      "kind": "statement",
+      "track": "said",
+      "domain": "ai-general",
+      "text": "On Polsat News's \"Graffiti\" programme, Zandberg warned that AI could hit office workers, translators and accountants, suggesting a task once done by four people might be done by one, and criticised the government for cutting PLN 1.5 billion from programmes against unemployment, including retraining.",
+      "headline": "Zandberg warns AI threatens office, translation, accounting jobs",
+      "source": {
+        "title": "Polsat News: Adrian Zandberg alarmuje w związku z rozwojem AI. Wymienił zagrożone branże (Mar. 19, 2026)",
+        "url": "https://www.polsatnews.pl/graffiti/2026-03-19/adrian-zandberg-alarmuje-w-zwiazku-z-rozwojem-ia-wymienil-zagrozone-branze/",
+        "type": "news"
+      },
+      "confirmedBy": [
+        {
+          "title": "Cryps.pl: Adrian Zandberg atakuje rząd w sprawie AI. Ilu ludzi straci pracę? (Mar. 2026)",
+          "url": "https://cryps.pl/adrian-zandberg-atakuje-rzad-w-sprawie-ai-ilu-ludzi-straci-prace/"
+        }
+      ],
+      "notes": "Paraphrased from search summaries of the programme page; a summary line about a 'fourfold reduction in employment within two years' was ambiguous and left out. Zandberg has earlier (2022-2023) pushed for labour-law rules on algorithmic management of workers."
+    }
+  ],
+  "bills": [
+    {
+      "id": "pl-2026-ai-systems-act",
+      "state": "PL",
+      "session": "Sejm X kadencja",
+      "billNumber": "UC71; Druk nr 2443 (committee report Druk nr 2614); Dz.U. 2026 poz. 1003",
+      "title": "Ustawa z dnia 3 lipca 2026 r. o systemach sztucznej inteligencji (Act of 3 July 2026 on Artificial Intelligence Systems)",
+      "sponsors": [
+        {
+          "name": "Council of Ministers (Ministry of Digital Affairs, Deputy PM Krzysztof Gawkowski)",
+          "party": "Tusk coalition government (KO-led)",
+          "role": "government bill"
+        }
+      ],
+      "status": "enacted",
+      "statusDate": "2026-08-11",
+      "statusNote": "Adopted by the Council of Ministers on 31 Mar. 2026; first reading 29 Apr. 2026; committee report 2 June 2026; passed by the Sejm on 11 June 2026 (421 for, 3 against, 18 abstaining); Senate adopted 25 amendments on 25 June; the Sejm accepted 24 of them on 3 July; signed by President Nawrocki on 24 July and published 27 July 2026; most provisions in force from 11 Aug. 2026, provisions on inspections, proceedings and penalties from 28 Oct. 2026.",
+      "domain": "ai-general",
+      "summary": "Implements the EU AI Act (Regulation 2024/1689) by creating the Commission for the Development and Security of AI (KRiBSI) as market surveillance authority, able to receive complaints from individuals and impose penalties, with an advisory Social Council for AI and regulatory sandboxes that SMEs can join free of charge.",
+      "source": {
+        "title": "ELI / Dziennik Ustaw: Dz.U. 2026 poz. 1003, ustawa z dnia 3 lipca 2026 r. o systemach sztucznej inteligencji",
+        "url": "https://eli.gov.pl/eli/DU/2026/1003"
+      },
+      "confirmedBy": [
+        {
+          "title": "Gov.pl (Ministry of Digital Affairs): Koniec ery nieuchwytnych algorytmów – projekt ustawy o systemach sztucznej inteligencji przyjęty przez Radę Ministrów (Mar. 31, 2026)",
+          "url": "https://www.gov.pl/web/cyfryzacja/koniec-ery-nieuchwytnych-algorytmow--projekt-ustawy-o-systemach-sztucznej-inteligencji-przyjety-przez-rade-ministrow"
+        },
+        {
+          "title": "RMF24: Co dalej z AI w Polsce? Ustawa o sztucznej inteligencji przyjęta (June 2026)",
+          "url": "https://www.rmf24.pl/fakty/polska/news-co-dalej-z-ai-w-polsce-ustawa-o-sztucznej-inteligencji-przyj,nId,8089990"
+        },
+        {
+          "title": "Money.pl: Jest podpis pod ustawą. Nawrocki zwrócił uwagę na bezpieczeństwo (July 2026)",
+          "url": "https://www.money.pl/gospodarka/jest-podpis-pod-ustawa-nawrocki-zwrocil-uwage-na-bezpieczenstwo-7310976013810016a.html"
+        }
+      ],
+      "linkedCandidateId": null,
+      "notes": "The UC71 number comes from a search summary citing a UODO letter; the Sejm vote total from RMF24 and Super Biznes. The ELI register also lists one provision (art. 125 ust. 4) in force from 28 July 2026. Party-by-party roll calls and the names of the 3 MPs who voted against were not found. A law-firm summary says KRiBSI's first meeting was due by 11 Nov. 2026; whether the commission has been constituted was not confirmed."
+    },
+    {
+      "id": "pl-2026-ai-policy-2030",
+      "state": "PL",
+      "session": "Sejm X kadencja (Council of Ministers resolution)",
+      "billNumber": "not found (draft Council of Ministers resolution dated 15 Apr. 2026)",
+      "title": "Polityka rozwoju sztucznej inteligencji w Polsce do 2030 roku (Policy for the Development of Artificial Intelligence in Poland until 2030)",
+      "sponsors": [
+        {
+          "name": "Ministry of Digital Affairs",
+          "party": "Tusk coalition government (KO-led)",
+          "role": "draft government resolution"
+        }
+      ],
+      "status": "announced",
+      "statusDate": "2026-04-15",
+      "statusNote": "An updated version was announced on 17 Nov. 2025; a draft Council of Ministers resolution dated 15 Apr. 2026 went to inter-ministerial and public consultation in April-May 2026, and the Public Benefit Activity Council gave a positive opinion on 19 May 2026. No adoption by the Council of Ministers was found as of 2 Dec. 2026.",
+      "domain": "ai-general",
+      "summary": "Would set a national AI policy to 2030 as an annex to a Council of Ministers resolution, replacing the 2020 AI policy (resolution no. 196 of 28 Dec. 2020).",
+      "source": {
+        "title": "Gov.pl (Ministry of Digital Affairs): Projekt uchwały Rady Ministrów w sprawie ustanowienia Polityki rozwoju sztucznej inteligencji w Polsce do 2030 roku",
+        "url": "https://www.gov.pl/web/cyfryzacja/projekt-uchwaly-rady-ministrow-w-sprawie-ustanowienia-polityki-rozwoju-sztucznej-inteligencji-w-polsce-do-2030-roku-id260"
+      },
+      "confirmedBy": [
+        {
+          "title": "Gov.pl (Ministry of Digital Affairs): Polityka rozwoju sztucznej inteligencji w Polsce do 2030 roku – bezpieczne i odpowiedzialne wykorzystanie sztucznej inteligencji (Nov. 17, 2025)",
+          "url": "https://www.gov.pl/web/cyfryzacja/polityka-rozwoju-sztucznej-inteligencji-w-polsce-do-2030-roku--bezpieczne-i-odpowiedzialne-wykorzystanie-sztucznej-inteligencji"
+        }
+      ],
+      "linkedCandidateId": null,
+      "notes": "A government policy, not legislation; both sources are the ministry's own. A government priorities page reportedly planned an updated text for August 2026; not verified."
+    },
+    {
+      "id": "pl-2026-state-digitalisation-strategy",
+      "state": "PL",
+      "session": "Sejm X kadencja (Council of Ministers resolution)",
+      "billNumber": "Uchwała nr 130 Rady Ministrów z dnia 9 czerwca 2026 r. (M.P. 2026 poz. 620)",
+      "title": "Strategia Cyfryzacji Państwa (State Digitalisation Strategy)",
+      "sponsors": [
+        {
+          "name": "Council of Ministers (Ministry of Digital Affairs)",
+          "party": "Tusk coalition government (KO-led)",
+          "role": "government resolution"
+        }
+      ],
+      "status": "enacted",
+      "statusDate": "2026-06-09",
+      "statusNote": "Adopted by Council of Ministers resolution no. 130 on 9 June 2026 and published in Monitor Polski as item 620 on 18 June 2026.",
+      "domain": "ai-general",
+      "summary": "Digitalisation strategy to 2035 that replaces the Integrated State Informatisation Programme; it includes an AI chapter with the goal of making Poland the \"Sercem Kontynentu Sztucznej Inteligencji\" [heart of the AI continent] through deployments in key sectors.",
+      "source": {
+        "title": "Monitor Polski: M.P. 2026 poz. 620, uchwała nr 130 Rady Ministrów z dnia 9 czerwca 2026 r.",
+        "url": "https://api.sejm.gov.pl/eli/acts/MP/2026/620/text.pdf"
+      },
+      "confirmedBy": [
+        {
+          "title": "Gov.pl (Ministry of Digital Affairs): Strategia Cyfryzacji Państwa",
+          "url": "https://www.gov.pl/web/cyfryzacja/strategia-cyfryzacji-panstwa"
+        },
+        {
+          "title": "Bankier: Strategia Cyfryzacji Państwa. 100 mld zł rocznie na transformację cyfrową (June 2026)",
+          "url": "https://www.bankier.pl/wiadomosc/Strategia-Cyfryzacji-Panstwa-100-mld-zl-rocznie-na-transformacje-cyfrowa-9149029"
+        }
+      ],
+      "linkedCandidateId": null,
+      "notes": "A strategy adopted by resolution, not a statute; 'enacted' here means formally adopted. The consultation summary says the infrastructure section was expanded to cover data processing centres, but whether the final text addresses data centres was not confirmed. Bankier's PLN 100bn-a-year headline figure was not verified."
+    },
+    {
+      "id": "pl-2026-ai-gigafactory-resolution",
+      "state": "PL",
+      "session": "Sejm X kadencja (Council of Ministers resolution)",
+      "billNumber": "Uchwała nr 153 Rady Ministrów z dnia 14 lipca 2026 r. (M.P. 2026 poz. 716)",
+      "title": "Uchwała w sprawie gwarantowania zakupu czasu dostępu do gigafabryki AI (Resolution on guaranteeing the purchase of access time to an AI gigafactory)",
+      "sponsors": [
+        {
+          "name": "Council of Ministers (Ministry of Digital Affairs, Deputy PM Krzysztof Gawkowski)",
+          "party": "Tusk coalition government (KO-led)",
+          "role": "government resolution"
+        }
+      ],
+      "status": "enacted",
+      "statusDate": "2026-07-18",
+      "statusNote": "Adopted on 14 July 2026 after the Standing Committee of the Council of Ministers; published in Monitor Polski on 17 July and in force the next day. EuroHPC opened the tender for seven AI gigafactories on 30 July 2026 with bids due 12 Nov. 2026; contracts are planned for 2027 and launch for 2028.",
+      "domain": "data-centers",
+      "summary": "Commits the state to buy computing time at an AI gigafactory to be designed, financed and built by a private consortium selected by the EuroHPC Joint Undertaking, as Poland's guaranteed-demand contribution; Poland is bidding in the medium-scale lot for a facility starting at no fewer than 25,000 AI accelerators and reaching at least 75,000 GPUs.",
+      "source": {
+        "title": "Monitor Polski: M.P. 2026 poz. 716 (uchwała nr 153 Rady Ministrów z dnia 14 lipca 2026 r.)",
+        "url": "https://eli.gov.pl/eli/MP/2026/716/ogl/pol/pdf"
+      },
+      "confirmedBy": [
+        {
+          "title": "Gov.pl (Ministry of Digital Affairs): Uchwała rządu: droga do gigafabryki AI otwarta (July 2026)",
+          "url": "https://www.gov.pl/web/cyfryzacja/uchwala-rzadu-droga-do-gigafabryki-ai-otwarta"
+        },
+        {
+          "title": "Rzeczpospolita: Polska walczy o Gigafabrykę AI. Jest uchwała rządu i 100 mln euro (July 2026)",
+          "url": "https://cyfrowa.rp.pl/ai/art44822691-polska-w-grze-o-gigafabryke-ai-rzad-zapalil-zielone-swiatlo"
+        },
+        {
+          "title": "Notes from Poland: Poland enters race to host EU-backed AI gigafactory (July 28, 2026)",
+          "url": "https://notesfrompoland.com/2026/07/28/poland-enters-race-to-host-eu-backed-ai-gigafactory/"
+        }
+      ],
+      "linkedCandidateId": null,
+      "notes": "Amounts differ: Rzeczpospolita reports a base guarantee of EUR 100m with a cap of EUR 135m; other reports say over PLN 400m; the resolution text also mentions EUR 45m in another context. The earlier 'Baltic AI Gigafactory' bid lost Latvia and Estonia, leaving Poland, Lithuania and Czechia, per search summaries. Deputy Minister Standerski signed the Joint Procurement Agreement. Rzeczpospolita (28 Sept. 2026) reported pre-consultations on a special act to speed up construction had ended; no draft or UC number was found. Whether a Polish consortium bid by 12 Nov. 2026 was not found."
+    },
+    {
+      "id": "pl-2026-dsa-implementation-veto-january",
+      "state": "PL",
+      "session": "Sejm X kadencja",
+      "billNumber": "not found",
+      "title": "Nowelizacja ustawy o świadczeniu usług drogą elektroniczną wdrażająca Akt o usługach cyfrowych (amendment to the Act on Providing Services by Electronic Means implementing the EU Digital Services Act)",
+      "sponsors": [
+        {
+          "name": "Council of Ministers (Ministry of Digital Affairs, Deputy PM Krzysztof Gawkowski)",
+          "party": "Tusk coalition government (KO-led)",
+          "role": "government bill"
+        }
+      ],
+      "status": "vetoed",
+      "statusDate": "2026-01-09",
+      "statusNote": "Passed by Parliament in late 2025; Gawkowski urged the president to sign on 5 Jan. 2026; President Nawrocki vetoed it on 9 Jan. 2026, saying it would introduce administrative censorship. The government then split DSA implementation into two bills (UC140 and UC141).",
+      "domain": "ai-general",
+      "summary": "Would have implemented the DSA in Poland, giving users rights against platforms (appeal, a justification of moderation decisions, defence against arbitrary removal) and a procedure for blocking illegal online content.",
+      "source": {
+        "title": "Gov.pl (Ministry of Digital Affairs): Weto prezydenta osłabia prawa użytkowników internetu (Jan. 9, 2026)",
+        "url": "https://www.gov.pl/web/cyfryzacja/weto-prezydenta-oslabia-prawa-uzytkownikow-internetu"
+      },
+      "confirmedBy": [
+        {
+          "title": "Notes from Poland: Polish president vetoes 'Orwellian' law allowing blocking of online content (Jan. 10, 2026)",
+          "url": "https://notesfrompoland.com/2026/01/10/polish-president-vetoes-orwellian-law-allowing-blocking-of-online-content/"
+        },
+        {
+          "title": "Polskie Radio: Polish president vetoes bill on blocking illegal online content (Jan. 2026)",
+          "url": "https://polskieradio.pl/395/7789/Artykul/3631867,polish-president-vetoes-bill-on-blocking-illegal-online-content"
+        }
+      ],
+      "linkedCandidateId": null,
+      "notes": "Platform regulation rather than AI law; included because the government linked it to AI-generated abuse (Grok) and child online safety. The Sejm print number and final vote date were not found; no prezydent.pl statement was seen."
+    },
+    {
+      "id": "pl-2026-dsa-content-blocking-veto-november",
+      "state": "PL",
+      "session": "Sejm X kadencja",
+      "billNumber": "Druk nr 2693",
+      "title": "Ustawa z dnia 22 października 2026 r. o zmianie ustawy o świadczeniu usług drogą elektroniczną (second DSA implementing act, on blocking illegal online content)",
+      "sponsors": [
+        {
+          "name": "Council of Ministers (Ministry of Digital Affairs, Deputy PM Krzysztof Gawkowski)",
+          "party": "Tusk coalition government (KO-led)",
+          "role": "government bill"
+        }
+      ],
+      "status": "vetoed",
+      "statusDate": "2026-11-13",
+      "statusNote": "Sent to the Sejm in October 2026 after attacks at Polish schools; passed on 22 Oct. 2026; vetoed by President Nawrocki on 13 Nov. 2026, his second DSA veto. An override needs a three-fifths Sejm majority; no override vote was found. The government announced a new online safety bill.",
+      "domain": "ai-general",
+      "summary": "Would have allowed authorities to order the blocking of illegal online content; Nawrocki said it was disproportionate because a whole domain could be blocked over a single illegal comment, while the ministry said decisions were subject to appeal and judicial review.",
+      "source": {
+        "title": "Notes from Poland: Polish president vetoes law on removing harmful online content, warning of censorship (Nov. 14, 2026)",
+        "url": "https://notesfrompoland.com/2026/11/14/polish-president-vetoes-law-on-removing-harmful-online-content-warning-of-censorship/"
+      },
+      "confirmedBy": [
+        {
+          "title": "Money.pl: Znów weto. Nawrocki odrzuca ustawę ws. blokowania nielegalnych treści w internecie (Nov. 2026)",
+          "url": "https://www.money.pl/gospodarka/znow-weto-nawrocki-odrzuca-ustawe-ws-blokowania-nielegalnych-tresci-w-internecie-7350614886180864a.html"
+        },
+        {
+          "title": "Reuters via Internazionale: Polish President Nawrocki vetoes digital content bill for second time (Nov. 13, 2026)",
+          "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/11/13/polish-president-nawrocki-vetoes-digital-content-bill-for-second-time"
+        }
+      ],
+      "linkedCandidateId": null,
+      "notes": "Print number 2693 comes from a single search summary. The companion first bill, setting up DSA enforcement bodies, was signed in September 2026 and in force from 6 Nov. 2026 with the President of UKE as digital services coordinator (reported as Dz.U. 2026 poz. 1296; not verified). Prime Minister Tusk criticised the veto; PiS's Czarnek praised it (see statements)."
+    },
+    {
+      "id": "pl-2026-deepfake-child-abuse-bill",
+      "state": "PL",
+      "session": "Sejm X kadencja",
+      "billNumber": "Druk nr 3268",
+      "title": "Poselski projekt ustawy o zmianie ustawy – Kodeks karny (MPs' bill amending the Criminal Code on AI-generated pornographic deepfakes of children)",
+      "sponsors": [
+        {
+          "name": "Group of MPs (signatories not identified)",
+          "party": "not found",
+          "role": "sponsor"
+        }
+      ],
+      "status": "introduced",
+      "statusDate": "2026-10-07",
+      "statusNote": "MPs' bill dated 7 Oct. 2026 and printed as Sejm print 3268; no committee or reading found.",
+      "domain": "ai-general",
+      "summary": "Would make generating pornographic deepfakes depicting children a crime (proposed art. 202 § 4aa of the Criminal Code), reorganise penalties for offences involving material depicting minors, and use the EU AI Act's definition of a deepfake, noting Polish law has no established legal definition.",
+      "source": {
+        "title": "Sejm: Druk nr 3268, poselski projekt ustawy o zmianie ustawy – Kodeks karny (Oct. 7, 2026)",
+        "url": "https://api.sejm.gov.pl/sejm/term10/prints/3268/3268.pdf"
+      },
+      "confirmedBy": [
+        {
+          "title": "Lege Artis: Karalność pornograficznego deepfake wytworzonego przy użyciu sztucznej inteligencji (projekt) (Oct. 2026)",
+          "url": "https://czasopismo.legeartis.org/2026/10/pornograficzny-deepfake-wytworzony-przy-uzyciu-sztucznej-inteligencji-tresci-pedofilskie-projekt-nowelizacji-kodeksu-karnego/"
+        }
+      ],
+      "linkedCandidateId": null,
+      "notes": "Sponsoring MPs and their party were not found, and it is not fully confirmed that the Lege Artis commentary describes the same print. No Polish law or bill specifically on deepfakes in election campaigns was found; AI Act labelling duties apply directly from 2 Aug. 2026."
+    },
+    {
+      "id": "pl-2026-grid-connection-act",
+      "state": "PL",
+      "session": "Sejm X kadencja",
+      "billNumber": "UC84; Druk nr 2150 (committee report Druk nr 2152); Dz.U. 2026 poz. 516",
+      "title": "Ustawa z dnia 13 marca 2026 r. o zmianie ustawy – Prawo energetyczne oraz niektórych innych ustaw (Act amending the Energy Law and certain other acts, the 'Grid Act')",
+      "sponsors": [
+        {
+          "name": "Council of Ministers (Ministry of Energy)",
+          "party": "Tusk coalition government (KO-led)",
+          "role": "government bill"
+        }
+      ],
+      "status": "enacted",
+      "statusDate": "2026-04-30",
+      "statusNote": "The Sejm debated the committee report on 26 Feb. 2026 and passed the bill in late February; the act is dated 13 Mar. 2026, was published on 15 Apr. 2026 and mostly entered into force on 30 Apr. 2026. A follow-on act of 18 Sept. 2026 (Dz.U. 2026 poz. 1348) applies from 31 Oct. 2026; a July 2026 amendment clarifying the rules was vetoed by President Nawrocki at the end of August 2026 (28 Aug. per a law firm).",
+      "domain": "data-centers",
+      "summary": "Tightens grid-connection rules to free capacity held by unbuilt 'zombie' projects, with advance payments, milestones such as timely building permits in connection agreements, re-verification of connection conditions and publication of available-capacity data; according to Garrigues, the advance-payment and milestone rules also apply to demand-side connections above 1 kV such as data centres.",
+      "source": {
+        "title": "ELI / Dziennik Ustaw: Dz.U. 2026 poz. 516",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/516/text.pdf"
+      },
+      "confirmedBy": [
+        {
+          "title": "Garrigues: Poland's grid connection reform: new costs, shorter deadlines and new obligations from 31 October (2026)",
+          "url": "https://www.garrigues.com/en_GB/new/polands-grid-connection-reform-new-costs-shorter-deadlines-and-new-obligations-31-october"
+        },
+        {
+          "title": "CMS: Poland amends Energy Law, unlocking grid capacity and combating 'zombie projects' (2026)",
+          "url": "https://cms.law/en/pol/legal-updates/poland-amends-energy-law-unlocking-grid-capacity-and-combating-zombie-projects"
+        }
+      ],
+      "linkedCandidateId": null,
+      "notes": "A general grid-connection law, not a data-centre-specific act. A search summary attributed to grid operator PSE a figure of about 130 GW of requested data-centre connections; Razem-backed protesters cited about 14 GW; neither was verified. The vetoed July 2026 amendment would reportedly have postponed an advance-payment deadline to 30 Apr. 2027; Energy Minister Miłosz Motyka criticised the veto."
+    }
+  ],
+  "gaps": [
+    "Konfederacja Korony Polskiej: no statement by Grzegorz Braun (an MEP) on AI or data centres was found; the only KKP record is MP Włodzimierz Skalik's 10 June 2026 Sejm speech.",
+    "PiS: no direct statement by Jarosław Kaczyński on AI or data centres, and no PiS position on data centres, was found.",
+    "No direct AI or data-centre statements were found from Lewica chair Włodzimierz Czarzasty, or from Sławomir Mentzen after April 2024 (his satirical AI-generated spot mocking a PiS crypto-ban idea, reported by Interia, is undated); most records come from ministers, MPs or party officials.",
+    "PSL: MP Jacek Tomczak filed interpellation no. 17787 (15 June 2026) on state support for data-centre investment, but his party affiliation was not shown in search results, so it was left out. PSL club speaker Adam Dziedzic backed the AI bill on 10 June 2026, but the transcript link for his speech was not identified. No confirmed PSL statement on data centres.",
+    "Razem: MP Maciej Konieczny, with Franciszek Sterczewski (KO) and Daria Gosek-Popiołek (Lewica), called for an independent public audit of the MON-Palantir arrangement on behalf of the 'Nasze Dane' initiative; the date was not found, so it was left out.",
+    "Polska 2050 chair: confirmed only through reports of the 31 Jan. 2026 repeat run-off; no October-November 2026 report confirming she is still chair was found. Joanna Mucha (independent since February 2026, formerly Polska 2050) filed interpellation no. 19881 on data centres near housing; not attributed to any tracked party.",
+    "No party responses were found to the Piaseczno and Reguły (Michałowice) data-centre disputes or to residents' calls for a moratorium, other than Razem's participation in the 6 Nov. 2026 protest.",
+    "AI systems act: party-by-party roll calls for 11 June and 3 July 2026, and the names of the 3 MPs who voted against, were not found; whether KRiBSI has been constituted was not confirmed.",
+    "The 'Polityka rozwoju sztucznej inteligencji w Polsce do 2030 roku' was not confirmed as adopted by the Council of Ministers as of 2 Dec. 2026.",
+    "No Polish data-centre-specific law, special act, tax relief or permitting regime was found. Standerski's separate data-centre law and the AI gigafactory special act are proposals without a UC number; a 2025 draft amendment to the energy efficiency act defining data centres (Article 12 EED reporting) was not confirmed as enacted, and one commentary says Poland set no penalties for missing EU data-centre reporting.",
+    "AI gigafactory: whether a Polish-led consortium submitted a bid by the 12 Nov. 2026 EuroHPC deadline, and any selection result, were not found.",
+    "DSA: the Sejm print number of the bill vetoed on 9 Jan. 2026, the Dz.U. reference of the companion act signed in September 2026, and any override vote on the 13 Nov. 2026 veto were not verified; no prezydent.pl veto statements were seen.",
+    "Druk 3268 (AI child-abuse deepfakes): sponsoring MPs, party and stage not found. No Polish law on AI deepfakes in election campaigns was found.",
+    "The Ministry of Digital Affairs' draft 3% digital services tax on large platforms (planned from 2028) was left out as not an AI or data-centre law.",
+    "Tusk's 'Czas działać' post and the planned Warsaw AI summit: exact post date and summit date not confirmed by an official release.",
+    "The web search budget ran out before the DSA details and some dates above could be checked further."
+  ]
+}

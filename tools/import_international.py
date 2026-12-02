@@ -54,6 +54,7 @@ existing = {r['id'] for r in research_db['records']} | {b['id'] for b in legisla
 
 SEARCH_NOTE = (f'Summarized from web search results citing this source on {TODAY}; the page itself could not be opened from the '
                'build environment.')
+LANGUAGES = {'es': 'Spanish', 'pl': 'Polish', 'fi': 'Finnish', 'it': 'Italian', 'fr': 'French'}
 CODING_NOTE = 'Coding, stance and categories were assigned by an AI model and have not been reviewed by a person.'
 added = {'race': 0, 'records': 0, 'result': 0, 'polls': 0, 'bills': 0}
 
@@ -176,7 +177,7 @@ for i, st in enumerate(pos_r.get('statements', [])):
         'publishedDate': date, 'lastVerified': TODAY, 'confidence': conf,
         'coding': {**d['coding'], 'coder': 'model-draft', 'reviewed': False},
         'stances': d.get('stances', {}), 'categories': d['categories'], 'version': 1,
-        'history': [{'version': 1, 'date': TODAY, 'note': f'{SEARCH_NOTE} {note} {CODING_NOTE}' + (' Source in Spanish; quotations are given in the original with an English translation.' if st.get('language') == 'es' else '')}],
+        'history': [{'version': 1, 'date': TODAY, 'note': f'{SEARCH_NOTE} {note} {CODING_NOTE}' + (f' Source in {LANGUAGES[st["language"]]}; quotations are given in the original with an English translation.' if st.get('language') in LANGUAGES else '')}],
     }
     if not rec['stances']:
         del rec['stances']
