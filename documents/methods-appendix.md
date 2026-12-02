@@ -1,6 +1,6 @@
 # Methods appendix
 
-Generated from the dashboard's data on 2026-12-02 (site version 2026-12-02.4, codebook 1.1) by `npm run appendix`. The Methodology page on the site is the readable version of the same definitions; this appendix adds the current counts, the reliability results (when available) and the limitations.
+Generated from the dashboard's data on 2026-12-02 (site version 2026-12-02.5, codebook 1.1) by `npm run appendix`. The Methodology page on the site is the readable version of the same definitions; this appendix adds the current counts, the reliability results (when available) and the limitations.
 
 ## 1. Scope and sample
 
@@ -65,9 +65,9 @@ Every record has exactly one label type, a source, a publication date, a last-ve
 
 | Confidence | Meaning | Records |
 |---|---|---|
-| High | Checked against a primary source; wording and date confirmed. | 26 |
-| Medium | Checked against a reliable secondary source. | 102 |
-| Low | Checked, but the source is weak or the context is incomplete. | 43 |
+| High | Checked against a primary source; wording and date confirmed. | 33 |
+| Medium | Checked against a reliable secondary source. | 97 |
+| Low | Checked, but the source is weak or the context is incomplete. | 41 |
 | Unverified draft | Not yet checked against any source. Hidden from the public view by default. | 0 |
 
 Two policy areas (Data centers; Everything else in AI) and two tracks (What is said; What is proposed) split every view; 22 policy categories group statements and proposals.
@@ -91,24 +91,24 @@ Coding status: 171 of 171 candidate records carry AI-drafted coding not yet revi
 
 Each claim was searched on the web and compared with what reliable sources (official legislature and government sites, established news outlets, law-firm and policy analyses) report, in two rounds on 2026-11-24: a first pass over every claim, then a second pass over every claim not yet searched or only partly confirmed. The source pages themselves could not be opened from the build environment, so checks rest on search results and their summaries: confirmed claims are raised to Medium confidence, never High, which needs the primary source to be read. Claims are then checked against their primary source by the project owner using ChatGPT with web browsing, batch by batch, and relayed here with the source, a verbatim quote and the date: verified from a primary source with a confirmed date is High confidence; verified without a confirmed date, or only from news reports, is Medium.
 
-Primary-source checks: the build environment cannot open most source sites, so the project owner checks claims against the primary source with ChatGPT (web browsing) and relays the results, which are imported claim by claim with recorded decisions (documents/chatgpt-verification). Relays so far: 01 (12 claims, 2026-11-26); 02 (12 claims, 2026-11-27); 03 (12 claims, 2026-11-27); 04 (12 claims, 2026-11-27); 05 (12 claims, 2026-11-27); 06 (12 claims, 2026-11-27); 07 (12 claims, 2026-11-27); 08 (12 claims, 2026-11-27); 09 (12 claims, 2026-11-27); 10 (12 claims, 2026-11-27); 11 (12 claims, 2026-11-27); 12 (6 claims, 2026-11-27); 13 (21 claims, 2026-11-29); 14 (25 claims, 2026-11-29); 15 (17 claims, 2026-11-29); 16 (17 claims, 2026-11-29); certified-01 (14 claims, 2026-12-02).
+Primary-source checks: the build environment cannot open most source sites, so the project owner checks claims against the primary source with ChatGPT (web browsing) and relays the results, which are imported claim by claim with recorded decisions (documents/chatgpt-verification). Relays so far: 01 (12 claims, 2026-11-26); 02 (12 claims, 2026-11-27); 03 (12 claims, 2026-11-27); 04 (12 claims, 2026-11-27); 05 (12 claims, 2026-11-27); 06 (12 claims, 2026-11-27); 07 (12 claims, 2026-11-27); 08 (12 claims, 2026-11-27); 09 (12 claims, 2026-11-27); 10 (12 claims, 2026-11-27); 11 (12 claims, 2026-11-27); 12 (6 claims, 2026-11-27); 13 (21 claims, 2026-11-29); 14 (25 claims, 2026-11-29); 15 (17 claims, 2026-11-29); 16 (17 claims, 2026-11-29); certified-01 (14 claims, 2026-12-02); 17 (16 claims, 2026-12-02).
 
 | Check result | Claims |
 |---|---|
-| confirmed | 265 |
-| corrected | 74 |
-| not-checked | 38 |
+| confirmed | 254 |
+| corrected | 87 |
 | not-confirmed | 36 |
+| not-checked | 36 |
 | partly-confirmed | 26 |
 | not-checkable | 14 |
 | contradicted | 3 |
 
 | Method of the latest check | Claims |
 |---|---|
-| primary source (relayed) | 223 |
-| web search, other reports | 233 |
+| primary source (relayed) | 239 |
+| web search, other reports | 217 |
 
-Of 442 checkable claims, 339 (77%) are confirmed or corrected, and 97 (22%) are at High confidence (wording and date checked against the primary source).
+Of 442 checkable claims, 341 (77%) are confirmed or corrected, and 104 (24%) are at High confidence (wording and date checked against the primary source).
 
 ## 5. Election results and certification
 
@@ -192,7 +192,7 @@ Inter-coder reliability, 2026-11-29: 2 coders, 37 items coded by both. Round 2: 
 ## 10. Limitations
 
 - Sample size: 19 races and 60 candidates; findings describe these races, not all 2026 contests.
-- Search-based checks: 233 claims were last checked by comparing other published reports on the web, not the primary source; these are at most Medium confidence.
+- Search-based checks: 217 claims were last checked by comparing other published reports on the web, not the primary source; these are at most Medium confidence.
 - Relayed primary-source checks: primary sources were opened by the project owner through ChatGPT, not directly by the build environment; each relay and decision is kept in documents/chatgpt-verification so it can be audited.
 - Coding: no person has reviewed the codes. By the project owner's decision the AI draft was checked by an independent, blind AI recode with AI adjudication of disagreements (documents/coding-review/adjudication-log.csv); agreement between two AI coders can overstate accuracy because their errors may be correlated.
 - Election results: 8 of 15 results still show unofficial figures until certified figures are entered.

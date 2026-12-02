@@ -49,7 +49,7 @@ Built from the project proposal and the dashboard as deployed on Nov. 26, 2026 (
 | AIPD-106 | Track A: 2026 Senate candidates | Measure AI salience per candidate | 8 | **Must** | Done (Nov. 29; a 0-4 score from four signals per candidate, shown on every race page and People page, defined on the Methodology page, in ai-salience.csv) | AIPD-101 |
 | AIPD-108 | Track A: 2026 Senate candidates | Certified election results | 2 | **Must** | In progress (Dec. 2, 2026, relay certified-01: certified figures entered for 7 of 14 U.S. results (Michigan Senate and governor, Florida governor and Senate, Kansas, Maine, Alaska); Connecticut's governor and 4th District have official, not yet certified, figures; Iowa certified Nov. 24 but its canvass file did not open; Ohio, the Texas Senate race (state canvass by Dec. 7), California (Dec. 11) and the Texas governor race (January) pending; re-run certified-results.txt for the rest) | - |
 | AIPD-109 | Track A: 2026 Senate candidates | Build out Florida | 8 | **Must** | Done (Nov. 27; governor and Senate special races, 14 candidate records, 12 bills and actions, 5 polls) | AIPD-111 |
-| AIPD-201 | Verification, coding and reliability | Raise claims to High confidence from primary sources | 13 | **Must** | In progress (88 claims at High after 16 relays; batches 17-19 (51 claims) and 20-28 (134 claims from Spain, Finland, Italy and Poland) to relay) | AIPD-205 |
+| AIPD-201 | Verification, coding and reliability | Raise claims to High confidence from primary sources | 13 | **Must** | In progress (104 claims at High after 17 batch relays and the certified-results relay; batches 18-19 (35 claims) and 20-29 (143 claims from Spain, Finland, Italy, Poland and France) to relay) | AIPD-205 |
 | AIPD-202 | Verification, coding and reliability | Human review of AI-drafted coding | 8 | **Must** | Done by automation (Nov. 29, the project owner's decision): blind AI recode of all 184 items, AI adjudication of disagreements under a written coding guide, every change logged; no person reviewed the codes | - |
 | AIPD-203 | Verification, coding and reliability | Inter-coder reliability test | 8 | **Must** | Done with AI coders (Nov. 29): round 1 alpha 0.30-0.87, rules tightened, round 2 alpha 0.90-1.0 on the 20% sample; a ChatGPT cross-check (2 pastes) is prepared | AIPD-202 |
 | AIPD-204 | Verification, coding and reliability | Codebook version 1.0 | 3 | **Must** | Done (Nov. 30; frozen as 1.0 with coding guide rc2; any later change is a new version in documents/codebook/CHANGELOG.md) | AIPD-203 |
@@ -280,7 +280,7 @@ Note: Built Nov. 27: certification tracked per result (Michigan certified Nov. 2
 ### Epic: Verification, coding and reliability
 
 #### AIPD-201: Raise claims to High confidence from primary sources
-*Must · 13 points · In progress (88 claims at High after 16 relays; batches 17-19 (51 claims) and 20-28 (134 claims from Spain, Finland, Italy and Poland) to relay) · Proposal: §5, §10 item 4 · Depends on: AIPD-205*
+*Must · 13 points · In progress (104 claims at High after 17 batch relays and the certified-results relay; batches 18-19 (35 claims) and 20-29 (143 claims from Spain, Finland, Italy, Poland and France) to relay) · Proposal: §5, §10 item 4 · Depends on: AIPD-205*
 
 As a reader, I want key claims checked against their primary source so that I can cite them.
 
