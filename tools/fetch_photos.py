@@ -12,6 +12,7 @@ usage (from the repository root):
   python3 tools/fetch_photos.py --only sherrod-brown jon-husted
   python3 tools/fetch_photos.py --list           # print the people and their countries, no network
   python3 tools/fetch_photos.py --dry-run        # find matches and licences, save nothing
+  python3 tools/fetch_photos.py --cache /tmp/wm  # keep API replies so an interrupted run resumes
 
 For each person (candidates in tracked races and bill sponsors, with the same ids as the People page):
 1. Find them on Wikidata. A row in documents/photos/wikidata-ids.csv (person_id,qid; qid "none" means no photo)
@@ -28,6 +29,7 @@ import argparse
 import csv
 import datetime
 import glob
+import hashlib
 import html
 import json
 import os
@@ -74,17 +76,29 @@ def people():
     return list(out.values())
 
 
+CACHE_DIR = None  # --cache DIR: keep API replies on disk so an interrupted run resumes without asking again
+
+
 def get(url, params=None, raw=False, tries=6):
     """GET with a pause between requests, backing off when Wikimedia asks (429/503 with Retry-After)."""
     if params:
         url = f'{url}?{urllib.parse.urlencode(params)}'
+    cached = os.path.join(CACHE_DIR, hashlib.sha256(url.encode()).hexdigest() + '.json') if CACHE_DIR and not raw else None
+    if cached and os.path.exists(cached):
+        return json.load(open(cached))
     for attempt in range(tries):
         req = urllib.request.Request(url, headers={'User-Agent': USER_AGENT})
         try:
             with urllib.request.urlopen(req, timeout=30) as r:
                 body = r.read()
             time.sleep(PAUSE)
-            return body if raw else json.loads(body)
+            if raw:
+                return body
+            data = json.loads(body)
+            if cached:
+                with open(cached, 'w') as f:
+                    json.dump(data, f)
+            return data
         except urllib.error.HTTPError as e:
             if e.code not in (429, 503) or attempt == tries - 1:
                 raise
@@ -194,7 +208,12 @@ def main():
     ap.add_argument('--list', action='store_true')
     ap.add_argument('--dry-run', action='store_true')
     ap.add_argument('--refresh', action='store_true', help='fetch again for people who already have a photo')
+    ap.add_argument('--cache', metavar='DIR', help='keep Wikidata and Commons replies in DIR so an interrupted run can resume')
     args = ap.parse_args()
+    global CACHE_DIR
+    if args.cache:
+        CACHE_DIR = args.cache
+        os.makedirs(CACHE_DIR, exist_ok=True)
 
     everyone = people()
     if args.only:
