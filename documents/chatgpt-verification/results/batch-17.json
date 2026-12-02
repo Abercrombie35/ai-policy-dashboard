@@ -1,0 +1,319 @@
+[
+  {
+    "id": "cr-me-sen-jackson-1",
+    "verdict": "partly-verified",
+    "source_type": "news",
+    "source_url": "https://mainemorningstar.com/2026/06/03/gubernatorial-candidates-have-competing-visions-for-ai-use-in-maine/",
+    "source_title": "Gubernatorial candidates have competing visions for AI use in Maine",
+    "source_date": "2026-06-03",
+    "exact_quote": "raise power bills, drain the local water supply or make nearby homes unlivable.",
+    "corrections": [
+      {
+        "field": "date",
+        "correct": "The plan was released June 3, 2026; June 4 was Spectrum's publication date.",
+        "evidence": "The June 3 Morning Star report describes that day's rollout; the opened Spectrum article says the plan was released Wednesday."
+      },
+      {
+        "field": "bill status",
+        "correct": "LD 307 did not become law: vetoed April 24, with the veto sustained April 29, 2026.",
+        "evidence": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=307&snum=132"
+      }
+    ],
+    "not_confirmed": [
+      "The original campaign plan was not located.",
+      "Spectrum says companies should pay for upgrades but does not specifically identify those upgrades as grid upgrades."
+    ],
+    "notes": "News fallback supports the substantive proposals and willingness to sign the moratorium, with Spectrum successfully opened in the browser after web retrieval failed."
+  },
+  {
+    "id": "cr-me-sen-jackson-2",
+    "verdict": "partly-verified",
+    "source_type": "news",
+    "source_url": "https://mainemorningstar.com/2026/06/03/gubernatorial-candidates-have-competing-visions-for-ai-use-in-maine/",
+    "source_title": "Gubernatorial candidates have competing visions for AI use in Maine",
+    "source_date": "2026-06-03",
+    "exact_quote": "will lose every state contract and tax break",
+    "corrections": [
+      {
+        "field": "date",
+        "correct": "June 3, 2026 was the rollout date; June 4 was the cited Spectrum report's publication date.",
+        "evidence": "The opened June 3 report describes the plan's release that day."
+      }
+    ],
+    "not_confirmed": [
+      "The original campaign plan was not located."
+    ],
+    "notes": "News fallback confirms the layoffs provision, while the opened Spectrum report also confirms worker safeguards and transparency for state-government AI use."
+  },
+  {
+    "id": "cr-me-sen-jackson-3",
+    "verdict": "partly-verified",
+    "source_type": "news",
+    "source_url": "https://www.newsweek.com/susan-collins-vs-troy-jackson-on-ai-data-centers-amid-maine-voters-fears-12621762",
+    "source_title": "Susan Collins vs. Troy Jackson on AI Data Centers Amid Maine Voters’ Fears",
+    "source_date": "2026-10-27",
+    "exact_quote": "there has to be real parameters, real guidelines to how we’re going to do this",
+    "corrections": [],
+    "not_confirmed": [
+      "The specific emphasis on union construction and maintenance jobs during the October 13 debate.",
+      "An independently reviewed transcript or playable original recording of the quoted exchange."
+    ],
+    "notes": "The article opened in the browser and supports the October 13 electricity, water-quality and guidelines remarks, but the broadcaster's replay page did not expose a playable recording."
+  },
+  {
+    "id": "cr-me-sen-jackson-4",
+    "verdict": "partly-verified",
+    "source_type": "news",
+    "source_url": "https://www.bangordailynews.com/2026/09/16/politics/elections/maine-politicians-responding-to-ai-warnings-joam40zk0w/",
+    "source_title": "How Susan Collins and other Maine politicians are responding to dire AI warnings",
+    "source_date": "2026-09-16",
+    "exact_quote": "Jackson’s campaign, which has criticized Collins for backing Energy Secretary Chris Wright",
+    "corrections": [
+      {
+        "field": "source and date",
+        "correct": "The September 16 report supports the criticism of Collins over Wright; the slow-down-or-stop assertion appears in an October 16 report.",
+        "evidence": "https://prospect.org/2026/10/16/downvoting-data-centers-in-maine/ attributes that position to Jackson, whereas the September 16 article does not."
+      }
+    ],
+    "not_confirmed": [
+      "A primary recording, transcript or campaign publication containing the slow-down-or-stop statement.",
+      "That Jackson made both statements on September 16."
+    ],
+    "notes": "News fallback supports the two components separately, but the supplied date and citation combine different reporting."
+  },
+  {
+    "id": "cr-me-sen-jackson-5",
+    "verdict": "partly-verified",
+    "source_type": "news",
+    "source_url": "https://www.centralmaine.com/2026/04/28/how-janet-mills-data-center-veto-reverberated-around-the-country/",
+    "source_title": "How Janet Mills’ data center veto reverberated around the country",
+    "source_date": "2026-04-28",
+    "exact_quote": "She’s concerned more about big business than she is about workers",
+    "corrections": [
+      {
+        "field": "source attribution",
+        "correct": "The quotation is documented in the April 28 Central Maine report about a weekend gubernatorial debate, not in the supplied October 16 Prospect article.",
+        "evidence": "The opened Central Maine report directly attributes the quotation to Jackson."
+      },
+      {
+        "field": "bill status",
+        "correct": "LD 307 was vetoed April 24, 2026; the veto was sustained April 29 and the bill is dead.",
+        "evidence": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=307&snum=132 and https://www.mainelegislature.org/LawMakerWeb/summary.asp?ID=280096138"
+      }
+    ],
+    "not_confirmed": [
+      "An original debate recording or campaign publication containing the quotation."
+    ],
+    "notes": "News fallback confirms Jackson's criticism, and the governor's announcement and legislative record independently confirm the veto and final disposition."
+  },
+  {
+    "id": "cr-oh-sen-brown-1",
+    "verdict": "partly-verified",
+    "source_type": "campaign",
+    "source_url": "https://sherrodbrown.substack.com/p/jon-husted-is-blaming-you-for-ohios",
+    "source_title": "Jon Husted is blaming you for Ohio’s data centers",
+    "source_date": "2026-08-10",
+    "exact_quote": "cut out-of-control sweetheart tax deals",
+    "corrections": [
+      {
+        "field": "date",
+        "correct": "These campaign attacks predate September: Brown's August 10 post describes television ads already running, and the cited E&E article was published July 14.",
+        "evidence": "The opened campaign post discusses earlier ads; https://www.eenews.net/articles/data-centers-heat-up-ohio-senate-race/ is dated July 14, 2026."
+      },
+      {
+        "field": "quotation",
+        "correct": "Brown's post says residents watched their utility bills skyrocket; the supplied electricity-bills-explode wording was not confirmed verbatim.",
+        "evidence": "The campaign post's opening comparison contains the tax-deal, expedited-approval and utility-bill accusations."
+      }
+    ],
+    "not_confirmed": [
+      "The exact complete wording of the original television advertisements."
+    ],
+    "notes": "The campaign publication verifies Brown made these accusations, without establishing that the underlying accusations are true."
+  },
+  {
+    "id": "cr-oh-sen-brown-2",
+    "verdict": "partly-verified",
+    "source_type": "campaign",
+    "source_url": "https://sherrodbrown.substack.com/p/jon-husted-is-blaming-you-for-ohios",
+    "source_title": "Jon Husted is blaming you for Ohio’s data centers",
+    "source_date": "2026-08-10",
+    "exact_quote": "Communities should have a say",
+    "corrections": [],
+    "not_confirmed": [
+      "An explicit call to end Ohio's data-center tax breaks in an opened campaign original."
+    ],
+    "notes": "The campaign post confirms local choice, while the opened August 10 BG Independent report supports ending tax breaks as a news fallback."
+  },
+  {
+    "id": "cr-oh-sen-brown-3",
+    "verdict": "partly-verified",
+    "source_type": "campaign",
+    "source_url": "https://sherrodbrown.substack.com/p/jon-husted-is-blaming-you-for-ohios",
+    "source_title": "Jon Husted is blaming you for Ohio’s data centers",
+    "source_date": "2026-08-10",
+    "exact_quote": "Data centers should pay the full cost of the electricity they use.",
+    "corrections": [
+      {
+        "field": "date",
+        "correct": "The position was documented by August 10, and an August 10 news report already described the campaign ad carrying this promise.",
+        "evidence": "https://bgindependentmedia.org/ohio-u-s-senate-candidates-offer-contrasting-visions-for-data-centers/ links the earlier ad and describes its electricity-cost promise."
+      }
+    ],
+    "not_confirmed": [
+      "The original advertisement's complete recording and precise release date.",
+      "A distinct September advertisement matching the claim."
+    ],
+    "notes": "The primary campaign post confirms the promise, but the advertisement link in the contemporary report would not open."
+  },
+  {
+    "id": "cr-oh-sen-husted-1",
+    "verdict": "contradicted",
+    "source_type": "official",
+    "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119s5028is/html/BILLS-119s5028is.htm",
+    "source_title": "S.5028 — Ratepayer Protection Act — Introduced in Senate",
+    "source_date": "2026-07-16",
+    "exact_quote": "Mr. Husted introduced the following bill",
+    "corrections": [
+      {
+        "field": "date",
+        "correct": "Introduced July 16, 2026; Husted's announcement was published July 20.",
+        "evidence": "The official bill text and https://www.congress.gov/bill/119th-congress/senate-bill/5028/all-actions both give July 16."
+      },
+      {
+        "field": "scope",
+        "correct": "The introduced bill defines covered large-load customers as nonresidential IT-related facilities requiring at least 100 megawatts at a single site or campus.",
+        "evidence": "Section 2 of S.5028 specifies both the IT-infrastructure purpose and the 100-megawatt threshold."
+      }
+    ],
+    "not_confirmed": [],
+    "notes": "Husted's opened July 20 release confirms Evans and Castor led the House companion, while the current Congress.gov record shows S.5028 remains introduced and referred to Energy and Natural Resources."
+  },
+  {
+    "id": "cr-oh-sen-husted-2",
+    "verdict": "verified",
+    "source_type": "official",
+    "source_url": "https://www.husted.senate.gov/media/press-releases/democrats-block-husteds-bill-forcing-data-centers-to-pay-their-own-way/",
+    "source_title": "Democrats block Husted’s bill forcing data centers to pay their own way",
+    "source_date": "2026-09-30",
+    "exact_quote": "A Senate Democrat objected, blocking the bill from Senate passage.",
+    "corrections": [],
+    "not_confirmed": [],
+    "notes": "House roll call 312 confirms 417–3 on September 16, Senate roll call 254 confirms Husted's yea in the failed 57–43 cloture-on-the-motion-to-proceed vote, and the current H.R.9340 actions page shows the motion withdrawn September 30 with no subsequent action."
+  },
+  {
+    "id": "cr-oh-sen-husted-3",
+    "verdict": "partly-verified",
+    "source_type": "news",
+    "source_url": "https://www.spokanepublicradio.org/regional-news/2026-09-20/trump-likes-data-centers-congress-seems-stuck-the-midterms-could-deliver-a-verdict",
+    "source_title": "Trump likes data centers. Congress seems stuck. The midterms could deliver a verdict.",
+    "source_date": "2026-09-20",
+    "exact_quote": "Whether you want a data center should be a local decision.",
+    "corrections": [
+      {
+        "field": "source and date",
+        "correct": "The exact ratepayer-burden quotation is documented in this September 20 report, rather than the cited August 10 article.",
+        "evidence": "The opened report prints both the local-decision sentence and the subsequent ratepayer-protection sentence together."
+      }
+    ],
+    "not_confirmed": [
+      "That the exact quotation was spoken on August 10.",
+      "An original recording or campaign publication of this interview."
+    ],
+    "notes": "News fallback confirms the wording and position, and Husted's opened September 17 official remarks independently endorse community choice and ratepayer protection."
+  },
+  {
+    "id": "cr-oh-sen-husted-4",
+    "verdict": "partly-verified",
+    "source_type": "news",
+    "source_url": "https://www.statenews.org/government-politics/2026-08-17/ohios-u-s-senate-candidates-recalibrate-their-stances-on-data-centers",
+    "source_title": "Ohio’s US Senate candidates recalibrate their stances on data centers",
+    "source_date": "2026-08-17",
+    "exact_quote": "should no longer be awarded",
+    "corrections": [
+      {
+        "field": "date",
+        "correct": "August 17 is the report's publication date; it places the interview in late July.",
+        "evidence": "The article describes Husted's changed position and explicitly identifies an interview in late July."
+      }
+    ],
+    "not_confirmed": [
+      "A primary campaign or official publication explicitly announcing the tax-break reversal.",
+      "The precise late-July interview date."
+    ],
+    "notes": "The original Statehouse News Bureau report and its WYSU republication opened and support the substantive claim as news fallback."
+  },
+  {
+    "id": "cr-oh-sen-husted-5",
+    "verdict": "contradicted",
+    "source_type": "official",
+    "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119s2714is/html/BILLS-119s2714is.htm",
+    "source_title": "S.2714 — CHAT Act — Introduced in Senate",
+    "source_date": "2025-09-04",
+    "exact_quote": "September 4, 2025",
+    "corrections": [
+      {
+        "field": "date",
+        "correct": "S.2714 was introduced September 4, 2025; September 8 was the press-release date.",
+        "evidence": "The bill text and https://www.congress.gov/bill/119th-congress/senate-bill/2714/all-actions agree on September 4."
+      }
+    ],
+    "not_confirmed": [],
+    "notes": "The text confirms age verification, parental protections, sexually explicit-chatbot restrictions and hourly AI notices, and the current official record shows the bill remains referred to Commerce, Science, and Transportation."
+  },
+  {
+    "id": "cr-oh-sen-husted-6",
+    "verdict": "contradicted",
+    "source_type": "official",
+    "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119s5154is/xhtml/BILLS-119s5154is.html",
+    "source_title": "S.5154 — Children Harmed by AI Technology Act 2.0",
+    "source_date": "2026-07-28",
+    "exact_quote": "July 28, 2026",
+    "corrections": [
+      {
+        "field": "date",
+        "correct": "S.5154 was introduced July 28, 2026; Husted's announcement was July 29.",
+        "evidence": "The official bill text and https://www.congress.gov/bill/119th-congress/senate-bill/5154/all-actions give July 28."
+      },
+      {
+        "field": "age requirement",
+        "correct": "The follow-up text requires age assurance including age and date of birth, rather than repeating the original bill's commercially verifiable age-verification standard.",
+        "evidence": "S.5154 section 4(a)(2), compared with S.2714 section 3(b)."
+      }
+    ],
+    "not_confirmed": [],
+    "notes": "The text confirms Husted and Kim, the three tiers and listed safeguards, and the current official record shows the bill remains introduced and referred to Commerce, Science, and Transportation."
+  },
+  {
+    "id": "cr-oh-sen-husted-7",
+    "verdict": "verified",
+    "source_type": "official",
+    "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00363.htm",
+    "source_title": "U.S. Senate Roll Call Vote 363 — Blackburn Amendment No. 2814",
+    "source_date": "2025-07-01",
+    "exact_quote": "Husted (R-OH), Yea",
+    "corrections": [],
+    "not_confirmed": [],
+    "notes": "The roll call confirms 99 yeas, Tillis as the sole nay and agreement to the amendment, while the opened Commerce Committee release confirms removal of the ten-year state-AI-regulation moratorium."
+  },
+  {
+    "id": "cr-oh-sen-husted-8",
+    "verdict": "contradicted",
+    "source_type": "news",
+    "source_url": "https://www.axios.com/2025/05/07/jon-husted-ai-congress-senate",
+    "source_title": "Freshman wishlist: Husted wants Congress to embrace AI",
+    "source_date": "2025-05-06",
+    "exact_quote": "Husted sees innovation as a driving force of economic prosperity, creating jobs",
+    "corrections": [
+      {
+        "field": "date",
+        "correct": "The opened article displays May 6, 2025, despite May 7 appearing in its URL.",
+        "evidence": "The article's visible publication heading reads May 6, 2025."
+      }
+    ],
+    "not_confirmed": [
+      "The interview's actual recording date."
+    ],
+    "notes": "Axios's original exclusive interview supports the substantive position, but no separate official transcript or recording was located."
+  }
+]
