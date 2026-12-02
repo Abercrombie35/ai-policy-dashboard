@@ -1,7 +1,10 @@
 # Serving the dashboard at hrishikayshap.com/aipolicy
 
-The dashboard is built with relative asset paths (`base: './'` in `vite.config.js`) and its pages are hash routes
-(`#/legislation`, `#/state/MI/...`), so the same build works at any address. Only the address changes; the design
+The dashboard's pages are hash routes (`#/legislation`, `#/state/MI/...`). Local builds use relative asset paths
+(`base: './'` in `vite.config.js`); the Vercel build uses `--base=/aipolicy/` (the `buildCommand` in `vercel.json`),
+because hrishikayshap.com is a Next.js site, and Next.js drops the trailing slash from `/aipolicy/`, which would
+break relative paths. With `/aipolicy/` paths the same Vercel build works at the project's own address and behind
+hrishikayshap.com/aipolicy. Only the address changes; the design
 and the site stay exactly the same. The dashboard's own Vercel project (`ai-policy-dashboard`) also answers at
 `/aipolicy/` (see `vercel.json`: `/aipolicy` redirects to `/aipolicy/`, and `/aipolicy/...` serves the site).
 
@@ -9,8 +12,10 @@ Which step you need depends on what `hrishikayshap.com` shows today.
 
 ## A. hrishikayshap.com already shows another site (another Vercel project)
 
-Add these rules to **that** project's `vercel.json` (keep its other settings; put them before any catch-all
-rewrite such as `"/(.*)" -> "/index.html"`), then redeploy that project:
+Done for hrishikayshap.com: the website repository (Abercrombie35/v0-hrishikayshap-website, a Next.js app) has
+these rules in `next.config.mjs` (`async rewrites()`). For another site, add these rules to **that** project's
+`vercel.json` (keep its other settings; put them before any catch-all rewrite such as `"/(.*)" -> "/index.html"`),
+then redeploy that project:
 
 ```json
 {
