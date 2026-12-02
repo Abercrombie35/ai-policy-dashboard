@@ -1,4 +1,4 @@
-You are fact-checking claims for a research dashboard on AI policy. Today is November 29, 2026. Use web browsing and open every page you rely on.
+You are fact-checking claims for a research dashboard on AI policy. Today is December 2, 2026. Use web browsing and open every page you rely on.
 
 For EACH claim below:
 1. Find the PRIMARY source: the official legislature or government page (bill text, bill status, roll call, press release), the politician's or campaign's own page or post, an official transcript or video, or the official election results page, or for polls the pollster's own release or topline. Use a news report only when no primary source exists, and say so.
