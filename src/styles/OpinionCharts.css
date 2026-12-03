@@ -76,7 +76,26 @@
 .bar-row.is-accent .bar-label,
 .bar-row.is-accent .bar-value { font-weight: 650; }
 .bar-rank { color: var(--viz-ink-2); font-variant-numeric: tabular-nums; }
-.bar-gap { padding-left: 40%; color: var(--viz-ink-2); font-size: 0.8rem; line-height: 1; }
+/* Ranked issue chart: the rank in its own column on the left; a break ("broken
+   table") between the top issues and AI's row when ranks are skipped. */
+.ranked-bars .bar-row.ranked,
+.ranked-bars .bar-break,
+.ranked-bars .rank-head { grid-template-columns: 2.6em minmax(110px, 36%) 1fr; }
+.ranked-bars .rank-head { display: grid; column-gap: 10px; margin-bottom: -2px; font-size: 0.68rem; letter-spacing: 0.04em; text-transform: uppercase; color: var(--viz-ink-2); }
+.ranked-bars .rank-head span { text-align: right; }
+.ranked-bars .bar-rank { text-align: right; font-size: 0.84rem; font-weight: 650; color: var(--viz-ink-2); }
+.ranked-bars .bar-row.is-accent .bar-rank { color: var(--viz-ink); }
+.ranked-bars .bar-row .bar-tip { left: calc(2.6em + 40%); }
+.bar-break {
+  display: grid;
+  column-gap: 10px;
+  align-items: center;
+  min-height: 22px;
+  border-top: 1px dashed var(--viz-rule);
+  border-bottom: 1px dashed var(--viz-rule);
+}
+.bar-break .bar-rank { line-height: 1; }
+.bar-break-text { grid-column: 2 / 4; font-size: 0.74rem; font-style: italic; color: var(--viz-ink-2); }
 .bar-row.no-bar .bar-none { font-size: 0.8rem; color: var(--viz-ink-2); border-left: 1px solid #c9cfcb; padding: 3px 0 3px 8px; }
 
 /* Readout on hover and keyboard focus; the same values are printed and in the table. */
@@ -125,11 +144,15 @@
 
 @media (max-width: 600px) {
   .bar-row { grid-template-columns: minmax(96px, 42%) 1fr; }
+  .ranked-bars .bar-row.ranked,
+  .ranked-bars .bar-break,
+  .ranked-bars .rank-head { grid-template-columns: 2.2em minmax(88px, 40%) 1fr; }
   .chart-grid { grid-template-columns: 1fr; }
 }
 
 /* Race-by-race summary (Policy analysis page). */
 .summary-table td { font-size: 0.86rem; }
+.summary-table .summary-line + .summary-line { margin-top: 0.4em; }
 .summary-subhead { margin: 20px 0 8px; font-size: 0.95rem; }
 .summary-meters .bars { gap: 10px; }
 .meter-item .meter-source { margin: 2px 0 0 calc(38% + 10px); font-size: 0.72rem; color: var(--viz-ink-2); }

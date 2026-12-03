@@ -1,6 +1,6 @@
 # Methods appendix
 
-Generated from the dashboard's data on 2026-12-02 (site version 2026-12-02.5, codebook 1.1) by `npm run appendix`. The Methodology page on the site is the readable version of the same definitions; this appendix adds the current counts, the reliability results (when available) and the limitations.
+Generated from the dashboard's data on 2026-12-03 (site version 2026-12-03.3, codebook 1.1) by `npm run appendix`. The Methodology page on the site is the readable version of the same definitions; this appendix adds the current counts, the reliability results (when available) and the limitations.
 
 ## 1. Scope and sample
 
@@ -96,19 +96,20 @@ Primary-source checks: the build environment cannot open most source sites, so t
 | Check result | Claims |
 |---|---|
 | confirmed | 254 |
-| corrected | 87 |
-| not-confirmed | 36 |
-| not-checked | 36 |
-| partly-confirmed | 26 |
+| corrected | 91 |
+| not-confirmed | 35 |
+| not-checked | 35 |
+| partly-confirmed | 25 |
 | not-checkable | 14 |
 | contradicted | 3 |
 
 | Method of the latest check | Claims |
 |---|---|
-| primary source (relayed) | 239 |
-| web search, other reports | 217 |
+| primary source (relayed) | 237 |
+| web search, other reports | 212 |
+| primary source (AI research assistant) | 8 |
 
-Of 442 checkable claims, 341 (77%) are confirmed or corrected, and 104 (24%) are at High confidence (wording and date checked against the primary source).
+Of 443 checkable claims, 345 (78%) are confirmed or corrected, and 112 (25%) are at High confidence (wording and date checked against the primary source).
 
 ## 5. Election results and certification
 
@@ -155,7 +156,7 @@ Words are records coded as general rhetoric, a stated principle or a concrete pr
 
 ## 7. Voter priorities, public opinion and trackers
 
-44 published polls on voters' issue priorities or AI (shown as context, not predictions); 8 Gallup and Pew findings by party; legislation found through IAPP US State AI Governance Legislation Tracker, NCSL Artificial Intelligence Legislation Database, MultiState AI legislation tracker and confirmed on official records where possible.
+45 published polls on voters' issue priorities or AI (shown as context, not predictions); 8 Gallup and Pew findings by party; legislation found through IAPP US State AI Governance Legislation Tracker, NCSL Artificial Intelligence Legislation Database, MultiState AI legislation tracker and confirmed on official records where possible.
 
 ## 8. Archived sources
 
@@ -192,8 +193,9 @@ Inter-coder reliability, 2026-11-29: 2 coders, 37 items coded by both. Round 2: 
 ## 10. Limitations
 
 - Sample size: 19 races and 60 candidates; findings describe these races, not all 2026 contests.
-- Search-based checks: 217 claims were last checked by comparing other published reports on the web, not the primary source; these are at most Medium confidence.
+- Search-based checks: 212 claims were last checked by comparing other published reports on the web, not the primary source; these are at most Medium confidence.
 - Relayed primary-source checks: primary sources were opened by the project owner through ChatGPT, not directly by the build environment; each relay and decision is kept in documents/chatgpt-verification so it can be audited.
+- Assistant primary-source checks: 8 claims were last checked by the AI research assistant against the official or pollster's own release, opened directly; each check names that release in src/data/verification.json.
 - Coding: no person has reviewed the codes. By the project owner's decision the AI draft was checked by an independent, blind AI recode with AI adjudication of disagreements (documents/coding-review/adjudication-log.csv); agreement between two AI coders can overstate accuracy because their errors may be correlated.
 - Election results: 8 of 15 results still show unofficial figures until certified figures are entered.
 - Sparse coverage: candidates who said little about AI have few records; that sparseness is recorded rather than filled in, and is itself a finding about salience.

@@ -75,10 +75,13 @@ Built:
   Omnibus; election dates and context, sourced. Boxes abroad are tinted by
   bloc (pink left, amber centre, teal right, brown far right), not by the U.S.
   party colours.
-- Voter priorities (src/data/voter-priorities.json): on each race page, a bar
-  chart of the issues that mattered most to voters in that state or country,
-  with AI or data centers highlighted when they were an option, plus polls that
-  asked about AI directly; a cross-race summary on the Policy analysis page.
+- Voter priorities (src/data/voter-priorities.json): on each race page, the
+  issues that mattered most to voters in that state or country, ranked: the top
+  five with their ranks, then a break, then AI's own rank however low (for this
+  chart, AI includes data centers, and the higher-ranked AI or data center item
+  stands for AI, shown as "AI (<the poll's wording>)"), plus polls that asked
+  about AI directly; a cross-race summary on the Policy analysis page. Ranks
+  come from src/lib/voterRanks.js.
 - Public opinion by party (src/data/public-opinion.json): Gallup and Pew
   findings on AI, by party, charted on the Party comparison page.
 - Claim checks (src/data/verification.json): one result per claim (confirmed,
@@ -235,8 +238,13 @@ All data lives in src/data/:
 - legislation.json: state and federal AI bills, plus French and EU laws
   ("country": "FR" or "EU" instead of "state").
 - voter-priorities.json: published polls on voters' top issues per race
-  ("kind": "issue-priorities", with "aiOffered" true, false or null when only
-  the top issues were published) and polls that asked about AI ("ai-question").
+  ("kind": "issue-priorities") and polls that asked about AI ("ai-question").
+  An issue poll can carry "fullList" (true when "issues" holds every item the
+  pollster published, so AI's absence or low rank can be stated), "openEnded",
+  "optionsCount", "aiOffered" (true, false, or null when not known) and a
+  "chartNote" shown under the chart. Every AI or data center item is marked
+  "ai": true. Answers that are not issues (something else, other, don't know)
+  are left out and named in the record's history.
 - public-opinion.json: Gallup and Pew findings by party, with each
   organisation's terms of use.
 - trackers.json: the IAPP, NCSL and MultiState trackers: their terms of use

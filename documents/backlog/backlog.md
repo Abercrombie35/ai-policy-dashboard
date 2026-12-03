@@ -119,6 +119,8 @@ Acceptance criteria:
 
 Note: Delivered Nov. 26: charts on every race page, the state and France pop-ups, and a race-by-race summary on the Policy analysis page; palette checked with the data-viz validator.
 
+Note: Dec. 3, 2026 update, at the project owner's request: each chart now lists the top five issues with their ranks, then a break, then AI's own rank however low (for this chart, AI includes data centers; the higher-ranked AI or data center item stands for AI, shown as "AI (<the poll's wording>)"). Full published issue lists were entered from the pollsters' or sponsors' own releases for Michigan, Texas, Iowa (both polls), Kansas, Connecticut, California, France and Spain, and Italy's published top 10. AI or data centers ranked 20th of 23 in Michigan, 26th of 30 (tied) in Texas, 4th of 4 in Iowa (Fox News) and 5th of 37 (tied) on Texas's state-problems question; they were not an option in Connecticut, California, Iowa (Emerson), Kansas or France, and no Spanish answer was about them. Florida and Italy published only their top issues.
+
 #### AIPD-211: Hand-off list and ChatGPT prompt for claims Claude cannot verify
 *Must-Must · 3 points · Done (Nov. 26) · Proposal: §5, §10 item 4*
 

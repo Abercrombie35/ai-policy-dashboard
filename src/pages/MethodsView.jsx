@@ -433,7 +433,14 @@ function MethodsView() {
             <strong>How much AI mattered to voters</strong> (each race page, the state and country pop-ups, and the Policy
             analysis page): the most recent published poll in the race's state or country on which issues mattered most,
             with AI or data centers highlighted when they were an option, plus any poll that asked about AI directly. Where
-            no published poll asked, the page says so; nothing is estimated. State polls stand in for the CT-4 House race
+            no published poll asked, the page says so; nothing is estimated. The chart lists the top five issues with their
+            ranks, then, after a break, AI's own rank however low (for example "15 · AI (Data centers)"). For this chart
+            only, AI includes data centers: every item about artificial intelligence or data centers counts, and the one
+            that ranked highest stands for AI, with the poll's own wording in brackets. Ranks follow the shares, and items
+            with equal shares share a rank (shown as "4="; among them the AI item is listed first). Answers that are not
+            issues, such as "other" or "don't know", are left out. AI's rank, or its absence from the options, is stated only when
+            the full list of issues was found; when only the top issues could be found, the chart says that AI's rank is
+            not known. State polls stand in for the CT-4 House race
             because no district poll was found.
           </li>
           <li>
