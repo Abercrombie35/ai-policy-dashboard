@@ -1,5 +1,1136 @@
 {
   "note": "Photos of people in the dataset (AIPD-609). Only public-domain or openly licensed images (for example official congressional portraits or Wikimedia Commons files under CC0, CC BY or CC BY-SA), stored with the site in public/people/, each with its source, licence and credit. Filled by tools/fetch_photos.py, which needs commons.wikimedia.org, upload.wikimedia.org and www.wikidata.org; people without a licensed photo show their initials.",
-  "allowedLicences": ["Public domain", "CC0", "CC BY", "CC BY-SA"],
-  "photos": {}
+  "allowedLicences": [
+    "Public domain",
+    "CC0",
+    "CC BY",
+    "CC BY-SA"
+  ],
+  "photos": {
+    "mary-peltola": {
+      "file": "people/mary-peltola.jpeg",
+      "source": "https://commons.wikimedia.org/wiki/File:Mary_Peltola_Congressional_Member_Portrait_(2).jpeg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Leah Herman, House Creative Services",
+      "wikidata": "Q13562231",
+      "retrievedOn": "2026-12-02"
+    },
+    "dan-sullivan": {
+      "file": "people/dan-sullivan.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Senator_Dan_Sullivan_official.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "United States Senate",
+      "wikidata": "Q5218668",
+      "retrievedOn": "2026-12-02"
+    },
+    "xavier-becerra": {
+      "file": "people/xavier-becerra.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:HHS_Xavier_Becerra.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "United States Department of Health and Human Services",
+      "wikidata": "Q1855840",
+      "retrievedOn": "2026-12-02"
+    },
+    "steve-hilton": {
+      "file": "people/steve-hilton.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Steve_Hilton_(54233445987_crop).jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "credit": "Gage Skidmore",
+      "wikidata": "Q3498953",
+      "retrievedOn": "2026-12-02"
+    },
+    "ned-lamont": {
+      "file": "people/ned-lamont.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Governor_Ned_Lamont_of_Connecticut,_official_portrait.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "The Office of Governor Ned Lamont",
+      "wikidata": "Q1973878",
+      "retrievedOn": "2026-12-02"
+    },
+    "ryan-fazio": {
+      "file": "people/ryan-fazio.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ryan_Fazio,_2026_(3x4_headshot).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "James Naleski",
+      "wikidata": "Q108130263",
+      "retrievedOn": "2026-12-02"
+    },
+    "jim-himes": {
+      "file": "people/jim-himes.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Jim_Himes.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "U.S. Congress",
+      "wikidata": "Q1689111",
+      "retrievedOn": "2026-12-02"
+    },
+    "alberto-nunez-feijoo": {
+      "file": "people/alberto-nunez-feijoo.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o_2025a_(cropped).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "credit": "Partido Popular PP",
+      "wikidata": "Q2457783",
+      "retrievedOn": "2026-12-02"
+    },
+    "ada-colau": {
+      "file": "people/ada-colau.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ada-Colau-Encuentro-2024.jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "credit": "Robo71",
+      "wikidata": "Q4779594",
+      "retrievedOn": "2026-12-02"
+    },
+    "petteri-orpo": {
+      "file": "people/petteri-orpo.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Petteri-Orpo-01_(cropped).jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "credit": "Lauri Heikkinen, valtioneuvoston kanslia",
+      "wikidata": "Q6029546",
+      "retrievedOn": "2026-12-02"
+    },
+    "antti-lindtman": {
+      "file": "people/antti-lindtman.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Antti_Lindtman,_Leader_of_the_Social_Democratic_Party_of_Finland_-_2023.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "credit": "Christophe Licoppe / European Union, 2023 / EC - Audiovisual Service",
+      "wikidata": "Q11852155",
+      "retrievedOn": "2026-12-02"
+    },
+    "riikka-purra": {
+      "file": "people/riikka-purra.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Riikka_Purra_20220702_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "Santeri Viinamäki",
+      "wikidata": "Q29892910",
+      "retrievedOn": "2026-12-02"
+    },
+    "antti-kaikkonen": {
+      "file": "people/antti-kaikkonen.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Kaikkonen_2015_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "Abc10",
+      "wikidata": "Q11852109",
+      "retrievedOn": "2026-12-02"
+    },
+    "sofia-virta": {
+      "file": "people/sofia-virta.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Kansanedustaja_Sofia_Virta_2023_(cropped_3).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "WikiAuthorities",
+      "wikidata": "Q29893152",
+      "retrievedOn": "2026-12-02"
+    },
+    "minja-koskela": {
+      "file": "people/minja-koskela.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Minja_Koskela_Kest%C3%A4v%C3%A4n_kehityksen_tila_ja_tulevaisuus_2022_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "credit": "FinnishGovernment (Valtioneuvoston kanslia)",
+      "wikidata": "Q63348610",
+      "retrievedOn": "2026-12-02"
+    },
+    "anders-adlercreutz": {
+      "file": "people/anders-adlercreutz.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Anders_Adlercreutz_2020.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "credit": "FinnishGovernment",
+      "wikidata": "Q20251257",
+      "retrievedOn": "2026-12-02"
+    },
+    "byron-donalds": {
+      "file": "people/byron-donalds.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Rep._Byron_Donalds_official_photo,_117th_Congress.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "United States Congress",
+      "wikidata": "Q59726216",
+      "retrievedOn": "2026-12-02"
+    },
+    "david-jolly": {
+      "file": "people/david-jolly.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:David_Jolly.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "U.S. House of Representatives",
+      "wikidata": "Q15963996",
+      "retrievedOn": "2026-12-02"
+    },
+    "ashley-moody": {
+      "file": "people/ashley-moody.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Senator_Ashley_Moody_from_Florida.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Senator Scott's Press Office",
+      "wikidata": "Q58333626",
+      "retrievedOn": "2026-12-02"
+    },
+    "angie-nixon": {
+      "file": "people/angie-nixon.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Angie_Nixon_official_portrait.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Florida House of Representatives",
+      "wikidata": "Q98690818",
+      "retrievedOn": "2026-12-02"
+    },
+    "marine-le-pen": {
+      "file": "people/marine-le-pen.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D0%B8%D0%BD_%D0%9B%D0%B5_%D0%9F%D0%B5%D0%BD_(28-01-2022).jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "VOX España",
+      "wikidata": "Q12927",
+      "retrievedOn": "2026-12-02"
+    },
+    "jordan-bardella": {
+      "file": "people/jordan-bardella.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Jordan_Bardella_-_Strasbourg_European_Parliament_September_2022_(Cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "Raphael ATTAL @BootEXE",
+      "wikidata": "Q40655898",
+      "retrievedOn": "2026-12-02"
+    },
+    "gabriel-attal": {
+      "file": "people/gabriel-attal.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Gabriel_Attal_2025_(close_crop).jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "credit": "Ismail Aissoub",
+      "wikidata": "Q30339350",
+      "retrievedOn": "2026-12-02"
+    },
+    "bruno-retailleau": {
+      "file": "people/bruno-retailleau.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bruno_Retailleau_-_Ministre_de_l%27Int%C3%A9rieur_fran%C3%A7ais_(cropped).jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "credit": "Anthonymontardyfr",
+      "wikidata": "Q2926942",
+      "retrievedOn": "2026-12-02"
+    },
+    "jean-luc-melenchon": {
+      "file": "people/jean-luc-melenchon.png",
+      "source": "https://commons.wikimedia.org/wiki/File:M%C3%A9lenchon_2027_-_55262255527_(cropped_3-4).png",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "credit": "jlm2017.fr",
+      "wikidata": "Q5829",
+      "retrievedOn": "2026-12-02"
+    },
+    "marine-tondelier": {
+      "file": "people/marine-tondelier.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Huma2023MarineTondelier.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "credit": "Selbymay",
+      "wikidata": "Q29917987",
+      "retrievedOn": "2026-12-02"
+    },
+    "francois-ruffin": {
+      "file": "people/francois-ruffin.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Ruffin_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "Thinkerview",
+      "wikidata": "Q3085763",
+      "retrievedOn": "2026-12-02"
+    },
+    "giorgia-meloni": {
+      "file": "people/giorgia-meloni.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Giorgia_Meloni_Official_2024_(cropped).jpg",
+      "license": "CC BY 3.0 it",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/it/deed.en",
+      "credit": "Governo Italiano",
+      "wikidata": "Q451791",
+      "retrievedOn": "2026-12-02"
+    },
+    "elly-schlein": {
+      "file": "people/elly-schlein.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Elly_Schlein_2023_(cropped).jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "credit": "European Commission (Jennifer Jacquemart)",
+      "wikidata": "Q16975892",
+      "retrievedOn": "2026-12-02"
+    },
+    "antonio-tajani": {
+      "file": "people/antonio-tajani.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Antonio_Tajani_2025.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "credit": "European People's Party",
+      "wikidata": "Q440710",
+      "retrievedOn": "2026-12-02"
+    },
+    "adam-hamilton": {
+      "file": "people/adam-hamilton.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Adam_Hamilton_at_podium_(cropped_2).jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Western Pennsylvania Conference - United Methodist Church",
+      "wikidata": "Q4679181",
+      "retrievedOn": "2026-12-02"
+    },
+    "roger-marshall": {
+      "file": "people/roger-marshall.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Roger_Marshall_117th_Congress_portrait.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "U.S. Senate Photographic Studio",
+      "wikidata": "Q27923290",
+      "retrievedOn": "2026-12-02"
+    },
+    "troy-jackson": {
+      "file": "people/troy-jackson.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Senate_President_Troy_Jackson_(cropped).png",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "credit": "ArenLeBrun",
+      "wikidata": "Q7846807",
+      "retrievedOn": "2026-12-02"
+    },
+    "susan-collins": {
+      "file": "people/susan-collins.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sen_Susan_Collins_official.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "United States Senate",
+      "wikidata": "Q22279",
+      "retrievedOn": "2026-12-02"
+    },
+    "jocelyn-benson": {
+      "file": "people/jocelyn-benson.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Jocelyn_Benson_1.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "Parent55",
+      "wikidata": "Q13562375",
+      "retrievedOn": "2026-12-02"
+    },
+    "abdul-el-sayed": {
+      "file": "people/abdul-el-sayed.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Abdul_El-Sayed_meet-and-greet_by_Conlan_Houston_5_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "Conlan Houston",
+      "wikidata": "Q25752879",
+      "retrievedOn": "2026-12-02"
+    },
+    "sherrod-brown": {
+      "file": "people/sherrod-brown.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sherrod_Brown_official_photo_2009.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Office of Senator Sherrod Brown",
+      "wikidata": "Q381880",
+      "retrievedOn": "2026-12-02"
+    },
+    "jon-husted": {
+      "file": "people/jon-husted.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sen._Jon_Husted_official_portrait,_119th_Congress.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "United States Senate",
+      "wikidata": "Q6270269",
+      "retrievedOn": "2026-12-02"
+    },
+    "donald-tusk": {
+      "file": "people/donald-tusk.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Donald_Tusk_EPP_Summit_2023.png",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "credit": "https://www.flickr.com/people/45198836@N04",
+      "wikidata": "Q946",
+      "retrievedOn": "2026-12-02"
+    },
+    "jaroslaw-kaczynski": {
+      "file": "people/jaroslaw-kaczynski.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Jaros%C5%82aw_Kaczy%C5%84ski,_15_March_2022_(cropped).jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "President Of Ukraine from Україна",
+      "wikidata": "Q55917",
+      "retrievedOn": "2026-12-02"
+    },
+    "slawomir-mentzen": {
+      "file": "people/slawomir-mentzen.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:S%C5%82awomir_Mentzen_Sejm_2022.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "Adrian Grycuk",
+      "wikidata": "Q64686653",
+      "retrievedOn": "2026-12-02"
+    },
+    "wlodzimierz-czarzasty": {
+      "file": "people/wlodzimierz-czarzasty.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Czarzasty_2024_(cropped1).jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Klub Lewicy",
+      "wikidata": "Q9382607",
+      "retrievedOn": "2026-12-02"
+    },
+    "wladyslaw-kosiniak-kamysz": {
+      "file": "people/wladyslaw-kosiniak-kamysz.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:W%C5%82adys%C5%82aw_Kosiniak-Kamysz_2025_(cropped).jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "U.S. Secretary of Defense",
+      "wikidata": "Q1374797",
+      "retrievedOn": "2026-12-02"
+    },
+    "adrian-zandberg": {
+      "file": "people/adrian-zandberg.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Adrian_Zandberg_Sejm_2020.jpg",
+      "license": "CC BY-SA 3.0 pl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
+      "credit": "Adrian Grycuk",
+      "wikidata": "Q21157896",
+      "retrievedOn": "2026-12-02"
+    },
+    "gina-hinojosa": {
+      "file": "people/gina-hinojosa.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Gina_Hinojosa_at_the_AFL-CIO_COPE_convention_in_2024.jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "credit": "RRC1701",
+      "wikidata": "Q28314533",
+      "retrievedOn": "2026-12-02"
+    },
+    "greg-abbott": {
+      "file": "people/greg-abbott.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Greg_Abbott_at_NASA_2024_(cropped).jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "NASA Johnson Space Center / NASA-JSC/ROBERT MARKOWITZ",
+      "wikidata": "Q5605224",
+      "retrievedOn": "2026-12-02"
+    },
+    "james-talarico": {
+      "file": "people/james-talarico.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:James_Talarico_Press_Conference.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "Antonioaesparza",
+      "wikidata": "Q100742942",
+      "retrievedOn": "2026-12-02"
+    },
+    "ken-paxton": {
+      "file": "people/ken-paxton.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:K_Paxton.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "Gage Skidmore",
+      "wikidata": "Q6388290",
+      "retrievedOn": "2026-12-02"
+    },
+    "bernie-sanders": {
+      "file": "people/bernie-sanders.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bernie_Sanders_2023.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "credit": "Palácio do Planalto from Brasilia, Brasil",
+      "wikidata": "Q359442",
+      "retrievedOn": "2026-12-02"
+    },
+    "alexandria-ocasio-cortez": {
+      "file": "people/alexandria-ocasio-cortez.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Alexandria_Ocasio-Cortez_Official_Portrait.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Franmarie Metzler; U.S. House Office of Photography",
+      "wikidata": "Q55223040",
+      "retrievedOn": "2026-12-02"
+    },
+    "ron-wyden": {
+      "file": "people/ron-wyden.jpeg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ron_Wyden_117th_Congress.jpeg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "U.S. Senate Photographic Studio",
+      "wikidata": "Q529344",
+      "retrievedOn": "2026-12-02"
+    },
+    "shelley-moore-capito": {
+      "file": "people/shelley-moore-capito.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Shelley_Moore_Capito_CPAC_2013-3.jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "credit": "Gage Skidmore",
+      "wikidata": "Q459618",
+      "retrievedOn": "2026-12-02"
+    },
+    "martin-heinrich": {
+      "file": "people/martin-heinrich.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Heinrich_Official_Headshot_2019.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "United States Senate",
+      "wikidata": "Q565374",
+      "retrievedOn": "2026-12-02"
+    },
+    "gabe-evans": {
+      "file": "people/gabe-evans.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Rep._Gabe_Evans_official_photo,_119th_Congress.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "House Creative Services",
+      "wikidata": "Q115458993",
+      "retrievedOn": "2026-12-02"
+    },
+    "kathy-castor": {
+      "file": "people/kathy-castor.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Kathy_Castor.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "United States Government",
+      "wikidata": "Q458492",
+      "retrievedOn": "2026-12-02"
+    },
+    "dylan-wegela": {
+      "file": "people/dylan-wegela.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Dylan_Wegela_(40915475985).jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "credit": "Gage Skidmore from Peoria, AZ, United States of America",
+      "wikidata": "Q116789031",
+      "retrievedOn": "2026-12-02"
+    },
+    "erin-byrnes": {
+      "file": "people/erin-byrnes.png",
+      "source": "https://commons.wikimedia.org/wiki/File:ErinByrnes.png",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "credit": "Coalition for a National Infrastructure Bank",
+      "wikidata": "Q116187044",
+      "retrievedOn": "2026-12-02"
+    },
+    "roland-gutierrez": {
+      "file": "people/roland-gutierrez.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Roland_Gutierrez.jpg",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "credit": "NOWCastSA",
+      "wikidata": "Q16729525",
+      "retrievedOn": "2026-12-02"
+    },
+    "joan-huffman": {
+      "file": "people/joan-huffman.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Joan_Huffman.jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "credit": "https://www.flickr.com/photos/euthman/",
+      "wikidata": "Q6205149",
+      "retrievedOn": "2026-12-02"
+    },
+    "trey-martinez-fischer": {
+      "file": "people/trey-martinez-fischer.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:TMF_Portrait_Camera.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "Hrebenar1",
+      "wikidata": "Q7839605",
+      "retrievedOn": "2026-12-02"
+    },
+    "judith-zaffirini": {
+      "file": "people/judith-zaffirini.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Judith_Zaffirini_2009_CROPPED.jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "credit": "Judith_Zaffirini_2009.jpg: charlie llewellin derivative work: Delaywaves (talk)",
+      "wikidata": "Q13562493",
+      "retrievedOn": "2026-12-02"
+    },
+    "ted-cruz": {
+      "file": "people/ted-cruz.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ted_Cruz_senatorial_portrait.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "U.S. Senate Photographic Studio",
+      "wikidata": "Q2036942",
+      "retrievedOn": "2026-12-02"
+    },
+    "amy-klobuchar": {
+      "file": "people/amy-klobuchar.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Amy_Klobuchar,_official_portrait,_113th_Congress.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "United States Senate",
+      "wikidata": "Q22237",
+      "retrievedOn": "2026-12-02"
+    },
+    "ed-markey": {
+      "file": "people/ed-markey.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Edward_Markey,_official_portrait,_114th_Congress.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "U.S. Senate Photographic Studio-Rebecca Hammel",
+      "wikidata": "Q1282411",
+      "retrievedOn": "2026-12-02"
+    },
+    "bill-huizenga": {
+      "file": "people/bill-huizenga.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bill_Huizenga,_Official_Portrait,_112th_Congress.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "US House of Representatives",
+      "wikidata": "Q862199",
+      "retrievedOn": "2026-12-02"
+    },
+    "brian-mast": {
+      "file": "people/brian-mast.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Brian_Mast_in_(2025)_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "credit": "U.S. Institute of Peace",
+      "wikidata": "Q27733854",
+      "retrievedOn": "2026-12-02"
+    },
+    "darrin-camilleri": {
+      "file": "people/darrin-camilleri.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Darrin_Camilleri_Portrait.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "Official Portrait of Michigan State Senator-elect Darrin Camilleri uploaded on his Twitter account",
+      "wikidata": "Q60650029",
+      "retrievedOn": "2026-12-02"
+    },
+    "kevin-hertel": {
+      "file": "people/kevin-hertel.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Veteran_Suicide_Prevention_Roundtable_Discusses_Commitment_to_Service_Members_(4)_(cropped).jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Staff Sgt. Drake Chandler",
+      "wikidata": "Q28408289",
+      "retrievedOn": "2026-12-02"
+    },
+    "stephanie-chang": {
+      "file": "people/stephanie-chang.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Stephanie_Chang,_February_2026.png",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "credit": "Ford School of Public Policy",
+      "wikidata": "Q18763591",
+      "retrievedOn": "2026-12-02"
+    },
+    "penelope-tsernoglou": {
+      "file": "people/penelope-tsernoglou.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Rep._Penelope_Tsernoglou.jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "credit": "QueenElizabethIsMyIcon",
+      "wikidata": "Q123691717",
+      "retrievedOn": "2026-12-02"
+    },
+    "james-maroney": {
+      "file": "people/james-maroney.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:James_Maroney_(cropped).jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "credit": "Mikeycdiamond",
+      "wikidata": "Q106705750",
+      "retrievedOn": "2026-12-02"
+    },
+    "martin-looney": {
+      "file": "people/martin-looney.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Martin_Looney_(13247063774).png",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "credit": "Dannel Malloy",
+      "wikidata": "Q6776026",
+      "retrievedOn": "2026-12-02"
+    },
+    "bob-duff": {
+      "file": "people/bob-duff.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Connecticut_State_Senator_Bob_Duff_Cropped.jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "credit": "TheGreenNate",
+      "wikidata": "Q16213499",
+      "retrievedOn": "2026-12-02"
+    },
+    "saud-anwar": {
+      "file": "people/saud-anwar.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Saud_Anwar_Head_Shot_2.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "Winllc012021",
+      "wikidata": "Q95691692",
+      "retrievedOn": "2026-12-02"
+    },
+    "josh-hawley": {
+      "file": "people/josh-hawley.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Hawley_at_Jackson_Egg_Farm.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "Natureofthought",
+      "wikidata": "Q23020745",
+      "retrievedOn": "2026-12-02"
+    },
+    "richard-blumenthal": {
+      "file": "people/richard-blumenthal.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Richard_Blumenthal_Official_Portrait.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "United States Senate",
+      "wikidata": "Q2023708",
+      "retrievedOn": "2026-12-02"
+    },
+    "scott-wiener": {
+      "file": "people/scott-wiener.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Scott_Wiener.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "credit": "Scott Wiener",
+      "wikidata": "Q7437504",
+      "retrievedOn": "2026-12-02"
+    },
+    "rebecca-bauer-kahan": {
+      "file": "people/rebecca-bauer-kahan.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Rebecca_Bauer-Kahan,_2025_(4).jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "California State Assembly",
+      "wikidata": "Q58885845",
+      "retrievedOn": "2026-12-02"
+    },
+    "jerry-mcnerney": {
+      "file": "people/jerry-mcnerney.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Jerry_McNerney_full-body_portrait,_2024.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "California State Senate",
+      "wikidata": "Q1344743",
+      "retrievedOn": "2026-12-02"
+    },
+    "sade-elhawary": {
+      "file": "people/sade-elhawary.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sade_Elhawary,_2024.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "California State Assembly",
+      "wikidata": "Q131000607",
+      "retrievedOn": "2026-12-02"
+    },
+    "isaac-bryan": {
+      "file": "people/isaac-bryan.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Isaac_Bryan,_2022.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "California State Assembly",
+      "wikidata": "Q105904515",
+      "retrievedOn": "2026-12-02"
+    },
+    "josh-becker": {
+      "file": "people/josh-becker.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Josh_Becker.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "California State Senate",
+      "wikidata": "Q104380129",
+      "retrievedOn": "2026-12-02"
+    },
+    "rick-chavez-zbur": {
+      "file": "people/rick-chavez-zbur.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Rick_Chavez_Zbur,_2022.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "California State Assembly",
+      "wikidata": "Q89128255",
+      "retrievedOn": "2026-12-02"
+    },
+    "emmanuel-macron": {
+      "file": "people/emmanuel-macron.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_2025_(cropped).jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Nebojša Tejić",
+      "wikidata": "Q3052772",
+      "retrievedOn": "2026-12-02"
+    },
+    "phil-king": {
+      "file": "people/phil-king.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Phil_King_Open_Congress_Austin_2023.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "credit": "Larry D. Moore",
+      "wikidata": "Q7182085",
+      "retrievedOn": "2026-12-02"
+    },
+    "tan-parker": {
+      "file": "people/tan-parker.png",
+      "source": "https://commons.wikimedia.org/wiki/File:TanParker4.png",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "credit": "Alice Linahan",
+      "wikidata": "Q7682098",
+      "retrievedOn": "2026-12-02"
+    },
+    "pete-flores": {
+      "file": "people/pete-flores.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Pete_Flores.jpg",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "credit": "The Trey Blocker Show",
+      "wikidata": "Q56678374",
+      "retrievedOn": "2026-12-02"
+    },
+    "jaime-greene": {
+      "file": "people/jaime-greene.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Jaime_Greene_(53105910146)_-_Michigan_State_Representative.jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "credit": "Gage Skidmore from Surprise, AZ, United States of America",
+      "wikidata": "Q124460435",
+      "retrievedOn": "2026-12-02"
+    },
+    "carrie-rheingans": {
+      "file": "people/carrie-rheingans.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Carrie_Rheingans.png",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "credit": "University of Michigan Gerald R. Ford School of Public Policy",
+      "wikidata": "Q123691839",
+      "retrievedOn": "2026-12-02"
+    },
+    "mallory-mcmorrow": {
+      "file": "people/mallory-mcmorrow.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Mallory_McMorrow_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "42-BRT",
+      "wikidata": "Q58494642",
+      "retrievedOn": "2026-12-02"
+    },
+    "jason-morgan": {
+      "file": "people/jason-morgan.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Jason_Morgan.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "A2polisci",
+      "wikidata": "Q115811672",
+      "retrievedOn": "2026-12-02"
+    },
+    "buffy-wicks": {
+      "file": "people/buffy-wicks.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Buffy_Wicks,_2024.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "California State Assembly",
+      "wikidata": "Q16216170",
+      "retrievedOn": "2026-12-02"
+    },
+    "maggy-krell": {
+      "file": "people/maggy-krell.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Maggy_Krell,_2024.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "California State Assembly",
+      "wikidata": "Q131106017",
+      "retrievedOn": "2026-12-02"
+    },
+    "jesse-arreguin": {
+      "file": "people/jesse-arreguin.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Jesse_Arregu%C3%ADn,_2024.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "California State Senate",
+      "wikidata": "Q28967495",
+      "retrievedOn": "2026-12-02"
+    },
+    "diane-papan": {
+      "file": "people/diane-papan.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Diane_Papan,_2022.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "California State Assembly",
+      "wikidata": "Q115668848",
+      "retrievedOn": "2026-12-02"
+    },
+    "marsha-blackburn": {
+      "file": "people/marsha-blackburn.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sen._Marsha_Blackburn_(R-TN)_official_headshot_-_116th_Congress_(cropped).jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "United States Senate Photographic Studio",
+      "wikidata": "Q458971",
+      "retrievedOn": "2026-12-02"
+    },
+    "chris-coons": {
+      "file": "people/chris-coons.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Chris_Coons_2024.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "U.S. Embassy in the Philippines",
+      "wikidata": "Q923242",
+      "retrievedOn": "2026-12-02"
+    },
+    "maria-elvira-salazar": {
+      "file": "people/maria-elvira-salazar.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Maria_Elvira_Salazar.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Office of Congresswoman Maria Elvira Salazar",
+      "wikidata": "Q6003715",
+      "retrievedOn": "2026-12-02"
+    },
+    "madeleine-dean": {
+      "file": "people/madeleine-dean.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Madeleine_Dean_Official_Portrait_116th_Congress.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "U.S. House Office of Photography/House Creative Services",
+      "wikidata": "Q6726900",
+      "retrievedOn": "2026-12-02"
+    },
+    "jay-obernolte": {
+      "file": "people/jay-obernolte.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Jay_Obernolte_117th_U.S_Congress.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "House Creative Committee",
+      "wikidata": "Q16849797",
+      "retrievedOn": "2026-12-02"
+    },
+    "lori-trahan": {
+      "file": "people/lori-trahan.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Lori_Trahan,_official_portrait,_116th_Congress.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "United States Congress",
+      "wikidata": "Q56486676",
+      "retrievedOn": "2026-12-02"
+    },
+    "dick-durbin": {
+      "file": "people/dick-durbin.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Richard_Durbin_official_photo.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Jeff McEvoy, U.S. Senate",
+      "wikidata": "Q434804",
+      "retrievedOn": "2026-12-02"
+    },
+    "bryan-avila": {
+      "file": "people/bryan-avila.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bryan_Avila.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Florida House of Representatives",
+      "wikidata": "Q18631488",
+      "retrievedOn": "2026-12-02"
+    },
+    "tom-leek": {
+      "file": "people/tom-leek.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Tom_Leek.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Florida House of Representatives",
+      "wikidata": "Q58494756",
+      "retrievedOn": "2026-12-02"
+    },
+    "alex-rizo": {
+      "file": "people/alex-rizo.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Alex_Rizo.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Florida House of Representatives",
+      "wikidata": "Q107303515",
+      "retrievedOn": "2026-12-02"
+    },
+    "ron-desantis": {
+      "file": "people/ron-desantis.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ron_DeSantis_113th_Congress.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "United States Congress",
+      "wikidata": "Q3105215",
+      "retrievedOn": "2026-12-02"
+    },
+    "wyman-duggan": {
+      "file": "people/wyman-duggan.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Wyman_Duggan.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Florida House of Representatives",
+      "wikidata": "Q59306394",
+      "retrievedOn": "2026-12-02"
+    },
+    "hillary-cassel": {
+      "file": "people/hillary-cassel.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Hillary_Cassel.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Florida House of Representatives",
+      "wikidata": "Q115374871",
+      "retrievedOn": "2026-12-02"
+    },
+    "christine-hunschofsky": {
+      "file": "people/christine-hunschofsky.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Christine_Hunschofsky.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Florida House of Representatives",
+      "wikidata": "Q87409646",
+      "retrievedOn": "2026-12-02"
+    },
+    "giulia-pastorella": {
+      "file": "people/giulia-pastorella.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Giulia_Pastorella_2021.jpg",
+      "license": "CC BY 3.0 it",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/it/deed.en",
+      "credit": "Comune di Milano",
+      "wikidata": "Q113150461",
+      "retrievedOn": "2026-12-02"
+    },
+    "giulio-centemero": {
+      "file": "people/giulio-centemero.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Giulio_Centemero_XVIII.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "Camera dei deputati",
+      "wikidata": "Q78185671",
+      "retrievedOn": "2026-12-02"
+    },
+    "vincenzo-amich": {
+      "file": "people/vincenzo-amich.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vincenzo_Amich.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "Camera dei Deputati",
+      "wikidata": "Q114725522",
+      "retrievedOn": "2026-12-02"
+    },
+    "anna-ascani": {
+      "file": "people/anna-ascani.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Anna_Ascani_-_International_Journalism_Festival_2015.JPG",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "Niccolò Caranti",
+      "wikidata": "Q16526911",
+      "retrievedOn": "2026-12-02"
+    },
+    "antonino-iaria": {
+      "file": "people/antonino-iaria.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:AntoninoIaria.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "Camera dei Deputati",
+      "wikidata": "Q114669332",
+      "retrievedOn": "2026-12-02"
+    },
+    "lorenzo-basso": {
+      "file": "people/lorenzo-basso.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Lorenzo_Basso_XIX.jpg",
+      "license": "CC BY 3.0 it",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/it/deed.en",
+      "credit": "Senato italiano",
+      "wikidata": "Q16573514",
+      "retrievedOn": "2026-12-02"
+    },
+    "heikki-vestman": {
+      "file": "people/heikki-vestman.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Heikki_Vestman.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "Eero Haapalehto",
+      "wikidata": "Q28788123",
+      "retrievedOn": "2026-12-02"
+    },
+    "pedro-sanchez": {
+      "file": "people/pedro-sanchez.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Obisk_%C5%A1panskega_predsednika_vlade_v_Sloveniji_(53658605930)_(cropped).jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Foto: Nebojša Tejić/STA",
+      "wikidata": "Q6070218",
+      "retrievedOn": "2026-12-03"
+    },
+    "santiago-abascal": {
+      "file": "people/santiago-abascal.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Santiago_Abascal_CPAC_2024_(2).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "credit": "Vox España",
+      "wikidata": "Q11703587",
+      "retrievedOn": "2026-12-03"
+    },
+    "edouard-philippe": {
+      "file": "people/edouard-philippe.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%C3%89douard_Philippe_2019_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "credit": "Jacques Paquier",
+      "wikidata": "Q3579995",
+      "retrievedOn": "2026-12-03"
+    },
+    "john-james": {
+      "file": "people/john-james.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Rep._John_James_official_photo,_118th_Congress.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "United States Congress",
+      "wikidata": "Q56027187",
+      "retrievedOn": "2026-12-03"
+    },
+    "mike-rogers": {
+      "file": "people/mike-rogers.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Mike_Rogers_in_November_2019_(3x4_cropped).jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "P.J. Siquig",
+      "wikidata": "Q970515",
+      "retrievedOn": "2026-12-03"
+    },
+    "mike-lee": {
+      "file": "people/mike-lee.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Mike_Lee,_official_portrait.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "U.S. Senate",
+      "wikidata": "Q627098",
+      "retrievedOn": "2026-12-03"
+    },
+    "james-desana": {
+      "file": "people/james-desana.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:James_DeSana_by_Gage_Skidmore.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "credit": "Gage Skidmore",
+      "wikidata": "Q121535914",
+      "retrievedOn": "2026-12-03"
+    },
+    "bill-foster": {
+      "file": "people/bill-foster.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Billfoster2013-S.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "US Congress",
+      "wikidata": "Q2903389",
+      "retrievedOn": "2026-12-03"
+    },
+    "steve-padilla": {
+      "file": "people/steve-padilla.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Steve_Padilla,_2023.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Lorie Leilani Shelley, California Senate Rules",
+      "wikidata": "Q18275390",
+      "retrievedOn": "2026-12-03"
+    }
+  }
 }

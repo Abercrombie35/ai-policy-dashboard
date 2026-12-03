@@ -151,8 +151,8 @@ Built:
   Hawaii, plus National for federal figures; states listed on the Methodology
   page), people abroad by country; a small round photo next to each name, only
   public-domain or openly licensed photos with credits (src/data/photos.json,
-  public/people/), initials otherwise. tools/fetch_photos.py fills the photos
-  from Wikimedia Commons where it can reach it: see documents/photos/README.md.
+  public/people/), initials otherwise; 125 of 156 people have one. tools/fetch_photos.py fills
+  the photos from Wikimedia Commons: see documents/photos/README.md.
 - Party filter (AIPD-607): colour-coded labels at the top of each subpage (not
   the home page) for Democrats, Republicans, Bipartisan, None or n/a and Other;
   every list, table, chart and CSV download on the page follows it, the choice

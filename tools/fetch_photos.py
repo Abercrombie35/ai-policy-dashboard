@@ -146,7 +146,9 @@ def find_qid(person, hits, ents):
     for qid in hits:
         e = ents.get(qid, {})
         human = 'Q5' in claim_ids(e, 'P31')
-        political = 'Q82955' in claim_ids(e, 'P106') or bool(e.get('claims', {}).get('P39'))
+        # A politician by occupation, or someone who held an office and belongs to a party (an office alone also
+        # covers bishops and judges, so it is not enough).
+        political = 'Q82955' in claim_ids(e, 'P106') or bool(claim_ids(e, 'P39') and claim_ids(e, 'P102'))
         citizen = country in claim_ids(e, 'P27')
         if human and political and citizen:
             keep.append((qid, e.get('descriptions', {}).get('en', {}).get('value', '')))
@@ -269,6 +271,7 @@ def main():
         if IMAGES.get(qid):
             with_image.append((p, qid, why, IMAGES[qid]))
         else:
+            review.append({'person_id': p['id'], 'name': p['name'], 'country': p['country'], 'reason': f'{qid} has no image'})
             print(f"none  {p['id']}: {qid} has no image")
     infos = commons_info([f for *_, f in with_image])
     # Pass 3 (upload.wikimedia.org): the thumbnails.
