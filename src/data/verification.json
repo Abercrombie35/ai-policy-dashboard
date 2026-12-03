@@ -3647,22 +3647,18 @@
       "level": "low"
     },
     "vp-mi-the-glengariff-group-inc-issue-1": {
-      "result": "not-confirmed",
-      "checkedOn": "2026-11-29",
-      "method": "chatgpt-primary-source",
-      "relay": "13",
-      "note": "Not confirmed: the WDIV/Detroit News page is paywalled and no pollster topline was opened, so the figures, which question they belong to, and the field dates, sample and margin of error are unchecked.",
+      "result": "corrected",
+      "checkedOn": "2026-12-03",
+      "method": "assistant-official-source",
+      "level": "high",
+      "note": "Confirmed on WDIV’s page, which gives the exact question and the full results: inflation and cost of living 17.5%, jobs and the economy 15.2%, immigration 7.0%, taxes and government spending 5.8%, health care 3.9%, and AI and data centers 1.1% (600 likely voters, Oct. 19-22, 2026, margin of error 4.0 points). Corrected the question wording; the closed list of eight issues belongs to a different question.",
       "sources": [
         {
-          "title": "What issues do Michigan voters care about most? Here’s what a new poll found",
+          "title": "ClickOnDetroit (WDIV): What issues do Michigan voters care about most? Here’s what a new poll found",
           "url": "https://www.clickondetroit.com/decision-2026/2026/10/28/what-issues-do-michigan-voters-care-about-most-heres-what-a-new-poll-found/"
         }
       ],
-      "unconfirmed": [
-        "The figures and their corresponding question.",
-        "Field dates, sample size and margin of error from an opened release or topline."
-      ],
-      "level": "low"
+      "quote": "AI and data centers 1.1 %"
     },
     "vp-tx-university-of-houston-ho-ai-qu-1": {
       "result": "confirmed",
@@ -3695,23 +3691,21 @@
       "level": "high"
     },
     "vp-tx-university-of-texas-texa-issue-1": {
-      "result": "partly-confirmed",
-      "checkedOn": "2026-11-29",
-      "method": "chatgpt-primary-source",
-      "relay": "13",
-      "note": "Partly confirmed: the Texas Politics Project's page confirms the October 2026 open-ended question (\"What one issue is the most important to your vote in the 2026 Election?\"), but its chart text did not expose the percentages, and the field dates, sample and error for this wave were not checked.",
+      "result": "corrected",
+      "checkedOn": "2026-12-03",
+      "method": "assistant-official-source",
+      "level": "high",
+      "note": "Confirmed in the Texas Politics Project’s October 2026 topline (Q31, page 43): cost of living 21%, the economy 15%, corruption 8%, immigration 5%, Trump 5%, and data centers 0% (1,200 registered voters, Sept. 25-Oct. 5, 2026). Corrected one label: the category is “Trump”, not “Negative responses to Donald Trump”.",
       "sources": [
         {
-          "title": "What one issue is the most important to your vote in the 2026 Election? (October 2026)",
+          "title": "Texas Politics Project: University of Texas/Texas Politics Project Poll, October 2026, topline results",
+          "url": "https://texaspolitics.utexas.edu/files/202610_POLL_TOPLINE-76f91287.pdf"
+        },
+        {
+          "title": "Texas Politics Project: What one issue is the most important to your vote in the 2026 Election? (October 2026)",
           "url": "https://texaspolitics.utexas.edu/set/what-one-issue-is-the-most-important-to-your-vote-in-the-2026-election-october-2026"
         }
-      ],
-      "unconfirmed": [
-        "The five percentages, which were not exposed in the retrieved chart text.",
-        "September 25–October 5 field dates, sample size and error estimate for this wave."
-      ],
-      "quote": "What one issue is the most important to your vote in the 2026 Election? [OPEN-ENDED]",
-      "level": "low"
+      ]
     },
     "result-fl-governor-2026": {
       "result": "confirmed",
@@ -4362,15 +4356,22 @@
       "level": "medium"
     },
     "vp-ks-emerson-college-polling-issue-1": {
-      "result": "confirmed",
-      "checkedOn": "2026-11-27",
-      "note": "Confirmed by other published reports found by web search (Emerson Kansas poll release PDF (Oct. 30, 2026)). Not yet checked against the primary source.",
+      "result": "corrected",
+      "checkedOn": "2026-12-03",
+      "method": "assistant-official-source",
+      "level": "high",
+      "note": "Confirmed in Emerson’s Oct. 30, 2026 release and its full results sheet: economy (jobs, inflation, taxes) 44.4%, healthcare 15.0%, threats to democracy 13.3%, immigration 6.9%, education 5.6% (800 likely voters, Oct. 26-28, 2026). Corrected the source link, which opened the September poll.",
       "sources": [
         {
-          "title": "Emerson Kansas poll release PDF (Oct. 30, 2026)",
-          "url": "https://fox4kc.com/wp-content/uploads/sites/16/2026/10/ECP-KS-Poll-10.30.26-9AM-ET-EMBARGO-COPY-2.pdf"
+          "title": "Emerson College Polling: October 2026 Kansas Poll: Hamilton Maintains Edge over Marshall in Toss-up Election (Oct. 30, 2026)",
+          "url": "https://emersoncollegepolling.com/october-2026-kansas-poll-hamilton-maintains-edge-over-marshall/"
+        },
+        {
+          "title": "Emerson College Polling: full results, Kansas poll of Oct. 30, 2026",
+          "url": "https://docs.google.com/spreadsheets/d/1Fsg1YqnPjM1kKMkAQIhpoBRW3J1vwCH0/edit"
         }
-      ]
+      ],
+      "quote": "healthcare (15%), threats to democracy (13%), immigration (7%), and education (6%)"
     },
     "result-me-senate-2026": {
       "result": "confirmed",
@@ -4846,23 +4847,31 @@
     },
     "vp-ia-emerson-college-polling-issue-1": {
       "result": "confirmed",
-      "checkedOn": "2026-11-27",
-      "note": "Confirmed by other published reports found by web search (Political Wire). Not yet checked against the primary source.",
+      "checkedOn": "2026-12-03",
+      "method": "assistant-official-source",
+      "level": "high",
+      "note": "Confirmed in Emerson’s full results sheet, linked from its release: economy (jobs, inflation, taxes) 42.4%, healthcare 17.6%, threats to democracy 9.9%, education 8.1% (650 likely voters, Oct. 5-6, 2026).",
       "sources": [
         {
-          "title": "Political Wire: Hinson narrowly leads Turek in Iowa (Oct. 9, 2026)",
-          "url": "https://politicalwire.com/2026/10/09/hinson-narrowly-leads-turek-in-iowa/"
+          "title": "Emerson College Polling: Voters Most Concerned About Economy Break for Sand for Governor, Hinson for Senate",
+          "url": "https://emersoncollegepolling.com/iowa-2026-poll-u-s-senate-race-tightens-sand-maintains-edge-for-governor/"
+        },
+        {
+          "title": "Emerson College Polling: full results, Iowa poll of Oct. 9, 2026",
+          "url": "https://docs.google.com/spreadsheets/d/1mKToIlrAwY0ehEA60PVFemP5WjwxsTxN/edit"
         }
       ]
     },
     "vp-ia-fox-news-poll-issue-2": {
-      "result": "confirmed",
-      "checkedOn": "2026-11-27",
-      "note": "Confirmed by other published reports found by web search (Turek campaign). Not yet checked against the primary source.",
+      "result": "corrected",
+      "checkedOn": "2026-12-03",
+      "method": "assistant-official-source",
+      "level": "high",
+      "note": "Checked in Fox News’s topline (questions 8-11): among likely voters, the cost of living 57% extremely important (not 60%), Donald Trump 43%, immigration 39%, artificial intelligence technology 27%. Corrected the population to the 1,008 likely voters.",
       "sources": [
         {
-          "title": "Turek campaign: ICYMI: Josh Turek leads Hinson by four points in Fox News poll",
-          "url": "https://turek4iowa.com/news/icymi-josh-turek-leads-hinson-by-four-points-in-fox-news-poll-hits-50"
+          "title": "Fox News Poll: Iowa topline, Sept. 24-28, 2026 (released Oct. 1, 2026)",
+          "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/10/fox_september-24-28-2026_iowa_topline_october-1-release.pdf"
         }
       ]
     },
@@ -5322,20 +5331,14 @@
     },
     "vp-es-centro-de-investigaciones-so-issue-1": {
       "result": "confirmed",
-      "checkedOn": "2026-12-01",
-      "note": "Confirmed by other published reports found by web search (Infobae (Europa Press), Demócrata, elDiario.es). Not yet checked against the primary source.",
+      "checkedOn": "2026-12-03",
+      "method": "assistant-official-source",
+      "level": "high",
+      "note": "Confirmed in the CIS results for study 3587 (question 6R): housing 59.5%, economic problems 24.7%, quality of employment 23.9%, immigration 23.1%, political problems in general 13.2% (8,034 adults). No coded answer is about AI or data centers.",
       "sources": [
         {
-          "title": "Infobae (Europa Press): La preocupación por la vivienda marca nuevo récord y crece la que generan la economía y la calidad del empleo (Nov. 23, 2026)",
-          "url": "https://www.infobae.com/espana/agencias/2026/11/23/la-preocupacion-por-la-vivienda-marca-nuevo-record-y-crece-la-que-generan-la-economia-y-la-calidad-del-empleo/"
-        },
-        {
-          "title": "Demócrata: El CIS dispara la alarma por vivienda, economía y empleo (Nov. 23, 2026)",
-          "url": "https://www.democrata.es/politica/la-inquietud-por-la-vivienda-bate-record-y-se-disparan-las-preocupaciones-por-economia-y-calidad-del-empleo/"
-        },
-        {
-          "title": "elDiario.es: El último CIS antes de las elecciones da al PSOE una ventaja de casi diez puntos sobre el PP (Nov. 23, 2026)",
-          "url": "https://www.eldiario.es/politica/ultimo-cis-elecciones-da-psoe-ventaja-diez-puntos-pp-vox-no-suma-mayoria-absoluta_1_13685466.html"
+          "title": "CIS: Barómetro de noviembre 2026, avance de resultados, estudio nº 3587 (Nov. 23, 2026)",
+          "url": "https://www.cis.es/documents/d/guest/es3587mar_a-pdf"
         }
       ]
     },
@@ -5803,10 +5806,17 @@
       ]
     },
     "vp-it-swg-issue-1": {
-      "result": "not-checked",
-      "checkedOn": "2026-12-01",
-      "note": "Only the cited source was found by web search on 2026-12-01; this poll has not yet been checked against other reports.",
-      "sources": []
+      "result": "confirmed",
+      "checkedOn": "2026-12-03",
+      "method": "assistant-official-source",
+      "level": "high",
+      "note": "Confirmed in SWG’s slides (“Le priorità degli italiani”, slide 3): health care 43%, rising prices 37%, crime 36%, immigration 22%, the environment and pollution 20% (800 adults, July 7-9, 2026). SWG published only the top 10.",
+      "sources": [
+        {
+          "title": "SWG: Le priorità degli italiani (slides on a survey fielded July 7-9, 2026; copy hosted by Food Affairs)",
+          "url": "https://www.foodaffairs.it/wp-content/uploads/2026/07/Radar_6_12lug2026-1_compressed.pdf"
+        }
+      ]
     },
     "vp-it-ipsos-ai-qu-3": {
       "result": "confirmed",
@@ -6900,6 +6910,19 @@
         {
           "title": "MLex: 12-month delay for EU AI Act's high-risk regime backed by France and Germany (Nov. 2025)",
           "url": "https://www.mlex.com/mlex/articles/2412331"
+        }
+      ]
+    },
+    "vp-tx-university-of-texas-texa-issue-3": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-03",
+      "method": "assistant-official-source",
+      "level": "high",
+      "note": "Read in the Texas Politics Project’s October 2026 topline (Q5, page 3): inflation/higher prices 21%, political corruption/leadership 15%, the economy 10%, immigration 9%, data centers 4%, artificial intelligence/AI 1% (1,200 registered voters, Sept. 25-Oct. 5, 2026).",
+      "sources": [
+        {
+          "title": "Texas Politics Project: University of Texas/Texas Politics Project Poll, October 2026, topline results",
+          "url": "https://texaspolitics.utexas.edu/files/202610_POLL_TOPLINE-76f91287.pdf"
         }
       ]
     }

@@ -14,6 +14,7 @@ import {
 import { people } from './people';
 import { US_REGIONS, NATIONAL, groupOfPersonPlace } from './regions';
 import { billKeys } from './assistantSearch';
+import { aiRankSentence } from './voterRanks';
 
 const PARTY_SHORT = { Democratic: 'D', Republican: 'R', Independent: 'I', Libertarian: 'L', Green: 'G' };
 const partyTag = (party) => PARTY_SHORT[party] || party || 'party not recorded';
@@ -245,12 +246,11 @@ export function buildIndex() {
   // Voter-priority polls in each race's state or country.
   for (const poll of voterPriorities.polls) {
     const top = [...(poll.issues || [])].sort((a, b) => (b.pct || 0) - (a.pct || 0)).slice(0, 2);
-    const ai = (poll.issues || []).find((i) => /\bAI\b|artificial|data cent/i.test(i.issue));
     const place = poll.country ? countryName(poll.country) : stateName(poll.state);
     const race = races.find((r) => (poll.races || []).includes(r.id));
     const what = poll.kind === 'ai-question'
       ? `${poll.pollster} poll in ${place} asked about AI: ${firstSentence(poll.question).slice(0, 120)}`
-      : `${poll.pollster} poll in ${place}: top issues ${top.map((i) => `${i.issue} (${pct(i.pct)})`).join(', ')}${ai ? `; ${ai.issue} ${pct(ai.pct)}` : '; AI was not among the options reported'}.`;
+      : `${poll.pollster} poll in ${place}: top issues ${top.map((i) => `${i.issue} (${pct(i.pct)})`).join(', ')}; ${aiRankSentence(poll)}.`;
     add({
       id: `poll:${poll.id}`, kind: 'poll', title: `${poll.pollster} poll, ${place}`, text: what,
       link: race ? raceLink(race) : poll.country ? `#/country/${poll.country}` : `#/state/${poll.state}`,

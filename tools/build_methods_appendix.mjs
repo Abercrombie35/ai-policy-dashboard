@@ -40,7 +40,8 @@ const ok = (c) => c.result === 'confirmed' || c.result === 'corrected';
 const confirmed = claimChecks.filter(([, c]) => ok(c));
 const high = confirmed.filter(([, c]) => c.level === 'high');
 const byResult = count(checks.map(([, c]) => c), (c) => c.result);
-const byMethod = count(checks.map(([, c]) => c), (c) => (c.method === 'chatgpt-primary-source' ? 'primary source (relayed)' : 'web search, other reports'));
+const METHOD_NAMES = { 'chatgpt-primary-source': 'primary source (relayed)', 'assistant-official-source': 'primary source (AI research assistant)' };
+const byMethod = count(checks.map(([, c]) => c), (c) => METHOD_NAMES[c.method] || 'web search, other reports');
 const candidates = races.flatMap((r) => r.candidates.map((c) => ({ ...c, race: r })));
 const reviewed = research.filter((r) => r.coding?.reviewed).length;
 
@@ -156,6 +157,9 @@ p();
   `Sample size: ${races.length} races and ${candidates.length} candidates; findings describe these races, not all 2026 contests.`,
   `Search-based checks: ${byMethod['web search, other reports'] || 0} claims were last checked by comparing other published reports on the web, not the primary source; these are at most Medium confidence.`,
   'Relayed primary-source checks: primary sources were opened by the project owner through ChatGPT, not directly by the build environment; each relay and decision is kept in documents/chatgpt-verification so it can be audited.',
+  ...(byMethod['primary source (AI research assistant)']
+    ? [`Assistant primary-source checks: ${byMethod['primary source (AI research assistant)']} claims were last checked by the AI research assistant against the official or pollster's own release, opened directly; each check names that release in src/data/verification.json.`]
+    : []),
   (research.some((r) => r.coding?.check?.method === 'ai-double-coded')
     ? `Coding: no person has reviewed the codes. By the project owner's decision the AI draft was checked by an independent, blind AI recode with AI adjudication of disagreements (documents/coding-review/adjudication-log.csv); agreement between two AI coders can overstate accuracy because their errors may be correlated.`
     : `Coding: ${research.length - reviewed} of ${research.length} records have AI-drafted coding not yet reviewed by a person, and inter-coder reliability has not yet been measured.`),

@@ -3,6 +3,7 @@ import { pollsForRace, pollsForPlace, placeOf, publicOpinion, voterPriorities, r
 import { useDrafts } from '../lib/drafts';
 import { CheckNote, SourceList, makeSourceIndex } from './PolicyBox';
 import { Cite } from '../lib/references';
+import { aiRank, aiLabel, aiRankSentence } from '../lib/voterRanks';
 import '../styles/OpinionCharts.css';
 
 // Charts follow one method: the job decides the form. Voter priorities are
@@ -32,25 +33,68 @@ const pollMeta = (p) =>
 const QUESTION_TYPE = {
   single: 'Respondents picked one issue',
   'up-to-three': 'Respondents could pick up to three issues, so shares add up to more than 100%',
-  'importance-rating': 'Share rating each issue as very or extremely important',
+  'importance-rating': 'Each issue was rated separately (see the question for the measure), so shares do not add up to 100%',
 };
 // Axis end: the next multiple of 10 above the largest value (at least 50), so
 // short bars are not stretched across the card.
 const axisMax = (values) => Math.max(50, Math.ceil(Math.max(0, ...values) / 10) * 10);
 
-function Bar({ label, value, max, accent = false, rank, of, color }) {
+function Bar({ label, value, max, accent = false, color }) {
   const width = `${Math.max(0, Math.min(100, (value / max) * 100))}%`;
-  const readout = `${label}: ${fmtPct(value)}${rank ? ` · rank ${rank} of ${of}` : ''}`;
+  const readout = `${label}: ${fmtPct(value)}`;
   return (
     <div className={`bar-row ${accent ? 'is-accent' : ''}`} tabIndex={0} aria-label={readout}>
-      <span className="bar-label">
-        {rank ? <span className="bar-rank">{rank}.</span> : null} {label}
-      </span>
+      <span className="bar-label">{label}</span>
       <span className="bar-track" aria-hidden="true">
         <span className="bar-fill" style={{ width, ...(color ? { background: color } : {}) }} />
         <span className="bar-value">{fmtPct(value)}</span>
       </span>
       <span className="bar-tip" role="tooltip">{readout}</span>
+    </div>
+  );
+}
+
+// One row of the ranked issue chart: the rank in its own column on the left,
+// then the issue and its bar. An AI row with no share (AI not offered, or its
+// rank not published) keeps the rank column empty and says why instead of a bar.
+function RankRow({ item, label, max, total, note }) {
+  const rankText = item ? `${item.rank}${item.tied ? '=' : ''}` : '–';
+  const of = total ? ` of ${total}` : '';
+  const readout = item
+    ? `Rank ${item.rank}${item.tied ? ' (tied)' : ''}${of}: ${label}, ${fmtPct(item.pct)}`
+    : `${label}: ${note}`;
+  return (
+    <div className={`bar-row ranked ${item?.ai || !item ? 'is-accent' : ''} ${item ? '' : 'no-bar'}`} tabIndex={0} aria-label={readout}>
+      <span className="bar-rank" aria-hidden="true">{rankText}</span>
+      <span className="bar-label">{label}</span>
+      {item ? (
+        <span className="bar-track" aria-hidden="true">
+          <span className="bar-fill" style={{ width: `${Math.max(0, Math.min(100, (item.pct / max) * 100))}%` }} />
+          <span className="bar-value">{fmtPct(item.pct)}</span>
+        </span>
+      ) : (
+        <span className="bar-none" aria-hidden="true">{note}</span>
+      )}
+      <span className="bar-tip" role="tooltip">{readout}</span>
+    </div>
+  );
+}
+
+// The break in the ranked list ("broken table"): how many issues are not shown,
+// and their ranks (first and last, "=" for a tie). No `hidden` means the lower
+// ranks were never published.
+const rankLabel = (x) => `${x.rank}${x.tied ? '=' : ''}`;
+function RankBreak({ hidden }) {
+  const n = hidden?.length;
+  const text = !n
+    ? 'lower ranks not found'
+    : n === 1
+      ? `1 issue not shown (rank ${rankLabel(hidden[0])})`
+      : `${n} issues not shown (ranks ${rankLabel(hidden[0])} to ${rankLabel(hidden[n - 1])})`;
+  return (
+    <div className="bar-break" role="separator" aria-label={text}>
+      <span className="bar-rank" aria-hidden="true">⋮</span>
+      <span className="bar-break-text">{text}</span>
     </div>
   );
 }
@@ -77,16 +121,36 @@ function TableView({ caption, head, rows }) {
   );
 }
 
-// Which issues voters ranked highest, with AI (or data centers) highlighted.
-// Shows the top issues (3 to 5) and, when AI was an option but ranked lower,
-// adds AI as its own row with its rank.
+// Which issues voters ranked highest, and where AI ranked. The top issues (5,
+// or 3 in the pop-ups) are listed with their ranks on the left; then, after a
+// break, AI with its own rank, however low. For this chart only, AI includes
+// data centers: the AI or data center item that ranked highest stands for AI,
+// shown as "AI (<the poll's wording>)" (src/lib/voterRanks.js). When AI was not
+// an option, or only the top issues were published, the AI row says so.
+const AI_ROW = 'AI (incl. data centers)';
 export function IssueRankChart({ poll, refNum, refPrefix, compact = false }) {
-  const ranked = [...poll.issues].sort((a, b) => b.pct - a.pct).map((x, i) => ({ ...x, rank: i + 1 }));
+  const { ranked, best, others, total, status, published } = aiRank(poll);
   const top = ranked.slice(0, compact ? 3 : 5);
-  const ai = ranked.find((x) => x.ai);
-  const rows = ai && !top.includes(ai) ? [...top, ai] : top;
-  const max = axisMax(rows.map((r) => r.pct));
+  const bestInTop = best && top.includes(best);
+  const shown = bestInTop || !best ? top : [...top, best];
+  const max = axisMax(shown.map((r) => r.pct));
   const place = poll.state ? placeOf({ state: poll.state }) : placeOf({ country: poll.country });
+  const of = total ? ` of ${total}` : '';
+  // The break: the issues between the top ones and AI, or below the top when AI has no rank.
+  let gap = null;
+  if (best && !bestInTop) {
+    const hidden = ranked.slice(top.length, ranked.indexOf(best));
+    if (hidden.length) gap = { hidden };
+  } else if (!best) {
+    const hidden = ranked.slice(top.length);
+    if (hidden.length) gap = { hidden };
+    else if (status === 'unknown') gap = { hidden: null };
+  }
+  const aiNote = {
+    'not-offered': `not one of the${of.replace(' of', '')} options`,
+    'not-named': `not among the${of.replace(' of', '')} answers reported`,
+    unknown: `rank not known (only the top ${published} could be found)`,
+  }[status];
   return (
     <figure className={`opinion-chart ${compact ? 'compact' : ''}`}>
       <figcaption>
@@ -97,24 +161,30 @@ export function IssueRankChart({ poll, refNum, refPrefix, compact = false }) {
         {!compact && <span className="chart-question">“{poll.question}”</span>}
         <span className="chart-meta">{pollMeta(poll)}</span>
       </figcaption>
-      <div className="bars">
-        {rows.map((r) => (
-          <React.Fragment key={r.issue}>
-            {ai && r === ai && !top.includes(ai) && <div className="bar-gap" aria-hidden="true">…</div>}
-            <Bar label={r.issue} value={r.pct} max={max} accent={r.ai} rank={r.rank} of={ranked.length} />
-          </React.Fragment>
+      <div className="bars ranked-bars">
+        <div className="rank-head" aria-hidden="true"><span>Rank</span></div>
+        {top.map((r) => (
+          <RankRow key={r.issue} item={r} label={r.ai ? aiLabel(r.issue) : r.issue} max={max} total={total} />
         ))}
+        {gap && <RankBreak hidden={gap.hidden} />}
+        {best && !bestInTop && <RankRow item={best} label={aiLabel(best.issue)} max={max} total={total} />}
+        {!best && <RankRow label={AI_ROW} note={aiNote} />}
       </div>
       <p className="chart-foot">
-        {ai ? (
-          <>AI {ai.issue.toLowerCase() === 'ai' ? '' : `(“${ai.issue}”) `}ranked {ai.rank} of {ranked.length} issues. </>
-        ) : poll.aiOffered === false ? (
-          <>AI was not among the options in this poll. </>
+        {best ? (
+          <>
+            {aiLabel(best.issue)} ranked {best.rank}{best.tied ? ' (tied)' : ''}{of}
+            {poll.fullList ? '' : ' among the issues that could be found'}.
+            {others.length > 0 && <> Also on the list: {others.map((o) => `${o.issue} (rank ${o.rank}${o.tied ? ', tied' : ''})`).join(', ')}.</>}{' '}
+          </>
+        ) : status === 'not-offered' ? (
+          <>AI and data centers were not among the{of.replace(' of', '')} options in this poll. </>
+        ) : status === 'not-named' ? (
+          <>No answer about AI or data centers was among the{of.replace(' of', '')} answers the pollster reported. </>
         ) : (
-          <>Only the top issues were published, so it is not known whether AI was an option. </>
+          <>Only the top {published} issues could be found, so it is not known whether AI or data centers were an option or where they ranked. </>
         )}
-        {!compact && (QUESTION_TYPE[poll.questionType] || '')}
-        {!compact && '. '}
+        {!compact && <>Here AI includes data centers. {poll.chartNote ? `${poll.chartNote} ` : ''}{QUESTION_TYPE[poll.questionType] ? `${QUESTION_TYPE[poll.questionType]}. ` : ''}</>}
         <span className="poll-label">Poll result: context, not a prediction.</span>
         <CheckNote id={poll.id} className="check-inline" />
       </p>
@@ -122,7 +192,7 @@ export function IssueRankChart({ poll, refNum, refPrefix, compact = false }) {
         <TableView
           caption={`Issues ranked by voters, ${place}`}
           head={['Issue', 'Share', 'Rank']}
-          rows={ranked.map((r) => [r.issue, fmtPct(r.pct), `${r.rank} of ${ranked.length}`])}
+          rows={ranked.map((r) => [r.ai ? aiLabel(r.issue) : r.issue, fmtPct(r.pct), `${r.rank}${r.tied ? ' (tied)' : ''}${of}`])}
         />
       )}
     </figure>
@@ -175,8 +245,9 @@ export function VoterPriorities({ race }) {
       <h3>How much AI mattered to voters</h3>
       <p className="section-note">
         Published polls of {place} voters on the issues that mattered most to their vote
-        {race.state && race.office.startsWith('U.S. House') ? ' (statewide polls; no district poll was found)' : ''}. AI is
-        highlighted; other issues are grey.
+        {race.state && race.office.startsWith('U.S. House') ? ' (statewide polls; no district poll was found)' : ''}, ranked.
+        After the top issues comes AI's own rank, however low; here AI includes data centers, and the higher-ranked of
+        the two stands for AI. AI is highlighted; other issues are grey.
       </p>
       {issuePolls.length === 0 && aiPolls.length === 0 && (
         <p className="empty-note">No published poll asked {place} voters about their priorities or about AI as of {voterPriorities.asOf}.</p>
@@ -233,35 +304,48 @@ export function AiRankSummary() {
     place.offices.push(race.office.replace('U.S. House (CT-4)', 'CT-4 House'));
   }
   const rows = places.map((pl) => {
-    const issuePoll = pl.polls.find((p) => p.kind === 'issue-priorities');
-    const ranked = issuePoll ? [...issuePoll.issues].sort((a, b) => b.pct - a.pct) : [];
-    const ai = ranked.find((x) => x.ai);
+    const issuePolls = pl.polls.filter((p) => p.kind === 'issue-priorities');
     const headlinePoll = pl.polls.find((p) => p.kind === 'ai-question' && p.figures.some((f) => f.headline));
     const headline = headlinePoll?.figures.find((f) => f.headline);
-    return { ...pl, issuePoll, ranked, ai, headlinePoll, headline };
+    return { ...pl, issuePolls, headlinePoll, headline };
   });
-  const topIssue = (r) => {
-    if (!r.issuePoll) return 'No published issue poll found.';
-    if (r.ai) return `AI ranked ${r.ranked.indexOf(r.ai) + 1} of ${r.ranked.length} (${fmtPct(r.ai.pct)}).`;
-    const why = r.issuePoll.aiOffered === false ? 'AI was not an option' : 'AI was not among the published top issues';
-    return `${why}; top issue: ${r.ranked[0].issue} (${fmtPct(r.ranked[0].pct)}).`;
+  const topIssue = (poll) => {
+    const { ranked, best } = aiRank(poll);
+    const sentence = aiRankSentence(poll);
+    const line = `${sentence[0].toUpperCase()}${sentence.slice(1)}`;
+    if (best) return `${line}.`;
+    return `${line}; top issue: ${ranked[0].issue} (${fmtPct(ranked[0].pct)}).`;
+  };
+  // With more than one issue poll for a place, each line names its pollster (and
+  // the question, when one pollster asked two).
+  const whose = (poll, polls) => {
+    if (polls.length < 2) return '';
+    const twice = polls.filter((p) => p.pollster === poll.pollster).length > 1;
+    return `${poll.pollster}${twice ? `, “${poll.question}”` : ''}: `;
   };
   return (
     <section className="voter-priorities summary">
       <h3>How much AI mattered to voters, race by race</h3>
       <p className="section-note">
-        Did AI or data centers make voters' list of top issues, and what did the same voters say when asked about them
-        directly? Details, question wording and sources are on each race page.
+        Where AI ranked on voters' list of issues (here AI includes data centers), and what voters said when asked about
+        AI or data centers directly. Details, question wording and sources are on each race page.
       </p>
-      <div className="table-wrap" role="region" aria-label="AI on voters' top-issue lists" tabIndex={0}>
+      <div className="table-wrap" role="region" aria-label="Where AI ranked on voters' issue lists" tabIndex={0}>
         <table className="data-table summary-table">
-          <thead><tr><th scope="col">Where</th><th scope="col">Races</th><th scope="col">On the top-issue list?</th></tr></thead>
+          <thead><tr><th scope="col">Where</th><th scope="col">Races</th><th scope="col">Where AI ranked</th></tr></thead>
           <tbody>
             {rows.map((r) => (
               <tr key={r.key}>
                 <th scope="row">{r.name}</th>
                 <td>{r.offices.join(', ')}</td>
-                <td>{topIssue(r)}<CheckNote id={r.issuePoll?.id} className="check-inline" /></td>
+                <td>
+                  {r.issuePolls.length === 0 && 'No published issue poll found.'}
+                  {r.issuePolls.map((p) => (
+                    <div key={p.id} className="summary-line">
+                      {whose(p, r.issuePolls)}{topIssue(p)}<CheckNote id={p.id} className="check-inline" />
+                    </div>
+                  ))}
+                </td>
               </tr>
             ))}
           </tbody>

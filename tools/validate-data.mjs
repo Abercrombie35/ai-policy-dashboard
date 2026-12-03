@@ -394,11 +394,26 @@ voterPolls.forEach((p, i) => {
     (p.issues || []).forEach((x) => {
       if (!x.issue || !pctOk(x.pct)) fail(w, `each issue needs a name and a share from 0 to 100: ${JSON.stringify(x)}`);
     });
-    if ((p.issues || []).filter((x) => x.ai).length > 1) fail(w, 'mark at most one issue as the AI or data center option');
+    // Every AI or data center item is marked "ai": true; the voter chart counts them all as AI (src/lib/voterRanks.js).
     if (![true, false, null].includes(p.aiOffered)) fail(w, 'aiOffered must be true, false or null (unknown)');
-    if ((p.issues || []).some((x) => x.ai) && p.aiOffered !== true) fail(w, 'aiOffered must be true when an issue is marked as AI');
+    const aiItems = (p.issues || []).filter((x) => x.ai);
+    if (aiItems.length && p.aiOffered !== true) fail(w, 'aiOffered must be true when an issue is marked as AI');
+    (p.issues || []).forEach((x) => {
+      if (!x.ai && /\b(AI|artificial intelligence|data cent(er|re)s?)\b/i.test(x.issue)) fail(w, `"${x.issue}" looks like an AI or data center item; mark it "ai": true`);
+    });
+    // fullList: the issues are every item the pollster published, so AI's absence and low ranks can be stated.
+    if (p.fullList != null && typeof p.fullList !== 'boolean') fail(w, 'fullList must be true or false');
+    if (p.openEnded != null && typeof p.openEnded !== 'boolean') fail(w, 'openEnded must be true or false');
+    if (p.optionsCount != null && (!Number.isInteger(p.optionsCount) || p.optionsCount < (p.issues || []).length)) fail(w, 'optionsCount must be a whole number, at least the number of issues listed');
+    if (p.fullList && p.optionsCount != null && p.optionsCount !== (p.issues || []).length) fail(w, 'with fullList, optionsCount must equal the number of issues listed');
+    if (p.fullList && !p.openEnded && !aiItems.length && p.aiOffered !== false) fail(w, 'a full closed list with no AI item means aiOffered is false');
+    if (p.aiOffered === false && aiItems.length) fail(w, 'aiOffered is false but an issue is marked as AI');
+    if (p.chartNote != null && (typeof p.chartNote !== 'string' || !p.chartNote.trim())) fail(w, 'chartNote must be text');
+    // Rounded shares can add up to a little over 100%: at most half a rounding step per item.
     const sum = (p.issues || []).reduce((a, x) => a + (x.pct || 0), 0);
-    if (p.questionType === 'single' && sum > 100.5) fail(w, `single-choice shares add up to ${sum.toFixed(1)}%`);
+    const step = (p.issues || []).every((x) => Number.isInteger(x.pct)) ? 1 : 0.1;
+    const slack = Math.max(0.5, ((p.issues || []).length * step) / 2);
+    if (p.questionType === 'single' && sum > 100 + slack) fail(w, `single-choice shares add up to ${sum.toFixed(1)}%`);
   } else if (p.kind === 'ai-question') {
     if (!Array.isArray(p.figures) || p.figures.length === 0) fail(w, 'an AI question needs at least one figure');
     (p.figures || []).forEach((f) => {

@@ -12,13 +12,15 @@
       "kind": "issue-priorities",
       "pollster": "Glengariff Group",
       "sponsor": "WDIV-TV and The Detroit News",
-      "fieldStart": null,
-      "fieldEnd": null,
+      "fieldStart": "2026-10-19",
+      "fieldEnd": "2026-10-22",
       "population": "likely voters",
-      "sampleSize": null,
-      "marginOfError": null,
-      "question": "Which issue will most determine your vote in November? (reported wording; the reports also describe a closed list of eight issues, and it is not clear which figures belong to which question)",
+      "sampleSize": 600,
+      "marginOfError": 4.0,
+      "question": "Thinking about the general election, what is the single most important issue that will influence how you vote in the November election?",
       "questionType": "single",
+      "fullList": true,
+      "optionsCount": 23,
       "issues": [
         {
           "issue": "Inflation and cost of living",
@@ -39,9 +41,82 @@
         {
           "issue": "Health care affordability and accessibility",
           "pct": 3.9
+        },
+        {
+          "issue": "Fighting Trump and the Republicans/ Getting a Democrat in",
+          "pct": 6.1
+        },
+        {
+          "issue": "National security and law enforcement",
+          "pct": 3.7
+        },
+        {
+          "issue": "Corruption/ Truth and accountability from candidates",
+          "pct": 3.6
+        },
+        {
+          "issue": "Foreign policy and wars",
+          "pct": 3.2
+        },
+        {
+          "issue": "Defending Democracy and freedom/ Fighting socialism",
+          "pct": 3.2
+        },
+        {
+          "issue": "Civil and human rights/ Equality",
+          "pct": 2.6
+        },
+        {
+          "issue": "Abortion and women’s rights",
+          "pct": 2.3
+        },
+        {
+          "issue": "Voting rights and protections",
+          "pct": 2.1
+        },
+        {
+          "issue": "Education funding and quality",
+          "pct": 1.9
+        },
+        {
+          "issue": "Pushing for positive change/compromise",
+          "pct": 1.9
+        },
+        {
+          "issue": "Fighting Whitmer and the Democrats/ Getting a Republican in",
+          "pct": 1.6
+        },
+        {
+          "issue": "Electing a candidate who is for the people",
+          "pct": 1.6
+        },
+        {
+          "issue": "Electing a candidate who shares my morals and views",
+          "pct": 1.6
+        },
+        {
+          "issue": "Keeping Muslims out of the country and our government",
+          "pct": 1.3
+        },
+        {
+          "issue": "AI and data centers",
+          "pct": 1.1,
+          "ai": true
+        },
+        {
+          "issue": "Preserving the constitution",
+          "pct": 0.8
+        },
+        {
+          "issue": "Limitation of presidential power",
+          "pct": 0.6
+        },
+        {
+          "issue": "Getting money out of politics",
+          "pct": 0.2
         }
       ],
-      "aiOffered": null,
+      "aiOffered": true,
       "labelType": "reported-fact",
       "source": {
         "title": "ClickOnDetroit (WDIV): What issues do Michigan voters care about most? Here's what a new poll found",
@@ -54,9 +129,9 @@
         }
       ],
       "publishedDate": "2026-10-28",
-      "lastVerified": "2026-11-29",
-      "confidence": "low",
-      "version": 2,
+      "lastVerified": "2026-12-03",
+      "confidence": "high",
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -67,6 +142,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 13): not confirmed, Low confidence. Not confirmed: the WDIV/Detroit News page is paywalled and no pollster topline was opened, so the figures, which question they belong to, and the field dates, sample and margin of error are unchecked."
+        },
+        {
+          "version": 3,
+          "date": "2026-12-03",
+          "note": "Checked on 2026-12-03 against the WDIV/ClickOnDetroit page, which gives the exact question wording and the full results. The five figures already entered are confirmed; the other 18 answers were added, among them AI and data centers at 1.1% (rank 20 of 23). Corrected the question wording: the closed list of eight issues in the other report belongs to a different question. Added the field dates (Oct. 19-22, 2026), the sample (600 likely voters, live-operator telephone) and the margin of error (4.0 points). Misc. 0.5% and don’t know/refused/nothing 10.5% are not issues and are left out."
         }
       ]
     },
@@ -149,8 +229,11 @@
       "population": "registered voters",
       "sampleSize": 1200,
       "marginOfError": 2.83,
-      "question": "What one issue is the most important to your vote in the 2026 Election? (open-ended)",
+      "question": "What one issue is the most important to your vote in the 2026 Election?",
       "questionType": "single",
+      "openEnded": true,
+      "fullList": true,
+      "optionsCount": 30,
       "issues": [
         {
           "issue": "Cost of living",
@@ -169,11 +252,113 @@
           "pct": 5
         },
         {
-          "issue": "Negative responses to Donald Trump",
+          "issue": "Trump",
           "pct": 5
+        },
+        {
+          "issue": "Supporting Republicans/Stopping Democrats",
+          "pct": 4
+        },
+        {
+          "issue": "Socialism/Communism",
+          "pct": 4
+        },
+        {
+          "issue": "Democracy",
+          "pct": 3
+        },
+        {
+          "issue": "Supporting Democrats/Flipping Texas",
+          "pct": 3
+        },
+        {
+          "issue": "Healthcare",
+          "pct": 2
+        },
+        {
+          "issue": "Iran",
+          "pct": 2
+        },
+        {
+          "issue": "Leadership",
+          "pct": 2
+        },
+        {
+          "issue": "Abortion",
+          "pct": 2
+        },
+        {
+          "issue": "Election integrity",
+          "pct": 2
+        },
+        {
+          "issue": "Taxes",
+          "pct": 1
+        },
+        {
+          "issue": "Border Security",
+          "pct": 1
+        },
+        {
+          "issue": "Executive branch overreach",
+          "pct": 1
+        },
+        {
+          "issue": "Islam/Muslims",
+          "pct": 1
+        },
+        {
+          "issue": "Debt/Deficit",
+          "pct": 1
+        },
+        {
+          "issue": "Moral decline",
+          "pct": 1
+        },
+        {
+          "issue": "Crime",
+          "pct": 1
+        },
+        {
+          "issue": "Government spending/Programs",
+          "pct": 1
+        },
+        {
+          "issue": "Racism/Equality/Rights",
+          "pct": 1
+        },
+        {
+          "issue": "Environment/Climate",
+          "pct": 1
+        },
+        {
+          "issue": "Education",
+          "pct": 1
+        },
+        {
+          "issue": "The Senate race",
+          "pct": 0
+        },
+        {
+          "issue": "Gun violence",
+          "pct": 0
+        },
+        {
+          "issue": "Data Centers",
+          "pct": 0,
+          "ai": true
+        },
+        {
+          "issue": "National security",
+          "pct": 0
+        },
+        {
+          "issue": "Property Taxes",
+          "pct": 0
         }
       ],
-      "aiOffered": null,
+      "aiOffered": true,
+      "chartNote": "Shares are rounded to whole numbers, so 0% means fewer than 0.5% gave that answer.",
       "labelType": "reported-fact",
       "source": {
         "title": "Texas Politics Project: What one issue is the most important to your vote in the 2026 Election? (October 2026)",
@@ -181,14 +366,18 @@
       },
       "additionalSources": [
         {
+          "title": "Texas Politics Project: University of Texas/Texas Politics Project Poll, October 2026, topline results",
+          "url": "https://texaspolitics.utexas.edu/files/202610_POLL_TOPLINE-76f91287.pdf"
+        },
+        {
           "title": "Texas Politics Project: Latest UT/Texas Politics Poll Finds Historic Levels of Competition in Texas Midterm Elections",
           "url": "https://texaspolitics.utexas.edu/blog/latest-ut-texas-politics-poll-finds-historic-levels-of-competition-in-texas-midterm-elections"
         }
       ],
       "publishedDate": null,
-      "lastVerified": "2026-11-29",
-      "confidence": "low",
-      "version": 2,
+      "lastVerified": "2026-12-03",
+      "confidence": "high",
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -199,6 +388,203 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 13): partly confirmed, Low confidence. Partly confirmed: the Texas Politics Project's page confirms the October 2026 open-ended question (\"What one issue is the most important to your vote in the 2026 Election?\"), but its chart text did not expose the percentages, and the field dates, sample and error for this wave were not checked."
+        },
+        {
+          "version": 3,
+          "date": "2026-12-03",
+          "note": "Checked on 2026-12-03 against the October 2026 topline (Q31, page 43) and the chart page, which list all 30 coded answers. The figures already entered are confirmed; the other 25 answers were added, among them data centers at 0% (fewer than 0.5%; rank 26 of 30, tied). Corrected one label: the pollster’s category is “Trump”, not “Negative responses to Donald Trump”. Field dates (Sept. 25-Oct. 5, 2026), 1,200 registered voters and the 2.83-point margin of error are confirmed. Other 6% and don’t know/no opinion 7% are not issues and are left out."
+        }
+      ]
+    },
+    {
+      "id": "vp-tx-university-of-texas-texa-issue-3",
+      "state": "TX",
+      "races": [
+        "tx-senate-2026",
+        "tx-governor-2026"
+      ],
+      "kind": "issue-priorities",
+      "pollster": "Texas Politics Project (University of Texas at Austin)",
+      "sponsor": null,
+      "fieldStart": "2026-09-25",
+      "fieldEnd": "2026-10-05",
+      "population": "registered voters",
+      "sampleSize": 1200,
+      "marginOfError": 2.83,
+      "question": "What would you say is the most important problem facing the State of Texas today?",
+      "questionType": "single",
+      "openEnded": false,
+      "fullList": true,
+      "optionsCount": 37,
+      "issues": [
+        {
+          "issue": "Inflation/higher prices",
+          "pct": 21
+        },
+        {
+          "issue": "Political corruption/leadership",
+          "pct": 15
+        },
+        {
+          "issue": "The economy",
+          "pct": 10
+        },
+        {
+          "issue": "Immigration",
+          "pct": 9
+        },
+        {
+          "issue": "Health care",
+          "pct": 4
+        },
+        {
+          "issue": "Taxes",
+          "pct": 4
+        },
+        {
+          "issue": "Data centers",
+          "pct": 4,
+          "ai": true
+        },
+        {
+          "issue": "Gas prices",
+          "pct": 3
+        },
+        {
+          "issue": "Energy/The grid",
+          "pct": 2
+        },
+        {
+          "issue": "Border security",
+          "pct": 2
+        },
+        {
+          "issue": "Education",
+          "pct": 2
+        },
+        {
+          "issue": "Utility rates",
+          "pct": 2
+        },
+        {
+          "issue": "Unemployment/jobs",
+          "pct": 2
+        },
+        {
+          "issue": "Water supply",
+          "pct": 2
+        },
+        {
+          "issue": "Moral decline",
+          "pct": 2
+        },
+        {
+          "issue": "Housing",
+          "pct": 2
+        },
+        {
+          "issue": "Police misconduct",
+          "pct": 1
+        },
+        {
+          "issue": "Crime",
+          "pct": 1
+        },
+        {
+          "issue": "Electoral fraud",
+          "pct": 1
+        },
+        {
+          "issue": "Environment/climate change",
+          "pct": 1
+        },
+        {
+          "issue": "Gun control/gun violence",
+          "pct": 1
+        },
+        {
+          "issue": "Homelessness",
+          "pct": 1
+        },
+        {
+          "issue": "Oil prices",
+          "pct": 1
+        },
+        {
+          "issue": "Artificial intelligence/AI",
+          "pct": 1,
+          "ai": true
+        },
+        {
+          "issue": "Voting rights",
+          "pct": 1
+        },
+        {
+          "issue": "Abortion",
+          "pct": 1
+        },
+        {
+          "issue": "Social welfare programs",
+          "pct": 1
+        },
+        {
+          "issue": "State government spending",
+          "pct": 1
+        },
+        {
+          "issue": "War in Iran",
+          "pct": 1
+        },
+        {
+          "issue": "The media",
+          "pct": 1
+        },
+        {
+          "issue": "Transportation/roads/traffic",
+          "pct": 1
+        },
+        {
+          "issue": "Redistricting",
+          "pct": 1
+        },
+        {
+          "issue": "Race relations",
+          "pct": 0
+        },
+        {
+          "issue": "Property rights",
+          "pct": 0
+        },
+        {
+          "issue": "State budget cuts",
+          "pct": 0
+        },
+        {
+          "issue": "Pension funding",
+          "pct": 0
+        },
+        {
+          "issue": "Opioid/drug abuse",
+          "pct": 0
+        }
+      ],
+      "aiOffered": true,
+      "chartNote": "Data centers and AI were separate options on this list. Shares are rounded to whole numbers.",
+      "labelType": "reported-fact",
+      "source": {
+        "title": "Texas Politics Project: University of Texas/Texas Politics Project Poll, October 2026, topline results",
+        "url": "https://texaspolitics.utexas.edu/files/202610_POLL_TOPLINE-76f91287.pdf"
+      },
+      "additionalSources": [],
+      "publishedDate": null,
+      "lastVerified": "2026-12-03",
+      "confidence": "high",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-03",
+          "note": "Entered from the Texas Politics Project’s October 2026 topline (Q5, page 3), read on 2026-12-03: all 37 options with their shares. Data centers 4% (rank 5 of 37, tied) and artificial intelligence/AI 1% (rank 17, tied). The topline marks the options as randomized; it gives no figure for don’t know."
         }
       ]
     },
@@ -344,23 +730,50 @@
       "population": "likely voters",
       "sampleSize": 1225,
       "marginOfError": 3.8,
-      "question": "Which issue is most important to your vote for governor? (chosen from a list of nine issues; reported wording)",
+      "question": "Which of these is the most important issue to you in deciding who to vote for in the election for governor: the economy, the cost of living, health care, taxes, electricity costs, crime, schools, immigration, or affordable housing?",
       "questionType": "single",
+      "openEnded": false,
+      "fullList": true,
+      "optionsCount": 9,
       "issues": [
-        {
-          "issue": "Cost of living",
-          "pct": 24
-        },
         {
           "issue": "The economy",
           "pct": 21
         },
         {
+          "issue": "Cost of living",
+          "pct": 24
+        },
+        {
+          "issue": "Health care",
+          "pct": 10
+        },
+        {
           "issue": "Taxes",
           "pct": 13
+        },
+        {
+          "issue": "Electricity costs",
+          "pct": 3
+        },
+        {
+          "issue": "Crime",
+          "pct": 3
+        },
+        {
+          "issue": "Schools",
+          "pct": 5
+        },
+        {
+          "issue": "Immigration",
+          "pct": 10
+        },
+        {
+          "issue": "Affordable housing",
+          "pct": 5
         }
       ],
-      "aiOffered": null,
+      "aiOffered": false,
       "labelType": "reported-fact",
       "source": {
         "title": "Quinnipiac University Poll: CT governor's race, Lamont 58%, Fazio 38% in the final stretch (Oct. 14, 2026)",
@@ -377,9 +790,9 @@
         }
       ],
       "publishedDate": "2026-10-14",
-      "lastVerified": "2026-11-29",
+      "lastVerified": "2026-12-03",
       "confidence": "high",
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -390,6 +803,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 13): corrected, High confidence. Confirmed in Quinnipiac's Oct. 14, 2026 release: cost of living 24%, the economy 21%, taxes 13% (1,225 likely voters, Oct. 8-12). Added the margin of error (3.8 points with the design effect) and that respondents chose from a list of nine issues."
+        },
+        {
+          "version": 3,
+          "date": "2026-12-03",
+          "note": "Full list of the nine options entered from Quinnipiac's Oct. 14, 2026 release (likely voters, question 6), with the exact question wording; AI and data centers were not among the options. Something else (volunteered) 3% and don't know/no answer 3% are not issues and are left out."
         }
       ]
     },
@@ -467,27 +885,50 @@
       "population": "likely voters",
       "sampleSize": 1000,
       "marginOfError": 3.1,
-      "question": "What is the most important issue facing California? (reported wording)",
+      "question": "What do you think is the most important issue facing California?",
       "questionType": "single",
+      "openEnded": false,
+      "fullList": true,
+      "optionsCount": 9,
       "issues": [
         {
-          "issue": "Economy",
-          "pct": 45
-        },
-        {
-          "issue": "Housing affordability",
-          "pct": 17
-        },
-        {
           "issue": "Health care",
-          "pct": 10
+          "pct": 9.9
+        },
+        {
+          "issue": "Education",
+          "pct": 3.0
+        },
+        {
+          "issue": "Economy (jobs, inflation, taxes)",
+          "pct": 44.8
+        },
+        {
+          "issue": "Crime",
+          "pct": 3.6
         },
         {
           "issue": "Immigration",
-          "pct": 10
+          "pct": 9.5
+        },
+        {
+          "issue": "Housing affordability",
+          "pct": 17.1
+        },
+        {
+          "issue": "Abortion access",
+          "pct": 0.4
+        },
+        {
+          "issue": "Threats to democracy",
+          "pct": 8.4
+        },
+        {
+          "issue": "Foreign policy",
+          "pct": 0.4
         }
       ],
-      "aiOffered": null,
+      "aiOffered": false,
       "labelType": "reported-fact",
       "source": {
         "title": "Emerson College Polling: California 2026 poll, Xavier Becerra holds 27-point lead over Steve Hilton (October 2026)",
@@ -497,12 +938,16 @@
         {
           "title": "Courthouse News: Poll gives Becerra 27-point lead over Hilton in California governor race",
           "url": "https://courthousenews.com/articles/poll-gives-becerra-27-point-lead-over-hilton-in-california-governor-race"
+        },
+        {
+          "title": "Emerson College Polling: full results, California poll of Oct. 21, 2026 (Topline Results tab)",
+          "url": "https://docs.google.com/spreadsheets/d/1CNKS1vdy2zMV1hVgXjxspGwEnQV0Fro_/edit"
         }
       ],
       "publishedDate": "2026-10-21",
-      "lastVerified": "2026-11-29",
+      "lastVerified": "2026-12-03",
       "confidence": "high",
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -513,6 +958,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 13): corrected, High confidence. Confirmed in Emerson's release: the economy 45%, housing affordability 17%, health care 10%, immigration 10% (1,000 likely voters; 3.1-point credibility interval). Added the field dates, Oct. 17-19, 2026."
+        },
+        {
+          "version": 3,
+          "date": "2026-12-03",
+          "note": "Full list of the nine options entered from Emerson's full results sheet (Topline Results tab), with one-decimal shares and the exact question wording; the release text rounds them (45, 17, 10, 10). AI and data centers were not among the options. Something else 3.0% is not an issue and is left out."
         }
       ]
     },
@@ -637,8 +1087,11 @@
       "population": "adults in metropolitan France",
       "sampleSize": 1000,
       "marginOfError": null,
-      "question": "Priorities respondents would address first if they were president (up to three of sixteen items; reported wording) [« Les Français et le/la président(e) idéal(e) »]",
+      "question": "If you were president of the Republic, which areas would you act on first? (up to three of sixteen) [« Si vous étiez président(e) de la République, sur quels domaines vous agiriez en priorité ? »]",
       "questionType": "up-to-three",
+      "openEnded": false,
+      "fullList": true,
+      "optionsCount": 16,
       "issues": [
         {
           "issue": "Purchasing power",
@@ -651,18 +1104,70 @@
         {
           "issue": "Health",
           "pct": 30
+        },
+        {
+          "issue": "Public debt",
+          "pct": 28
+        },
+        {
+          "issue": "Immigration",
+          "pct": 28
+        },
+        {
+          "issue": "Education",
+          "pct": 21
+        },
+        {
+          "issue": "Inequality and social injustice",
+          "pct": 18
+        },
+        {
+          "issue": "Employment",
+          "pct": 18
+        },
+        {
+          "issue": "The environment and ecology",
+          "pct": 14
+        },
+        {
+          "issue": "Pensions",
+          "pct": 12
+        },
+        {
+          "issue": "Taxation",
+          "pct": 12
+        },
+        {
+          "issue": "The terrorist threat",
+          "pct": 10
+        },
+        {
+          "issue": "Housing",
+          "pct": 9
+        },
+        {
+          "issue": "Social protection",
+          "pct": 9
+        },
+        {
+          "issue": "International conflicts (war in Ukraine, in the Middle East)",
+          "pct": 8
+        },
+        {
+          "issue": "Inequality between women and men",
+          "pct": 3
         }
       ],
-      "aiOffered": null,
+      "aiOffered": false,
       "labelType": "reported-fact",
       "source": {
         "title": "Elabe for La Tribune Dimanche: Les Français et le/la président(e) de la République idéal(e) (April 18, 2026)",
         "url": "https://elabe.fr/fichier-pdf/13003-20260418_elabe_la-tribune-dimanche_les-francais-et-lela-presidente-ideale/"
       },
       "publishedDate": "2026-04-18",
-      "lastVerified": "2026-11-29",
+      "lastVerified": "2026-12-03",
       "confidence": "high",
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -673,6 +1178,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 13): corrected, High confidence. Confirmed in Elabe's topline (published April 18, 2026): purchasing power 44%, security 31%, health 30%. Corrected the details: fielded online April 14-15, 2026 among 1,000 adults in metropolitan France, who chose up to three of sixteen priorities they would address if they were president."
+        },
+        {
+          "version": 3,
+          "date": "2026-12-03",
+          "note": "Full list of the sixteen options entered from Elabe’s report (page 12), with the exact question wording in French and an English translation of each option. AI and data centers were not among the options."
         }
       ]
     },
@@ -1060,51 +1570,79 @@
       "population": "likely voters",
       "sampleSize": 800,
       "marginOfError": 3.5,
-      "question": "Most important issue facing Kansas (exact wording not retrieved)",
+      "question": "What do you think is the most important issue facing Kansas?",
       "questionType": "single",
+      "openEnded": false,
+      "fullList": true,
+      "optionsCount": 9,
       "issues": [
         {
-          "issue": "Economy",
-          "pct": 44
-        },
-        {
           "issue": "Health care",
-          "pct": 15
-        },
-        {
-          "issue": "Threats to democracy",
-          "pct": 13
-        },
-        {
-          "issue": "Immigration",
-          "pct": 7
+          "pct": 15.0
         },
         {
           "issue": "Education",
-          "pct": 6
+          "pct": 5.6
+        },
+        {
+          "issue": "Economy (jobs, inflation, taxes)",
+          "pct": 44.4
+        },
+        {
+          "issue": "Crime",
+          "pct": 1.6
+        },
+        {
+          "issue": "Immigration",
+          "pct": 6.9
+        },
+        {
+          "issue": "Housing affordability",
+          "pct": 4.6
+        },
+        {
+          "issue": "Abortion access",
+          "pct": 1.7
+        },
+        {
+          "issue": "Threats to democracy",
+          "pct": 13.3
+        },
+        {
+          "issue": "Foreign policy",
+          "pct": 2.8
         }
       ],
-      "aiOffered": null,
+      "aiOffered": false,
       "labelType": "reported-fact",
       "source": {
-        "title": "Emerson College Polling: Kansas 2026 - Economy top issue for voters (Oct. 30, 2026)",
-        "url": "https://emersoncollegepolling.com/kansas-2026/"
+        "title": "Emerson College Polling: October 2026 Kansas Poll: Hamilton Maintains Edge over Marshall in Toss-up Election (Oct. 30, 2026)",
+        "url": "https://emersoncollegepolling.com/october-2026-kansas-poll-hamilton-maintains-edge-over-marshall/"
       },
       "additionalSources": [
         {
           "title": "Emerson Kansas poll release PDF (Oct. 30, 2026)",
           "url": "https://fox4kc.com/wp-content/uploads/sites/16/2026/10/ECP-KS-Poll-10.30.26-9AM-ET-EMBARGO-COPY-2.pdf"
+        },
+        {
+          "title": "Emerson College Polling: full results, Kansas poll of Oct. 30, 2026",
+          "url": "https://docs.google.com/spreadsheets/d/1Fsg1YqnPjM1kKMkAQIhpoBRW3J1vwCH0/edit"
         }
       ],
       "publishedDate": "2026-10-30",
-      "lastVerified": "2026-11-27",
-      "confidence": "medium",
-      "version": 1,
+      "lastVerified": "2026-12-03",
+      "confidence": "high",
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (Emerson Kansas poll release PDF (Oct. 30, 2026))."
+        },
+        {
+          "version": 2,
+          "date": "2026-12-03",
+          "note": "Corrected the source link: it opened Emerson’s September 2026 Kansas poll (Sept. 15-16, 750 likely voters), not this one. Full list of the nine options entered from Emerson’s full results sheet, linked from the Oct. 30 release, with one-decimal shares and the exact question wording; the earlier rounded figures are confirmed. AI and data centers were not among the options. Something else 4.2% is not an issue and is left out."
         }
       ]
     },
@@ -1398,27 +1936,50 @@
       "population": "likely voters",
       "sampleSize": 650,
       "marginOfError": 3.8,
-      "question": "Most important issue facing Iowa (exact wording not seen in search results)",
+      "question": "What do you think is the most important issue facing Iowa?",
       "questionType": "single",
+      "openEnded": false,
+      "fullList": true,
+      "optionsCount": 9,
       "issues": [
         {
-          "issue": "Economy",
-          "pct": 42
-        },
-        {
           "issue": "Health care",
-          "pct": 18
-        },
-        {
-          "issue": "Threats to democracy",
-          "pct": 10
+          "pct": 17.6
         },
         {
           "issue": "Education",
-          "pct": 8
+          "pct": 8.1
+        },
+        {
+          "issue": "Economy (jobs, inflation, taxes)",
+          "pct": 42.4
+        },
+        {
+          "issue": "Crime",
+          "pct": 2.1
+        },
+        {
+          "issue": "Immigration",
+          "pct": 8.3
+        },
+        {
+          "issue": "Housing affordability",
+          "pct": 5.4
+        },
+        {
+          "issue": "Abortion access",
+          "pct": 1.5
+        },
+        {
+          "issue": "Threats to democracy",
+          "pct": 9.9
+        },
+        {
+          "issue": "Foreign policy",
+          "pct": 1.4
         }
       ],
-      "aiOffered": null,
+      "aiOffered": false,
       "labelType": "reported-fact",
       "source": {
         "title": "Emerson College Polling: Voters Most Concerned About Economy Break for Sand for Governor, Hinson for Senate",
@@ -1428,17 +1989,26 @@
         {
           "title": "Political Wire: Hinson narrowly leads Turek in Iowa (Oct. 9, 2026)",
           "url": "https://politicalwire.com/2026/10/09/hinson-narrowly-leads-turek-in-iowa/"
+        },
+        {
+          "title": "Emerson College Polling: full results, Iowa poll of Oct. 9, 2026",
+          "url": "https://docs.google.com/spreadsheets/d/1mKToIlrAwY0ehEA60PVFemP5WjwxsTxN/edit"
         }
       ],
-      "publishedDate": "2026-10",
-      "lastVerified": "2026-11-27",
-      "confidence": "medium",
-      "version": 1,
+      "publishedDate": "2026-10-09",
+      "lastVerified": "2026-12-03",
+      "confidence": "high",
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (Political Wire)."
+        },
+        {
+          "version": 2,
+          "date": "2026-12-03",
+          "note": "Full list of the nine options entered from Emerson’s full results sheet, linked from the release, with one-decimal shares and the exact question wording; the earlier rounded figures are confirmed (economy 42%, health care 18%, threats to democracy 10%, education 8%). AI and data centers were not among the options. Something else 3.4% is not an issue and is left out. Confirmed the field dates (Oct. 5-6, 2026), 650 likely voters and the 3.8-point credibility interval."
         }
       ]
     },
@@ -1453,18 +2023,21 @@
       "sponsor": "Fox News",
       "fieldStart": "2026-09-24",
       "fieldEnd": "2026-09-28",
-      "population": "registered voters",
-      "sampleSize": 1204,
-      "marginOfError": null,
-      "question": "How important each issue will be to your vote for Senate (share saying 'extremely important')",
+      "population": "likely voters",
+      "sampleSize": 1008,
+      "marginOfError": 3,
+      "question": "How important will [each issue] be to your vote for Senate? (share of likely voters saying “extremely important”)",
       "questionType": "importance-rating",
+      "openEnded": false,
+      "fullList": true,
+      "optionsCount": 4,
       "issues": [
         {
-          "issue": "Cost of living",
-          "pct": 60
+          "issue": "The cost of living",
+          "pct": 57
         },
         {
-          "issue": "President Donald Trump",
+          "issue": "Donald Trump",
           "pct": 43
         },
         {
@@ -1472,7 +2045,7 @@
           "pct": 39
         },
         {
-          "issue": "AI technology",
+          "issue": "Artificial intelligence technology",
           "pct": 27,
           "ai": true
         }
@@ -1480,24 +2053,33 @@
       "aiOffered": true,
       "labelType": "reported-fact",
       "source": {
-        "title": "Fox News: Fox News Poll: Turek, Hinson in close Iowa Senate race (Oct. 1, 2026)",
-        "url": "https://www.foxnews.com/politics/fox-news-poll-turek-hinson-close-iowa-senate-race"
+        "title": "Fox News Poll: Iowa topline, Sept. 24-28, 2026 (released Oct. 1, 2026)",
+        "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/10/fox_september-24-28-2026_iowa_topline_october-1-release.pdf"
       },
       "additionalSources": [
+        {
+          "title": "Fox News: Fox News Poll: Turek, Hinson in close Iowa Senate race (Oct. 1, 2026)",
+          "url": "https://www.foxnews.com/politics/fox-news-poll-turek-hinson-close-iowa-senate-race"
+        },
         {
           "title": "Turek campaign: ICYMI: Josh Turek leads Hinson by four points in Fox News poll",
           "url": "https://turek4iowa.com/news/icymi-josh-turek-leads-hinson-by-four-points-in-fox-news-poll-hits-50"
         }
       ],
       "publishedDate": "2026-10-01",
-      "lastVerified": "2026-11-27",
-      "confidence": "medium",
-      "version": 1,
+      "lastVerified": "2026-12-03",
+      "confidence": "high",
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-11-27",
           "note": "Summarized from web search results citing this source on 2026-11-27; the page itself could not be opened from the build environment. Checked 2026-11-27 against other published reports: confirmed (Turek campaign)."
+        },
+        {
+          "version": 2,
+          "date": "2026-12-03",
+          "note": "Checked on 2026-12-03 against Fox News’s topline (questions 8-11). Corrected the cost of living from 60% to 57%: the shares are of the 1,008 likely voters (margin of error 3 points) saying each item will be extremely important to their Senate vote, so the population and sample are corrected too (among all 1,204 registered voters: 58%, 41%, 38% and 27%). Item names are the topline’s; these four were the full list asked."
         }
       ]
     },
@@ -1618,8 +2200,11 @@
       "population": "adults",
       "sampleSize": 8034,
       "marginOfError": null,
-      "question": "Barómetro de noviembre 2026 (study 3587): main problems facing Spain, reported as the share of respondents who mentioned each among the country's main problems.",
+      "question": "What, in your view, is the main problem in Spain today? And the second? And the third? (unprompted answers, coded by the CIS) [«¿Cuál es, a su juicio, el principal problema que existe actualmente en España? ¿Y el segundo? ¿Y el tercero?»]",
       "questionType": "up-to-three",
+      "openEnded": true,
+      "fullList": true,
+      "optionsCount": 55,
       "issues": [
         {
           "issue": "Housing",
@@ -1640,9 +2225,210 @@
         {
           "issue": "Political problems in general",
           "pct": 13.2
+        },
+        {
+          "issue": "Health care",
+          "pct": 12.7
+        },
+        {
+          "issue": "The government and particular parties or politicians",
+          "pct": 12.4
+        },
+        {
+          "issue": "Unemployment",
+          "pct": 9.1
+        },
+        {
+          "issue": "Politicians’ bad behavior",
+          "pct": 8.8
+        },
+        {
+          "issue": "Extremism",
+          "pct": 8.0
+        },
+        {
+          "issue": "Corruption and fraud",
+          "pct": 7.6
+        },
+        {
+          "issue": "Problems of young people: lack of support and opportunities",
+          "pct": 7.5
+        },
+        {
+          "issue": "Education",
+          "pct": 6.5
+        },
+        {
+          "issue": "Crime and insecurity",
+          "pct": 5.5
+        },
+        {
+          "issue": "A crisis of values",
+          "pct": 4.9
+        },
+        {
+          "issue": "Inequality, including gender inequality, class differences and poverty",
+          "pct": 4.6
+        },
+        {
+          "issue": "Rising social tension and unrest",
+          "pct": 4.3
+        },
+        {
+          "issue": "What the political parties do",
+          "pct": 3.7
+        },
+        {
+          "issue": "Climate change",
+          "pct": 3.6
+        },
+        {
+          "issue": "How public services work",
+          "pct": 3.5
+        },
+        {
+          "issue": "Social problems",
+          "pct": 2.7
+        },
+        {
+          "issue": "Rising taxes",
+          "pct": 2.3
+        },
+        {
+          "issue": "The role of the media and social networks: disinformation, manipulation, hoaxes",
+          "pct": 1.9
+        },
+        {
+          "issue": "Pensions",
+          "pct": 1.8
+        },
+        {
+          "issue": "How democracy works",
+          "pct": 1.3
+        },
+        {
+          "issue": "Foreign policy and Spain’s role in the world",
+          "pct": 1.1
+        },
+        {
+          "issue": "Infrastructure",
+          "pct": 1.1
+        },
+        {
+          "issue": "Water and drought",
+          "pct": 1.1
+        },
+        {
+          "issue": "The justice system",
+          "pct": 1.1
+        },
+        {
+          "issue": "Racism",
+          "pct": 1.0
+        },
+        {
+          "issue": "Wars in general",
+          "pct": 0.9
+        },
+        {
+          "issue": "Lack of trust in politicians and institutions",
+          "pct": 0.9
+        },
+        {
+          "issue": "Rising energy prices, the energy crisis",
+          "pct": 0.9
+        },
+        {
+          "issue": "Lack of agreement and cooperation; political instability",
+          "pct": 0.8
+        },
+        {
+          "issue": "Spain’s economic model; too little investment in industry and R&D",
+          "pct": 0.7
+        },
+        {
+          "issue": "Gender-based violence",
+          "pct": 0.7
+        },
+        {
+          "issue": "The environment",
+          "pct": 0.7
+        },
+        {
+          "issue": "Uncertainty and fear about the future",
+          "pct": 0.7
+        },
+        {
+          "issue": "The crisis with Morocco; the Ceuta and Melilla borders",
+          "pct": 0.5
+        },
+        {
+          "issue": "Problems of the self-employed",
+          "pct": 0.5
+        },
+        {
+          "issue": "Problems of farming, livestock and fishing",
+          "pct": 0.4
+        },
+        {
+          "issue": "Lack of civic spirit",
+          "pct": 0.4
+        },
+        {
+          "issue": "Squatting in homes",
+          "pct": 0.4
+        },
+        {
+          "issue": "Nationalism",
+          "pct": 0.4
+        },
+        {
+          "issue": "Lack of public services; spending cuts",
+          "pct": 0.3
+        },
+        {
+          "issue": "Women’s issues",
+          "pct": 0.3
+        },
+        {
+          "issue": "The regional statutes of autonomy",
+          "pct": 0.3
+        },
+        {
+          "issue": "Problems caused by tourism; overcrowding",
+          "pct": 0.3
+        },
+        {
+          "issue": "Worry about one’s own or relatives’ health",
+          "pct": 0.3
+        },
+        {
+          "issue": "Psychological problems (worry, loneliness, sadness, helplessness)",
+          "pct": 0.2
+        },
+        {
+          "issue": "Rural depopulation",
+          "pct": 0.2
+        },
+        {
+          "issue": "The monarchy",
+          "pct": 0.2
+        },
+        {
+          "issue": "Catalan independence",
+          "pct": 0.2
+        },
+        {
+          "issue": "Drugs",
+          "pct": 0.2
+        },
+        {
+          "issue": "Wildfires",
+          "pct": 0.1
         }
       ],
       "aiOffered": null,
+      "chartNote": "The CIS groups answers given by fewer than 0.2% of respondents as “other answers” (1.3% here), so a rare mention of AI would not show.",
       "labelType": "reported-fact",
       "source": {
         "title": "CIS: Barómetro de noviembre 2026, avance de resultados, estudio nº 3587 (Nov. 23, 2026)",
@@ -1663,14 +2449,19 @@
         }
       ],
       "publishedDate": "2026-11-23",
-      "lastVerified": "2026-12-01",
-      "confidence": "medium",
-      "version": 1,
+      "lastVerified": "2026-12-03",
+      "confidence": "high",
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-12-01",
           "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Checked 2026-12-01 against other published reports: confirmed (Infobae (Europa Press), Demócrata, elDiario.es)."
+        },
+        {
+          "version": 2,
+          "date": "2026-12-03",
+          "note": "Checked on 2026-12-03 against the CIS results (study 3587, question 6R): the five figures already entered are confirmed, and all 55 coded answers were entered with English translations and the exact question wording. No category is about AI or data centers; the CIS groups answers given by fewer than 0.2% as other answers (1.3%). Other answers, none 0.0%, don’t know 1.1% and no answer 0.1% are left out."
         }
       ]
     },
@@ -1895,8 +2686,10 @@
       "population": "adults",
       "sampleSize": 800,
       "marginOfError": null,
-      "question": "Main concerns/problems for Italians, up to three answers (as reported by Affaritaliani)",
+      "question": "Which of the following problems worry you most at the moment? (up to three answers) [«Tra i seguenti problemi quali, in questo momento, la preoccupano maggiormente? (possibili 3 risposte)»]",
       "questionType": "up-to-three",
+      "openEnded": false,
+      "fullList": false,
       "issues": [
         {
           "issue": "Health care",
@@ -1915,26 +2708,56 @@
           "pct": 22
         },
         {
-          "issue": "Environment",
+          "issue": "The environment and pollution",
           "pct": 20
+        },
+        {
+          "issue": "The pension system",
+          "pct": 16
+        },
+        {
+          "issue": "Prospects for young people",
+          "pct": 16
+        },
+        {
+          "issue": "Economic development",
+          "pct": 15
+        },
+        {
+          "issue": "Taxes and the tax system",
+          "pct": 15
+        },
+        {
+          "issue": "Unemployment",
+          "pct": 13
         }
       ],
       "aiOffered": null,
       "labelType": "reported-fact",
       "source": {
-        "title": "Affaritaliani: Sanità, prezzi e criminalità, così sono cambiate le paure degli italiani (2026-07)",
-        "url": "https://www.affaritaliani.it/economia/sanita-prezzi-e-criminalita-cosi-sono-cambiate-le-paure-degli-italiani.html"
+        "title": "SWG: Le priorità degli italiani (slides on a survey fielded July 7-9, 2026; copy hosted by Food Affairs)",
+        "url": "https://www.foodaffairs.it/wp-content/uploads/2026/07/Radar_6_12lug2026-1_compressed.pdf"
       },
-      "additionalSources": [],
+      "additionalSources": [
+        {
+          "title": "Affaritaliani: Sanità, prezzi e criminalità, così sono cambiate le paure degli italiani (2026-07)",
+          "url": "https://www.affaritaliani.it/economia/sanita-prezzi-e-criminalita-cosi-sono-cambiate-le-paure-degli-italiani.html"
+        }
+      ],
       "publishedDate": null,
-      "lastVerified": "2026-12-01",
-      "confidence": "low",
-      "version": 1,
+      "lastVerified": "2026-12-03",
+      "confidence": "high",
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-12-01",
           "note": "Summarized from web search results citing this source on 2026-12-01; the page itself could not be opened from the build environment. Only the cited source was found; not yet checked against other reports."
+        },
+        {
+          "version": 2,
+          "date": "2026-12-03",
+          "note": "Checked on 2026-12-03 against SWG’s own slides (“Le priorità degli italiani”, slide 3): the five figures already entered are confirmed, and the rest of the top 10 SWG published was added, with the exact question wording. SWG showed only the top 10 of its list, so whether AI or data centers were an option is not known. Fielded online July 7-9, 2026 among 800 adults."
         }
       ]
     },
