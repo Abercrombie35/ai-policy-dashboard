@@ -158,6 +158,18 @@ Built:
   every list, table, chart and CSV download on the page follows it, the choice
   stays across pages and is part of the page address (?party=...), and the
   definitions are on the Methodology page (#/methods#party-filter).
+- Assistant (AIPD-608): an "Ask" button on every page opens a small panel that
+  answers a question in at most two lines from the site's own data (records,
+  bills, results, polls, opinion findings, party lines, methodology), links to
+  the page or section that shows it and names that passage's source. If the
+  data doesn't cover the question it says so in one line and points to the
+  closest page; it makes no predictions or endorsements and uses unverified
+  drafts only when they are switched on. The question goes to a Vercel server
+  function (api/ask.js) that is not logged and is rate-limited; on a copy
+  without the server (GitHub Pages, Replit, "npm run preview") the same search
+  runs in the browser. Answers are labelled "Matched from the site's data" or,
+  when an AI model wrote them, "AI-generated answer". See "The assistant"
+  in section 6 for switching on AI answers.
 - Corrections and replies (AIPD-206): a public GitHub form
   (.github/ISSUE_TEMPLATE/correction-or-reply.yml), a stated response time and a
   corrections log (#/corrections) built from every record's version history.
@@ -362,16 +374,34 @@ Requirements: Node.js 20 and npm.
   npm run build      production build into dist/
   npm run preview    preview the production build
 
-On GitHub, every push and pull request runs the data checks and a build
-(.github/workflows/ci.yml).
+On GitHub, every push and pull request runs the data checks, the assistant's
+index check and test set, and a build (.github/workflows/ci.yml).
 
 Vercel: the repository is connected to Vercel, which deploys every push to
 main (and a preview for every pull request). vercel.json pins the settings:
-install with npm, run "npm run validate" then "npm run build", publish the
-dist folder. A failing data check stops the deploy. The build uses relative
+install with npm, run "npm run validate", check the assistant's index, build,
+publish the dist folder and serve api/ask.js as a server function. A failing data check stops the deploy. The build uses relative
 asset paths, and vercel.json also serves the site under /aipolicy/, so it can
 appear at hrishikayshap.com/aipolicy without any change to the site: see
 documents/deploy/custom-domain.md for the one setting needed in Vercel.
+
+The assistant (AIPD-608). src/lib/assistantIndex.js turns the site's data into
+short passages, each with a link and a source; src/lib/assistantSearch.js finds
+the best one. The server copy of the index is api/_assistant-index.js: after
+any data change run "npm run assistant:index" and commit it (CI and the Vercel
+build fail while it is out of date). "npm run test:assistant" runs the test
+questions in documents/assistant/test-questions.json (pass mark 90%; add
+"--model" to test AI-written answers, which needs an API key).
+  By default every answer is the site's own matched passage and nothing leaves
+Vercel. To have Claude write the answers from the matched passages, add
+ANTHROPIC_API_KEY in Vercel (Project > Settings > Environment Variables) and
+set a monthly spend limit on the key's workspace at console.anthropic.com;
+the model only rewords the passages it is given and must name the one it used,
+and any error, refusal or unsupported answer falls back to the site's own
+answer. Optional variables: ASSISTANT_AI=off (turn the model off again),
+ASSISTANT_DAILY_LIMIT (AI answers a day, default 300), ASSISTANT_PER_MINUTE and
+ASSISTANT_PER_DAY (questions from one address, default 6 and 40) and
+ASSISTANT_MODEL.
 
 GitHub Pages (second copy of the live site): every merge to main is checked and
 published automatically by .github/workflows/deploy-pages.yml to

@@ -296,7 +296,7 @@ export function PartyOpinion({ parties = ['Democratic', 'Republican'] }) {
   const index = makeSourceIndex(findings);
   const refPrefix = 'src-opinion';
   return (
-    <section className="party-opinion">
+    <section className="party-opinion" id="public-opinion">
       <h3>What each party's voters think about AI</h3>
       <p className="section-note">
         Published Gallup and Pew Research Center findings, by party, to set beside the party lines. National surveys of

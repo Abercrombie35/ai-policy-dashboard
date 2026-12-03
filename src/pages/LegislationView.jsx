@@ -32,6 +32,12 @@ function LegislationView() {
   );
   const shown = filterDrafts(inScope, includeDrafts);
   const areas = domain === 'all' ? DOMAIN_IDS : [domain];
+  const anchored = new Set();
+  const anchorFor = (bill) => {
+    if (anchored.has(bill.id)) return undefined;
+    anchored.add(bill.id);
+    return `bill-${bill.id}`;
+  };
 
   return (
     <div className="page">
@@ -85,6 +91,7 @@ function LegislationView() {
 
       <HiddenDraftsNotice count={inScope.length - shown.length} />
       {shown.length === 0 && inScope.length === 0 && <p className="empty-note">No bills match these filters (including the party filter at the top).</p>}
+      {/* Each bill's first appearance carries an anchor (#/legislation#bill-<id>) for links from the assistant. */}
       {areas.map((d) => {
         // Group this area's bills by their first category in the area.
         const inArea = shown.filter((b) => domainsOf(b).includes(d));
@@ -98,12 +105,12 @@ function LegislationView() {
               const index = makeSourceIndex(list);
               const refPrefix = `src-leg-${cat.id}`;
               return (
-                <section key={cat.id} className="category-group">
+                <section key={cat.id} id={`cat-${cat.id}`} className="category-group">
                   <h4 title={cat.description}>{cat.label} ({list.length})</h4>
                   <p className="category-desc">{cat.description}</p>
                   <ul className="policy-list">
                     {list.map((bill) => (
-                      <li key={bill.id}>
+                      <li key={bill.id} id={anchorFor(bill)}>
                         <PolicyBox
                           record={bill}
                           party={billParty(bill)}
