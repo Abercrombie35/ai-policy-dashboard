@@ -18,4 +18,7 @@ jobs:
       # No lockfile is committed on GitHub, so use install rather than ci.
       - run: npm install --no-audit --no-fund
       - run: npm run validate
+      # AIPD-608: the assistant's server index must match the data, and its test set must pass.
+      - run: node tools/build_assistant_index.mjs --check
+      - run: node tools/test_assistant.mjs
       - run: npm run build

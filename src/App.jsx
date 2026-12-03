@@ -16,6 +16,7 @@ import PeopleView, { PersonPage } from './pages/PeopleView';
 import ScenariosView from './pages/ScenariosView';
 import ProposalsPanel from './components/ProposalsPanel';
 import ErrorBoundary from './components/ErrorBoundary';
+import Assistant from './components/Assistant';
 import { APP_VERSION } from './version';
 import { usRaces, usBills, results, geo, europeGeo, countRecords, datasetUpdated, allCodedRecords, domainsOf, trackOf, proposals, domains, raceById, officeType, racesForCountry, countryName, checkSummary } from './lib/data';
 import { allCandidates, questionsInDomain, deviationCell } from './lib/analysis';
@@ -253,6 +254,9 @@ function App() {
         <a href="#/methods">methodology</a> for how they are sourced, and <a href="#/corrections">corrections and replies</a> to
         report an error or reply to a record. Version {APP_VERSION}.
       </footer>
+
+      {/* AIPD-608: "Ask" button and panel, on every page. */}
+      <Assistant />
     </div>
   );
 }

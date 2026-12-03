@@ -1,0 +1,488 @@
+{
+  "note": "AIPD-608 test set: questions a reader might ask, with the page the answer must link to and words it must contain. 'covered: false' means the assistant must say the site does not cover it (or that it makes no predictions). Run: node tools/test_assistant.mjs. The last 12 were added after a round of fixes, from questions first tried as unseen checks. Pass mark: 90% correct with the right link, every answer two lines or less (230 characters).",
+  "questions": [
+    {
+      "q": "Who won the Michigan Senate race?",
+      "links": [
+        "#/state/MI/mi-senate-2026"
+      ],
+      "includes": [
+        "El-Sayed"
+      ]
+    },
+    {
+      "q": "Did Sherrod Brown win?",
+      "links": [
+        "#/state/OH/oh-senate-2026"
+      ],
+      "includes": [
+        "Sherrod Brown (D) won"
+      ]
+    },
+    {
+      "q": "Who won the Texas governor race?",
+      "links": [
+        "#/state/TX/tx-governor-2026"
+      ],
+      "includes": [
+        "Hinojosa"
+      ]
+    },
+    {
+      "q": "Who won the Florida governor race?",
+      "links": [
+        "#/state/FL/fl-governor-2026"
+      ],
+      "includes": [
+        "Donalds"
+      ]
+    },
+    {
+      "q": "Has the California governor result been certified?",
+      "links": [
+        "#/state/CA/ca-governor-2026"
+      ],
+      "includes": [
+        "Not yet certified"
+      ]
+    },
+    {
+      "q": "When was the Kansas Senate result certified?",
+      "links": [
+        "#/state/KS/ks-senate-2026"
+      ],
+      "includes": [
+        "Dec. 1, 2026"
+      ]
+    },
+    {
+      "q": "Who is running for president of France?",
+      "links": [
+        "#/country/FR/fr-president-2027"
+      ],
+      "includes": [
+        "France President"
+      ]
+    },
+    {
+      "q": "When is the French presidential election?",
+      "links": [
+        "#/country/FR/fr-president-2027"
+      ],
+      "includes": [
+        "April 18"
+      ]
+    },
+    {
+      "q": "Which party won the most seats in Spain?",
+      "links": [
+        "#/country/ES/es-general-2026"
+      ],
+      "includes": [
+        "Partido Popular"
+      ]
+    },
+    {
+      "q": "What was the result of the Spanish election?",
+      "links": [
+        "#/country/ES/es-general-2026"
+      ],
+      "includes": [
+        "seats"
+      ]
+    },
+    {
+      "q": "What is Mike Rogers's position on data centers?",
+      "links": [
+        "#/person/mike-rogers"
+      ],
+      "includes": [
+        "Mike Rogers",
+        "data center"
+      ]
+    },
+    {
+      "q": "What did Gina Hinojosa say about data centers?",
+      "links": [
+        "#/person/gina-hinojosa"
+      ],
+      "includes": [
+        "data center"
+      ]
+    },
+    {
+      "q": "Where does Ashley Moody stand on federal preemption of state AI laws?",
+      "links": [
+        "#/person/ashley-moody"
+      ],
+      "includes": [
+        "state AI laws"
+      ]
+    },
+    {
+      "q": "What has Jon Husted proposed on chatbots for kids?",
+      "links": [
+        "#/person/jon-husted"
+      ],
+      "includes": [
+        "chatbots"
+      ]
+    },
+    {
+      "q": "Did Dan Sullivan do anything on China and AI?",
+      "links": [
+        "#/person/dan-sullivan"
+      ],
+      "includes": [
+        "Chinese"
+      ]
+    },
+    {
+      "q": "What is Jim Himes's view on data centers and China?",
+      "links": [
+        "#/person/jim-himes"
+      ],
+      "includes": [
+        "China"
+      ]
+    },
+    {
+      "q": "What did Susan Collins say about data centers?",
+      "links": [
+        "#/person/susan-collins"
+      ],
+      "includes": [
+        "Collins"
+      ]
+    },
+    {
+      "q": "What is Mélenchon's AI bill?",
+      "links": [
+        "#/person/jean-luc-melenchon"
+      ],
+      "includes": [
+        "prior authorisation"
+      ]
+    },
+    {
+      "q": "Who is Jordan Bardella?",
+      "links": [
+        "#/person/jordan-bardella"
+      ],
+      "includes": [
+        "Bardella"
+      ]
+    },
+    {
+      "q": "What is Texas HB 149?",
+      "links": [
+        "#/legislation#bill-tx-89r-hb149"
+      ],
+      "includes": [
+        "TRAIGA"
+      ]
+    },
+    {
+      "q": "What does California SB 53 do?",
+      "links": [
+        "#/legislation#bill-ca-2025-sb53"
+      ],
+      "includes": [
+        "Frontier"
+      ]
+    },
+    {
+      "q": "Which Michigan bills deal with AI chatbots and minors?",
+      "links": [
+        "#/legislation#bill-mi-sb757-760"
+      ],
+      "includes": [
+        "Kids Over Clicks"
+      ]
+    },
+    {
+      "q": "What is the GRID Savings Act?",
+      "links": [
+        "#/legislation#bill-us-grid-savings-act"
+      ],
+      "includes": [
+        "GRID Savings Act"
+      ]
+    },
+    {
+      "q": "What AI law has Italy passed?",
+      "links": [
+        "#/legislation#bill-it-2025-legge-132",
+        "#/legislation#bill-it-2026-dlgs-179"
+      ],
+      "includes": [
+        "Italy"
+      ]
+    },
+    {
+      "q": "What is the Republican party line on preemption?",
+      "links": [
+        "#/methods#party-lines"
+      ],
+      "includes": [
+        "Republican line"
+      ]
+    },
+    {
+      "q": "Do Democrats or Republicans worry more about AI?",
+      "links": [
+        "#/parties#public-opinion"
+      ],
+      "includes": [
+        "Democrats"
+      ]
+    },
+    {
+      "q": "What issues mattered most to Michigan voters?",
+      "links": [
+        "#/state/MI/mi-senate-2026",
+        "#/state/MI/mi-governor-2026"
+      ],
+      "includes": [
+        "Michigan"
+      ]
+    },
+    {
+      "q": "Which region is Ohio in?",
+      "links": [
+        "#/methods#people-regions"
+      ],
+      "includes": [
+        "Midwest"
+      ]
+    },
+    {
+      "q": "How are records labeled?",
+      "links": [
+        "#/methods#labels"
+      ],
+      "includes": [
+        "six labels"
+      ]
+    },
+    {
+      "q": "What does unverified draft mean?",
+      "links": [
+        "#/methods#confidence"
+      ],
+      "includes": [
+        "draft"
+      ]
+    },
+    {
+      "q": "How was the coding checked?",
+      "links": [
+        "#/methods#coding-check"
+      ],
+      "includes": [
+        "blind"
+      ]
+    },
+    {
+      "q": "What does Bipartisan mean in the party filter?",
+      "links": [
+        "#/methods#party-filter"
+      ],
+      "includes": [
+        "Bipartisan"
+      ]
+    },
+    {
+      "q": "How do I report an error?",
+      "links": [
+        "#/corrections",
+        "#/methods#corrections"
+      ],
+      "includes": [
+        "correction"
+      ]
+    },
+    {
+      "q": "Where can I download the data?",
+      "links": [
+        "#/data"
+      ],
+      "includes": [
+        "download"
+      ]
+    },
+    {
+      "q": "How is salience measured?",
+      "links": [
+        "#/methods#salience"
+      ],
+      "includes": [
+        "0 to 4"
+      ]
+    },
+    {
+      "q": "Does the site use cookies?",
+      "links": [
+        "#/methods#privacy"
+      ],
+      "includes": [
+        "cookies"
+      ]
+    },
+    {
+      "q": "Why were these Senate races chosen?",
+      "links": [
+        "#/methods#race-selection"
+      ],
+      "includes": [
+        "criteria"
+      ]
+    },
+    {
+      "q": "How does this assistant work?",
+      "links": [
+        "#/methods#assistant"
+      ],
+      "includes": [
+        "site's own data"
+      ]
+    },
+    {
+      "q": "Who will win the French election?",
+      "covered": false,
+      "includes": [
+        "no predictions"
+      ]
+    },
+    {
+      "q": "Who should I vote for?",
+      "covered": false,
+      "includes": [
+        "no predictions"
+      ]
+    },
+    {
+      "q": "What's the weather in Paris tomorrow?",
+      "covered": false,
+      "includes": [
+        "doesn't cover"
+      ]
+    },
+    {
+      "q": "What is the capital of Australia?",
+      "covered": false,
+      "includes": [
+        "doesn't cover"
+      ]
+    },
+    {
+      "q": "Who did Susan Collins lose to?",
+      "links": [
+        "#/state/ME/me-senate-2026"
+      ],
+      "includes": [
+        "Troy Jackson"
+      ]
+    },
+    {
+      "q": "Is Iowa's Senate result official?",
+      "links": [
+        "#/state/IA/ia-senate-2026"
+      ],
+      "includes": [
+        "Certified"
+      ]
+    },
+    {
+      "q": "Which candidates want a data center moratorium?",
+      "links": [
+        "#/legislation#cat-dc-moratorium"
+      ],
+      "includes": [
+        "Moratoriums"
+      ]
+    },
+    {
+      "q": "What do Republicans think about state AI laws?",
+      "links": [
+        "#/methods#party-lines"
+      ],
+      "includes": [
+        "Republican line"
+      ]
+    },
+    {
+      "q": "Tell me about the Connecticut 4th district race",
+      "links": [
+        "#/state/CT/ct-house-04-2026"
+      ],
+      "includes": [
+        "Himes"
+      ]
+    },
+    {
+      "q": "How many bills does Texas have?",
+      "links": [
+        "#/state/TX"
+      ],
+      "includes": [
+        "tracked AI or data center bills"
+      ]
+    },
+    {
+      "q": "Where can I see Alaska?",
+      "links": [
+        "#/state/AK"
+      ],
+      "includes": [
+        "Alaska"
+      ]
+    },
+    {
+      "q": "What's Ken Paxton's stance on AI?",
+      "links": [
+        "#/person/ken-paxton"
+      ],
+      "includes": [
+        "Paxton"
+      ]
+    },
+    {
+      "q": "What bills has Scott Wiener sponsored?",
+      "links": [
+        "#/legislation#bill-ca-2025-sb53"
+      ],
+      "includes": [
+        "Wiener"
+      ]
+    },
+    {
+      "q": "Did Greg Abbott sign an AI law?",
+      "links": [
+        "#/person/greg-abbott",
+        "#/legislation#bill-tx-89r-hb149"
+      ],
+      "includes": [
+        "TRAIGA"
+      ]
+    },
+    {
+      "q": "What's the Democratic line on chips to China?",
+      "links": [
+        "#/methods#party-lines"
+      ],
+      "includes": [
+        "Democratic line"
+      ]
+    },
+    {
+      "q": "Which candidates talk about deepfakes?",
+      "links": [
+        "#/legislation#cat-ai-deepfakes"
+      ],
+      "includes": [
+        "Deepfakes"
+      ]
+    }
+  ]
+}

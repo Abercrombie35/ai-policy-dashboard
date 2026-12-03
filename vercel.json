@@ -2,7 +2,7 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": "vite",
   "installCommand": "npm install --no-audit --no-fund",
-  "buildCommand": "npm run validate && npx vite build --base=/aipolicy/",
+  "buildCommand": "npm run validate && node tools/build_assistant_index.mjs --check && npx vite build --base=/aipolicy/",
   "outputDirectory": "dist",
   "redirects": [
     {
@@ -20,5 +20,10 @@
       "source": "/aipolicy/:path*",
       "destination": "/:path*"
     }
-  ]
+  ],
+  "functions": {
+    "api/ask.js": {
+      "maxDuration": 30
+    }
+  }
 }

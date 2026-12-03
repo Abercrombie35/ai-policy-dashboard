@@ -224,7 +224,7 @@ function MethodsView() {
         </p>
       </section>
 
-      <section>
+      <section id="labels">
         <h3>Labels on every record</h3>
         <p>Each record has exactly one of these six types, and also carries a source, publication date, last-verified date and confidence level.</p>
         <div className="table-wrap" role="region" aria-label="Record type definitions" tabIndex={0}>
@@ -239,7 +239,7 @@ function MethodsView() {
         </div>
       </section>
 
-      <section>
+      <section id="confidence">
         <h3>Confidence and verification</h3>
         <div className="table-wrap" role="region" aria-label="Confidence level definitions" tabIndex={0}>
           <table className="data-table">
@@ -288,7 +288,7 @@ function MethodsView() {
         </p>
       </section>
 
-      <section>
+      <section id="policy-areas">
         <h3>Two policy areas, and said vs. proposed</h3>
         <p>
           The project studies two policy areas separately: <strong>{domains['data-centers'].label}</strong> and{' '}
@@ -306,7 +306,7 @@ function MethodsView() {
         </ul>
       </section>
 
-      <section>
+      <section id="categories">
         <h3>Proposal categories</h3>
         <p>
           Every bill and every coded candidate record (statements as well as proposals and official actions) has at least
@@ -331,7 +331,7 @@ function MethodsView() {
         </div>
       </section>
 
-      <section>
+      <section id="party-lines">
         <h3>Party lines and deviation</h3>
         <ul>
           {partyLines.parties.map((p) => (
@@ -366,7 +366,7 @@ function MethodsView() {
         </div>
       </section>
 
-      <section>
+      <section id="results">
         <h3>Election results: a separate label</h3>
         <p>
           Results carry their own label, "{resultLabel.label}", and are stored apart from candidate statements, so a
@@ -422,7 +422,7 @@ function MethodsView() {
         </div>
       </section>
 
-      <section>
+      <section id="voter-opinion">
         <h3>Voter priorities and public opinion</h3>
         <p>
           Two kinds of poll results sit beside the candidate and legislative records. They describe voters, not
@@ -449,7 +449,7 @@ function MethodsView() {
         </p>
       </section>
 
-      <section>
+      <section id="codebook">
         <h3>Codebook ({codebook.version})</h3>
         <p>{codebook.status}</p>
         {(codebook.changelog || []).length > 0 && (
@@ -477,7 +477,7 @@ function MethodsView() {
         </div>
       </section>
 
-      <section>
+      <section id="appendix">
         <h3>Methods appendix</h3>
         <p>
           A <a href={APPENDIX} target="_blank" rel="noopener noreferrer">methods appendix</a> for reviewers is generated
@@ -487,7 +487,7 @@ function MethodsView() {
         </p>
       </section>
 
-      <section>
+      <section id="neutrality">
         <h3>Neutrality</h3>
         <ul>
           <li>Symmetric treatment: all candidates and parties get the same fields, coding rules and questionnaire.</li>
@@ -499,7 +499,7 @@ function MethodsView() {
         </ul>
       </section>
 
-      <section>
+      <section id="right-of-reply">
         <h3>Corrections and right of reply</h3>
         <p>
           To report an error or reply on behalf of a candidate, open an issue on the project's{' '}
@@ -508,7 +508,7 @@ function MethodsView() {
         </p>
       </section>
 
-      <section>
+      <section id="legislation-sources">
         <h3>Sources for legislation</h3>
         <p>
           Bills are found through IAPP's US State AI Governance Legislation Tracker, NCSL's Artificial Intelligence
@@ -521,11 +521,46 @@ function MethodsView() {
         </p>
       </section>
 
-      <section>
+      <section id="privacy">
         <h3>Privacy</h3>
         <p>
           This site sets no cookies and runs no analytics. Your choice to show drafts is kept only in this browser
           tab's session storage. Any future user survey would be a separate, consent-based module subject to IRB review.
+        </p>
+        <p>
+          <strong>The assistant.</strong> A question typed into the Ask panel is sent, with your drafts setting and
+          nothing else, to this site's server function on Vercel to find the answer. The site does not log or store
+          questions or answers, and keeps no record of who asked; to limit misuse, it counts questions per address for
+          one day using a salted hash held only in the server's memory. When an AI model is switched on, the question and
+          the matching passages of this site's data are sent to Anthropic's API, which writes the answer, under
+          Anthropic's commercial terms and privacy policy. Vercel, which hosts the site, keeps its standard technical
+          request logs. Answers stay on your screen only until you close or reload the page. Please don't include personal
+          details in a question.
+        </p>
+      </section>
+
+      <section id="assistant">
+        <h3>The assistant (Ask button)</h3>
+        <p>
+          The Ask button at the bottom right of every page answers questions in at most two lines from this site's own
+          data: races, results, candidate records, bills, people, polls, party lines and this page. Each answer links to
+          where the site shows it and names the source that record cites. The site's search first finds the passages
+          that best match the question, giving most weight to the people, places, bill numbers and topics it names.
+        </p>
+        <ul>
+          <li><strong>Matched from the site's data</strong>: the best-matching passage, shown as written. No AI model is used.</li>
+          <li>
+            <strong>AI-generated answer</strong>: when an AI model is switched on, Claude (Anthropic) rewrites the answer
+            from the matching passages only and must name the passage it used; an answer it cannot tie to one of them is
+            replaced by the site's own matched answer.
+          </li>
+        </ul>
+        <p>
+          When the passages do not answer the question, the assistant says the site's data does not cover it and points
+          to the closest page. It makes no predictions or endorsements, and uses unverified drafts only when "Show
+          unverified drafts" is on. A test set of questions with expected answers and links
+          (documents/assistant/test-questions.json) is run on every change; the site's search must answer at least 90%
+          correctly, each answer in two lines or less.
         </p>
       </section>
     </div>
