@@ -1,0 +1,75 @@
+name: Bill status sync
+
+# AIPD-303: once a week, refresh the status of the tracked U.S. bills from
+# Congress.gov and Open States (tools/sync_bills.mjs) and open a pull request
+# when anything changed. Setup (two API keys and one repository setting):
+# documents/bill-sync/README.md.
+on:
+  schedule:
+    - cron: '37 13 * * 1' # Mondays, 13:37 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: bill-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm install --no-audit --no-fund
+      - run: node tools/test_sync_bills.mjs
+
+      - name: Skip while an earlier sync pull request is open
+        id: open
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          open=$(gh pr list --state open --json headRefName --jq '[.[] | select(.headRefName | startswith("bill-sync/"))] | length')
+          echo "count=$open" >> "$GITHUB_OUTPUT"
+          if [ "$open" != "0" ]; then echo "An earlier bill-sync pull request is still open; merge or close it first." >> "$GITHUB_STEP_SUMMARY"; fi
+
+      - name: Fetch bill status
+        id: sync
+        if: steps.open.outputs.count == '0'
+        env:
+          CONGRESS_API_KEY: ${{ secrets.CONGRESS_API_KEY }}
+          OPENSTATES_API_KEY: ${{ secrets.OPENSTATES_API_KEY }}
+        run: node tools/sync_bills.mjs --report documents/bill-sync/last-run.md
+
+      # Pull requests opened with the workflow token do not start the CI workflow,
+      # so the same checks run here before the pull request is opened.
+      - name: Check the changed data
+        if: steps.sync.outputs.changed != '' && steps.sync.outputs.changed != '0'
+        run: |
+          node tools/bump_version.mjs
+          npm run validate
+          node tools/build_assistant_index.mjs
+          node tools/test_assistant.mjs
+          npm run appendix
+          npm run build
+
+      - name: Open a pull request
+        if: steps.sync.outputs.changed != '' && steps.sync.outputs.changed != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          day=$(date -u +%Y-%m-%d)
+          branch="bill-sync/${day}-${GITHUB_RUN_ID}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$branch"
+          git add src/data/legislation.json src/version.js api/_assistant-index.js documents/methods-appendix.md documents/bill-sync/last-run.md
+          git commit -m "Bill status sync, ${day} (${{ steps.sync.outputs.changed }} change(s))"
+          git push -u origin "$branch"
+          gh pr create --base main --head "$branch" \
+            --title "Bill status sync, ${day}: ${{ steps.sync.outputs.changed }} change(s)" \
+            --body-file documents/bill-sync/last-run.md

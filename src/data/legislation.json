@@ -120,6 +120,16 @@
       ],
       "status": "in-committee",
       "statusDate": "2026-03-25",
+      "sync": {
+        "source": "congress-gov",
+        "congress": 119,
+        "bills": [
+          {
+            "type": "s",
+            "number": 4214
+          }
+        ]
+      },
       "statusNote": "Introduced Mar. 25, 2026; referred to committee.",
       "tags": [
         "moratorium"
@@ -203,6 +213,16 @@
       ],
       "status": "in-committee",
       "statusDate": "2026-06-24",
+      "sync": {
+        "source": "congress-gov",
+        "congress": 119,
+        "bills": [
+          {
+            "type": "hr",
+            "number": 9442
+          }
+        ]
+      },
       "statusNote": "Introduced June 24, 2026; referred to committee.",
       "tags": [
         "moratorium"
@@ -285,6 +305,16 @@
       ],
       "status": "in-committee",
       "statusDate": "2026-09-30",
+      "sync": {
+        "source": "congress-gov",
+        "congress": 119,
+        "bills": [
+          {
+            "type": "s",
+            "number": 5658
+          }
+        ]
+      },
       "statusNote": "Introduced Sept. 30, 2026; referred to committee.",
       "tags": [
         "ban"
@@ -488,6 +518,16 @@
       ],
       "status": "passed-one-chamber",
       "statusDate": "2026-09-16",
+      "sync": {
+        "source": "congress-gov",
+        "congress": 119,
+        "bills": [
+          {
+            "type": "hr",
+            "number": 9340
+          }
+        ]
+      },
       "statusNote": "Passed the House 417-3 on Sept. 16, 2026; Senate cloture on the motion to proceed failed 57-43 on Sept. 30.",
       "categories": [
         "dc-ratepayer"
@@ -566,6 +606,16 @@
       ],
       "status": "introduced",
       "statusDate": "2026-09-17",
+      "sync": {
+        "source": "congress-gov",
+        "congress": 119,
+        "bills": [
+          {
+            "type": "s",
+            "number": 5199
+          }
+        ]
+      },
       "statusNote": "Heinrich asked for unanimous consent to pass it on Sept. 17, 2026; Sen. Bernie Moreno (R) objected. No later action confirmed.",
       "categories": [
         "dc-ratepayer"
@@ -655,6 +705,16 @@
       ],
       "status": "introduced",
       "statusDate": "2026-02-26",
+      "sync": {
+        "source": "openstates",
+        "jurisdiction": "mi",
+        "session": "2025-2026",
+        "identifiers": [
+          "HB 5594",
+          "HB 5595",
+          "HB 5596"
+        ]
+      },
       "statusNote": "Introduced Feb. 26, 2026 and referred to the Committee on Government Operations; no later action.",
       "tags": [
         "moratorium"
@@ -742,6 +802,16 @@
       ],
       "status": "introduced",
       "statusDate": "2026-06-04",
+      "sync": {
+        "source": "openstates",
+        "jurisdiction": "mi",
+        "session": "2025-2026",
+        "identifiers": [
+          "SB 1018",
+          "SB 1019",
+          "SB 1020"
+        ]
+      },
       "statusNote": "Introduced June 4, 2026 and referred to the Committee on Government Operations; no later action.",
       "tags": [
         "moratorium"
@@ -842,6 +912,16 @@
       ],
       "status": "introduced",
       "statusDate": "2025-12-17",
+      "sync": {
+        "source": "openstates",
+        "jurisdiction": "mi",
+        "session": "2025-2026",
+        "identifiers": [
+          "HB 5396",
+          "HB 5397",
+          "HB 5398"
+        ]
+      },
       "statusNote": "Introduced Dec. 17, 2025 and referred to the Committee on Economic Competitiveness; still in committee (HB 5398 covers property tax).",
       "categories": [
         "dc-tax-incentives"
@@ -921,6 +1001,14 @@
       ],
       "status": "introduced",
       "statusDate": "2026-11-09",
+      "sync": {
+        "source": "openstates",
+        "jurisdiction": "tx",
+        "session": "90",
+        "identifiers": [
+          "SB 296"
+        ]
+      },
       "statusNote": "Prefiled Nov. 9, 2026 for the session starting Jan. 12, 2027.",
       "tags": [
         "moratorium"
@@ -1011,6 +1099,15 @@
       ],
       "status": "introduced",
       "statusDate": "2026-11-09",
+      "sync": {
+        "source": "openstates",
+        "jurisdiction": "tx",
+        "session": "90",
+        "identifiers": [
+          "SB 293",
+          "HB 167"
+        ]
+      },
       "statusNote": "Filed Nov. 9, 2026.",
       "categories": [
         "dc-tax-incentives"
@@ -1090,6 +1187,16 @@
       ],
       "status": "introduced",
       "statusDate": "2026-11-09",
+      "sync": {
+        "source": "openstates",
+        "jurisdiction": "tx",
+        "session": "90",
+        "identifiers": [
+          "SB 33",
+          "SB 35",
+          "SB 36"
+        ]
+      },
       "statusNote": "Filed Nov. 9, 2026.",
       "categories": [
         "dc-ratepayer",
@@ -1360,6 +1467,16 @@
       ],
       "status": "in-committee",
       "statusDate": "2026-03-26",
+      "sync": {
+        "source": "congress-gov",
+        "congress": 119,
+        "bills": [
+          {
+            "type": "hr",
+            "number": 3447
+          }
+        ]
+      },
       "statusNote": "Ordered reported 42-0 by House Foreign Affairs; reportedly included in the Senate FY2027 NDAA.",
       "categories": [
         "ai-chips-china"
@@ -1438,6 +1555,16 @@
       ],
       "status": "in-committee",
       "statusDate": "2026-01-21",
+      "sync": {
+        "source": "congress-gov",
+        "congress": 119,
+        "bills": [
+          {
+            "type": "hr",
+            "number": 6875
+          }
+        ]
+      },
       "statusNote": "Ordered reported 42-2 by House Foreign Affairs; reportedly included in the Senate FY2027 NDAA.",
       "categories": [
         "ai-chips-china"
@@ -1513,6 +1640,16 @@
       "sponsorsNote": "Sponsors to verify.",
       "status": "in-committee",
       "statusDate": "2026-04-22",
+      "sync": {
+        "source": "congress-gov",
+        "congress": 119,
+        "bills": [
+          {
+            "type": "hr",
+            "number": 8170
+          }
+        ]
+      },
       "statusNote": "Ordered reported 36-8 by House Foreign Affairs; reportedly included in the Senate FY2027 NDAA.",
       "categories": [
         "ai-chips-china"
@@ -1611,6 +1748,17 @@
       ],
       "status": "passed-one-chamber",
       "statusDate": "2026-04-29",
+      "sync": {
+        "source": "openstates",
+        "jurisdiction": "mi",
+        "session": "2025-2026",
+        "identifiers": [
+          "SB 757",
+          "SB 758",
+          "SB 759",
+          "SB 760"
+        ]
+      },
       "statusNote": "All four passed the Senate on Apr. 29, 2026 and went to the House Communications and Technology Committee; no House vote as of Nov. 26.",
       "categories": [
         "ai-child-safety"
@@ -2476,6 +2624,16 @@
       ],
       "status": "in-committee",
       "statusDate": "2026-02-11",
+      "sync": {
+        "source": "congress-gov",
+        "congress": 119,
+        "bills": [
+          {
+            "type": "s",
+            "number": 3852
+          }
+        ]
+      },
       "statusNote": "Introduced Feb. 11, 2026; referred to the Senate Energy and Natural Resources Committee.",
       "categories": [
         "dc-ratepayer",
@@ -4496,6 +4654,14 @@
       ],
       "status": "introduced",
       "statusDate": "2026-11-12",
+      "sync": {
+        "source": "openstates",
+        "jurisdiction": "tx",
+        "session": "90",
+        "identifiers": [
+          "SB 338"
+        ]
+      },
       "statusNote": "Prefiled Nov. 12, 2026 for the session starting Jan. 12, 2027.",
       "categories": [
         "dc-water-environment",
@@ -4570,6 +4736,14 @@
       ],
       "status": "in-committee",
       "statusDate": "2026-03-19",
+      "sync": {
+        "source": "openstates",
+        "jurisdiction": "mi",
+        "session": "2025-2026",
+        "identifiers": [
+          "HB 4668"
+        ]
+      },
       "statusNote": "Introduced June 24, 2025; re-referred to the Committee on Communications and Technology on Mar. 19, 2026; no later action.",
       "categories": [
         "ai-frontier-safety"
@@ -4651,6 +4825,14 @@
       ],
       "status": "in-committee",
       "statusDate": "2026-05-19",
+      "sync": {
+        "source": "openstates",
+        "jurisdiction": "mi",
+        "session": "2025-2026",
+        "identifiers": [
+          "HB 5899"
+        ]
+      },
       "statusNote": "Introduced Apr. 23, 2026; referred to the Committee on Rules on May 19, 2026.",
       "categories": [
         "ai-innovation",
@@ -4724,6 +4906,15 @@
       ],
       "status": "in-committee",
       "statusDate": "2026-03-19",
+      "sync": {
+        "source": "openstates",
+        "jurisdiction": "mi",
+        "session": "2025-2026",
+        "identifiers": [
+          "HB 4536",
+          "HB 4537"
+        ]
+      },
       "categories": [
         "ai-consumer-protection"
       ],
@@ -4806,6 +4997,16 @@
       ],
       "status": "in-committee",
       "statusDate": "2025-12-18",
+      "sync": {
+        "source": "openstates",
+        "jurisdiction": "mi",
+        "session": "2025-2026",
+        "identifiers": [
+          "SB 761",
+          "SB 762",
+          "SB 763"
+        ]
+      },
       "categories": [
         "dc-water-environment",
         "dc-transparency"
@@ -4897,6 +5098,19 @@
       ],
       "status": "in-committee",
       "statusDate": "2026-06-18",
+      "sync": {
+        "source": "openstates",
+        "jurisdiction": "mi",
+        "session": "2025-2026",
+        "identifiers": [
+          "SB 1046",
+          "SB 1047",
+          "SB 1048",
+          "SB 1049",
+          "SB 1050",
+          "SB 1051"
+        ]
+      },
       "categories": [
         "dc-water-environment",
         "dc-ratepayer",
@@ -4991,6 +5205,21 @@
       "sponsorsNote": "HB 6136, 6137 and 6139-6141 are by Reps. Wooden, Grant, Scott, Foreman and Farhat (first names not shown in the record checked).",
       "status": "in-committee",
       "statusDate": "2026-06-25",
+      "sync": {
+        "source": "openstates",
+        "jurisdiction": "mi",
+        "session": "2025-2026",
+        "identifiers": [
+          "HB 6135",
+          "HB 6136",
+          "HB 6137",
+          "HB 6138",
+          "HB 6139",
+          "HB 6140",
+          "HB 6141",
+          "HB 6142"
+        ]
+      },
       "categories": [
         "dc-ratepayer",
         "dc-water-environment",
@@ -5772,6 +6001,16 @@
       ],
       "status": "in-committee",
       "statusDate": "2026-04-30",
+      "sync": {
+        "source": "congress-gov",
+        "congress": 119,
+        "bills": [
+          {
+            "type": "s",
+            "number": 3062
+          }
+        ]
+      },
       "statusNote": "Reported 22-0 by the Senate Judiciary Committee on Apr. 30, 2026; no floor vote found.",
       "categories": [
         "ai-child-safety"
@@ -5867,6 +6106,20 @@
       ],
       "status": "in-committee",
       "statusDate": "2026-06-24",
+      "sync": {
+        "source": "congress-gov",
+        "congress": 119,
+        "bills": [
+          {
+            "type": "s",
+            "number": 4591
+          },
+          {
+            "type": "hr",
+            "number": 8915
+          }
+        ]
+      },
       "statusNote": "Introduced May 20, 2026; reported by the Senate Judiciary Committee (reported text dated June 24, 2026). A request to pass it by unanimous consent was reported blocked in October 2026.",
       "categories": [
         "ai-deepfakes",
@@ -5950,6 +6203,16 @@
       ],
       "status": "in-committee",
       "statusDate": "2026-07-23",
+      "sync": {
+        "source": "congress-gov",
+        "congress": 119,
+        "bills": [
+          {
+            "type": "hr",
+            "number": 9925
+          }
+        ]
+      },
       "statusNote": "Introduced July 23, 2026.",
       "categories": [
         "ai-frontier-safety",
@@ -6028,6 +6291,16 @@
       ],
       "status": "in-committee",
       "statusDate": "2026-03-25",
+      "sync": {
+        "source": "congress-gov",
+        "congress": 119,
+        "bills": [
+          {
+            "type": "s",
+            "number": 4213
+          }
+        ]
+      },
       "statusNote": "Introduced Mar. 25, 2026; in committee.",
       "categories": [
         "dc-transparency",
@@ -6814,6 +7087,16 @@
       ],
       "status": "introduced",
       "statusDate": "2026-07-20",
+      "sync": {
+        "source": "congress-gov",
+        "congress": 119,
+        "bills": [
+          {
+            "type": "hr",
+            "number": 9777
+          }
+        ]
+      },
       "statusNote": "Announced by Rep. Donalds, a 2026 candidate for Florida governor, on Monday, July 20, 2026; no further action found.",
       "categories": [
         "dc-ratepayer",

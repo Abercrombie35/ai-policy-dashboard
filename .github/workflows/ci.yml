@@ -21,4 +21,6 @@ jobs:
       # AIPD-608: the assistant's server index must match the data, and its test set must pass.
       - run: node tools/build_assistant_index.mjs --check
       - run: node tools/test_assistant.mjs
+      # AIPD-303: the bill status sync's mapping and rules.
+      - run: node tools/test_sync_bills.mjs
       - run: npm run build

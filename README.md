@@ -237,6 +237,10 @@ All data lives in src/data/:
   question, each with dated, sourced evidence.
 - legislation.json: state and federal AI bills, plus French and EU laws
   ("country": "FR" or "EU" instead of "state").
+  A U.S. bill that is still moving can carry a "sync" block saying how to look
+  it up on Congress.gov or Open States; a weekly GitHub Action
+  (.github/workflows/bill-sync.yml, tools/sync_bills.mjs) checks those bills and
+  opens a pull request when one moved (AIPD-303; setup in documents/bill-sync).
 - voter-priorities.json: published polls on voters' top issues per race
   ("kind": "issue-priorities") and polls that asked about AI ("ai-question").
   An issue poll can carry "fullList" (true when "issues" holds every item the
