@@ -55,7 +55,7 @@ Built from the project proposal and the dashboard as deployed on Nov. 26, 2026 (
 | AIPD-204 | Verification, coding and reliability | Codebook version 1.0 | 3 | **Must** | Done (Nov. 30; frozen as 1.0 with coding guide rc2; any later change is a new version in documents/codebook/CHANGELOG.md) | AIPD-203 |
 | AIPD-301 | Track B: officeholders and state legislation | Officeholder profiles | 13 | **Must** | Done (Nov. 27; People pages for every candidate and bill sponsor; structured votes wait for AIPD-305) | - |
 | AIPD-302 | Track B: officeholders and state legislation | Check licences for legislative data sources | 2 | **Must** | Done (Nov. 26, with AIPD-312) | - |
-| AIPD-303 | Track B: officeholders and state legislation | Automatic bill data from official or open sources | 13 | **Must** | To do | AIPD-302 |
+| AIPD-303 | Track B: officeholders and state legislation | Automatic bill data from official or open sources | 13 | **Must** | In progress (Dec. 4: built; the sync script, weekly GitHub Action and tests are in place and tested with stand-in data; waiting for two API keys (Congress.gov, Open States) and one repository setting, then a first run; see documents/bill-sync) | AIPD-302 |
 | AIPD-306 | Track B: officeholders and state legislation | Rhetoric-versus-action measure | 8 | **Must** | Done (Nov. 29; topic and position matching on the Policy analysis page, per politician and per state, method on the Methodology page, rhetoric-action.csv; votes data waits for AIPD-305) | AIPD-301, AIPD-305 |
 | AIPD-404 | Track C: elections outside the U.S. (2027) | Record France's two-round result | 3 | **Must** | In progress (two-round model built; results after Apr. 18 and May 2, 2027) | - |
 | AIPD-501 | Analysis and paper | RQ1 party comparison for the paper | 5 | **Must** | Done (Nov. 29; three figures on the Party comparison page with 95% intervals, each downloadable as SVG, PNG and CSV; re-run once AIPD-202 review is done) | AIPD-106, AIPD-202 |
@@ -371,16 +371,18 @@ Acceptance criteria:
 - [x] Decision on primary sources; third-party trackers used for validation only
 
 #### AIPD-303: Automatic bill data from official or open sources
-*Must · 13 points · To do · Proposal: §4 Track B, §9 (Jan-Mar 2027) · Depends on: AIPD-302*
+*Must · 13 points · In progress (Dec. 4: built; the sync script, weekly GitHub Action and tests are in place and tested with stand-in data; waiting for two API keys (Congress.gov, Open States) and one repository setting, then a first run; see documents/bill-sync) · Proposal: §4 Track B, §9 (Jan-Mar 2027) · Depends on: AIPD-302*
 
 As a researcher, I want bill status and sponsors pulled from official or open legislative data so that the layer stays current through the 2027 sessions.
 
 Acceptance criteria:
-- [ ] Import script for the chosen source (e.g. Open States or LegiScan API)
-- [ ] A scheduled GitHub Action opens a pull request with status changes
-- [ ] Imported bills pass the validator; changes are versioned
+- [x] Import script for the chosen source (e.g. Open States or LegiScan API)
+- [ ] A scheduled GitHub Action opens a pull request with status changes (built; first run waits for the API keys)
+- [x] Imported bills pass the validator; changes are versioned
 
 Note: 2027 sessions open in January (Texas on Jan. 12).
+
+Note: Dec. 4, 2026: tools/sync_bills.mjs checks the 28 tracked U.S. bills that are still moving (14 federal on Congress.gov, 14 state on Open States), applies only forward status moves with a new version and history note, lists everything else and sponsor differences for review, and records federal bills not enacted by Jan. 3, 2027 as died with the 119th Congress. .github/workflows/bill-sync.yml runs it on Mondays, runs the checks and opens a pull request. Not yet run against the live APIs: the build environment cannot reach them, and the keys are not set. Open States' terms still to be read and recorded.
 
 #### AIPD-304: AI legislation for all 50 states
 *Should · 13 points · To do · Proposal: §4 Track B · Depends on: AIPD-303*

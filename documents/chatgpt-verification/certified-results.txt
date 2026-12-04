@@ -1,6 +1,6 @@
 CERTIFIED 2026 ELECTION RESULTS — paste everything below into ChatGPT (with web browsing on), then paste its JSON reply back to Claude.
 
-You are checking certified results of the Nov. 3, 2026 U.S. general election for a research dashboard. Today is December 2, 2026. For each race listed, find the OFFICIAL certified results, or the official canvass results, published by the state election authority:
+You are checking certified results of the Nov. 3, 2026 U.S. general election for a research dashboard. Today is December 4, 2026. For each race listed, find the OFFICIAL certified results, or the official canvass results, published by the state election authority:
 - California Secretary of State, including the Statement of Vote (sos.ca.gov)
 - Connecticut Secretary of the State (portal.ct.gov/sots, electionhistory.ct.gov)
 - Iowa Secretary of State and the State Board of Canvassers (sos.iowa.gov)

@@ -201,6 +201,22 @@ legislation.bills.forEach((bill, i) => {
   if (!bill.billNumber || !bill.title || !bill.session) fail(w, 'needs billNumber, title and session');
   if (!BILL_STATUSES.has(bill.status)) fail(w, `status "${bill.status}" is not in the codebook`);
   checkDate(w, 'statusDate', bill.statusDate, false, true);
+  // AIPD-303: how tools/sync_bills.mjs looks the bill up (Congress.gov or Open States).
+  if (bill.sync != null) {
+    const s = bill.sync;
+    if (s.source === 'congress-gov') {
+      if (bill.state !== 'US') fail(w, 'sync.source congress-gov is for federal (US) bills');
+      if (!Number.isInteger(s.congress)) fail(w, 'sync.congress must be a whole number');
+      if (!Array.isArray(s.bills) || !s.bills.length || s.bills.some((b) => !['s', 'hr', 'sjres', 'hjres'].includes(b.type) || !Number.isInteger(b.number))) {
+        fail(w, 'sync.bills must list {type: s, hr, sjres or hjres; number}');
+      }
+    } else if (s.source === 'openstates') {
+      if (bill.state === 'US' || bill.country != null) fail(w, 'sync.source openstates is for state bills');
+      if (s.jurisdiction !== String(bill.state).toLowerCase()) fail(w, `sync.jurisdiction must be "${String(bill.state).toLowerCase()}"`);
+      if (!s.session || typeof s.session !== 'string') fail(w, 'sync.session must be the Open States session id');
+      if (!Array.isArray(s.identifiers) || !s.identifiers.length || s.identifiers.some((x) => !/^[A-Z]+ \d+[A-Z-]*$/.test(x))) fail(w, 'sync.identifiers must list bill numbers like "HB 5594"');
+    } else fail(w, 'sync.source must be congress-gov or openstates');
+  }
   if (!bill.coding?.specificity) fail(w, 'bills need coding.specificity so they can be sorted into said / proposed');
   (bill.sponsors || []).forEach((s) => {
     if (!s.name || !s.party) fail(w, 'each sponsor needs name and party');

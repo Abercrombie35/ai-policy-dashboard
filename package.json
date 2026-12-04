@@ -10,7 +10,9 @@
     "validate": "node tools/validate-data.mjs",
     "appendix": "node tools/build_methods_appendix.mjs",
     "assistant:index": "node tools/build_assistant_index.mjs",
-    "test:assistant": "node tools/test_assistant.mjs"
+    "test:assistant": "node tools/test_assistant.mjs",
+    "bills:sync": "node tools/sync_bills.mjs",
+    "test:bills": "node tools/test_sync_bills.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.16.0",
