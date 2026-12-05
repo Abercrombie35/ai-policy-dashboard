@@ -37,7 +37,9 @@ apart from what they PROPOSE (bills, moratoriums, plans, official actions).
 Built:
 - Policy analysis page (#/analysis): party lines, a deviation matrix (each
   candidate against their party line, split into said vs. proposed), a "where
-  deviation exists" summary and a "when" timeline, separately for data centers
+  deviation exists" chart (one square per candidate on each question, split by
+  party and coloured by breaks / matches / no party line / no record, with the
+  counts table one click away) and a "when" timeline, separately for data centers
   and for everything else in AI. Party lines: Republican = the Trump
   administration; Democratic = the incoming congressional leaders (Schumer,
   presumptive Senate majority leader; Jeffries, presumptive Speaker).
@@ -351,7 +353,7 @@ Key files:
 - src/components/ElectionResult.jsx: the election-result panel and badges, with a table per round for two-round
   elections (France: `rounds` in results.json, first round with the two who advance, then the runoff).
 - src/lib/analysis.js, src/components/Analysis.jsx, src/pages/AnalysisPage.jsx:
-  party-line deviation analysis.
+  party-line deviation analysis. src/components/DeviationUnits.jsx draws the "Where deviation exists" chart.
 - src/lib/salience.js, src/components/Salience.jsx: AI salience per candidate (AIPD-106), using
   src/data/campaign-pages.json (each candidate's campaign site and issue pages, found by web search).
 - src/lib/rq1.js, src/components/RQ1Figures.jsx: the research question 1 figures with SVG, PNG and CSV export

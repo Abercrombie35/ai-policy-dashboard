@@ -4,6 +4,7 @@ import { PartyLineCell, DeviationMatrix, DeviationTimeline, StatusTag } from '..
 import CategoryBreakdown from '../components/CategoryBreakdown';
 import RhetoricAction from '../components/RhetoricAction';
 import RaceVariables from '../components/RaceVariables';
+import DeviationUnits from '../components/DeviationUnits';
 import { partyLines, domains } from '../lib/data';
 import { allCandidates, questionsInDomain, deviationSummary, referenceActors } from '../lib/analysis';
 import { useDrafts } from '../lib/drafts';
@@ -24,38 +25,44 @@ function WhereSummary() {
   const total = candidates.length;
   if (total === 0) return <FilteredOut what="No candidates in the tracked U.S. races match the party filter" />;
   return (
-    <div className="table-wrap">
-      <table className="data-table where-table">
-        <thead>
-          <tr>
-            <th scope="col">Policy question</th>
-            <th scope="col">Area</th>
-            <th scope="col"><StatusTag status="deviates" small /></th>
-            <th scope="col"><StatusTag status="aligned" small /></th>
-            <th scope="col">Stance changed over time</th>
-            <th scope="col"><StatusTag status="no-baseline" small /></th>
-            <th scope="col"><StatusTag status="no-evidence" small /></th>
-          </tr>
-        </thead>
-        <tbody>
-          {summary.map(({ question, counts }) => (
-            <tr key={question.id}>
-              <th scope="row">{question.label}</th>
-              <td>{domains[questionsInDomain('data-centers').some((q) => q.id === question.id) ? 'data-centers' : 'ai-general'].label}</td>
-              <td className="num strong">{counts.deviates} of {total}</td>
-              <td className="num">{counts.aligned}</td>
-              <td className="num">{counts.shifted}</td>
-              <td className="num">{counts['no-baseline']}</td>
-              <td className="num">{counts['no-evidence']}</td>
-            </tr>
-          ))}
-        </tbody>
-      </table>
-      <p className="fine-print">
-        Counts use each candidate's latest recorded stance. "No party line" means the candidate took a stance but their
-        party's reference actors have no clear position to compare it with.
-      </p>
-    </div>
+    <>
+      <DeviationUnits summary={summary} candidates={candidates} includeDrafts={includeDrafts} />
+      <details className="chart-table where-table-view">
+        <summary>Show as a table</summary>
+        <div className="table-wrap">
+          <table className="data-table where-table">
+            <thead>
+              <tr>
+                <th scope="col">Policy question</th>
+                <th scope="col">Area</th>
+                <th scope="col"><StatusTag status="deviates" small /></th>
+                <th scope="col"><StatusTag status="aligned" small /></th>
+                <th scope="col">Stance changed over time</th>
+                <th scope="col"><StatusTag status="no-baseline" small /></th>
+                <th scope="col"><StatusTag status="no-evidence" small /></th>
+              </tr>
+            </thead>
+            <tbody>
+              {summary.map(({ question, counts }) => (
+                <tr key={question.id}>
+                  <th scope="row">{question.label}</th>
+                  <td>{domains[questionsInDomain('data-centers').some((q) => q.id === question.id) ? 'data-centers' : 'ai-general'].label}</td>
+                  <td className="num strong">{counts.deviates} of {total}</td>
+                  <td className="num">{counts.aligned}</td>
+                  <td className="num">{counts.shifted}</td>
+                  <td className="num">{counts['no-baseline']}</td>
+                  <td className="num">{counts['no-evidence']}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+          <p className="fine-print">
+            Counts use each candidate's latest recorded stance. "No party line" means the candidate took a stance but their
+            party's reference actors have no clear position to compare it with.
+          </p>
+        </div>
+      </details>
+    </>
   );
 }
 
