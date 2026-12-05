@@ -1,3 +1,11 @@
 node_modules/
 dist/
 __pycache__/
+
+# Website Tour build output (tools/walkthrough-video/build.sh)
+tools/walkthrough-video/frames/
+tools/walkthrough-video/frames_out/
+tools/walkthrough-video/audio/
+tools/walkthrough-video/*.mp4
+tools/walkthrough-video/markers.json
+tools/walkthrough-video/pads.json
