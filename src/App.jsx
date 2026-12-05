@@ -15,6 +15,7 @@ import AnalysisPage from './pages/AnalysisPage';
 import PeopleView, { PersonPage } from './pages/PeopleView';
 import ScenariosView from './pages/ScenariosView';
 import ProposalsPanel from './components/ProposalsPanel';
+import WebsiteTour from './components/WebsiteTour';
 import ErrorBoundary from './components/ErrorBoundary';
 import Assistant from './components/Assistant';
 import { APP_VERSION } from './version';
@@ -156,6 +157,8 @@ function MapPage({ selectedState, selectedCountry, race = null }) {
           <EuropeMap selectedCountry={selectedCountry} onCountryClick={(code) => navigate(`/country/${code}`)} />
         </div>
       </div>
+
+      <WebsiteTour hold={Boolean(race || selectedState || selectedCountry)} />
 
       <PolicyFronts />
       <ProposalsPanel title="Proposed bills and moratoriums" />

@@ -82,6 +82,8 @@ body { min-height: 100dvh; font-family: 'DM Sans', sans-serif; }
 .research-home .swatch.has-bills { background: #9abbb5; }
 .research-home .swatch.no-data { background: #d7e0db; border-color: #b7c9bd; }
 .research-home .map-panel + .proposals-panel { margin-top: 38px; }
+.research-home .tour-panel { margin-top: 22px; }
+.research-home .tour-video { display: block; width: 100%; max-width: 960px; aspect-ratio: 16 / 9; margin: 4px auto 0; background: #1d3a40; border-radius: 8px; }
 .research-home .proposals-panel { padding: 0; background: none; border: 0; }
 .research-home .proposals-panel > h3 { font-family: 'Instrument Serif', Georgia, serif; font-size: 2rem; font-weight: 400; }
 .question-box { border: 1px solid var(--research-rule); background: var(--research-card); border-radius: 8px; padding: 22px; margin-bottom: 18px; }
