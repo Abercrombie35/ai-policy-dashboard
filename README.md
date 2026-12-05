@@ -156,6 +156,10 @@ Built:
   public-domain or openly licensed photos with credits (src/data/photos.json,
   public/people/), initials otherwise; 125 of 156 people have one. tools/fetch_photos.py fills
   the photos from Wikimedia Commons: see documents/photos/README.md.
+- Website Tour: a narrated walkthrough video under the maps on the Map page
+  (public/media/website-tour.mp4, with captions and a poster). It plays muted while on
+  screen and pauses when scrolled past. tools/walkthrough-video/build.sh records it from
+  the live site and voices it with Google Text-to-Speech: see its README.
 - Party filter (AIPD-607): colour-coded labels at the top of each subpage (not
   the home page) for Democrats, Republicans, Bipartisan, None or n/a and Other;
   every list, table, chart and CSV download on the page follows it, the choice
@@ -354,6 +358,7 @@ Key files:
   (AIPD-501).
 - src/lib/rhetoric.js, src/components/RhetoricAction.jsx: rhetoric versus action (AIPD-306).
 - src/components/ProposalsPanel.jsx: proposed bills and moratoriums.
+- src/components/WebsiteTour.jsx: the Website Tour player under the maps.
 - src/pages/: Party comparison, Legislation, International, Methodology,
   Download data.
 - src/lib/drafts.jsx: the drafts switch. Set SHOW_DRAFTS_BY_DEFAULT to change
@@ -374,6 +379,7 @@ Key files:
   Census Bureau boundaries).
 - tools/build-europe-paths.mjs: regenerates the Europe map from world-atlas
   (Natural Earth boundaries).
+- tools/walkthrough-video/: builds the Website Tour video (see its README).
 
 6. RUNNING, SYNCING, AND PUBLISHING
 ===================================
