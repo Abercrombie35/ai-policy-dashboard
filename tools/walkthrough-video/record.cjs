@@ -286,7 +286,22 @@ async function navChip(label) {
   });
   if (cand) ring({ x: cand.x, y: cand.y, w: Math.min(cand.w, 1180), h: Math.min(cand.h, 860 - cand.y) });
   await moveTo(W * 0.42, 470, 0.8);
-  await hold(1.1);
+  await hold(0.5);
+  // Open the Data centers tab: both candidates' sourced proposals, side by side.
+  const dcTab = await box('.race-modal-content [role="tab"]:has-text("Data centers")');
+  await moveTo(dcTab.x + dcTab.w / 2, dcTab.y + dcTab.h / 2, 0.6);
+  await click(async () => { await page.locator('.race-modal-content [role="tab"]', { hasText: 'Data centers' }).first().click(); await page.waitForTimeout(250); });
+  ringOff();
+  const tabsTop = await page.$eval('.race-modal-content', (m) => {
+    const t = m.querySelector('[role="tablist"]');
+    return t.getBoundingClientRect().top - m.getBoundingClientRect().top + m.scrollTop - 12;
+  });
+  await scrollEl('.race-modal-content', tabsTop, 0.9);
+  const row = await box('.race-modal-content .category-row', 0);
+  ring({ x: row.x - 6, y: row.y - 6, w: row.w + 12, h: Math.min(row.h + 12, 860 - row.y) });
+  const card = await box('.race-modal-content .category-row .policy-box', 0);
+  await moveTo(card.x + card.w * 0.6, card.y + card.h * 0.55, 0.6);
+  await hold(1.2);
   await pad('s4');
   ringOff();
   const close = await box('.race-modal-content .modal-close');
