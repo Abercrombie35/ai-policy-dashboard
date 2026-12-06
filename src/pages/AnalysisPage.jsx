@@ -3,6 +3,7 @@ import { AiRankSummary } from '../components/OpinionCharts';
 import { PartyLineCell, DeviationMatrix, DeviationTimeline, StatusTag } from '../components/Analysis';
 import CategoryBreakdown from '../components/CategoryBreakdown';
 import RhetoricAction from '../components/RhetoricAction';
+import CampaignBills from '../components/CampaignBills';
 import RaceVariables from '../components/RaceVariables';
 import DeviationUnits from '../components/DeviationUnits';
 import { partyLines, domains } from '../lib/data';
@@ -160,6 +161,8 @@ function AnalysisPage() {
       <DomainSection domainId="ai-general" />
 
       <RhetoricAction />
+
+      <CampaignBills />
     </div>
   );
 }

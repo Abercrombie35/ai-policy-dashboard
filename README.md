@@ -43,6 +43,13 @@ Built:
   and for everything else in AI. Party lines: Republican = the Trump
   administration; Democratic = the incoming congressional leaders (Schumer,
   presumptive Senate majority leader; Jeffries, presumptive Speaker).
+- "Campaign positions and the bills behind them" on the Policy analysis page:
+  for data centers and for everything else in AI, layered bars of the bills each
+  party's legislators led (all and enacted) beside the tracked candidates who
+  campaigned on each topic, split by what their party backs where they run.
+  Hovering over or tapping a bar lists each bill's Democratic and Republican
+  sponsors and cosponsors and its last floor vote by party. Below them, every
+  recorded floor vote by party, and all the bills as a table.
 - Proposed bills and moratoriums, each with its source and a "To verify"
   marker, split into the two policy areas: on the home screen and at the
   bottom of every state and race page.
@@ -359,6 +366,9 @@ Key files:
 - src/lib/rq1.js, src/components/RQ1Figures.jsx: the research question 1 figures with SVG, PNG and CSV export
   (AIPD-501).
 - src/lib/rhetoric.js, src/components/RhetoricAction.jsx: rhetoric versus action (AIPD-306).
+- src/lib/billSupport.js, src/components/CampaignBills.jsx: campaign positions compared with the bills introduced
+  and enacted, and who backs them. src/data/bill-support.json holds each bill's sponsors, cosponsors and recorded
+  floor votes with party counts, from official records; how it was collected is in documents/bill-support/README.md.
 - src/components/ProposalsPanel.jsx: proposed bills and moratoriums.
 - src/components/WebsiteTour.jsx: the Website Tour player under the maps.
 - src/pages/: Party comparison, Legislation, International, Methodology,
