@@ -85,7 +85,7 @@
 .ranked-bars .rank-head span { text-align: right; }
 .ranked-bars .bar-rank { text-align: right; font-size: 0.84rem; font-weight: 650; color: var(--viz-ink-2); }
 .ranked-bars .bar-row.is-accent .bar-rank { color: var(--viz-ink); }
-.ranked-bars .bar-row .bar-tip { left: calc(2.6em + 40%); }
+.ranked-bars .bar-row .bar-tip { left: calc(2.6em + 40%); max-width: calc(60% - 2.6em); }
 .bar-break {
   display: grid;
   column-gap: 10px;
@@ -111,7 +111,10 @@
   box-shadow: 0 2px 8px rgba(37, 62, 70, 0.12);
   font-size: 0.76rem;
   color: var(--viz-ink);
-  white-space: nowrap;
+  /* Kept inside its row: an unwrapped readout stuck out past narrow screens
+     (even while hidden) and made the page scroll sideways on phones. */
+  width: max-content;
+  max-width: 60%;
   pointer-events: none;
   opacity: 0;
   transition: opacity 0.12s;
