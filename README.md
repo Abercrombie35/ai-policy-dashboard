@@ -43,7 +43,7 @@ Built:
   and for everything else in AI. Party lines: Republican = the Trump
   administration; Democratic = the incoming congressional leaders (Schumer,
   presumptive Senate majority leader; Jeffries, presumptive Speaker).
-- "Campaign positions and the bills behind them" on the Policy analysis page:
+- "Campaign positions and the bills behind them" on the Legislation page (at the top) and the Policy analysis page:
   for data centers and for everything else in AI, layered bars of the bills each
   party's legislators led (all and enacted) beside the tracked candidates who
   campaigned on each topic, split by what their party backs where they run.

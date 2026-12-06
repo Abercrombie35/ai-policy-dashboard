@@ -2,6 +2,7 @@ import React, { useMemo, useState } from 'react';
 import { PolicyBox, SourceList, makeSourceIndex } from '../components/PolicyBox';
 import { HiddenDraftsNotice } from '../components/ItemCard';
 import TrackerCoverage from '../components/TrackerCoverage';
+import CampaignBills from '../components/CampaignBills';
 import { bills, billStatuses, filterDrafts, jurisdictionKey, jurisdictionLabel, blocOf, legislationNote, domainsOf, domains, DOMAIN_IDS, categoriesInDomain, primaryCategory, categoriesOf, billParty } from '../lib/data';
 import { useDrafts } from '../lib/drafts';
 import { usePartyFilter, groupOfBill } from '../lib/partyFilter';
@@ -51,6 +52,8 @@ function LegislationView() {
         </p>
         <p className="fine-print">{legislationNote}</p>
       </header>
+
+      <CampaignBills />
 
       <TrackerCoverage />
 
