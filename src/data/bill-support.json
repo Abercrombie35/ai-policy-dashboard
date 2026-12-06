@@ -406,7 +406,34 @@
        "notVoting": 5,
        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00270.xml",
        "partyMethod": "members and parties on the Senate roll call",
-       "rollCall": "270"
+       "rollCall": "270",
+       "members": [
+        {
+         "person": "susan-collins",
+         "name": "Collins (R-ME)",
+         "vote": "yes"
+        },
+        {
+         "person": "jon-husted",
+         "name": "Husted (R-OH)",
+         "vote": "yes"
+        },
+        {
+         "person": "roger-marshall",
+         "name": "Marshall (R-KS)",
+         "vote": "yes"
+        },
+        {
+         "person": "ashley-moody",
+         "name": "Moody (R-FL)",
+         "vote": "yes"
+        },
+        {
+         "person": "dan-sullivan",
+         "name": "Sullivan (R-AK)",
+         "vote": "yes"
+        }
+       ]
       },
       {
        "chamber": "House",
@@ -428,7 +455,29 @@
        "notVoting": 8,
        "source": "https://clerk.house.gov/evs/2026/roll332.xml",
        "partyMethod": "party totals on the House Clerk roll call",
-       "rollCall": "332"
+       "rollCall": "332",
+       "members": [
+        {
+         "person": "byron-donalds",
+         "name": "Donalds (R-FL)",
+         "vote": "yes"
+        },
+        {
+         "person": "jim-himes",
+         "name": "Himes (D-CT)",
+         "vote": "yes"
+        },
+        {
+         "person": "ashley-hinson",
+         "name": "Hinson (R-IA)",
+         "vote": "yes"
+        },
+        {
+         "person": "john-james",
+         "name": "James (R-MI)",
+         "vote": "yes"
+        }
+       ]
       }
      ]
     }
@@ -680,7 +729,29 @@
        "notVoting": 12,
        "source": "https://clerk.house.gov/evs/2026/roll312.xml",
        "partyMethod": "party totals on the House Clerk roll call",
-       "rollCall": "312"
+       "rollCall": "312",
+       "members": [
+        {
+         "person": "byron-donalds",
+         "name": "Donalds (R-FL)",
+         "vote": "yes"
+        },
+        {
+         "person": "jim-himes",
+         "name": "Himes (D-CT)",
+         "vote": "yes"
+        },
+        {
+         "person": "ashley-hinson",
+         "name": "Hinson (R-IA)",
+         "vote": "yes"
+        },
+        {
+         "person": "john-james",
+         "name": "James (R-MI)",
+         "vote": "yes"
+        }
+       ]
       },
       {
        "chamber": "Senate",
@@ -703,7 +774,34 @@
        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00254.xml",
        "partyMethod": "members and parties on the Senate roll call",
        "rollCall": "254",
-       "notPassage": true
+       "notPassage": true,
+       "members": [
+        {
+         "person": "susan-collins",
+         "name": "Collins (R-ME)",
+         "vote": "yes"
+        },
+        {
+         "person": "jon-husted",
+         "name": "Husted (R-OH)",
+         "vote": "yes"
+        },
+        {
+         "person": "roger-marshall",
+         "name": "Marshall (R-KS)",
+         "vote": "yes"
+        },
+        {
+         "person": "ashley-moody",
+         "name": "Moody (R-FL)",
+         "vote": "yes"
+        },
+        {
+         "person": "dan-sullivan",
+         "name": "Sullivan (R-AK)",
+         "vote": "yes"
+        }
+       ]
       }
      ]
     }
@@ -888,7 +986,29 @@
        "notVoting": 22,
        "source": "https://clerk.house.gov/evs/2025/roll104.xml",
        "partyMethod": "party totals on the House Clerk roll call",
-       "rollCall": "104"
+       "rollCall": "104",
+       "members": [
+        {
+         "person": "byron-donalds",
+         "name": "Donalds (R-FL)",
+         "vote": "yes"
+        },
+        {
+         "person": "jim-himes",
+         "name": "Himes (D-CT)",
+         "vote": "yes"
+        },
+        {
+         "person": "ashley-hinson",
+         "name": "Hinson (R-IA)",
+         "vote": "yes"
+        },
+        {
+         "person": "john-james",
+         "name": "James (R-MI)",
+         "vote": "yes"
+        }
+       ]
       }
      ]
     }
@@ -2179,7 +2299,19 @@
        "notVoting": 1,
        "source": "https://journals.house.texas.gov/hjrnl/89r/pdf/89RDAY48FINAL.PDF#page=12",
        "partyMethod": "House Journal roll call (Record 376), each of the 150 names matched to party in the 89th Legislature member list at https://en.wikipedia.org/w/index.php?title=89th_Texas_Legislature&action=raw (88 R, 62 D; no membership changes during the regular session per that article)",
-       "rollCall": "RV#376"
+       "rollCall": "RV#376",
+       "members": [
+        {
+         "person": "james-talarico",
+         "name": "Talarico",
+         "vote": "yes"
+        },
+        {
+         "person": "gina-hinojosa",
+         "name": "Hinojosa",
+         "vote": "yes"
+        }
+       ]
       },
       {
        "chamber": "Senate",
@@ -2222,7 +2354,19 @@
        "notVoting": 12,
        "source": "https://journals.house.texas.gov/hjrnl/89r/pdf/89RDAY78FINAL.PDF#page=9",
        "partyMethod": "House Journal roll call (Record 4059), each of the 150 names matched to party in the 89th Legislature member list at https://en.wikipedia.org/w/index.php?title=89th_Texas_Legislature&action=raw (88 R, 62 D; no membership changes during the regular session per that article)",
-       "rollCall": "RV#4059"
+       "rollCall": "RV#4059",
+       "members": [
+        {
+         "person": "james-talarico",
+         "name": "Talarico",
+         "vote": "yes"
+        },
+        {
+         "person": "gina-hinojosa",
+         "name": "Hinojosa",
+         "vote": "yes"
+        }
+       ]
       }
      ]
     }
@@ -2541,7 +2685,20 @@
        "notVoting": 22,
        "source": "https://journals.house.texas.gov/hjrnl/89r/pdf/89RDAY75FINAL.PDF#page=5",
        "partyMethod": "House Journal roll call (Record 3643), each of the 150 names matched to party in the 89th Legislature member list at https://en.wikipedia.org/w/index.php?title=89th_Texas_Legislature&action=raw (88 R, 62 D; no membership changes during the regular session per that article)",
-       "rollCall": "RV#3643"
+       "rollCall": "RV#3643",
+       "members": [
+        {
+         "person": "james-talarico",
+         "name": "Talarico",
+         "vote": "notVoting",
+         "detail": "absent"
+        },
+        {
+         "person": "gina-hinojosa",
+         "name": "Hinojosa",
+         "vote": "yes"
+        }
+       ]
       },
       {
        "chamber": "Senate",
@@ -2630,7 +2787,21 @@
        "notVoting": 40,
        "source": "https://journals.house.texas.gov/hjrnl/89r/pdf/89RDAY76FINAL.PDF#page=154",
        "partyMethod": "House Journal roll call (Record 3940), each of the 150 names matched to party in the 89th Legislature member list at https://en.wikipedia.org/w/index.php?title=89th_Texas_Legislature&action=raw (88 R, 62 D; no membership changes during the regular session per that article)",
-       "rollCall": "RV#3940"
+       "rollCall": "RV#3940",
+       "members": [
+        {
+         "person": "james-talarico",
+         "name": "Talarico",
+         "vote": "notVoting",
+         "detail": "absent, excused"
+        },
+        {
+         "person": "gina-hinojosa",
+         "name": "Hinojosa",
+         "vote": "notVoting",
+         "detail": "absent, excused"
+        }
+       ]
       },
       {
        "chamber": "Senate",
@@ -2799,7 +2970,19 @@
        "notVoting": 11,
        "source": "https://journals.house.texas.gov/hjrnl/89r/pdf/89RDAY70FINAL.PDF#page=55",
        "partyMethod": "House Journal roll call (Record 3236), each of the 150 names matched to party in the 89th Legislature member list at https://en.wikipedia.org/w/index.php?title=89th_Texas_Legislature&action=raw (88 R, 62 D; no membership changes during the regular session per that article)",
-       "rollCall": "RV#3236"
+       "rollCall": "RV#3236",
+       "members": [
+        {
+         "person": "james-talarico",
+         "name": "Talarico",
+         "vote": "yes"
+        },
+        {
+         "person": "gina-hinojosa",
+         "name": "Hinojosa",
+         "vote": "yes"
+        }
+       ]
       },
       {
        "chamber": "Senate",
@@ -2887,7 +3070,19 @@
        "notVoting": 4,
        "source": "https://journals.house.texas.gov/hjrnl/89r/pdf/89RDAY49FINAL.PDF#page=16",
        "partyMethod": "House Journal roll call (Record 471), each of the 150 names matched to party in the 89th Legislature member list at https://en.wikipedia.org/w/index.php?title=89th_Texas_Legislature&action=raw (88 R, 62 D; no membership changes during the regular session per that article)",
-       "rollCall": "RV#471"
+       "rollCall": "RV#471",
+       "members": [
+        {
+         "person": "james-talarico",
+         "name": "Talarico",
+         "vote": "yes"
+        },
+        {
+         "person": "gina-hinojosa",
+         "name": "Hinojosa",
+         "vote": "yes"
+        }
+       ]
       },
       {
        "chamber": "Senate",
@@ -2930,7 +3125,21 @@
        "notVoting": 16,
        "source": "https://journals.house.texas.gov/hjrnl/89r/pdf/89RDAY76FINAL.PDF#page=184",
        "partyMethod": "House Journal roll call (Record 3951), each of the 150 names matched to party in the 89th Legislature member list at https://en.wikipedia.org/w/index.php?title=89th_Texas_Legislature&action=raw (88 R, 62 D; no membership changes during the regular session per that article)",
-       "rollCall": "RV#3951"
+       "rollCall": "RV#3951",
+       "members": [
+        {
+         "person": "james-talarico",
+         "name": "Talarico",
+         "vote": "notVoting",
+         "detail": "absent, excused"
+        },
+        {
+         "person": "gina-hinojosa",
+         "name": "Hinojosa",
+         "vote": "notVoting",
+         "detail": "absent, excused"
+        }
+       ]
       }
      ]
     }
@@ -3013,7 +3222,19 @@
        "notVoting": 10,
        "source": "https://journals.house.texas.gov/hjrnl/89r/pdf/89RDAY75FINAL.PDF#page=59",
        "partyMethod": "House Journal roll call (Record 3688), each of the 150 names matched to party in the 89th Legislature member list at https://en.wikipedia.org/w/index.php?title=89th_Texas_Legislature&action=raw (88 R, 62 D; no membership changes during the regular session per that article)",
-       "rollCall": "RV#3688"
+       "rollCall": "RV#3688",
+       "members": [
+        {
+         "person": "james-talarico",
+         "name": "Talarico",
+         "vote": "yes"
+        },
+        {
+         "person": "gina-hinojosa",
+         "name": "Hinojosa",
+         "vote": "yes"
+        }
+       ]
       },
       {
        "chamber": "Senate",
@@ -3056,7 +3277,20 @@
        "notVoting": 27,
        "source": "https://journals.house.texas.gov/hjrnl/89r/pdf/89RDAY79FINAL.PDF#page=43",
        "partyMethod": "House Journal roll call (Record 4122), each of the 150 names matched to party in the 89th Legislature member list at https://en.wikipedia.org/w/index.php?title=89th_Texas_Legislature&action=raw (88 R, 62 D; no membership changes during the regular session per that article)",
-       "rollCall": "RV#4122"
+       "rollCall": "RV#4122",
+       "members": [
+        {
+         "person": "james-talarico",
+         "name": "Talarico",
+         "vote": "yes"
+        },
+        {
+         "person": "gina-hinojosa",
+         "name": "Hinojosa",
+         "vote": "notVoting",
+         "detail": "absent"
+        }
+       ]
       }
      ]
     }
@@ -3232,7 +3466,14 @@
        },
        "notVoting": 9,
        "source": "https://www.flsenate.gov/Session/Bill/2026/484/Vote/HouseVote_s00484e1809.PDF",
-       "partyMethod": "member-by-member vote record (names with district numbers) matched by district+surname to the Wikipedia \"Florida House of Representatives\" member table, revision 1337549083 (2026-02-10), fetched via https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Florida_House_of_Representatives&rvlimit=1&rvstart=2026-03-11T00:00:00Z&rvdir=older&rvprop=ids|timestamp|content&rvslots=main&format=json; the term-wide composition notes in revision 1379193710 (https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Florida_House_of_Representatives&rvlimit=1&rvstart=2026-11-01T00:00:00Z&rvdir=older&rvprop=ids|timestamp|content&rvslots=main&format=json) list no party switches after 2024-12-27 (official myfloridahouse.gov member pages were blocked)"
+       "partyMethod": "member-by-member vote record (names with district numbers) matched by district+surname to the Wikipedia \"Florida House of Representatives\" member table, revision 1337549083 (2026-02-10), fetched via https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Florida_House_of_Representatives&rvlimit=1&rvstart=2026-03-11T00:00:00Z&rvdir=older&rvprop=ids|timestamp|content&rvslots=main&format=json; the term-wide composition notes in revision 1379193710 (https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Florida_House_of_Representatives&rvlimit=1&rvstart=2026-11-01T00:00:00Z&rvdir=older&rvprop=ids|timestamp|content&rvslots=main&format=json) list no party switches after 2024-12-27 (official myfloridahouse.gov member pages were blocked)",
+       "members": [
+        {
+         "person": "angie-nixon",
+         "name": "Nixon-13",
+         "vote": "yes"
+        }
+       ]
       },
       {
        "chamber": "Senate",
@@ -3333,7 +3574,14 @@
        },
        "notVoting": 7,
        "source": "https://www.flsenate.gov/Session/Bill/2025/7031/Vote/HouseVote_h07031__063.PDF",
-       "partyMethod": "member-by-member vote record (names with district numbers) matched by district+surname to the Wikipedia \"Florida House of Representatives\" member table, revision 1283259792 (2025-03-31), fetched via https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Florida_House_of_Representatives&rvlimit=1&rvstart=2025-04-09T00:00:00Z&rvdir=older&rvprop=ids|timestamp|content&rvslots=main&format=json; the term-wide composition notes in revision 1379193710 (https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Florida_House_of_Representatives&rvlimit=1&rvstart=2026-11-01T00:00:00Z&rvdir=older&rvprop=ids|timestamp|content&rvslots=main&format=json) list no party switches after 2024-12-27 (official myfloridahouse.gov member pages were blocked)"
+       "partyMethod": "member-by-member vote record (names with district numbers) matched by district+surname to the Wikipedia \"Florida House of Representatives\" member table, revision 1283259792 (2025-03-31), fetched via https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Florida_House_of_Representatives&rvlimit=1&rvstart=2025-04-09T00:00:00Z&rvdir=older&rvprop=ids|timestamp|content&rvslots=main&format=json; the term-wide composition notes in revision 1379193710 (https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Florida_House_of_Representatives&rvlimit=1&rvstart=2026-11-01T00:00:00Z&rvdir=older&rvprop=ids|timestamp|content&rvslots=main&format=json) list no party switches after 2024-12-27 (official myfloridahouse.gov member pages were blocked)",
+       "members": [
+        {
+         "person": "angie-nixon",
+         "name": "Nixon-13",
+         "vote": "yes"
+        }
+       ]
       },
       {
        "chamber": "Senate",
@@ -3375,7 +3623,14 @@
        },
        "notVoting": 20,
        "source": "https://www.flsenate.gov/Session/Bill/2025/7031/Vote/HouseVote_h07031__432.PDF",
-       "partyMethod": "member-by-member vote record (names with district numbers) matched by district+surname to the Wikipedia \"Florida House of Representatives\" member table, revision 1295559439 (2025-06-14), fetched via https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Florida_House_of_Representatives&rvlimit=1&rvstart=2025-06-16T00:00:00Z&rvdir=older&rvprop=ids|timestamp|content&rvslots=main&format=json; the term-wide composition notes in revision 1379193710 (https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Florida_House_of_Representatives&rvlimit=1&rvstart=2026-11-01T00:00:00Z&rvdir=older&rvprop=ids|timestamp|content&rvslots=main&format=json) list no party switches after 2024-12-27 (official myfloridahouse.gov member pages were blocked)"
+       "partyMethod": "member-by-member vote record (names with district numbers) matched by district+surname to the Wikipedia \"Florida House of Representatives\" member table, revision 1295559439 (2025-06-14), fetched via https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Florida_House_of_Representatives&rvlimit=1&rvstart=2025-06-16T00:00:00Z&rvdir=older&rvprop=ids|timestamp|content&rvslots=main&format=json; the term-wide composition notes in revision 1379193710 (https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Florida_House_of_Representatives&rvlimit=1&rvstart=2026-11-01T00:00:00Z&rvdir=older&rvprop=ids|timestamp|content&rvslots=main&format=json) list no party switches after 2024-12-27 (official myfloridahouse.gov member pages were blocked)",
+       "members": [
+        {
+         "person": "angie-nixon",
+         "name": "Nixon-13",
+         "vote": "no"
+        }
+       ]
       },
       {
        "chamber": "Senate",
@@ -3615,7 +3870,14 @@
        },
        "notVoting": 3,
        "source": "https://www.flsenate.gov/Session/Bill/2025/1161/Vote/HouseVote_h01161c2120.PDF",
-       "partyMethod": "member-by-member vote record (names with district numbers) matched by district+surname to the Wikipedia \"Florida House of Representatives\" member table, revision 1283259792 (2025-03-31), fetched via https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Florida_House_of_Representatives&rvlimit=1&rvstart=2025-04-09T00:00:00Z&rvdir=older&rvprop=ids|timestamp|content&rvslots=main&format=json; the term-wide composition notes in revision 1379193710 (https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Florida_House_of_Representatives&rvlimit=1&rvstart=2026-11-01T00:00:00Z&rvdir=older&rvprop=ids|timestamp|content&rvslots=main&format=json) list no party switches after 2024-12-27 (official myfloridahouse.gov member pages were blocked)"
+       "partyMethod": "member-by-member vote record (names with district numbers) matched by district+surname to the Wikipedia \"Florida House of Representatives\" member table, revision 1283259792 (2025-03-31), fetched via https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Florida_House_of_Representatives&rvlimit=1&rvstart=2025-04-09T00:00:00Z&rvdir=older&rvprop=ids|timestamp|content&rvslots=main&format=json; the term-wide composition notes in revision 1379193710 (https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Florida_House_of_Representatives&rvlimit=1&rvstart=2026-11-01T00:00:00Z&rvdir=older&rvprop=ids|timestamp|content&rvslots=main&format=json) list no party switches after 2024-12-27 (official myfloridahouse.gov member pages were blocked)",
+       "members": [
+        {
+         "person": "angie-nixon",
+         "name": "Nixon-13",
+         "vote": "yes"
+        }
+       ]
       },
       {
        "chamber": "Senate",
@@ -3712,7 +3974,14 @@
        },
        "notVoting": 9,
        "source": "https://www.flsenate.gov/Session/Bill/2026/527/Vote/HouseVote_h00527c2700.PDF",
-       "partyMethod": "member-by-member vote record (names with district numbers) matched by district+surname to the Wikipedia \"Florida House of Representatives\" member table, revision 1337549083 (2026-02-10), fetched via https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Florida_House_of_Representatives&rvlimit=1&rvstart=2026-03-11T00:00:00Z&rvdir=older&rvprop=ids|timestamp|content&rvslots=main&format=json; the term-wide composition notes in revision 1379193710 (https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Florida_House_of_Representatives&rvlimit=1&rvstart=2026-11-01T00:00:00Z&rvdir=older&rvprop=ids|timestamp|content&rvslots=main&format=json) list no party switches after 2024-12-27 (official myfloridahouse.gov member pages were blocked)"
+       "partyMethod": "member-by-member vote record (names with district numbers) matched by district+surname to the Wikipedia \"Florida House of Representatives\" member table, revision 1337549083 (2026-02-10), fetched via https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Florida_House_of_Representatives&rvlimit=1&rvstart=2026-03-11T00:00:00Z&rvdir=older&rvprop=ids|timestamp|content&rvslots=main&format=json; the term-wide composition notes in revision 1379193710 (https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Florida_House_of_Representatives&rvlimit=1&rvstart=2026-11-01T00:00:00Z&rvdir=older&rvprop=ids|timestamp|content&rvslots=main&format=json) list no party switches after 2024-12-27 (official myfloridahouse.gov member pages were blocked)",
+       "members": [
+        {
+         "person": "angie-nixon",
+         "name": "Nixon-13",
+         "vote": "yes"
+        }
+       ]
       }
      ]
     }
@@ -9467,7 +9736,14 @@
        "notVoting": 0,
        "source": "https://www.cga.ct.gov/2026/VOTE/S/PDF/2026SV-00128-R00SB00005-SV.PDF",
        "partyMethod": "member-by-member roll call (vote, district number, name) matched by district, with surname checked, to the Wikipedia \"Connecticut State Senate\" member table, https://en.wikipedia.org/w/index.php?title=Connecticut_State_Senate&oldid=1348628522; term notes (https://en.wikipedia.org/w/index.php?title=Connecticut_State_Senate&oldid=1388744843) show no changes after 2/28/2025. All 36 senators matched.",
-       "rollCall": "128"
+       "rollCall": "128",
+       "members": [
+        {
+         "person": "ryan-fazio",
+         "name": "RYAN FAZIO",
+         "vote": "no"
+        }
+       ]
       },
       {
        "chamber": "House",
@@ -9761,7 +10037,14 @@
        "notVoting": 0,
        "source": "https://www.cga.ct.gov/2025/VOTE/S/PDF/2025SV-00173-R00SB00002-SV.PDF",
        "partyMethod": "member-by-member roll call (vote, district number, name) matched by district, with surname checked, to the Wikipedia \"Connecticut State Senate\" member table, https://en.wikipedia.org/w/index.php?title=Connecticut_State_Senate&oldid=1293422541; term notes (https://en.wikipedia.org/w/index.php?title=Connecticut_State_Senate&oldid=1388744843) show no changes after 2/28/2025. All 36 senators matched.",
-       "rollCall": "173"
+       "rollCall": "173",
+       "members": [
+        {
+         "person": "ryan-fazio",
+         "name": "RYAN FAZIO",
+         "vote": "no"
+        }
+       ]
       }
      ]
     }
@@ -10169,7 +10452,14 @@
        "source": "https://www.cga.ct.gov/2024/VOTE/S/PDF/2024SV-00123-R00SB00002-SV.PDF",
        "partyMethod": "member-by-member roll call (vote, district number, name) matched by district, with surname checked, to the Wikipedia \"Connecticut State Senate\" member table, https://en.wikipedia.org/w/index.php?title=Connecticut_State_Senate&oldid=1208965609; the 2023-2025 composition notes (https://en.wikipedia.org/w/index.php?title=Connecticut_State_Senate&oldid=1263666957) show no mid-term changes. All 36 senators matched.",
        "rollCall": "123",
-       "notPassage": true
+       "notPassage": true,
+       "members": [
+        {
+         "person": "ryan-fazio",
+         "name": "RYAN FAZIO",
+         "vote": "no"
+        }
+       ]
       },
       {
        "chamber": "Senate",
@@ -10191,7 +10481,14 @@
        "notVoting": 0,
        "source": "https://www.cga.ct.gov/2024/VOTE/S/PDF/2024SV-00124-R00SB00002-SV.PDF",
        "partyMethod": "member-by-member roll call (vote, district number, name) matched by district, with surname checked, to the Wikipedia \"Connecticut State Senate\" member table, https://en.wikipedia.org/w/index.php?title=Connecticut_State_Senate&oldid=1208965609; the 2023-2025 composition notes (https://en.wikipedia.org/w/index.php?title=Connecticut_State_Senate&oldid=1263666957) show no mid-term changes. All 36 senators matched.",
-       "rollCall": "124"
+       "rollCall": "124",
+       "members": [
+        {
+         "person": "ryan-fazio",
+         "name": "RYAN FAZIO",
+         "vote": "no"
+        }
+       ]
       }
      ]
     }
@@ -10347,7 +10644,14 @@
        "source": "https://www.cga.ct.gov/2025/VOTE/S/PDF/2025SV-00352-R00SB01295-SV.PDF",
        "partyMethod": "member-by-member roll call (vote, district number, name) matched by district, with surname checked, to the Wikipedia \"Connecticut State Senate\" member table, https://en.wikipedia.org/w/index.php?title=Connecticut_State_Senate&oldid=1293422541; term notes (https://en.wikipedia.org/w/index.php?title=Connecticut_State_Senate&oldid=1388744843) show no changes after 2/28/2025. All 36 senators matched.",
        "rollCall": "352",
-       "notPassage": true
+       "notPassage": true,
+       "members": [
+        {
+         "person": "ryan-fazio",
+         "name": "RYAN FAZIO",
+         "vote": "yes"
+        }
+       ]
       },
       {
        "chamber": "Senate",
@@ -10369,7 +10673,14 @@
        "notVoting": 1,
        "source": "https://www.cga.ct.gov/2025/VOTE/S/PDF/2025SV-00353-R00SB01295-SV.PDF",
        "partyMethod": "member-by-member roll call (vote, district number, name) matched by district, with surname checked, to the Wikipedia \"Connecticut State Senate\" member table, https://en.wikipedia.org/w/index.php?title=Connecticut_State_Senate&oldid=1293422541; term notes (https://en.wikipedia.org/w/index.php?title=Connecticut_State_Senate&oldid=1388744843) show no changes after 2/28/2025. All 36 senators matched.",
-       "rollCall": "353"
+       "rollCall": "353",
+       "members": [
+        {
+         "person": "ryan-fazio",
+         "name": "RYAN FAZIO",
+         "vote": "yes"
+        }
+       ]
       },
       {
        "chamber": "House",
@@ -10733,7 +11044,14 @@
        "notVoting": 1,
        "source": "https://www.cga.ct.gov/2026/VOTE/S/PDF/2026SV-00144-R00SB00004-SV.PDF",
        "partyMethod": "member-by-member roll call (vote, district number, name) matched by district, with surname checked, to the Wikipedia \"Connecticut State Senate\" member table, https://en.wikipedia.org/w/index.php?title=Connecticut_State_Senate&oldid=1348628522; term notes (https://en.wikipedia.org/w/index.php?title=Connecticut_State_Senate&oldid=1388744843) show no changes after 2/28/2025. All 36 senators matched.",
-       "rollCall": "144"
+       "rollCall": "144",
+       "members": [
+        {
+         "person": "ryan-fazio",
+         "name": "RYAN FAZIO",
+         "vote": "no"
+        }
+       ]
       },
       {
        "chamber": "House",
@@ -10949,7 +11267,14 @@
        "notVoting": 3,
        "source": "https://www.cga.ct.gov/2026/VOTE/S/PDF/2026SV-00351-R00HB05312-SV.PDF",
        "partyMethod": "member-by-member roll call (vote, district number, name) matched by district, with surname checked, to the Wikipedia \"Connecticut State Senate\" member table, https://en.wikipedia.org/w/index.php?title=Connecticut_State_Senate&oldid=1348628522; term notes (https://en.wikipedia.org/w/index.php?title=Connecticut_State_Senate&oldid=1388744843) show no changes after 2/28/2025. All 36 senators matched.",
-       "rollCall": "351"
+       "rollCall": "351",
+       "members": [
+        {
+         "person": "ryan-fazio",
+         "name": "RYAN FAZIO",
+         "vote": "yes"
+        }
+       ]
       }
      ]
     }
@@ -10975,5 +11300,6 @@
    ],
    "notes": "No named legislators: the official page lists only \"Energy and Technology Committee\" under Introduced by, and no co-sponsors. No floor votes: Joint Favorable (ET) 3/19/2026; House Calendar No. 305 / File No. 421 on 4/7/2026; no later action. Authenticity: the saved page's heading (\"Raised H.B. No. 5469\", Session Year 2026) matches the file name, and every bill-specific document link on it uses the same bill number and year; its HTML comments and markup are the standard CGA template; nothing looks edited. Site status cross-check (legislation.json, read only): site status \"failed\", statusDate \"2026-05-06\"; page shows not enacted (last action 4/7/2026: File Number 421); no conflict. The bill died on the House calendar."
   }
- }
+ },
+ "membersNote": "A vote's members list how the tracked candidates who sat in that chamber voted, read by name from the same roll call as the vote's source. Only candidates are listed, not every legislator."
 }

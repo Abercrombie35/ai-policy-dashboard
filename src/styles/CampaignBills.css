@@ -3,15 +3,15 @@
    tints (#8eaed6 / #d99c95) were checked as ordinal steps of the same hues and
    clear the 2:1 floor against the card surface. Candidates whose party has no
    bill recede: grey, outline or hatched, never a party hue. */
-.campaign-bills {
+.campaign-bills, .cb-tip, .cb-profile {
   --cb-dem: var(--research-dem, #245f9f);
   --cb-rep: var(--research-rep, #a33d38);
   --cb-dem-t: #8eaed6;
   --cb-rep-t: #d99c95;
   --cb-other: #8f9b96;
   --cb-empty: #b9c4bd;
-  margin-top: 34px;
 }
+.campaign-bills { margin-top: 34px; }
 .cb-chart {
   margin: 16px 0 0;
   padding: 18px 22px 10px;
@@ -64,7 +64,7 @@
 
 .cb-tip {
   position: fixed;
-  z-index: 50;
+  z-index: 65; /* above the Ask button (Assistant.css) */
   max-width: min(560px, calc(100vw - 16px));
   padding: 10px 12px;
   border: 1px solid var(--research-rule);
@@ -75,10 +75,25 @@
   font-size: .76rem;
   line-height: 1.4;
   pointer-events: none;
+  max-height: calc(100vh - 16px);
+  overflow: hidden;
 }
 .cb-tip > strong { display: block; margin-bottom: 2px; font-size: .84rem; }
 .cb-tip > .cb-muted { display: block; margin-bottom: 6px; }
 .cb-tip ul { margin: 4px 0 0; padding-left: 16px; }
+.cb-tip li + li { margin-top: 2px; }
+.cb-vl { display: block; padding-left: 10px; font-size: .72rem; }
+.cb-vt b { font-weight: 600; }
+.cb-tip > .cb-note { margin: 6px 0 0; }
+.cb-tt td .cb-mv { margin-top: 2px; font-size: .68rem; }
+
+/* A U.S. candidate's page (CandidateCampaign.jsx). */
+.cb-ptopics { margin: 10px 0 16px; padding: 0; list-style: none; }
+.cb-ptopics > li { display: flex; flex-direction: column; gap: 2px; padding: 8px 0; border-bottom: 1px solid var(--research-rule); font-size: .88rem; line-height: 1.45; }
+.cb-ptopics > li:last-child { border-bottom: 0; }
+.cb-plabel { font-size: .7rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--research-muted); }
+.cb-pvotes { padding-left: 18px; font-size: .88rem; line-height: 1.5; }
+.cb-pvotes li + li { margin-top: 4px; }
 .cb-tt { width: 100%; border-collapse: collapse; font-size: .72rem; }
 .cb-tt th { padding: 3px 8px 3px 0; border-bottom: 1px solid var(--research-rule); font-size: .62rem; font-weight: 700; letter-spacing: .04em; text-align: left; text-transform: uppercase; color: var(--research-muted); white-space: nowrap; }
 .cb-tt td { padding: 4px 8px 4px 0; border-bottom: 1px solid #edf0ed; vertical-align: top; font-variant-numeric: tabular-nums; }
@@ -126,7 +141,9 @@
 }
 .cb-legend .cb-sw { align-items: stretch; gap: 0; }
 @media (max-width: 560px) {
-  .cb-tip { font-size: .72rem; }
+  .cb-tip { font-size: .72rem; line-height: 1.3; }
+  /* Keep a candidate list inside a phone screen; each candidate's page lists the bills. */
+  .cb-tip .cb-bk, .cb-tip .cb-tt td .cb-mv { display: none; }
   .cb-tt thead { display: none; }
   .cb-tt tr { display: block; padding: 4px 0; border-bottom: 1px solid #edf0ed; }
   .cb-tt tr:last-child { border-bottom: 0; }

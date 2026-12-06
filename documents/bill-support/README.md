@@ -44,6 +44,25 @@ Each vote's `partyMethod` says how its party split was made:
 
 Every party split adds up to the vote's printed totals.
 
+## How tracked candidates voted
+
+Some votes carry a `members` list: how the tracked candidates who sat in that chamber voted, as
+`{ "person": "<candidate id>", "name": "<name on the roll call>", "vote": "yes" | "no" | "present" | "notVoting" }`.
+A Texas member who missed a vote also has `detail`, the journal's wording ("absent" or "absent, excused").
+
+- Only candidates are listed, not every legislator. 13 candidates sat in a chamber with a tracked roll call.
+  - U.S. Senate: Collins, Husted, Marshall, Moody, Sullivan.
+  - U.S. House: Donalds, Himes, Hinson, James.
+  - Texas House: Talarico, Hinojosa.
+  - Florida House: Nixon.
+  - Connecticut Senate: Fazio.
+- Each name was read from the same roll call as the vote's `source`. For every roll call used, the names counted on
+  each side equal the printed totals.
+- Same-surname members were told apart by district and chamber:
+  - The Texas House journal's "Hinojosa" is Gina Hinojosa (District 49); the other Hinojosas sit in the Senate.
+  - The House roll calls' "Brown (D-OH)" is Shontel Brown, not Sherrod Brown.
+- S. 146 (Take It Down Act) passed the Senate by unanimous consent, so there is no individual Senate record for it.
+
 ## Rules the charts use
 
 - **A bill's party** is its official first sponsor's party.
@@ -60,7 +79,8 @@ Every party split adds up to the vote's printed totals.
 ## Updating
 
 Add or correct records in `src/data/bill-support.json`, keyed by the bill's `id` in `legislation.json`, in the same
-shape as the existing ones. `npm run validate` checks two things:
+shape as the existing ones. `npm run validate` checks three things:
 
 - every key matches a bill in `legislation.json`;
-- every party split adds up to its vote's totals.
+- every party split adds up to its vote's totals;
+- every `members` entry names a candidate id from the race files, once per vote, with a valid vote.

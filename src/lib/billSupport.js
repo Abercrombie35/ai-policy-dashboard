@@ -15,6 +15,9 @@
 //   cosponsored it. Without support data, the site's listed sponsors decide.
 // - A candidate's party "backs a bill where they run" if it backs one in their
 //   state legislature or in Congress.
+// - A vote's members list how the tracked candidates who sat in that chamber
+//   voted, read from the same roll call. They feed each candidate's own votes
+//   (the hover boxes and the People tab), never the party counts.
 import supportData from '../data/bill-support.json';
 import { bills, usRaces, itemsForRace, filterDrafts, categoriesOf, stateName } from './data';
 import { WORD_SPECIFICITY } from './rhetoric';
@@ -127,6 +130,60 @@ export function supportOf(bill) {
 const where = (b) => (b.state === 'US' ? 'Congress' : stateName(b.state));
 const billRow = (b) => ({ id: b.id, where: where(b), state: b.state, number: b.billNumber, title: b.title, status: b.status, s: supportOf(b) });
 
+// Each tracked candidate's own recorded votes, from the votes' members lists
+// (how the candidates who sat in that chamber voted, read from the same roll call).
+// Only the candidates who sat in a tracked chamber have any.
+function memberVotes(billList) {
+  const out = new Map();
+  for (const b of billList) {
+    const row = billRow(b);
+    for (const v of supportOf(b).votes) {
+      for (const m of v.members || []) {
+        if (!out.has(m.person)) out.set(m.person, []);
+        out.get(m.person).push({
+          bill: row,
+          part: v.part,
+          chamber: v.chamber,
+          date: v.date,
+          motion: v.motion,
+          procedural: Boolean(v.notPassage),
+          source: v.source,
+          vote: m.vote,
+          detail: m.detail || null,
+        });
+      }
+    }
+  }
+  for (const list of out.values()) list.sort((a, c) => a.date.localeCompare(c.date) || a.bill.id.localeCompare(c.bill.id));
+  return out;
+}
+const ALL_MEMBER_VOTES = memberVotes(bills);
+const SITTING = new Set(ALL_MEMBER_VOTES.keys());
+// Where each of them sits (jurisdiction and chamber), to spot bills their chamber
+// passed without a roll call, such as by unanimous consent.
+const SEATS = new Map([...ALL_MEMBER_VOTES].map(([id, list]) => [id, { state: list[0].bill.state, chamber: list[0].chamber }]));
+const unrecordedFor = (id, billList) => {
+  const seat = SEATS.get(id);
+  if (!seat) return [];
+  return billList
+    .filter((b) => b.state === seat.state)
+    .flatMap((b) => supportOf(b).votes.filter((v) => v.chamber === seat.chamber && v.kind !== 'record' && !v.notPassage).map((v) => ({ bill: billRow(b), kind: v.kind, chamber: v.chamber, date: v.date })));
+};
+// Candidate names as the site shows them, for listing votes on a bill.
+const CANDIDATE_NAMES = new Map(usRaces.flatMap((r) => (r.candidates || []).map((c) => [c.id, c.name])));
+export const candidateName = (id) => CANDIDATE_NAMES.get(id) || id;
+// The legislatures whose roll calls are tracked, for "no recorded votes" notes.
+export const TRACKED_LEGISLATURES = Object.keys(supportData.jurisdictions).map((j) => (j === 'US' ? 'Congress' : stateName(j)));
+
+// Which party's candidates campaigned on a topic more, as a share of each party's tracked candidates.
+export function campaignLead(campaign, perParty) {
+  const d = campaign.Democratic.length;
+  const r = campaign.Republican.length;
+  const sd = perParty.Democratic ? d / perParty.Democratic : 0;
+  const sr = perParty.Republican ? r / perParty.Republican : 0;
+  return { D: d, R: r, total: d + r, lead: sd > sr ? 'D' : sr > sd ? 'R' : null, sameSize: perParty.Democratic === perParty.Republican };
+}
+
 // Everything the three charts need, for the records the drafts toggle leaves on.
 export function campaignVsBills(includeDrafts) {
   const usBillList = filterDrafts(bills, includeDrafts).filter((b) => !b.country && b.state);
@@ -141,6 +198,7 @@ export function campaignVsBills(includeDrafts) {
   }
   const perParty = { Democratic: cands.filter((c) => c.party === 'Democratic').length, Republican: cands.filter((c) => c.party === 'Republican').length };
   const backsFor = (party, b) => (party === 'Democratic' ? supportOf(b).backsD : supportOf(b).backsR);
+  const votesBy = memberVotes(usBillList);
   const clusters = CLUSTERS.map((cl) => ({
     ...cl,
     groups: cl.groups.map((g) => {
@@ -154,6 +212,7 @@ export function campaignVsBills(includeDrafts) {
       const campaign = {};
       for (const party of ['Democratic', 'Republican']) {
         const who = cands.filter((c) => c.party === party && c.words.some((r) => categoriesOf(r).some((k) => g.cats.includes(k))));
+        const inGroup = new Set(gb.map((b) => b.id));
         campaign[party] = who.map((c) => {
           const here = gb.filter((b) => b.state === c.state || b.state === 'US');
           const same = here.filter((b) => backsFor(party, b));
@@ -175,17 +234,42 @@ export function campaignVsBills(includeDrafts) {
             seg,
             same: same.map(billRow),
             other: here.filter((b) => !backsFor(party, b)).map(billRow),
+            // Their own recorded votes on this topic's bills, if they sat in a tracked chamber.
+            sits: SITTING.has(c.id),
+            votes: (votesBy.get(c.id) || []).filter((v) => inGroup.has(v.bill.id)),
+            // Bills here their chamber passed without a roll call, so no one's vote is on record.
+            unrecorded: unrecordedFor(c.id, gb),
           };
         });
       }
-      return { ...g, lanes, noLead, campaign };
+      return { ...g, lanes, noLead, campaign, counts: campaignLead(campaign, perParty) };
     }),
   }));
   const voted = usBillList
     .filter((b) => supportOf(b).votes.some((v) => isRecord(v) && !v.notPassage))
     .map((b) => ({ ...billRow(b), lead: supportOf(b).lead, cross: supportOf(b).cross }));
-  return { clusters, voted, perParty, covered: [...covered], billCount: usBillList.length, candidateCount: cands.length };
+  return { clusters, voted, perParty, covered: [...covered], billCount: usBillList.length, candidateCount: cands.length, votesBy };
 }
+
+// One U.S. candidate's view of the same charts (People tab): the topics they
+// campaigned on, what their party backs there, how many of each party's
+// candidates raised each topic, and their own recorded votes.
+export function candidateProfile(data, id) {
+  const topics = [];
+  for (const cl of data.clusters) {
+    for (const g of cl.groups) {
+      for (const party of ['Democratic', 'Republican']) {
+        const c = g.campaign[party].find((x) => x.id === id);
+        if (c) topics.push({ cluster: cl, group: g, party, entry: c, counts: g.counts });
+      }
+    }
+  }
+  const groupCount = data.clusters.reduce((n, cl) => n + cl.groups.length, 0);
+  const usBillIds = new Set(data.clusters.flatMap((cl) => cl.groups.flatMap((g) => [...g.lanes.D.list, ...g.lanes.R.list, ...g.noLead].map((b) => b.id))));
+  const unrecorded = unrecordedFor(id, bills.filter((b) => usBillIds.has(b.id)));
+  return { id, topics, groupCount, sits: SITTING.has(id), seat: SEATS.get(id) || null, votes: data.votesBy.get(id) || [], unrecorded, perParty: data.perParty };
+}
+export const isTrackedUsCandidate = (id) => usRaces.some((r) => (r.candidates || []).some((c) => c.id === id && !c.withdrawn));
 
 // Headline numbers for the captions.
 export function headline({ clusters }) {

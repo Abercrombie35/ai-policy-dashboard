@@ -1,8 +1,11 @@
-import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { campaignVsBills, headline, SEGMENTS, SUPPORT } from '../lib/billSupport';
+import React, { useMemo } from 'react';
+import { campaignVsBills, headline, SEGMENTS, SUPPORT, candidateName } from '../lib/billSupport';
+import { PARTY, KEY, SEG_LABEL, plural, shortNumber, fmtDate, lowerFirst, topicText, billName, campaignHead, campaignCounts, voteWord, votesLineText } from '../lib/billText';
 import { billStatuses } from '../lib/data';
 import { useDrafts } from '../lib/drafts';
 import { usePartyFilter, FilteredOut } from '../lib/partyFilter';
+import { useHoverTip } from './HoverTip';
+import { VotesLine } from './CandidateCampaign';
 import '../styles/CampaignBills.css';
 
 // Do campaign positions match the AI bills actually introduced and enacted, and
@@ -11,23 +14,13 @@ import '../styles/CampaignBills.css';
 // party's legislators led (light = all, dark = enacted). Right bars: each party's
 // tracked candidates who campaigned on the topic, split by what their party backs
 // where they run. Hovering over or focusing a bar lists its bills with their
-// Democratic and Republican sponsors and floor votes, or its candidates.
+// Democratic and Republican sponsors and floor votes (and how tracked candidates
+// in that chamber voted), or which party's campaigns led on the topic and each
+// candidate with their own recorded votes.
 
-const PARTY = {
-  D: { name: 'Democratic', tag: 'Dem', people: 'Democrats', one: 'Democrat', cls: 'dem' },
-  R: { name: 'Republican', tag: 'GOP', people: 'Republicans', one: 'Republican', cls: 'rep' },
-};
-const KEY = { Democratic: 'D', Republican: 'R' };
 const OTHER = { D: 'R', R: 'D' };
 const MAX = 14;
-const SEG_LABEL = Object.fromEntries(SEGMENTS.map((s) => [s.id, s.label]));
 const statusText = (s) => (billStatuses[s]?.label || s).toLowerCase();
-const plural = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
-// Drop a trailing note such as "(Public Act 26-55)", but keep a session year such as "(2024)".
-const shortNumber = (n) => n.replace(/\s*\((?!\d{4}\))[^()]*\)$/, '');
-const fmtDate = (d) => new Date(`${d}T12:00:00Z`).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
-const lowerFirst = (s) => (/^[A-Z]{2}/.test(s) ? s : s.charAt(0).toLowerCase() + s.slice(1));
-const topicText = (s) => s.replace(/\b[A-Z][a-z]+/g, (w) => w.toLowerCase());
 const pct = (n, m) => (m ? Math.round((100 * n) / m) : 0);
 
 function Swatch({ a, b, className = '' }) {
@@ -47,6 +40,27 @@ function VoteCells({ s }) {
       {v.chamber}: <span className="cb-d">D {v.yes.D}–{v.no.D}</span> · <span className="cb-r">R {v.yes.R}–{v.no.R}</span>
     </span>
   ));
+}
+
+// How tracked candidates in that chamber voted on the bill's last floor votes.
+const surname = (id) => candidateName(id).split(' ').at(-1);
+function memberGroups(v) {
+  const m = new Map();
+  for (const x of v.members || []) {
+    const w = voteWord({ ...x, procedural: false });
+    if (!m.has(w)) m.set(w, []);
+    m.get(w).push(surname(x.person));
+  }
+  return [...m.entries()].map(([w, names]) => `${names.join(', ')} ${w}`).join('; ');
+}
+const memberText = (s) =>
+  Object.values(s.finals)
+    .filter((v) => (v.members || []).length)
+    .map((v) => `${v.chamber}: ${memberGroups(v)}`)
+    .join(' · ');
+function MemberVotes({ s }) {
+  const t = memberText(s);
+  return t ? <span className="cb-muted cb-mv">Tracked candidates: {t}</span> : null;
 }
 
 function sponsorsText(s) {
@@ -95,6 +109,7 @@ function BillsTip({ group, p, lane }) {
                   </td>
                   <td>
                     <VoteCells s={b.s} />
+                    <MemberVotes s={b.s} />
                   </td>
                 </>
               ) : (
@@ -117,40 +132,65 @@ const billsLabel = (group, p, lane) =>
       const s = b.s;
       if (!s.collected) return `${b.where} ${shortNumber(b.number)}, ${statusText(b.status)}: ${s.reason}.`;
       const votes = Object.values(s.finals).map((v) => `${v.chamber} Democrats ${v.yes.D} to ${v.no.D}, Republicans ${v.yes.R} to ${v.no.R}`);
-      return `${b.where} ${shortNumber(b.number)}, ${statusText(b.status)}: ${sponsorsText(s)} sponsors; ${votes.length ? votes.join('; ') : 'no floor vote'}.`;
+      const mv = memberText(s);
+      return `${b.where} ${shortNumber(b.number)}, ${statusText(b.status)}: ${sponsorsText(s)} sponsors; ${votes.length ? votes.join('; ') : 'no floor vote'}.${mv ? ` Tracked candidates: ${mv}.` : ''}`;
     })
     .join(' ');
 
-function CandidatesTip({ group, party, list, size }) {
+// Who sat in a tracked chamber and so has recorded votes, and who didn't.
+function seatNote(list) {
+  const out = list.filter((c) => !c.sits).length;
+  if (!list.length || !out) return null;
+  if (out === list.length) return 'None of them sits in a legislature whose roll calls are tracked here, so none has recorded votes on these bills.';
+  return `${out} of them hold no seat in a legislature whose roll calls are tracked here, so have no recorded votes.`;
+}
+
+function CandidatesTip({ group, party, list, perParty }) {
   const order = SEGMENTS.map((s) => s.id);
   const sorted = [...list].sort((a, b) => order.indexOf(a.seg) - order.indexOf(b.seg));
+  const p = PARTY[KEY[party]];
+  const note = seatNote(list);
   return (
     <>
-      <strong>
-        {list.length} of {size} {PARTY[KEY[party]].people} campaigned on {topicText(group.label)}
-      </strong>
+      <strong>{campaignHead(group.label, group.counts)}</strong>
+      <span className="cb-muted">
+        {campaignCounts(group.counts, perParty)}
+        {list.length ? ` The ${list.length === 1 ? p.one : p.people}, with what their party backs where they run and their own votes:` : ` No ${p.one} did.`}
+      </span>
       {list.length > 0 && (
         <ul>
           {sorted.map((c) => (
             <li key={c.id}>
-              {c.name} <span className="cb-muted">({c.office}, {c.stateName})</span>: {lowerFirst(SEG_LABEL[c.seg])}
+              {c.name} <span className="cb-muted">({c.office}, {c.stateName})</span>: {lowerFirst(SEG_LABEL[c.seg])}.
               {c.same.length > 0 && (
-                <span className="cb-muted">
+                <span className="cb-muted cb-bk">
                   {' '}
-                  Backed: {c.same.map((b) => `${b.where} ${shortNumber(b.number)}`).join(', ')}
+                  Backed: {c.same.map(billName).join(', ')}
+                </span>
+              )}
+              {c.sits && (
+                <span className="cb-vl">
+                  Voted: <VotesLine entry={c} />
                 </span>
               )}
             </li>
           ))}
         </ul>
       )}
+      {note && <span className="cb-muted cb-note">{note}</span>}
     </>
   );
 }
 
-const candidatesLabel = (group, party, list, size) =>
-  `${list.length} of ${size} ${PARTY[KEY[party]].people} campaigned on ${group.label}. ` +
-  list.map((c) => `${c.name}, ${c.office}, ${c.stateName}: ${lowerFirst(SEG_LABEL[c.seg])}.`).join(' ');
+const candidatesLabel = (group, party, list, perParty) =>
+  `${campaignHead(group.label, group.counts)}. ${campaignCounts(group.counts, perParty)} ` +
+  list
+    .map((c) => {
+      const votes = c.sits ? ` Voted: ${votesLineText(c)}.` : '';
+      return `${c.name}, ${c.office}, ${c.stateName}: ${lowerFirst(SEG_LABEL[c.seg])}.${votes}`;
+    })
+    .join(' ') +
+  (seatNote(list) ? ` ${seatNote(list)}` : '');
 
 function Axis() {
   return (
@@ -169,11 +209,7 @@ function Axis() {
 }
 const GridLines = () => [5, 10].map((t) => <span key={t} className="cb-gl" style={{ left: `${(100 * t) / MAX}%` }} />);
 
-function ClusterChart({ cluster, parties, perParty, take, show, hide }) {
-  // A tap focuses the bar; keep its hover box open until focus moves.
-  const leave = (e) => {
-    if (document.activeElement !== e.currentTarget) hide();
-  };
+function ClusterChart({ cluster, parties, perParty, take, show, hide, leave }) {
   const segColour = (p, seg) => (seg === 'same-enacted' ? `var(--cb-${PARTY[p].cls})` : seg === 'same-pending' ? `var(--cb-${PARTY[p].cls}-t)` : null);
   return (
     <figure className="cb-chart" aria-labelledby={`cb-${cluster.id}`}>
@@ -259,9 +295,9 @@ function ClusterChart({ cluster, parties, perParty, take, show, hide }) {
                       className="cb-lane"
                       tabIndex={0}
                       role="img"
-                      aria-label={candidatesLabel(g, party, list, size)}
-                      onMouseEnter={(e) => show(e.currentTarget, <CandidatesTip group={g} party={party} list={list} size={size} />)}
-                      onFocus={(e) => show(e.currentTarget, <CandidatesTip group={g} party={party} list={list} size={size} />)}
+                      aria-label={candidatesLabel(g, party, list, perParty)}
+                      onMouseEnter={(e) => show(e.currentTarget, <CandidatesTip group={g} party={party} list={list} perParty={perParty} />)}
+                      onFocus={(e) => show(e.currentTarget, <CandidatesTip group={g} party={party} list={list} perParty={perParty} />)}
                       onMouseLeave={leave}
                       onBlur={hide}
                     >
@@ -448,33 +484,8 @@ export default function CampaignBills() {
   const { majorParties } = usePartyFilter();
   const data = useMemo(() => campaignVsBills(includeDrafts), [includeDrafts]);
   const h = useMemo(() => headline(data), [data]);
-  const [tip, setTip] = useState(null);
-  const tipRef = useRef(null);
+  const { show, hide, leave, node: tipNode } = useHoverTip();
   const parties = ['D', 'R'].filter((p) => majorParties.includes(PARTY[p].name));
-
-  const show = (el, content) => setTip({ el, content });
-  const hide = () => setTip(null);
-  // Place the hover box above the bar, or below when there is no room, inside the window.
-  useEffect(() => {
-    if (!tip || !tipRef.current) return;
-    const r = tip.el.getBoundingClientRect();
-    const t = tipRef.current;
-    const w = t.offsetWidth;
-    const ht = t.offsetHeight;
-    let x = r.left + r.width / 2 - w / 2;
-    x = Math.max(8, Math.min(x, window.innerWidth - w - 8));
-    let y = r.top - ht - 8;
-    if (y < 8) y = r.bottom + 8;
-    if (y + ht > window.innerHeight - 8) y = Math.max(8, window.innerHeight - ht - 8);
-    t.style.left = `${x}px`;
-    t.style.top = `${y}px`;
-    t.style.visibility = 'visible';
-  }, [tip]);
-  useEffect(() => {
-    if (!tip) return undefined;
-    window.addEventListener('scroll', hide, { passive: true });
-    return () => window.removeEventListener('scroll', hide);
-  }, [tip]);
 
   const { D, R } = h.all;
   const dc = h.byCluster['data-centers'];
@@ -508,8 +519,8 @@ export default function CampaignBills() {
         <FilteredOut what="These charts compare Democrats and Republicans; choose either party, or all parties, to see them" />
       ) : (
         <>
-          <ClusterChart cluster={data.clusters[0]} parties={parties} perParty={data.perParty} show={show} hide={hide} take={takeDataCenters(dc, data.clusters[0])} />
-          <ClusterChart cluster={data.clusters[1]} parties={parties} perParty={data.perParty} show={show} hide={hide} take={takeAi(ai, data.clusters[1])} />
+          <ClusterChart cluster={data.clusters[0]} parties={parties} perParty={data.perParty} show={show} hide={hide} leave={leave} take={takeDataCenters(dc, data.clusters[0])} />
+          <ClusterChart cluster={data.clusters[1]} parties={parties} perParty={data.perParty} show={show} hide={hide} leave={leave} take={takeAi(ai, data.clusters[1])} />
           <VotesChart voted={data.voted} take={takeVotes(data.voted)} />
           <BillTable clusters={data.clusters} />
         </>
@@ -530,11 +541,7 @@ export default function CampaignBills() {
         it; most back the kind of measure the topic names, a few argue against it. “Where they run” means their state
         legislature plus Congress, so a federal law counts for candidates in every state.
       </p>
-      {tip && (
-        <div className="cb-tip" role="tooltip" ref={tipRef} style={{ visibility: 'hidden' }}>
-          {tip.content}
-        </div>
-      )}
+      {tipNode}
     </section>
   );
 }
