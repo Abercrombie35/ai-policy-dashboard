@@ -2389,7 +2389,7 @@
       ]
     },
     {
-      "id": "ct-2026-hb5926",
+      "id": "ct-2025-hb5926",
       "state": "CT",
       "session": "2025 session",
       "billNumber": "HB 5926",
@@ -2415,7 +2415,7 @@
         "url": "https://cga.ct.gov/2025/cbs/H/pdf/HB-5926.pdf"
       },
       "publishedDate": null,
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-12-06",
       "confidence": "high",
       "coding": {
         "regulatoryOrientation": "balanced",
@@ -2436,7 +2436,7 @@
           "changed": 2
         }
       },
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -2457,6 +2457,11 @@
           "version": 4,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced; instruments: funding -> none."
+        },
+        {
+          "version": 5,
+          "date": "2026-12-06",
+          "note": "ID corrected from ct-2026-hb5926 to ct-2025-hb5926: this is a 2025 bill. Checked on 2026-12-06 against the bill's official status page on cga.ct.gov (https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2025&bill_num=5926), saved from a browser by the project owner: confirmed the title (\"An Act Implementing a Surcharge on Electricity Consumed by Data Centers\"), Rep. Brandon Chafee (33rd District) as the bill's introducer, and its referral to the Energy and Technology Committee on Jan. 22, 2025, the only action on it."
         }
       ]
     },
@@ -5294,24 +5299,37 @@
       "state": "CT",
       "session": "2025",
       "billNumber": "SB 1295 (Public Act 25-113)",
-      "title": "Data privacy amendments: opt-out of automated decisions, profiling impact assessments",
-      "sponsors": [],
-      "sponsorsNote": "Committee bill; Sen. James Maroney (D) is named as sponsor in one source.",
+      "title": "Online services and social media: minors’ safety and data privacy",
+      "sponsors": [
+        {
+          "name": "Saud Anwar",
+          "party": "Democratic",
+          "role": "cosponsor",
+          "linkedCandidateId": null
+        },
+        {
+          "name": "Hubert D. Delany",
+          "party": "Democratic",
+          "role": "cosponsor",
+          "linkedCandidateId": null
+        }
+      ],
+      "sponsorsNote": "Raised by the General Law Committee; Sen. Saud Anwar (3rd District) and Rep. Hubert D. Delany (144th District) are its listed co-sponsors.",
       "status": "enacted",
-      "statusDate": "2025-06",
-      "statusNote": "Public Act 25-113, signed June 2025; effective July 1, 2026.",
+      "statusDate": "2025-06-24",
+      "statusNote": "Signed by the governor June 24, 2025, as Public Act 25-113.",
       "categories": [
         "ai-privacy-surveillance"
       ],
-      "summary": "Amends the Connecticut Data Privacy Act to cover more businesses, let consumers opt out of automated decisions and profiling that have significant effects, require impact assessments for profiling (including minors' data) and add AI-related disclosure duties, effective July 1, 2026.",
+      "summary": "Official title: “An Act Concerning Broadband Internet, Gaming, Social Media, Online Services and Consumer Contracts.” As reported by the General Law Committee, it would require social media platforms to add an online safety center and a cyberbullying policy; count processing minors’ personal data in a way that foreseeably risks their physical or mental health as a “heightened risk of harm to minors”; and require online services offered to minors to block unsolicited messages from adults by default, avoid design features that significantly extend minors’ use, and give the Attorney General their plan to reduce those risks. The Senate amended it before passage. Reports found through the trackers say the act also amends the Connecticut Data Privacy Act more broadly (more businesses covered, opt-outs from automated decisions and profiling with significant effects, profiling impact assessments and AI-related disclosure duties, from July 1, 2026); that part has not been checked against the act’s text.",
       "labelType": "source-summary",
       "source": {
-        "title": "Public Act 25-113 (SB 1295), Connecticut General Assembly",
-        "url": "https://prdext3.cga.ct.gov/2025/act/Pa/pdf/2025PA-00113-R00SB-01295-PA.PDF"
+        "title": "Connecticut General Assembly bill status: Substitute for Raised S.B. No. 1295 (2025)",
+        "url": "https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2025&bill_num=1295"
       },
       "publishedDate": null,
-      "lastVerified": "2026-11-29",
-      "confidence": "low",
+      "lastVerified": "2026-12-06",
+      "confidence": "medium",
       "coding": {
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
@@ -5340,7 +5358,7 @@
           "url": "https://iapp.org/news/a/a-view-from-dc-double-toil-and-trouble-in-connecticut-s-privacy-amendment"
         }
       ],
-      "version": 3,
+      "version": 4,
       "history": [
         {
           "version": 1,
@@ -5356,6 +5374,11 @@
           "version": 3,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced; issueAreas: privacy;discrimination -> privacy."
+        },
+        {
+          "version": 4,
+          "date": "2026-12-06",
+          "note": "Checked on 2026-12-06 against the bill's official status page on cga.ct.gov, saved from a browser by the project owner. Confirmed: Public Act 25-113, signed by the governor June 24, 2025 (the date was given only as June 2025). Corrected: the bill was raised by the General Law Committee and its listed co-sponsors are Sen. Saud Anwar and Rep. Hubert D. Delany; Sen. James Maroney, whom the note said one source named, is not listed. Corrected the title and summary to the official title and the committee version's statement of purpose; the wider data privacy changes reported through the trackers are kept, marked as not checked against the act's text. Source changed from the Public Act PDF, which would not open, to the bill status page. Raised to Medium confidence."
         }
       ]
     },
@@ -5843,8 +5866,8 @@
         }
       ],
       "status": "enacted",
-      "statusDate": "2025-10-13",
-      "statusNote": "Signed Oct. 13, 2025.",
+      "statusDate": "2025-10-10",
+      "statusNote": "Signed and chaptered by Oct. 10, 2025: the legislature’s bill page dates the chaptered version Oct. 10. Sen. Arreguín’s release announcing the signing is dated Oct. 13.",
       "categories": [
         "ai-privacy-surveillance"
       ],
@@ -5855,7 +5878,7 @@
         "url": "https://sd07.senate.ca.gov/news/governor-signs-bill-requiring-law-enforcement-disclose-use-ai-police-reports"
       },
       "publishedDate": null,
-      "lastVerified": "2026-11-29",
+      "lastVerified": "2026-12-06",
       "confidence": "medium",
       "coding": {
         "regulatoryOrientation": "balanced",
@@ -5889,7 +5912,7 @@
           "url": "https://www.ncsl.org/technology-and-communication/artificial-intelligence-2025-legislation"
         }
       ],
-      "version": 3,
+      "version": 4,
       "history": [
         {
           "version": 1,
@@ -5905,6 +5928,11 @@
           "version": 3,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: instruments: disclosure -> disclosure;procurement; issueAreas: privacy -> safety."
+        },
+        {
+          "version": 4,
+          "date": "2026-12-06",
+          "note": "Checked on 2026-12-06 against the bill's official Votes page on leginfo.legislature.ca.gov (https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260SB524), saved from a browser by the project owner. Corrected the date: the page dates the chaptered version Oct. 10, 2025, so the governor had signed it by then; it was listed as signed Oct. 13, the date of the author's release."
         }
       ]
     },

@@ -119,21 +119,24 @@
     },
     "ca-2025-sb524": {
       "result": "corrected",
-      "checkedOn": "2026-11-29",
-      "method": "chatgpt-primary-source",
-      "relay": "14",
-      "note": "Confirmed in Sen. Jesse Arreguín's Oct. 13, 2025 release: the law requires agencies \"to disclose when Artificial Intelligence (AI) is used\" in police reports and to keep the first draft as long as the final report. Corrected: his party (Democratic) is now confirmed. The each-page wording and Jan. 1 start date were not checked (Medium).",
+      "checkedOn": "2026-12-06",
+      "method": "assistant-official-source",
+      "note": "Checked against the bill’s official Votes page on leginfo.legislature.ca.gov, saved from a browser by the project owner on 2026-12-06: the chaptered version is dated Oct. 10, 2025, so the signing date was corrected from Oct. 13, the date of the author’s release. Earlier (ChatGPT relay 14, 2026-11-29): Confirmed in Sen. Jesse Arreguín's Oct. 13, 2025 release: the law requires agencies \"to disclose when Artificial Intelligence (AI) is used\" in police reports and to keep the first draft as long as the final report. Corrected: his party (Democratic) is now confirmed. The each-page wording and Jan. 1 start date were not checked (Medium).",
       "sources": [
+        {
+          "title": "California Legislative Information: SB-524 Law enforcement agencies: artificial intelligence (2025-2026), Votes",
+          "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260SB524"
+        },
         {
           "title": "Governor Signs Bill Requiring Law Enforcement to Disclose Use of AI in Police Reports",
           "url": "https://sd07.senate.ca.gov/news/governor-signs-bill-requiring-law-enforcement-disclose-use-ai-police-reports"
         }
       ],
+      "quote": "10/10/25 - Chaptered",
       "unconfirmed": [
         "The each-page and draft-report wording, against the enacted text.",
         "The Jan. 1, 2026 effective date."
       ],
-      "quote": "requiring law enforcement agencies to disclose when Artificial Intelligence (AI) is used",
       "level": "medium"
     },
     "ca-2025-sb53": {
@@ -1240,23 +1243,22 @@
       "level": "low"
     },
     "ct-2025-sb1295": {
-      "result": "not-confirmed",
-      "checkedOn": "2026-11-29",
-      "method": "chatgpt-primary-source",
-      "relay": "14",
-      "note": "Not confirmed: neither official copy of Public Act 25-113 would open, so the signing date, sponsors and provisions are unchecked.",
+      "result": "corrected",
+      "checkedOn": "2026-12-06",
+      "method": "assistant-official-source",
+      "note": "Checked against the bill’s official status page on cga.ct.gov, saved from a browser by the project owner on 2026-12-06. Confirmed: Public Act 25-113, signed by the governor June 24, 2025. Corrected: the official title (“An Act Concerning Broadband Internet, Gaming, Social Media, Online Services and Consumer Contracts”) and the sponsors: raised by the General Law Committee, with Sen. Saud Anwar and Rep. Hubert D. Delany as its listed co-sponsors, not Sen. James Maroney. The page’s statement of purpose covers social media safety duties and minors’ data; the wider data privacy changes reported through the trackers were not checked against the act’s text.",
       "sources": [
         {
-          "title": "Public Act 25-113 — SB 1295",
-          "url": "https://www.cga.ct.gov/2025/act/Pa/pdf/2025PA-00113-R00SB-01295-PA.PDF"
+          "title": "Connecticut General Assembly bill status: Substitute for Raised S.B. No. 1295 (2025)",
+          "url": "https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2025&bill_num=1295"
         }
       ],
+      "quote": "AN ACT CONCERNING BROADBAND INTERNET, GAMING, SOCIAL MEDIA, ONLINE SERVICES AND CONSUMER CONTRACTS.",
       "unconfirmed": [
-        "The signing date, author list and current statutory provisions.",
-        "Which provisions take effect July 1, 2026.",
-        "The precise automated-decision, profiling-assessment and disclosure changes."
+        "The data privacy changes reported through the trackers (more businesses covered, automated-decision and profiling opt-outs, impact assessments, AI-related disclosure), against the act’s text.",
+        "Which provisions take effect July 1, 2026."
       ],
-      "level": "low"
+      "level": "medium"
     },
     "ct-2025-sb2": {
       "result": "not-confirmed",
@@ -1317,7 +1319,7 @@
       ],
       "level": "low"
     },
-    "ct-2026-hb5926": {
+    "ct-2025-hb5926": {
       "result": "confirmed",
       "checkedOn": "2026-11-27",
       "method": "chatgpt-primary-source",
