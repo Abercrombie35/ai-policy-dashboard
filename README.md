@@ -47,9 +47,17 @@ Built:
   for data centers and for everything else in AI, layered bars of the bills each
   party's legislators led (all and enacted) beside the tracked candidates who
   campaigned on each topic, split by what their party backs where they run.
-  Hovering over or tapping a bar lists each bill's Democratic and Republican
-  sponsors and cosponsors and its last floor vote by party. Below them, every
-  recorded floor vote by party, and all the bills as a table.
+  Hovering over or tapping a bill bar lists each bill's Democratic and Republican
+  sponsors and cosponsors, its last floor vote by party and how tracked candidates
+  in that chamber voted. Hovering over a candidate bar says which party's campaigns
+  led on the topic and how many, then lists each candidate with what their party
+  backs and their own recorded votes. Below them, every recorded floor vote by
+  party, and all the bills as a table.
+- People tab: hovering over a U.S. candidate shows the topics they campaigned on,
+  which party's campaigns led on each, and their votes; each candidate's page has
+  the same per topic, plus every recorded vote of theirs with a link to its roll
+  call. Individual votes cover the 13 candidates who sat in a chamber whose roll
+  calls are tracked (documents/bill-support/README.md).
 - Proposed bills and moratoriums, each with its source and a "To verify"
   marker, split into the two policy areas: on the home screen and at the
   bottom of every state and race page.

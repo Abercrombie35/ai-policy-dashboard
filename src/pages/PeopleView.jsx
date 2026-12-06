@@ -9,6 +9,8 @@ import { SaliencePips } from '../components/Salience';
 import { usePartyFilter, groupOfPerson, FilteredOut } from '../lib/partyFilter';
 import Avatar, { PhotoCredits } from '../components/Avatar';
 import { groupOfPersonPlace } from '../lib/regions';
+import { useHoverTip } from '../components/HoverTip';
+import { PersonTip, CandidateCampaignSection, hasCampaignProfile, useCandidateData } from '../components/CandidateCampaign';
 
 const lastName = (name) => name.replace(/\(.*?\)/g, '').trim().split(/\s+/).slice(-1)[0];
 const byLastName = (a, b) => lastName(a.name).localeCompare(lastName(b.name)) || a.name.localeCompare(b.name);
@@ -73,6 +75,8 @@ export function PersonPage({ id }) {
         <Roles person={person} />
       </header>
 
+      {hasCampaignProfile(person) && <CandidateCampaignSection person={person} />}
+
       {person.races.length > 0 && (
         <section>
           <h3>What they said and proposed on AI</h3>
@@ -104,9 +108,19 @@ export function PersonPage({ id }) {
 }
 
 // One line per person: photo, name, party and what they are in the dataset for.
-function PersonRow({ p }) {
+// Hovering over or focusing a U.S. candidate shows the topics they campaigned on,
+// which party's campaigns led on each, and their own recorded votes.
+function PersonRow({ p, tip, data }) {
+  const hover = tip && data && hasCampaignProfile(p)
+    ? {
+        onMouseEnter: (e) => tip.show(e.currentTarget, <PersonTip person={p} data={data} />),
+        onFocus: (e) => tip.show(e.currentTarget, <PersonTip person={p} data={data} />),
+        onMouseLeave: tip.leave,
+        onBlur: tip.hide,
+      }
+    : {};
   return (
-    <li className="person-row">
+    <li className="person-row" {...hover}>
       <Avatar id={p.id} name={p.name} />
       <span className="person-row-text">
         <a href={`#/person/${p.id}`}>{p.name}</a> <PartyTag party={p.party} />
@@ -126,6 +140,8 @@ function PersonRow({ p }) {
 function PeopleView() {
   const [q, setQ] = useState('');
   const { matches } = usePartyFilter();
+  const tip = useHoverTip();
+  const data = useCandidateData();
   const match = (p) => (!q || p.name.toLowerCase().includes(q.toLowerCase())) && matches(groupOfPerson(p));
   const candidates = useMemo(() => people.filter((p) => p.races.length > 0), []);
   const sponsors = useMemo(() => people.filter((p) => p.races.length === 0), []);
@@ -145,13 +161,15 @@ function PeopleView() {
   const total = shown.reduce((n, g) => n + g.list.length, 0);
   const us = shown.filter((g) => !g.abroad && g.list.length);
   const abroad = shown.filter((g) => g.abroad && g.list.length);
-  const Group = ({ g }) => (
-    <details className="people-group" open>
+  // A plain function, not a component defined here, so a hover box opening
+  // doesn't remount the list.
+  const renderGroup = (g) => (
+    <details key={g.id} className="people-group" open>
       <summary>
         <h4>{g.label} <span className="people-group-count">({g.list.length})</span></h4>
         {g.note && <span className="people-group-note"> {g.note}</span>}
       </summary>
-      <ul className="people-list">{g.list.map((p) => <PersonRow key={p.id} p={p} />)}</ul>
+      <ul className="people-list">{g.list.map((p) => <PersonRow key={p.id} p={p} tip={tip} data={data} />)}</ul>
     </details>
   );
   return (
@@ -173,16 +191,17 @@ function PeopleView() {
       {us.length > 0 && (
         <section>
           <h3>United States</h3>
-          {us.map((g) => <Group key={g.id} g={g} />)}
+          {us.map(renderGroup)}
         </section>
       )}
       {abroad.length > 0 && (
         <section>
           <h3>Outside the U.S.</h3>
-          {abroad.map((g) => <Group key={g.id} g={g} />)}
+          {abroad.map(renderGroup)}
         </section>
       )}
       <PhotoCredits people={people} />
+      {tip.node}
     </div>
   );
 }

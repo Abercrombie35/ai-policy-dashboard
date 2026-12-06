@@ -690,6 +690,8 @@ if (!correctionsFile.responseTime?.text) fail('corrections.json', 'a stated resp
   const support = read('bill-support.json');
   const billIds = new Set(legislation.bills.map((b) => b.id));
   const PARTY_CODES = new Set(['D', 'R', 'other', null]);
+  const MEMBER_VOTES = new Set(['yes', 'no', 'present', 'notVoting']);
+  const allCandidateIds = new Set(Object.values(raceCandidates).flatMap((s) => [...s]));
   if (!DATE.test(support.collectedOn || '')) fail('bill-support.json', 'collectedOn must be YYYY-MM-DD');
   for (const [j, info] of Object.entries(support.jurisdictions || {})) {
     if (!(info.partySources || []).length) fail(`bill-support.json ${j}`, 'partySources must list where party labels came from');
@@ -710,6 +712,19 @@ if (!correctionsFile.responseTime?.text) fail('corrections.json', 'a stated resp
             const c = v[side];
             if (c.D + c.R + (c.other || 0) !== c.total) fail(vw, `${side} party counts do not add up to ${c.total}`);
           }
+        }
+        // How tracked candidates who sat in the chamber voted, read from the same roll call.
+        if (v.members != null) {
+          if (v.kind !== 'record') fail(vw, 'members are only recorded for roll-call votes');
+          if (!Array.isArray(v.members)) fail(vw, 'members must be a list');
+          const seen = new Set();
+          (Array.isArray(v.members) ? v.members : []).forEach((m) => {
+            if (!allCandidateIds.has(m.person)) fail(vw, `member "${m.person}" is not a candidate id in the race files`);
+            if (seen.has(m.person)) fail(vw, `member "${m.person}" is listed twice`);
+            seen.add(m.person);
+            if (!m.name) fail(vw, `member "${m.person}" needs the name printed on the roll call`);
+            if (!MEMBER_VOTES.has(m.vote)) fail(vw, `member "${m.person}": vote must be yes, no, present or notVoting`);
+          });
         }
       });
     });
