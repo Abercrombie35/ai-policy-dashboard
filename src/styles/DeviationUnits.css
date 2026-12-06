@@ -1,0 +1,101 @@
+/* "Where deviation exists" unit chart (DeviationUnits.jsx). Mark colours were
+   checked with the data-viz palette validator against the card surface
+   (#fcfaf5): lightness, chroma, colour-blind separation and 3:1 contrast all
+   pass for the two solid states. The two "nothing to compare" states are meant
+   to recede and differ by fill (pale) and outline (empty), not by hue. */
+.deviation-units {
+  --du-break: #c0692a;
+  --du-match: #2f8f6a;
+  --du-none: #d6ddd8;
+  --du-empty: #b9c4bd;
+  --du-size: 18px;
+  --du-gap: 3px;
+  margin: 0;
+  padding: 18px 22px 6px;
+  border: 1px solid var(--research-rule);
+  border-radius: 7px;
+  background: var(--research-card);
+  color: var(--research-ink);
+}
+.du-caption { margin: 0 0 12px; font-size: .9rem; line-height: 1.45; color: var(--research-muted); max-width: 760px; }
+.du-legend { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 0 0 14px; padding: 0; list-style: none; font-size: .82rem; color: var(--research-ink); }
+.du-legend li { display: inline-flex; align-items: center; gap: 7px; }
+
+.du-sq { position: relative; display: inline-block; flex: none; width: var(--du-size); height: var(--du-size); border-radius: 4px; }
+.du-sq.deviates { background: var(--du-break); }
+.du-sq.aligned { background: var(--du-match); }
+.du-sq.no-baseline { background: var(--du-none); }
+.du-sq.no-evidence { background: transparent; box-shadow: inset 0 0 0 1.5px var(--du-empty); }
+.du-sq.shift::after { content: ''; position: absolute; left: calc(50% - 3px); top: calc(50% - 3px); width: 6px; height: 6px; border-radius: 50%; background: #fff; }
+.du-sq.no-baseline.shift::after { background: var(--research-ink); }
+.du-sq.key-shift { background: var(--research-muted); }
+
+.du-chart {
+  --du-units-width: calc(var(--du-across) * (var(--du-size) + var(--du-gap)) - var(--du-gap));
+  position: relative;
+}
+.du-head, .du-row {
+  display: grid;
+  grid-template-columns: minmax(190px, 1fr) repeat(var(--du-groups), var(--du-units-width)) 132px;
+  column-gap: 24px;
+  align-items: center;
+}
+.du-head { padding-bottom: 8px; border-bottom: 1px solid var(--research-rule); font-size: .7rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--research-muted); }
+.du-party { display: inline-block; width: 14px; height: 4px; margin-right: 6px; border-radius: 2px; vertical-align: middle; }
+.du-party.dem { background: var(--research-dem); }
+.du-party.rep { background: var(--research-rep); }
+.du-party.other { background: var(--research-muted); }
+.du-row { padding: 14px 0; border-bottom: 1px solid var(--research-rule); }
+.du-row:last-of-type { border-bottom: 0; }
+.du-q { display: flex; flex-direction: column; gap: 3px; }
+.du-q strong { font-size: .95rem; }
+.du-lines { font-size: .76rem; line-height: 1.4; color: var(--research-muted); }
+.du-units { display: flex; flex-wrap: wrap; align-items: center; gap: var(--du-gap); border-radius: 5px; }
+.du-units:focus-visible { outline: 2px solid var(--research-focus); outline-offset: 4px; }
+.du-units .du-sq:hover { outline: 2px solid var(--research-ink); outline-offset: 1px; }
+.du-group-name { display: none; }
+.du-sum { display: flex; flex-direction: column; gap: 1px; font-size: .8rem; line-height: 1.35; }
+.du-sum b { font-size: 1.25rem; font-weight: 700; }
+.du-sum > span:first-child { color: var(--research-muted); }
+.du-sum > span:first-child b { color: var(--research-ink); }
+.du-muted { color: var(--research-muted); }
+
+.du-tip {
+  position: absolute;
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  width: max-content;
+  max-width: 260px;
+  padding: 9px 11px;
+  transform: translate(-50%, calc(-100% - 8px));
+  border: 1px solid var(--research-rule);
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 6px 18px rgba(37, 62, 70, .14);
+  font-size: .78rem;
+  line-height: 1.4;
+  color: var(--research-ink);
+  pointer-events: none;
+}
+.du-tip strong { font-size: .86rem; }
+.du-note { margin: 0; padding: 10px 0 12px; }
+
+/* Narrow screens: each question stacks its party groups, labelled, under it. */
+@media (max-width: 860px) {
+  .deviation-units { --du-size: 15px; padding: 16px 14px 4px; }
+  .du-head { display: none; }
+  .du-row { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+  .du-units { max-width: calc(37px + var(--du-units-width)); }
+  .du-group-name { display: inline-block; width: 34px; font-size: .72rem; font-weight: 700; color: var(--research-muted); }
+  .du-sum { flex-direction: row; align-items: baseline; gap: 8px; }
+}
+@media (forced-colors: active) {
+  .du-sq.deviates, .du-sq.aligned { forced-color-adjust: none; }
+}
+
+/* The original counts table, one click away under the chart. */
+.where-table-view { margin-top: 10px; font-size: .85rem; }
+.where-table-view > summary { cursor: pointer; color: var(--research-muted); }
+.where-table-view > .table-wrap { margin-top: 8px; font-size: .9rem; }
