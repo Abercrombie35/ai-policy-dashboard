@@ -23,9 +23,11 @@ const MAX = 14;
 const SEG_LABEL = Object.fromEntries(SEGMENTS.map((s) => [s.id, s.label]));
 const statusText = (s) => (billStatuses[s]?.label || s).toLowerCase();
 const plural = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
-const shortNumber = (n) => n.replace(/\s*\(.*\)$/, '');
+// Drop a trailing note such as "(Public Act 26-55)", but keep a session year such as "(2024)".
+const shortNumber = (n) => n.replace(/\s*\((?!\d{4}\))[^()]*\)$/, '');
 const fmtDate = (d) => new Date(`${d}T12:00:00Z`).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
-const lowerFirst = (s) => s.charAt(0).toLowerCase() + s.slice(1);
+const lowerFirst = (s) => (/^[A-Z]{2}/.test(s) ? s : s.charAt(0).toLowerCase() + s.slice(1));
+const topicText = (s) => s.replace(/\b[A-Z][a-z]+/g, (w) => w.toLowerCase());
 const pct = (n, m) => (m ? Math.round((100 * n) / m) : 0);
 
 function Swatch({ a, b, className = '' }) {
@@ -54,14 +56,14 @@ function sponsorsText(s) {
 const supportRank = (b) => (b.status === 'enacted' ? 0 : 3) + (!b.s.collected ? 2 : b.s.cross ? 0 : 1);
 
 function BillsTip({ group, p, lane }) {
-  if (!lane.total) return <strong>{PARTY[p].people} led no bills on {group.label.toLowerCase()}</strong>;
+  if (!lane.total) return <strong>{PARTY[p].people} led no bills on {topicText(group.label)}</strong>;
   const list = [...lane.list].sort((a, b) => supportRank(a) - supportRank(b));
   const withData = list.filter((b) => b.s.collected);
   const cross = withData.filter((b) => b.s.cross).length;
   return (
     <>
       <strong>
-        {PARTY[p].people} led {plural(lane.total, 'bill')} on {group.label.toLowerCase()}; {lane.enacted} enacted
+        {PARTY[p].people} led {plural(lane.total, 'bill')} on {topicText(group.label)}; {lane.enacted} enacted
       </strong>
       <span className="cb-muted">
         {withData.length
@@ -125,7 +127,7 @@ function CandidatesTip({ group, party, list, size }) {
   return (
     <>
       <strong>
-        {list.length} of {size} {PARTY[KEY[party]].people} campaigned on {group.label.toLowerCase()}
+        {list.length} of {size} {PARTY[KEY[party]].people} campaigned on {topicText(group.label)}
       </strong>
       {list.length > 0 && (
         <ul>
