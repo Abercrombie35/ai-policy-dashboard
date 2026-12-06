@@ -122,7 +122,7 @@ ct-2025-sb1295,,,balanced,state,disclosure;audits,privacy,legislative-action,bil
 ct-2025-sb2,,,precautionary,state,,safety;discrimination,legislative-action,bill,ai-comprehensive,,CLAUDE-BLIND
 ct-2026-hb5312,,,balanced,state,liability,deepfakes-elections,legislative-action,bill,ai-deepfakes,,CLAUDE-BLIND
 ct-2026-hb5469,,,balanced,state,,energy-data-centers,legislative-action,bill,dc-ratepayer,,CLAUDE-BLIND
-ct-2026-hb5926,,,balanced,state,,energy-data-centers,legislative-action,bill,dc-ratepayer,,CLAUDE-BLIND
+ct-2025-hb5926,,,balanced,state,,energy-data-centers,legislative-action,bill,dc-ratepayer,,CLAUDE-BLIND
 ct-2026-sb245,,,balanced,state,funding,energy-data-centers,legislative-action,bill,dc-tax-incentives,,CLAUDE-BLIND
 ct-2026-sb4,,,balanced,state,bans;disclosure,privacy,legislative-action,bill,ai-privacy-surveillance,,CLAUDE-BLIND
 ct-2026-sb5,,,balanced,state,disclosure;liability,safety;discrimination;child-safety;deepfakes-elections,legislative-action,bill,ai-comprehensive;ai-frontier-safety;ai-child-safety;ai-deepfakes,,CLAUDE-BLIND

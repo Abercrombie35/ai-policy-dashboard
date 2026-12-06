@@ -258,8 +258,8 @@ ct-2024-sb2,instruments,audits;disclosure,none,Text names no specific tool; audi
 ct-2024-sb2,issueAreas,discrimination;safety,safety,Comprehensive standards bill is broad AI governance; text does not mention discrimination.
 ct-2024-sb2,categories,ai-comprehensive;ai-privacy-surveillance,ai-comprehensive,Comprehensive AI bill; no privacy or surveillance content in text.
 ct-2026-sb245,regulatoryOrientation,precautionary,balanced,Rule 1: ending new data center tax-incentive applications is balanced.
-ct-2026-hb5926,regulatoryOrientation,precautionary,balanced,Rule 1: making data centers pay their power costs via a surcharge is balanced.
-ct-2026-hb5926,instruments,funding,none,"A surcharge on data centers is not public money, grants or tax incentives."
+ct-2025-hb5926,regulatoryOrientation,precautionary,balanced,Rule 1: making data centers pay their power costs via a surcharge is balanced.
+ct-2025-hb5926,instruments,funding,none,"A surcharge on data centers is not public money, grants or tax incentives."
 ct-2027-duff-moratorium,specificity,legislative-action,concrete-proposal,Announced proposal with no bill is coded by content: a named moratorium is concrete-proposal.
 ct-2027-duff-moratorium,evidenceType,bill,reported,"Source is a WFSB news report, not bill text or an official government document."
 us-s3852-grid-act,regulatoryOrientation,precautionary,balanced,Bring-your-own-power condition allows buildout with own power (rule 1 conditions); not a pause.
