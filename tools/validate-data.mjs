@@ -685,6 +685,37 @@ if (!correctionsFile.responseTime?.text) fail('corrections.json', 'a stated resp
   if (!/^https:\/\/github\.com\/.+\/issues\/\d+$/.test(r.issue || '')) fail(w, 'issue must link to the GitHub issue that raised it');
 });
 
+// Bill support data (documents/bill-support/README.md): sponsors and floor votes by party.
+{
+  const support = read('bill-support.json');
+  const billIds = new Set(legislation.bills.map((b) => b.id));
+  const PARTY_CODES = new Set(['D', 'R', 'other', null]);
+  if (!DATE.test(support.collectedOn || '')) fail('bill-support.json', 'collectedOn must be YYYY-MM-DD');
+  for (const [j, info] of Object.entries(support.jurisdictions || {})) {
+    if (!(info.partySources || []).length) fail(`bill-support.json ${j}`, 'partySources must list where party labels came from');
+  }
+  for (const [id, b] of Object.entries(support.bills || {})) {
+    const w = `bill-support.json ${id}`;
+    if (!billIds.has(id)) fail(w, 'is not a bill in legislation.json');
+    (b.parts || []).forEach((p) => {
+      if ((p.sponsors || []).length && !p.sponsorSource) fail(w, `${p.bill}: sponsorSource is required`);
+      (p.sponsors || []).forEach((x) => { if (!PARTY_CODES.has(x.party ?? null)) fail(w, `${p.bill}: sponsor party must be D, R, other or null`); });
+      (p.votes || []).forEach((v) => {
+        const vw = `${w} ${p.bill} ${v.chamber} ${v.date}`;
+        if (!DATE.test(v.date || '')) fail(vw, 'date must be YYYY-MM-DD');
+        if (!v.source) fail(vw, 'source is required');
+        if (v.kind === 'record' && v.yes && v.yes.D != null) {
+          if (!v.partyMethod) fail(vw, 'partyMethod is required for a party split');
+          for (const side of ['yes', 'no']) {
+            const c = v[side];
+            if (c.D + c.R + (c.other || 0) !== c.total) fail(vw, `${side} party counts do not add up to ${c.total}`);
+          }
+        }
+      });
+    });
+  }
+}
+
 if (warnings.length) console.warn(`Warning:\n- ${warnings.join('\n- ')}`);
 if (errors.length) {
   console.error(`Data validation failed with ${errors.length} problem(s):\n- ${errors.join('\n- ')}`);

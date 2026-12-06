@@ -419,9 +419,9 @@
           "linkedCandidateId": null
         }
       ],
-      "status": "passed-one-chamber",
-      "statusDate": "2026-11-19",
-      "statusNote": "Introduced Sept. 30, 2026. The Senate passed the package as an amendment to H.R. 2347 on Nov. 19, 2026 (62-33), after a 73-25 vote to begin debate on Nov. 9; it goes back to the House.",
+      "status": "enacted",
+      "statusDate": "2026-12-03",
+      "statusNote": "Introduced Sept. 30, 2026. The Senate passed the package as an amendment to H.R. 2347 on Nov. 19, 2026 (62-33, Record Vote 270). The House agreed to the Senate amendment on Dec. 1, 2026 (249-176, Roll Call 332), and the President signed it on Dec. 3, 2026: Public Law 119-155.",
       "categories": [
         "dc-permitting",
         "dc-ratepayer"
@@ -429,11 +429,11 @@
       "summary": "Energy permitting package that bars utilities from recovering the extra retail costs of serving data centers and other large computing users from other customers. The White House says it puts the Ratepayer Protection Pledge into law; the Center for Biological Diversity calls it a giveaway to the data center industry.",
       "labelType": "source-summary",
       "source": {
-        "title": "U.S. Senate Daily Press: Thursday, Nov. 19, 2026",
-        "url": "https://www.dailypress.senate.gov/thursday-november-19-2026/"
+        "title": "GPO bill status file for H.R. 2347, 119th Congress (official record of actions)",
+        "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2347.xml"
       },
       "publishedDate": null,
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-12-06",
       "confidence": "high",
       "coding": {
         "regulatoryOrientation": "balanced",
@@ -456,7 +456,7 @@
           "changed": 2
         }
       },
-      "version": 6,
+      "version": 7,
       "history": [
         {
           "version": 1,
@@ -487,6 +487,11 @@
           "version": 6,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: innovation-first -> balanced; instruments: funding -> licensing."
+        },
+        {
+          "version": 7,
+          "date": "2026-12-06",
+          "note": "Status updated from the official GPO bill status file for H.R. 2347 (read 2026-12-06): the House agreed to the Senate amendment on Dec. 1, 2026 (249-176, Roll Call 332), and it became Public Law 119-155 on Dec. 3, 2026. Status changed from passed-one-chamber to enacted. The earlier source was the U.S. Senate Daily Press page for Nov. 19, 2026 (https://www.dailypress.senate.gov/thursday-november-19-2026/)."
         }
       ]
     },
