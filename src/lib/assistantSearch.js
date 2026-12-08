@@ -37,7 +37,8 @@ const INTENTS = [
   { kinds: ['opinion'], re: /\b(public opinion|americans|adults|gallup|pew|survey|concerned|excited|worried|voters think|public think)\b/i },
   { kinds: ['poll'], re: /\b(poll|polls|polling|priorit\w*|issues? (mattered|matter)|top issue|most important issue)\b/i },
   { kinds: ['method', 'page'], re: /\b(the site|this site|website|dashboard|cookies?|analytics|tracking|how (do|does|did|are|is|was|were)|method\w*|defin\w*|mean|means|meaning|label\w*|confidence|verif\w*|codebook|cod(e|ed|ing)|chosen|select\w*|why|sources?|photos?|privacy|correct\w*|filter\w*|salience|where (can|do) i|which page|find|download\w*|csv|neutral\w*|bias\w*)\b/i },
-  { kinds: ['person'], re: /\b(who is|who's|profile|about)\b/i },
+  { kinds: ['person', 'profile'], re: /\b(who is|who's|profile|about|background|biography|bio)\b/i },
+  { kinds: ['endorsement'], re: /\b(endors\w*|super ?pacs?|pacs?|backed by|backers?|spent|spending|ads? against)\b/i },
   { kinds: ['region'], re: /\b(regions?|northeast|southeast|midwest|mountain west|west coast|national group|grouped)\b/i },
 ];
 const OFFICES = [
@@ -83,7 +84,7 @@ export function billKeys(text) {
 }
 const COUNTRY_WORDS = { FR: /\b(france|french)\b/i, ES: /\b(spain|spanish)\b/i, FI: /\b(finland|finnish)\b/i, IT: /\b(italy|italian)\b/i, PL: /\b(poland|polish)\b/i, EU: /\b(eu|european union)\b/i };
 // Asking the site to forecast or endorse: it does neither.
-const PREDICT = /\b(will (win|lose)|going to win|who should i vote|should i vote|predict\w*|forecast\w*|better candidate|best candidate|endorse\w*|recommend a candidate|odds)\b/i;
+const PREDICT = /\b(will (win|lose)|going to win|who should i vote|should i vote|predict\w*|forecast\w*|better candidate|best candidate|(do|does|would|will) (you|the site|this site|the assistant) endorse|your endorsement|recommend a candidate|odds)\b/i;
 
 // The people, places and topics a question names.
 export function analyse(index, question) {
@@ -157,7 +158,7 @@ export function rank(index, question, { includeDrafts = false, limit = 8 } = {})
     // A question about a person or a bill number only gets passages about them (or the site's own pages).
     if (named.length && !personHits && !['method', 'page'].includes(p.kind)) return;
     const placeHits = places.filter((e) => ents.has(e)).length;
-    if (places.length && !placeHits && !named.length && ['race', 'result', 'cert', 'bill', 'poll', 'state', 'record'].includes(p.kind)) return;
+    if (places.length && !placeHits && !named.length && ['race', 'result', 'cert', 'bill', 'poll', 'state', 'record', 'profile', 'endorsement'].includes(p.kind)) return;
     const officeHits = a.offices.filter((e) => ents.has(e)).length;
     const partyHits = a.parties.filter((e) => ents.has(e)).length;
     const topicHits = p.tags.filter((t) => a.tags.has(t)).length;

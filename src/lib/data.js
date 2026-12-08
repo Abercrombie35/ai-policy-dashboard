@@ -18,6 +18,7 @@ import archivesData from '../data/archives.json';
 import senateSelectionData from '../data/senate-race-selection.json';
 import scenariosData from '../data/scenarios.json';
 import supersededData from '../data/superseded.json';
+import profilesData from '../data/candidate-profiles.json';
 
 const raceModules = import.meta.glob('../data/races/*.json', { eager: true, import: 'default' });
 
@@ -84,6 +85,8 @@ export const trackerName = (id) => trackersData.trackers[id]?.short || id;
 export const billsForCountry = (code) =>
   bills.filter((b) => b.country === code || (b.country === 'EU' && europeGeoData.countries[code]?.eu));
 export const researchRecords = researchData.records;
+const researchIndex = new Map(researchData.records.map((r) => [r.id, r]));
+export const researchRecordById = (id) => researchIndex.get(id) || null;
 
 const byId = (list) => Object.fromEntries(list.map((x) => [x.id, x]));
 export const labelTypes = byId(codebook.labelTypes);
@@ -232,6 +235,13 @@ export const isSuperseded = (item) => supersededIds.has(item.id);
 export const supersededForRace = (raceId) => (supersededData.raceId === raceId ? supersededData : null);
 export const signalsForRace = (race) => (race.contextSignals || []).filter((s) => !isSuperseded(s));
 export const itemsForRace = (race) => [...(race.items || []).filter((i) => !isSuperseded(i)), ...researchRecords.filter((r) => r.raceId === race.id)];
+
+// Profiles, endorsements and projections for the U.S. candidates (the race page's
+// Overview, Alignment & endorsements and Projections tabs). Kept in their own
+// file and out of itemsForRace, so the policy analyses, salience and record
+// counts still read only what candidates said and did.
+export const candidateProfiles = profilesData;
+export const profileItemsForRace = (race) => profilesData.records.filter((r) => r.raceId === race.id);
 
 // Election results live in results.json, separate from the race files.
 export const results = resultsData.results;

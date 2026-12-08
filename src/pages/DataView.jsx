@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { people, recordsForPerson } from '../lib/people';
 import { scenarios, senateSelection } from '../lib/data';
-import { codebook, races, bills, results, elections, filterDrafts, jurisdictionKey, placeOf, checkOf, verification, voterPriorities, publicOpinion, datasetUpdated, countRecords, raceById, itemsForRace, trackOf, domainsOf, partyLines, researchRecords, policyQuestions, categoriesOf, superseded, isSuperseded, signalsForRace } from '../lib/data';
+import { codebook, races, bills, results, elections, filterDrafts, jurisdictionKey, placeOf, checkOf, verification, voterPriorities, publicOpinion, datasetUpdated, countRecords, raceById, itemsForRace, trackOf, domainsOf, partyLines, researchRecords, policyQuestions, categoriesOf, superseded, isSuperseded, signalsForRace, profileItemsForRace } from '../lib/data';
 import { allCandidates, deviationCell } from '../lib/analysis';
 import { useDrafts } from '../lib/drafts';
 import { allSalience, SALIENCE_SIGNALS } from '../lib/salience';
@@ -135,6 +135,8 @@ function fullJson(includeDrafts) {
         ...r,
         items: filterDrafts((r.items || []).filter((i) => !isSuperseded(i)), includeDrafts),
         researchRecords: filterDrafts(researchRecords.filter((x) => x.raceId === r.id), includeDrafts),
+        // Profiles, endorsements and projections (U.S. races): the Overview, Alignment & endorsements and Projections tabs.
+        profileRecords: filterDrafts(profileItemsForRace(r), includeDrafts),
         contextSignals: filterDrafts(signalsForRace(r), includeDrafts),
       })),
       electionResults: filterDrafts(results, includeDrafts),

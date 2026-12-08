@@ -70,6 +70,9 @@ const jump = (id) => (e) => {
   setTimeout(() => el.classList.remove('ref-flash'), 1200);
 };
 
+// One record per source page, so a list of markers never repeats a number.
+export const onePerSource = (records) => [...new Map(records.map((r) => [r.source?.url || r.id, r])).values()];
+
 // The in-text marker: [n], linking to the entry in the page's reference list.
 // Outside any provider (should not happen) it falls back to a plain link.
 export function Cite({ record, source }) {
