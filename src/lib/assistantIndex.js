@@ -9,7 +9,7 @@ import {
   races, bills, results, researchRecords, itemsForRace, publicOpinion, voterPriorities, partyLines, codebook,
   internationalNextSteps, elections, stateName, countryName, placeOf, isInternational, officeType, headlineOf,
   categoriesOf, trackOf, shortDate, certificationText, figuresStatus, billStatuses, stanceLabel, questionById,
-  categoryById, geo,
+  categoryById, geo, profileItemsForRace,
 } from './data';
 import { people } from './people';
 import { US_REGIONS, NATIONAL, groupOfPersonPlace } from './regions';
@@ -74,6 +74,7 @@ const METHODS = [
   { anchor: 'corrections', label: 'Corrections and replies', terms: 'correction corrections reply request form acknowledged decided working days', text: 'Anyone can ask for a correction, and a campaign can ask for a reply; requests are acknowledged within three working days and decided within ten, and logged.' },
   { anchor: 'party-figures', label: 'Party comparison figures', terms: 'research question 1 rq1 figures party mean confidence interval wilson', text: 'The party figures count candidates, not records: each Democratic or Republican candidate counts once, with 95% intervals; with about 14 per party they are wide.' },
   { anchor: 'rhetoric-action', label: 'Rhetoric versus action', terms: 'rhetoric action words deeds said did consistent diverging research question 3 rq3', text: 'Rhetoric versus action compares a politician\'s words (statements and proposals) with their actions (bills, votes, official acts): topics overlap and whether positions match.' },
+  { anchor: 'race-tabs', label: 'Overview, alignment and projection tabs', terms: 'overview profile biography bio alignment endorsements endorsed endorsement super pac projection projections forecast tab tabs', text: 'Race pages show a sourced profile and a computed AI stance summary (Overview), party alignment and up to three sourced endorsements, and one conditional projection per candidate.' },
   { anchor: 'labels', label: 'Labels on every record', terms: 'label labels record type direct quote reported fact source summary model analysis projection editorial judgment', text: 'Every record has one of six labels: direct quote, reported fact, source-based summary, model-generated analysis, projection or editorial judgment.' },
   { anchor: 'confidence', label: 'Confidence and verification', terms: 'confidence verified verification high medium low unverified draft drafts checked confirmed contradicted', text: 'Each record has a confidence level (High, Medium, Low or Unverified draft) and the result of checking it against other reports; drafts are hidden unless you switch them on.' },
   { anchor: 'policy-areas', label: 'Two policy areas', terms: 'policy areas data centers general ai said proposed tracks specificity', text: 'The site studies data center policy and all other AI policy separately, and within each keeps what candidates said apart from what they proposed or did.' },
@@ -154,6 +155,26 @@ export function buildIndex() {
         link: `#/person/${c.id}`, linkLabel: `${c.name}'s page`, entities: [`p:${c.id}`, ...raceEntities(race).filter((e) => !e.startsWith('p:'))],
         tags: topicTags(rec), source: sourceOf(rec), draft: draftOf(rec),
         terms: `${rec.text} ${stance} ${categoriesOf(rec).map((id) => categoryById[id]?.label || '').join(' ')} position stance said proposed`,
+      });
+    }
+  }
+
+  // Profiles and endorsements (U.S. races: the Overview and Alignment & endorsements
+  // tabs). Projections are left out: the assistant answers from sourced facts.
+  for (const race of races) {
+    if (isInternational(race)) continue;
+    for (const rec of profileItemsForRace(race)) {
+      const c = race.candidates.find((x) => x.id === rec.candidateId);
+      if (!c || rec.kind === 'projection') continue;
+      const endorsement = rec.kind === 'endorsement';
+      add({
+        id: `${rec.kind}:${rec.id}`, kind: rec.kind, title: endorsement ? `${c.name}: ${rec.endorser}` : `${c.name}: profile`,
+        text: `${c.name} (${partyTag(c.party)}, ${raceName(race)}): ${rec.text}`,
+        link: raceLink(race), linkLabel: `${raceName(race)} race`, entities: [`p:${c.id}`, ...raceEntities(race).filter((e) => !e.startsWith('p:'))],
+        source: sourceOf(rec), draft: draftOf(rec),
+        terms: endorsement
+          ? `endorsed endorsement endorsements backed backing ${rec.relation === 'endorsed' ? '' : 'super pac spent spending ads'} ${rec.aiRelated ? 'ai industry tech' : ''} ${rec.endorser}`
+          : 'profile biography bio background career who is',
       });
     }
   }

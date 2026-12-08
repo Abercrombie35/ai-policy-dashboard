@@ -484,6 +484,39 @@ function MethodsView() {
         </div>
       </section>
 
+      <section id="race-tabs">
+        <h3>Overview, alignment and projection tabs</h3>
+        <p>
+          The race pages for U.S. races have three tabs beyond the policy records. What they show is kept in{' '}
+          <code>candidate-profiles.json</code>, apart from the coded records, so salience, the party comparison and the
+          record counts still read only what candidates said and did.
+        </p>
+        <ul>
+          <li>
+            <strong>Overview:</strong> a one- or two-sentence profile from an official, campaign or news page, then an AI
+            stance summary worked out from the candidate's records (counts, latest stance on each policy question, the
+            topics raised most). The summary is computed when the page loads and cites every record it uses.
+          </li>
+          <li>
+            <strong>Alignment &amp; endorsements:</strong> the candidate's latest stance on each policy question compared
+            with their party's line (the same comparison as the deviation table), then up to three endorsements. AI-industry
+            and AI-policy groups, including super PACs that spent for or against the candidate, are listed first.
+          </li>
+          <li>
+            <strong>Projections:</strong> one conditional estimate per candidate, written by an AI model only from that
+            candidate's sourced records and the election result, and citing those records. For a candidate who lost it is
+            a what-if. Confidence is Medium when it rests on three or more records including at least one High-confidence
+            record, otherwise Low.
+          </li>
+          <li>
+            Each profile and endorsement was kept only if its supporting passage was found, word for word, on the cited
+            page. Official pages give High confidence, news reports Medium, and Wikipedia, used only where no other
+            reachable page stated the fact, Low. A candidate with nothing that passed this check shows an empty tab rather
+            than an unsourced claim.
+          </li>
+        </ul>
+      </section>
+
       <section id="appendix">
         <h3>Methods appendix</h3>
         <p>

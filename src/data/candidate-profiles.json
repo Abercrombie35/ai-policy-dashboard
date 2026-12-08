@@ -1,0 +1,3444 @@
+{
+  "note": "Profiles, endorsements and projections for the candidates in the 14 U.S. races, shown in the race page's Overview, Alignment & endorsements and Projections tabs. Kept apart from the race files (which are not edited) and from candidate-research.json (what candidates said and did), so the policy analyses and record counts are unchanged. Profiles and endorsements cite the page each was read on; projections are conditional estimates built from the researched records they list in basedOn. The AI stance summary and party alignment shown in the same tabs are worked out from the researched records when the page loads and are not stored here.",
+  "records": [
+    {
+      "id": "pf-dan-sullivan",
+      "raceId": "ak-senate-2026",
+      "candidateId": "dan-sullivan",
+      "kind": "profile",
+      "labelType": "reported-fact",
+      "text": "Republican U.S. senator from Alaska since 2015; earlier Alaska attorney general (2009–2010) and commissioner of the Alaska Department of Natural Resources, and a veteran of the U.S. Marine Corps.",
+      "source": {
+        "title": "Fox News: Who is Dan Sullivan? What to know about the US senator from Alaska",
+        "url": "https://www.foxnews.com/us/who-is-dan-sullivan-what-to-know-about-the-us-senator-from-alaska"
+      },
+      "publishedDate": "2020-11-04",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "During the Barack Obama administration, Sullivan served as Alaska Attorney General from 2009 to 2010",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-dan-sullivan-1",
+      "raceId": "ak-senate-2026",
+      "candidateId": "dan-sullivan",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "After an October 2026 rally in Alaska, President Trump backed Sullivan, calling him \"the real Dan Sullivan, a great senator from Alaska,\" while attacking a same-name candidate on the ballot.",
+      "endorser": "Donald Trump",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "Fox News: Trump says 'we are looking into' other Dan Sullivan on Alaska ballot, warns about governor's race",
+        "url": "https://www.foxnews.com/politics/trump-says-we-are-looking-into-other-dan-sullivan-alaska-ballot-warns-about-governors-race"
+      },
+      "publishedDate": "2026-10-14",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "I call him the real Dan Sullivan, a great senator from Alaska.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-dan-sullivan-2",
+      "raceId": "ak-senate-2026",
+      "candidateId": "dan-sullivan",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Former Anchorage Mayor Dan A. Sullivan endorsed the incumbent senator amid confusion over a same-name candidate on the ballot.",
+      "endorser": "Dan A. Sullivan",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "Fox News: Former Anchorage mayor endorses Sen Dan Sullivan in Alaska's race",
+        "url": "https://www.foxnews.com/politics/alaska-senate-race-absurd-name-problem-gets-harder-untangle"
+      },
+      "publishedDate": "2026-08-24",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "As the OG Dan Sullivan, I urge Alaskans to vote for Sen. Dan S. Sullivan.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-dan-sullivan-3",
+      "raceId": "ak-senate-2026",
+      "candidateId": "dan-sullivan",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "The U.S. Chamber of Commerce is listed among organizations endorsing Sullivan.",
+      "endorser": "U.S. Chamber of Commerce",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "Wikipedia: 2026 United States Senate election in Alaska (Endorsements, Organizations)",
+        "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Alaska"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-08",
+      "confidence": "low",
+      "evidenceQuote": "United States Chamber of Commerce",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "pj-dan-sullivan",
+      "raceId": "ak-senate-2026",
+      "candidateId": "dan-sullivan",
+      "kind": "projection",
+      "labelType": "projection",
+      "text": "Sullivan lost on Nov. 3, 2026, so this is a what-if. Another Sullivan term pointed to an AI agenda framed around China (limits on U.S. investment in Chinese AI), AI data centers on Alaska military bases with checks on their local impact, and a repeat of the July 2025 vote against a federal moratorium on state AI laws.",
+      "source": {
+        "title": null,
+        "url": null
+      },
+      "basedOn": [
+        "cr-ak-sen-sullivan-1",
+        "cr-ak-sen-sullivan-2",
+        "cr-ak-sen-sullivan-3",
+        "cr-ak-sen-sullivan-4",
+        "cr-ak-sen-sullivan-5"
+      ],
+      "publishedDate": "2026-12-08",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Written by an AI model from the 5 sourced records listed under Based on and the election result; no new facts. Confidence is Medium when it rests on 3 or more records including at least one High-confidence record, otherwise Low. Not reviewed."
+        }
+      ]
+    },
+    {
+      "id": "pf-mary-peltola",
+      "raceId": "ak-senate-2026",
+      "candidateId": "mary-peltola",
+      "kind": "profile",
+      "labelType": "reported-fact",
+      "text": "Former Democratic U.S. representative for Alaska, who won a 2022 special election and a full term later that year and lost re-election in 2024 to Republican Nick Begich.",
+      "source": {
+        "title": "Fox News: Former Dem Rep. Mary Peltola announces U.S. Senate run: 'Put Alaska first'",
+        "url": "https://www.foxnews.com/politics/former-dem-rep-mary-peltola-announces-u-s-senate-run-put-alaska-first"
+      },
+      "publishedDate": "2026-01-12",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "She won a special 2022 election and full term later that same year",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-mary-peltola-1",
+      "raceId": "ak-senate-2026",
+      "candidateId": "mary-peltola",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Fox News reported that Senate Democratic leader Chuck Schumer heavily recruited Peltola to run against Sen. Dan Sullivan.",
+      "endorser": "Chuck Schumer",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "Fox News: Dem Senate hopeful Mary Peltola touts Alaska drilling as past stance comes back to haunt her",
+        "url": "https://www.foxnews.com/politics/dem-senate-hopeful-vows-unleash-alaska-oil-her-record-tells-different-story"
+      },
+      "publishedDate": "2026-09-03",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "Schumer heavily recruited Peltola to mount a bid against Sullivan",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-mary-peltola-2",
+      "raceId": "ak-senate-2026",
+      "candidateId": "mary-peltola",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Former Vice President Kamala Harris endorsed Peltola, who turned the endorsement down.",
+      "endorser": "Kamala Harris",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "Fox News (video): Democratic Alaska US Senate candidate rejects Kamala Harris endorsement",
+        "url": "https://www.foxnews.com/video/6403481720112"
+      },
+      "publishedDate": "2026-08-15",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "Mary Peltola turned down an endorsement from former Vice President Kamala Harris",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-mary-peltola-3",
+      "raceId": "ak-senate-2026",
+      "candidateId": "mary-peltola",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "The Alaska AFL-CIO, the state's labor federation, is listed among the labor unions endorsing Peltola.",
+      "endorser": "Alaska AFL-CIO",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "Wikipedia: 2026 United States Senate election in Alaska (Endorsements, Labor unions)",
+        "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Alaska"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-08",
+      "confidence": "low",
+      "evidenceQuote": "Alaska AFL-CIO",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "pj-mary-peltola",
+      "raceId": "ak-senate-2026",
+      "candidateId": "mary-peltola",
+      "kind": "projection",
+      "labelType": "projection",
+      "text": "In the Senate, Peltola's one sourced AI record points to backing data centers only where they cover their own costs and local voices are heard. The record is silent on federal preemption, chip sales to China and AI safety rules, so votes on those are hard to call.",
+      "source": {
+        "title": null,
+        "url": null
+      },
+      "basedOn": [
+        "cr-ak-sen-peltola-1"
+      ],
+      "publishedDate": "2026-12-08",
+      "lastVerified": "2026-12-08",
+      "confidence": "low",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Written by an AI model from the 1 sourced record listed under Based on and the election result; no new facts. Confidence is Medium when it rests on 3 or more records including at least one High-confidence record, otherwise Low. Not reviewed."
+        }
+      ]
+    },
+    {
+      "id": "pf-steve-hilton",
+      "raceId": "ca-governor-2026",
+      "candidateId": "steve-hilton",
+      "kind": "profile",
+      "labelType": "reported-fact",
+      "text": "Republican political commentator who hosted the Fox News Channel program 'The Next Revolution' from 2017 to 2023; earlier a senior adviser to British Prime Minister David Cameron and a co-founder of the start-up Crowdpac.",
+      "source": {
+        "title": "Fox News: Steve Hilton launches campaign for California governor",
+        "url": "https://www.foxnews.com/politics/media-personality-steve-hilton-enters-california-gubernatorial-race"
+      },
+      "publishedDate": "2025-04-21",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "Hilton's contribution to the conservative media across various outlets throughout his time in the U.S. landed him his own show, ‘The Next Revolution’, on Fox News Channel. The Sunday night program aired weekly from 2017 to 2023.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-steve-hilton-1",
+      "raceId": "ca-governor-2026",
+      "candidateId": "steve-hilton",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Trump endorsed Hilton on Truth Social ahead of the June 2 top-two primary, which AP said would help him consolidate conservative support.",
+      "endorser": "President Donald Trump",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "AP via News4JAX: Trump endorses Republican Steven Hilton for California governor, reordering wide-open race",
+        "url": "https://www.news4jax.com/news/politics/2026/04/06/trump-endorses-republican-steven-hilton-for-california-governor-reordering-wide-open-race/"
+      },
+      "publishedDate": "2026-04-06",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "Trump posted late Sunday on his social media platform Truth Social that he has known Hilton for years and called the conservative commentator “a truly fine man” who could turn around a state beset with notoriously high taxes.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-steve-hilton-2",
+      "raceId": "ca-governor-2026",
+      "candidateId": "steve-hilton",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Vice President JD Vance backed Hilton in a post on X on the day of the June 2 primary.",
+      "endorser": "Vice President JD Vance",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "Fox News live updates: Republicans seek blue-state primary breakthroughs in key 2026 races",
+        "url": "https://www.foxnews.com/live-news/republicans-democrats-state-primary-elections-california-los-angeles-june-2"
+      },
+      "publishedDate": "2026-06-02",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "Vice President JD Vance threw his support behind Republican Steve Hilton on Tuesday as Californians headed to the polls in the state’s gubernatorial primary.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-steve-hilton-3",
+      "raceId": "ca-governor-2026",
+      "candidateId": "steve-hilton",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Vivek Ramaswamy endorsed Hilton on X on the day Hilton launched his campaign.",
+      "endorser": "Vivek Ramaswamy",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "Fox News: Steve Hilton launches campaign for California governor",
+        "url": "https://www.foxnews.com/politics/media-personality-steve-hilton-enters-california-gubernatorial-race"
+      },
+      "publishedDate": "2025-04-21",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "\"Steve Hilton represents American excellence. He’s a great entrepreneur & communicator, and he’ll be a dominant Governor of California,\" Ramaswamy posted to X on Monday afternoon. \"I’ve known him for years & enjoyed welcoming him to Ohio for our launch in Feb. He has my full endorsement.\"",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "pj-steve-hilton",
+      "raceId": "ca-governor-2026",
+      "candidateId": "steve-hilton",
+      "kind": "projection",
+      "labelType": "projection",
+      "text": "Hilton lost on Nov. 3, 2026, so this is a what-if. A Hilton administration pointed to AI rules limited to children, fraud and intellectual property, an immediate pause on AI in classrooms, and more power generation, with data centers sited away from homes.",
+      "source": {
+        "title": null,
+        "url": null
+      },
+      "basedOn": [
+        "cr-ca-gov-hilton-1",
+        "cr-ca-gov-hilton-2",
+        "cr-ca-gov-hilton-3"
+      ],
+      "publishedDate": "2026-12-08",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Written by an AI model from the 3 sourced records listed under Based on and the election result; no new facts. Confidence is Medium when it rests on 3 or more records including at least one High-confidence record, otherwise Low. Not reviewed."
+        }
+      ]
+    },
+    {
+      "id": "pf-xavier-becerra",
+      "raceId": "ca-governor-2026",
+      "candidateId": "xavier-becerra",
+      "kind": "profile",
+      "labelType": "reported-fact",
+      "text": "Former U.S. Secretary of Health and Human Services under President Joe Biden; before that, California attorney general, a U.S. House member and a state legislator.",
+      "source": {
+        "title": "AP via News4JAX: Biden's top health official, Xavier Becerra, enters the race to succeed California Gov. Gavin Newsom",
+        "url": "https://www.news4jax.com/news/politics/2025/04/02/bidens-top-health-official-xavier-becerra-enters-the-race-to-succeed-california-gov-gavin-newsom/"
+      },
+      "publishedDate": "2025-04-02",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "The Stanford Law School graduate enters the race with a lengthy resume of government service, including stints as California attorney general, a U.S. House member and a state legislator.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-xavier-becerra-1",
+      "raceId": "ca-governor-2026",
+      "candidateId": "xavier-becerra",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "AP reported that after Rep. Eric Swalwell left the primary, Becerra quickly picked up key endorsements from labor groups and Latino legislative leaders.",
+      "endorser": "Labor groups and Latino legislative leaders",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "AP via News4JAX: Democrat Xavier Becerra advances to general election in race for California governor",
+        "url": "https://www.news4jax.com/news/politics/2026/06/05/democrat-xavier-becerra-advances-to-general-election-in-race-for-california-governor/"
+      },
+      "publishedDate": "2026-06-05",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "After one of the top Democratic contenders, Rep. Eric Swalwell, was accused of sexual assault and dropped out of the race, Becerra benefited from an opening to coalesce Democratic support. He quickly racked up key endorsements from labor groups and Latino legislative leaders.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "pj-xavier-becerra",
+      "raceId": "ca-governor-2026",
+      "candidateId": "xavier-becerra",
+      "kind": "projection",
+      "labelType": "projection",
+      "text": "As governor, Becerra's record points to more state AI rules, not fewer: the 11-point AI plan (CalCompute, audits of the state's own AI use, tracking AI's effects on jobs, protecting children) and a push for data centers to pay their own energy costs and run on clean power.",
+      "source": {
+        "title": null,
+        "url": null
+      },
+      "basedOn": [
+        "cr-ca-gov-becerra-1",
+        "cr-ca-gov-becerra-2"
+      ],
+      "publishedDate": "2026-12-08",
+      "lastVerified": "2026-12-08",
+      "confidence": "low",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Written by an AI model from the 2 sourced records listed under Based on and the election result; no new facts. Confidence is Medium when it rests on 3 or more records including at least one High-confidence record, otherwise Low. Not reviewed."
+        }
+      ]
+    },
+    {
+      "id": "pf-ned-lamont",
+      "raceId": "ct-governor-2026",
+      "candidateId": "ned-lamont",
+      "kind": "profile",
+      "labelType": "reported-fact",
+      "text": "Democratic governor of Connecticut since winning an open race in 2018 and reelected in 2022, seeking a third term in 2026. A former businessman from Greenwich, he challenged U.S. Sen. Joseph Lieberman in 2006 and lost a 2010 primary for governor.",
+      "source": {
+        "title": "CT Mirror: Connecticut General Election 2026 Voter Guide",
+        "url": "https://ctmirror.org/2026/10/19/connecticut-general-election-2026-voter-guide/"
+      },
+      "publishedDate": "2026-10-19",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "He challenged U.S. Sen. Joseph I. Lieberman over the war in Iraq in 2006, winning a Democratic primary but losing the general when Lieberman continued as an independent. Lamont lost a gubernatorial primary to Dannel P. Malloy in 2010 then won an open race in 2018 and a second term in 2022.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-ned-lamont-1",
+      "raceId": "ct-governor-2026",
+      "candidateId": "ned-lamont",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "The Connecticut AFL-CIO, the state labor federation, endorsed Lamont for a third term ahead of his August Democratic primary against state Rep. Josh Elliott.",
+      "endorser": "Connecticut AFL-CIO",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "CT Mirror: AFL-CIO endorses Lamont over Elliott in Democratic primary",
+        "url": "https://ctmirror.org/2026/06/26/afl-cio-endorses-lamont-over-elliott-in-democratic-primary/"
+      },
+      "publishedDate": "2026-06-26",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "Connecticut’s AFL-CIO voted behind closed doors to endorse Gov. Ned Lamont for reelection to a third term Friday, a day after interviewing the governor and Josh Elliott, his challenger for the Democratic nomination.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-ned-lamont-2",
+      "raceId": "ct-governor-2026",
+      "candidateId": "ned-lamont",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Lamont's campaign announced the endorsement of the Connecticut Association of Realtors, the state's largest professional trade organization.",
+      "endorser": "Connecticut Association of Realtors",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "CT Mirror: Housing, CSCU auditing, school technology: CT politics news",
+        "url": "https://ctmirror.org/2026/08/21/ct-politics-housing-cscu-auditing-school-technology/"
+      },
+      "publishedDate": "2026-08-21",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "Gov. Ned Lamont on Wednesday announced that his campaign had received the endorsement of the Connecticut Association of Realtors, the state’s largest professional trade organization.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-ned-lamont-3",
+      "raceId": "ct-governor-2026",
+      "candidateId": "ned-lamont",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Lamont was cross-endorsed by the Working Families Party and appeared on its ballot line as well as the Democratic line.",
+      "endorser": "Connecticut Working Families Party",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "CT Mirror: Connecticut General Election 2026 Voter Guide",
+        "url": "https://ctmirror.org/2026/10/19/connecticut-general-election-2026-voter-guide/"
+      },
+      "publishedDate": "2026-10-19",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "Both appear on two ballot lines, with Lamont cross-endorsed by the Working Families Party and Fazio by the Independent Party.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "pj-ned-lamont",
+      "raceId": "ct-governor-2026",
+      "candidateId": "ned-lamont",
+      "kind": "projection",
+      "labelType": "projection",
+      "text": "In a third term, Lamont's record points to carrying out SB 5, the broad AI law signed in May 2026 (after earlier saying AI rules belonged with Congress), and to keeping out massive data centers unless they bring their own power.",
+      "source": {
+        "title": null,
+        "url": null
+      },
+      "basedOn": [
+        "cr-ct-gov-lamont-1",
+        "cr-ct-gov-lamont-2",
+        "cr-ct-gov-lamont-3",
+        "cr-ct-gov-lamont-4",
+        "cr-ct-gov-lamont-5"
+      ],
+      "publishedDate": "2026-12-08",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Written by an AI model from the 5 sourced records listed under Based on and the election result; no new facts. Confidence is Medium when it rests on 3 or more records including at least one High-confidence record, otherwise Low. Not reviewed."
+        }
+      ]
+    },
+    {
+      "id": "pf-ryan-fazio",
+      "raceId": "ct-governor-2026",
+      "candidateId": "ryan-fazio",
+      "kind": "profile",
+      "labelType": "reported-fact",
+      "text": "Republican state senator from Greenwich, representing Connecticut's 36th Senate District since winning a 2021 special election, reelected in 2022 and 2024. He was the ranking Republican on the legislature's Finance, Revenue and Bonding Committee and its Energy and Technology Committee.",
+      "source": {
+        "title": "CT Mirror: Connecticut General Election 2026 Voter Guide",
+        "url": "https://ctmirror.org/2026/10/19/connecticut-general-election-2026-voter-guide/"
+      },
+      "publishedDate": "2026-10-19",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "Fazio was elected in a special election to the 36th Senate District of Greenwich, New Canaan and Stamford in 2021, getting national notice as the first Republican to flip a Democratic seat after Joe Biden won the White House. Fazio was reelected in 2022 and 2024",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-ryan-fazio-1",
+      "raceId": "ct-governor-2026",
+      "candidateId": "ryan-fazio",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Delegates at the Republican state convention endorsed Fazio for governor with 92% of the vote over Betsy McCaughey, who fell short of the share needed for a primary.",
+      "endorser": "Connecticut Republican state convention",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "CT Mirror: Ryan Fazio wins the CT GOP nomination for governor",
+        "url": "https://ctmirror.org/2026/05/16/ryan-fazio-wins-the-ct-gop-nomination-for-governor/"
+      },
+      "publishedDate": "2026-05-16",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "Delegates at the Republican state convention at Mohegan Sun voted overwhelmingly for Fazio in what became a one-on-one contest with Betsy McCaughey, a conservative Newsmax cable host and former New York lieutenant governor making her electoral debut in Connecticut at age 77.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-ryan-fazio-2",
+      "raceId": "ct-governor-2026",
+      "candidateId": "ryan-fazio",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Hands Off Our Schools, an independent expenditure group, spent $164,000 on digital ads promoting Fazio in the final days of the campaign.",
+      "endorser": "Hands Off Our Schools",
+      "relation": "spent-for",
+      "aiRelated": false,
+      "source": {
+        "title": "CT Mirror: With time short, a modest 'Super PAC' speaks up for Ryan Fazio",
+        "url": "https://ctmirror.org/2026/10/22/with-time-short-a-modest-super-pac-speaks-up-for-ryan-fazio/"
+      },
+      "publishedDate": "2026-10-22",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "Hands Off Our Schools, an independent expenditure group backing Republican Ryan Fazio for governor, is winding down with a $164,000 expenditure to produce and place digital ads promoting Fazio in the campaign’s final days.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-ryan-fazio-3",
+      "raceId": "ct-governor-2026",
+      "candidateId": "ryan-fazio",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Fazio was cross-endorsed by the Independent Party and appeared on its ballot line as well as the Republican line.",
+      "endorser": "Connecticut Independent Party",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "CT Mirror: Connecticut General Election 2026 Voter Guide",
+        "url": "https://ctmirror.org/2026/10/19/connecticut-general-election-2026-voter-guide/"
+      },
+      "publishedDate": "2026-10-19",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "Both appear on two ballot lines, with Lamont cross-endorsed by the Working Families Party and Fazio by the Independent Party.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "pj-ryan-fazio",
+      "raceId": "ct-governor-2026",
+      "candidateId": "ryan-fazio",
+      "kind": "projection",
+      "labelType": "projection",
+      "text": "Fazio lost on Nov. 3, 2026, so this is a what-if. A Fazio administration pointed to leaving AI rules to the federal government, as in the vote against SB 5, and to ending tax breaks for large data centers and making them supply their own power.",
+      "source": {
+        "title": null,
+        "url": null
+      },
+      "basedOn": [
+        "cr-ct-gov-fazio-1",
+        "cr-ct-gov-fazio-2"
+      ],
+      "publishedDate": "2026-12-08",
+      "lastVerified": "2026-12-08",
+      "confidence": "low",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Written by an AI model from the 2 sourced records listed under Based on and the election result; no new facts. Confidence is Medium when it rests on 3 or more records including at least one High-confidence record, otherwise Low. Not reviewed."
+        }
+      ]
+    },
+    {
+      "id": "pf-jim-himes",
+      "raceId": "ct-house-04-2026",
+      "candidateId": "jim-himes",
+      "kind": "profile",
+      "labelType": "reported-fact",
+      "text": "Democratic U.S. representative for Connecticut's 4th District since unseating Republican Chris Shays in 2008. He is the ranking Democrat on the House Permanent Select Committee on Intelligence and also sits on the House Financial Services Committee.",
+      "source": {
+        "title": "CT Mirror: Connecticut General Election 2026 Voter Guide",
+        "url": "https://ctmirror.org/2026/10/19/connecticut-general-election-2026-voter-guide/"
+      },
+      "publishedDate": "2026-10-19",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "Democrat Jim Himes unseated Republican Chris Shays in 2008, ending the GOP’s 40-year-old hold on the seat and leaving Connecticut without a Republican in Congress. Himes is the ranking Democrat on the House Permanent Select Committee on Intelligence and on the House Financial Services Committee.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-jim-himes-1",
+      "raceId": "ct-house-04-2026",
+      "candidateId": "jim-himes",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Delegates at the 4th District Democratic convention in Norwalk renominated Himes with 98.3% of the vote over challenger Joseph Perez-Caputo.",
+      "endorser": "4th District Democratic convention",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "CT Mirror: Luke Bronin beats John Larson in convention upset, faces primary",
+        "url": "https://ctmirror.org/2026/05/11/luke-bronin-beats-john-larson-in-convention-upset-faces-primary/"
+      },
+      "publishedDate": "2026-05-11",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "The ninth-term congressman won overwhelming support from the local delegates at the Norwalk convention in the 4th District, with 98.3%, compared to Perez-Caputo’s 1.7%.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "pj-jim-himes",
+      "raceId": "ct-house-04-2026",
+      "candidateId": "jim-himes",
+      "kind": "projection",
+      "labelType": "projection",
+      "text": "In the new term, Himes's record points to pressing for tighter limits on AI chip exports to China, including questions to the Commerce Department about Nvidia chips reaching China. If Himes chairs the House Intelligence Committee, as expected, that focus would have a larger platform.",
+      "source": {
+        "title": null,
+        "url": null
+      },
+      "basedOn": [
+        "cr-ct-house04-himes-1",
+        "cr-ct-house04-himes-2",
+        "cr-ct-house04-himes-3"
+      ],
+      "publishedDate": "2026-12-08",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Written by an AI model from the 3 sourced records listed under Based on and the election result; no new facts. Confidence is Medium when it rests on 3 or more records including at least one High-confidence record, otherwise Low. Not reviewed."
+        }
+      ]
+    },
+    {
+      "id": "pf-michael-goldstein",
+      "raceId": "ct-house-04-2026",
+      "candidateId": "michael-goldstein",
+      "kind": "profile",
+      "labelType": "reported-fact",
+      "text": "Greenwich physician and attorney making his third run for Connecticut's 4th District seat; he lost the 2022 Republican primary and was the 2024 Republican nominee, losing to Himes.",
+      "source": {
+        "title": "CT Mirror: Himes, Goldstein face off in rematch in CT's 4th District",
+        "url": "https://ctmirror.org/2026/10/27/jim-himes-michael-goldstein-rematch-in-ct-4th-district/"
+      },
+      "publishedDate": "2026-10-27",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "It’s the third time that Goldstein, a doctor and attorney, has run for the seat. He lost the Republican primary in 2022 but became the nominee in 2024, eventually losing to Himes.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-michael-goldstein-1",
+      "raceId": "ct-house-04-2026",
+      "candidateId": "michael-goldstein",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Goldstein won the Republican convention endorsement for the 4th District on a roll-call vote; Dan Miressi qualified for a primary.",
+      "endorser": "4th District Republican convention",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "CT Mirror: CT GOP opens convention, nominating down-ballot candidates",
+        "url": "https://ctmirror.org/2026/05/15/ct-gop-opens-convention-fazio-mccaughey/"
+      },
+      "publishedDate": "2026-05-15",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "In the 4th District, Dr. Michael T. Goldstein of Greenwich won the endorsement, but Dan Miressi of Wilton qualified for a primary.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "pj-michael-goldstein",
+      "raceId": "ct-house-04-2026",
+      "candidateId": "michael-goldstein",
+      "kind": "projection",
+      "labelType": "projection",
+      "text": "Goldstein lost on Nov. 3, 2026, so this is a what-if. The thin record pointed to attention to data centers' strain on the power grid and to more trade schools for jobs that AI cannot easily replace.",
+      "source": {
+        "title": null,
+        "url": null
+      },
+      "basedOn": [
+        "cr-ct-house04-goldstein-1",
+        "cr-ct-house04-goldstein-2"
+      ],
+      "publishedDate": "2026-12-08",
+      "lastVerified": "2026-12-08",
+      "confidence": "low",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Written by an AI model from the 2 sourced records listed under Based on and the election result; no new facts. Confidence is Medium when it rests on 3 or more records including at least one High-confidence record, otherwise Low. Not reviewed."
+        }
+      ]
+    },
+    {
+      "id": "pf-byron-donalds",
+      "raceId": "fl-governor-2026",
+      "candidateId": "byron-donalds",
+      "kind": "profile",
+      "labelType": "reported-fact",
+      "text": "Republican U.S. representative from Florida in his third term and a former Florida state lawmaker.",
+      "source": {
+        "title": "Fox News: Trump's handpicked DeSantis successor wins crowded GOP primary for Florida governor",
+        "url": "https://www.foxnews.com/politics/trumps-handpicked-desantis-successor-wins-crowded-gop-primary-florida-governor"
+      },
+      "publishedDate": "2026-08-18",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "Rep. Byron Donalds, R-Fla., a third-term congressman and former Florida state lawmaker",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-byron-donalds-1",
+      "raceId": "fl-governor-2026",
+      "candidateId": "byron-donalds",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Wikipedia lists the super PAC Leading the Future among organizations endorsing Donalds in the Republican primary, citing a Feb. 12, 2026 report headlined \"AI Titans Back Byron Donalds: Super PAC Pledges $5M for Florida Governor Race.\"",
+      "endorser": "Leading the Future",
+      "relation": "endorsed",
+      "aiRelated": true,
+      "source": {
+        "title": "Wikipedia: 2026 Florida gubernatorial election (Republican primary endorsements, Organizations)",
+        "url": "https://en.wikipedia.org/wiki/2026_Florida_gubernatorial_election"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-08",
+      "confidence": "low",
+      "evidenceQuote": "AI Titans Back Byron Donalds: Super PAC Pledges $5M for Florida Governor Race",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-byron-donalds-2",
+      "raceId": "fl-governor-2026",
+      "candidateId": "byron-donalds",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "President Trump endorsed Donalds for Florida governor in a Truth Social post.",
+      "endorser": "Donald Trump",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "News4JAX: 'TOTAL WINNER': Trump encourages Florida lawmaker Byron Donalds to run for governor in 2026",
+        "url": "https://www.news4jax.com/news/local/2025/02/21/total-winner-trump-encourages-florida-lawmaker-byron-donalds-to-run-for-governor-in-2026/"
+      },
+      "publishedDate": "2025-02-21",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "President Donald Trump has made his preference clear for Florida’s next governor by endorsing",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-byron-donalds-3",
+      "raceId": "fl-governor-2026",
+      "candidateId": "byron-donalds",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "House Speaker Mike Johnson endorsed Donalds for Florida governor.",
+      "endorser": "Mike Johnson",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "Fox News: House speaker backs Byron Donalds for Florida governor",
+        "url": "https://www.foxnews.com/politics/top-house-republican-backs-byron-donalds-florida-governor"
+      },
+      "publishedDate": "2025-04-03",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "House Speaker Mike Johnson, R-La., is backing Rep. Byron Donalds, R-Fla., for Florida governor.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "pj-byron-donalds",
+      "raceId": "fl-governor-2026",
+      "candidateId": "byron-donalds",
+      "kind": "projection",
+      "labelType": "projection",
+      "text": "Taking office Jan. 5, 2027, Donalds's record points to Florida writing its own AI protections for children (an AI bill of rights like DeSantis's) and to requiring data centers to supply their own power and water, with local say over siting but no statewide moratorium. Signals on federal preemption are mixed: one statement puts parents and Florida in charge, while an outlet reported support for federal rules.",
+      "source": {
+        "title": null,
+        "url": null
+      },
+      "basedOn": [
+        "cr-fl-gov-donalds-1",
+        "cr-fl-gov-donalds-2",
+        "cr-fl-gov-donalds-3",
+        "cr-fl-gov-donalds-4",
+        "cr-fl-gov-donalds-5"
+      ],
+      "publishedDate": "2026-12-08",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Written by an AI model from the 5 sourced records listed under Based on and the election result; no new facts. Confidence is Medium when it rests on 3 or more records including at least one High-confidence record, otherwise Low. Not reviewed."
+        }
+      ]
+    },
+    {
+      "id": "pf-david-jolly",
+      "raceId": "fl-governor-2026",
+      "candidateId": "david-jolly",
+      "kind": "profile",
+      "labelType": "reported-fact",
+      "text": "Former Republican U.S. representative for Florida's 13th Congressional District (2014–2017) who later registered with no party and then became a Democrat.",
+      "source": {
+        "title": "Fox News: David Jolly wins Florida Democratic primary, sets up governor race",
+        "url": "https://www.foxnews.com/politics/never-trump-republican-top-dem-choice-crucial-florida-primary"
+      },
+      "publishedDate": "2026-08-18",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "previously served as the representative for Florida's 13th Congressional District from 2014-2017",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-david-jolly-1",
+      "raceId": "fl-governor-2026",
+      "candidateId": "david-jolly",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Former President Barack Obama backed Jolly in the governor's race.",
+      "endorser": "Barack Obama",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "Fox News live blog: 2026 Midterms: Trump attacks El-Sayed, DOJ defends Alaska lawsuit (Oct. 26 item on David Jolly)",
+        "url": "https://www.foxnews.com/live-news/midterm-elections-2026-trump-el-sayed-california-alaska-october-26"
+      },
+      "publishedDate": "2026-10-26",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "Former President Barack Obama is backing Jolly in the race.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-david-jolly-2",
+      "raceId": "fl-governor-2026",
+      "candidateId": "david-jolly",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Former President Bill Clinton scheduled his first public campaign appearance of the 2026 cycle for Jolly, at an Oct. 20 event in Hollywood, Florida.",
+      "endorser": "Bill Clinton",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "Fox News: Bill Clinton to campaign for David Jolly in Florida governor race",
+        "url": "https://www.foxnews.com/politics/bill-hillary-clinton-make-eleventh-hour-midterm-moves-partys-old-guard-faces-new-reality"
+      },
+      "publishedDate": "2026-10-15",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "Clinton's Oct. 20 appearance will take place at an interfaith event in Hollywood, Florida, alongside Jolly",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-david-jolly-3",
+      "raceId": "fl-governor-2026",
+      "candidateId": "david-jolly",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "The Florida AFL-CIO, the state's labor federation, is listed among unions endorsing Jolly.",
+      "endorser": "Florida AFL-CIO",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "Wikipedia: 2026 Florida gubernatorial election (Democratic endorsements, Labor unions)",
+        "url": "https://en.wikipedia.org/wiki/2026_Florida_gubernatorial_election"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-08",
+      "confidence": "low",
+      "evidenceQuote": "Florida AFL-CIO",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "pj-david-jolly",
+      "raceId": "fl-governor-2026",
+      "candidateId": "david-jolly",
+      "kind": "projection",
+      "labelType": "projection",
+      "text": "Jolly lost on Nov. 3, 2026, so this is a what-if. A Jolly administration pointed to a one-year pause on data center construction, with a full ban kept on the table, and to slowing AI in schools until children are safe, without AI replacing teachers.",
+      "source": {
+        "title": null,
+        "url": null
+      },
+      "basedOn": [
+        "cr-fl-gov-jolly-1",
+        "cr-fl-gov-jolly-2",
+        "cr-fl-gov-jolly-3",
+        "cr-fl-gov-jolly-4"
+      ],
+      "publishedDate": "2026-12-08",
+      "lastVerified": "2026-12-08",
+      "confidence": "low",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Written by an AI model from the 4 sourced records listed under Based on and the election result; no new facts. Confidence is Medium when it rests on 3 or more records including at least one High-confidence record, otherwise Low. Not reviewed."
+        }
+      ]
+    },
+    {
+      "id": "pf-angie-nixon",
+      "raceId": "fl-senate-2026",
+      "candidateId": "angie-nixon",
+      "kind": "profile",
+      "labelType": "reported-fact",
+      "text": "Democratic Florida state representative from Jacksonville, serving House District 13 since 2020; a community organizer who also runs a bookstore and community hub in Northwest Jacksonville.",
+      "source": {
+        "title": "News4JAX: State Rep. Angie Nixon announces candidacy for US Senate in Florida's special mid-term election for Rubio's old seat",
+        "url": "https://www.news4jax.com/news/politics/2026/01/22/state-representative-angie-nixon-announces-candidacy-for-us-senate/"
+      },
+      "publishedDate": "2026-01-22",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "Nixon, who has served District 13 since 2020, had announced in October that she would not be running for re-election.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-angie-nixon-1",
+      "raceId": "fl-senate-2026",
+      "candidateId": "angie-nixon",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Former President Barack Obama backed Nixon in a campaign video, praising her work on a $15 minimum wage.",
+      "endorser": "Barack Obama",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "Fox News: Obama cozies up to Dem Party's socialist wing as former president makes surprising midterm moves",
+        "url": "https://www.foxnews.com/politics/obama-cozies-dem-partys-socialist-wing-former-president-makes-surprising-midterm-moves"
+      },
+      "publishedDate": "2026-10-27",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "lending his support to Florida Senate nominee Angie Nixon in a campaign video",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-angie-nixon-2",
+      "raceId": "fl-senate-2026",
+      "candidateId": "angie-nixon",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Rep. Alexandria Ocasio-Cortez endorsed Nixon after she won the Democratic nomination.",
+      "endorser": "Alexandria Ocasio-Cortez",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "Fox News: Alexandria Ocasio-Cortez endorses Florida state Rep Angie Nixon for US Senate",
+        "url": "https://www.foxnews.com/politics/aoc-angie-nixon-florida-senate"
+      },
+      "publishedDate": "2026-09-03",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "has endorsed Florida Democratic U.S. Senate nominee Angie Nixon ahead of her November matchup",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-angie-nixon-3",
+      "raceId": "fl-senate-2026",
+      "candidateId": "angie-nixon",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Alex Vindman, whom Nixon defeated in the Democratic primary, congratulated her and said he would support her in the general election.",
+      "endorser": "Alex Vindman",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "News4JAX (AP): Angie Nixon wins Florida Democratic Senate nomination, setting up November race against Ashley Moody",
+        "url": "https://www.news4jax.com/news/local/2026/08/19/angie-nixon-wins-florida-democratic-senate-nomination-setting-up-november-race-against-ashley-moody/"
+      },
+      "publishedDate": "2026-08-19",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "In a statement released Tuesday night, Vindman congratulated Nixon and said he would support her in the general election.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "pj-angie-nixon",
+      "raceId": "fl-senate-2026",
+      "candidateId": "angie-nixon",
+      "kind": "projection",
+      "labelType": "projection",
+      "text": "Nixon lost on Nov. 3, 2026, so this is a what-if. A Nixon term pointed to a moratorium on new data centers until safeguards exist and to tougher AI guardrails on privacy and jobs.",
+      "source": {
+        "title": null,
+        "url": null
+      },
+      "basedOn": [
+        "cr-fl-sen-nixon-1",
+        "cr-fl-sen-nixon-2"
+      ],
+      "publishedDate": "2026-12-08",
+      "lastVerified": "2026-12-08",
+      "confidence": "low",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Written by an AI model from the 2 sourced records listed under Based on and the election result; no new facts. Confidence is Medium when it rests on 3 or more records including at least one High-confidence record, otherwise Low. Not reviewed."
+        }
+      ]
+    },
+    {
+      "id": "pf-ashley-moody",
+      "raceId": "fl-senate-2026",
+      "candidateId": "ashley-moody",
+      "kind": "profile",
+      "labelType": "reported-fact",
+      "text": "Republican U.S. senator from Florida since January 2025, appointed by Gov. Ron DeSantis to the seat vacated by Marco Rubio; Florida attorney general from 2019 to 2025, and earlier an assistant U.S. attorney and a circuit court judge.",
+      "source": {
+        "title": "Fox News: Who is Ashley Moody? Meet the Senate's newest member from Florida",
+        "url": "https://www.foxnews.com/politics/who-ashley-moody-senates-newest-member-from-florida"
+      },
+      "publishedDate": "2025-01-16",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "Moody has served as the state’s top prosecutor since 2019",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-ashley-moody-1",
+      "raceId": "fl-senate-2026",
+      "candidateId": "ashley-moody",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "President Trump endorsed Moody for election in a Truth Social post, giving her his 'Complete and Total Endorsement.'",
+      "endorser": "Donald Trump",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "Fox News: DeSantis-appointed Ashley Moody scores Trump endorsement",
+        "url": "https://www.foxnews.com/politics/desantis-appointed-us-senator-scores-major-endorsement-ahead-2026-special-election-tremendous-job"
+      },
+      "publishedDate": "2025-07-25",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "President Donald Trump endorsed U.S. Sen. Ashley Moody for election.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-ashley-moody-2",
+      "raceId": "fl-senate-2026",
+      "candidateId": "ashley-moody",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Teamsters General President Sean O'Brien endorsed Moody over Democrat Angie Nixon shortly before the election.",
+      "endorser": "Sean O'Brien",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "Fox News: Teamsters president endorses Ashley Moody over Democrat Angie Nixon",
+        "url": "https://www.foxnews.com/politics/union-boss-stuns-major-republican-endorsement-election-nears"
+      },
+      "publishedDate": "2026-11-02",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "Just voted in the State of Florida for the first time, and very proud to have cast a ballot for Sen. Ashley Moody",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "pj-ashley-moody",
+      "raceId": "fl-senate-2026",
+      "candidateId": "ashley-moody",
+      "kind": "projection",
+      "labelType": "projection",
+      "text": "Elected to finish the term that runs to January 2029, Moody's record points to keeping room for state AI laws, as in the July 2025 vote against a 10-year ban on them, to federal action on AI-made child abuse images, and to shielding consumers from data center costs, with local say over siting.",
+      "source": {
+        "title": null,
+        "url": null
+      },
+      "basedOn": [
+        "cr-fl-sen-moody-1",
+        "cr-fl-sen-moody-2",
+        "cr-fl-sen-moody-3"
+      ],
+      "publishedDate": "2026-12-08",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Written by an AI model from the 3 sourced records listed under Based on and the election result; no new facts. Confidence is Medium when it rests on 3 or more records including at least one High-confidence record, otherwise Low. Not reviewed."
+        }
+      ]
+    },
+    {
+      "id": "pf-ashley-hinson",
+      "raceId": "ia-senate-2026",
+      "candidateId": "ashley-hinson",
+      "kind": "profile",
+      "labelType": "reported-fact",
+      "text": "Republican U.S. representative for Iowa's 2nd congressional district (northeast Iowa, including Cedar Rapids) since 2021; previously an Iowa state legislator and a broadcast journalist.",
+      "source": {
+        "title": "Fox News: Dem Senate hopeful ripped as 'absentee legislator' after missing nearly 60% of votes",
+        "url": "https://www.foxnews.com/politics/dem-senate-hopeful-ripped-absentee-legislator-after-missing-nearly-60-votes"
+      },
+      "publishedDate": "2026-07-21",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "Hinson is endorsed by Trump and has represented a northeastern Iowa seat that includes Cedar Rapids since 2021. Before serving in Congress, she served in the state legislature and was a broadcast journalist.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-ashley-hinson-1",
+      "raceId": "ia-senate-2026",
+      "candidateId": "ashley-hinson",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Alliance for a Better Future, a conservative pro-AI group, put millions into ads backing Hinson, Susan Collins and Roger Marshall, praising their support for AI safeguards and American innovation.",
+      "endorser": "Alliance for a Better Future",
+      "relation": "spent-for",
+      "aiRelated": true,
+      "source": {
+        "title": "Fox News: Pro-AI group props up GOP, targets Bernie Sanders with new ad campaign",
+        "url": "https://www.foxnews.com/politics/seven-figure-blitz-gop-embraces-push-compete-china-booming-new-tech-space"
+      },
+      "publishedDate": "2026-09-15",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "The conservative Alliance for a Better Future (ABF) is pouring millions into backing the campaigns of Sen. Susan Collins, R-Maine, Sen. Roger Marshall, R-Kan., and Rep. Ashley Hinson, R-Iowa, according to new ads shared exclusively with Fox News Digital ahead of their release.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-ashley-hinson-2",
+      "raceId": "ia-senate-2026",
+      "candidateId": "ashley-hinson",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Trump endorsed Hinson days after she launched her campaign to succeed retiring Sen. Joni Ernst.",
+      "endorser": "Donald Trump (president)",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "Fox News: Trump endorses Ashley Hinson for Iowa Senate seat as Joni Ernst retires",
+        "url": "https://www.foxnews.com/politics/trump-endorses-hinson-2026-race-keep-key-senate-seat-red"
+      },
+      "publishedDate": "2025-09-05",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "President Donald Trump on Friday endorsed Republican Rep. Ashley Hinson as she runs to succeed retiring GOP Sen. Joni Ernst in Iowa.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-ashley-hinson-3",
+      "raceId": "ia-senate-2026",
+      "candidateId": "ashley-hinson",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Thune and the NRSC endorsed Hinson before Trump did.",
+      "endorser": "John Thune (Senate majority leader) and the National Republican Senatorial Committee",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "Fox News: Trump endorses Ashley Hinson for Iowa Senate seat as Joni Ernst retires",
+        "url": "https://www.foxnews.com/politics/trump-endorses-hinson-2026-race-keep-key-senate-seat-red"
+      },
+      "publishedDate": "2025-09-05",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "Trump's support followed earlier endorsements from Senate Majority Leader Sen. John Thune and the National Republican Senatorial Committee (NRSC), which is the Senate GOP's campaign arm.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "pj-ashley-hinson",
+      "raceId": "ia-senate-2026",
+      "candidateId": "ashley-hinson",
+      "kind": "projection",
+      "labelType": "projection",
+      "text": "Hinson lost on Nov. 3, 2026, so this is a what-if. The record pointed to a Senate focus on keeping advanced chips away from China and protecting the U.S. lead in AI, and to backing the Ratepayer Protection Act on data centers' power costs, as in the September 2026 House vote.",
+      "source": {
+        "title": null,
+        "url": null
+      },
+      "basedOn": [
+        "cr-ia-sen-hinson-1",
+        "cr-ia-sen-hinson-2"
+      ],
+      "publishedDate": "2026-12-08",
+      "lastVerified": "2026-12-08",
+      "confidence": "low",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Written by an AI model from the 2 sourced records listed under Based on and the election result; no new facts. Confidence is Medium when it rests on 3 or more records including at least one High-confidence record, otherwise Low. Not reviewed."
+        }
+      ]
+    },
+    {
+      "id": "pf-josh-turek",
+      "raceId": "ia-senate-2026",
+      "candidateId": "josh-turek",
+      "kind": "profile",
+      "labelType": "reported-fact",
+      "text": "Democratic member of the Iowa House of Representatives from the 20th district since 2023; a former wheelchair basketball player and two-time Paralympic gold medalist.",
+      "source": {
+        "title": "Wikipedia: Josh Turek",
+        "url": "https://en.wikipedia.org/wiki/Josh_Turek"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-08",
+      "confidence": "low",
+      "evidenceQuote": "He has served since 2023 as a member of the Iowa House of Representatives from the 20th district.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-josh-turek-1",
+      "raceId": "ia-senate-2026",
+      "candidateId": "josh-turek",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Obama endorsed Turek in a video showing the two of them playing a game of horse on a basketball court.",
+      "endorser": "Barack Obama (former president)",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "Fox News: Obama endorses Democratic Iowa state rep running for US Senate against Trump-backed House Republican",
+        "url": "https://www.foxnews.com/politics/obama-endorses-democratic-iowa-state-rep-running-us-senate-against-trump-backed-house-republican"
+      },
+      "publishedDate": "2026-07-30",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "Former President Barack Obama has endorsed Democratic Iowa state Rep. Josh Turek for U.S. Senate.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-josh-turek-2",
+      "raceId": "ia-senate-2026",
+      "candidateId": "josh-turek",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Schumer and DSCC chair Gillibrand, who had tacitly supported Turek in the primary, praised him in a joint statement after he won the nomination.",
+      "endorser": "Chuck Schumer (Senate Democratic leader) and Kirsten Gillibrand (DSCC chair)",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "Fox News: Iowa Senate race set as Josh Turek, Ashley Hinson win party primaries",
+        "url": "https://www.foxnews.com/politics/democrats-turn-paralympian-bid-flip-key-gop-held-senate-seat-"
+      },
+      "publishedDate": "2026-06-02",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "\"Josh Turek is a two-time Paralympic gold medalist who has represented his country on the world stage and has built a reputation in the legislature for working across the aisle to get things done for Iowans,\" Schumer and Gillibrand said in a statement.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-josh-turek-3",
+      "raceId": "ia-senate-2026",
+      "candidateId": "josh-turek",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "VoteVets, an establishment-aligned outside group, spent heavily on Turek's behalf.",
+      "endorser": "VoteVets",
+      "relation": "spent-for",
+      "aiRelated": false,
+      "source": {
+        "title": "Fox News: Iowa Senate race set as Josh Turek, Ashley Hinson win party primaries",
+        "url": "https://www.foxnews.com/politics/democrats-turn-paralympian-bid-flip-key-gop-held-senate-seat-"
+      },
+      "publishedDate": "2026-06-02",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "And VoteVets, an establishment-aligned outside group, has spent big bucks on behalf of Turek.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "pj-josh-turek",
+      "raceId": "ia-senate-2026",
+      "candidateId": "josh-turek",
+      "kind": "projection",
+      "labelType": "projection",
+      "text": "In the Senate, Turek's record, which comes only from Wikipedia's summary, points to regulating data centers, ending tax incentives for them and shielding home electricity rates, with wariness of AI's concentration in a few corporations. The record is silent on federal preemption, chip sales and AI safety rules.",
+      "source": {
+        "title": null,
+        "url": null
+      },
+      "basedOn": [
+        "cr-ia-sen-turek-1"
+      ],
+      "publishedDate": "2026-12-08",
+      "lastVerified": "2026-12-08",
+      "confidence": "low",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Written by an AI model from the 1 sourced record listed under Based on and the election result; no new facts. Confidence is Medium when it rests on 3 or more records including at least one High-confidence record, otherwise Low. Not reviewed."
+        }
+      ]
+    },
+    {
+      "id": "pf-adam-hamilton",
+      "raceId": "ks-senate-2026",
+      "candidateId": "adam-hamilton",
+      "kind": "profile",
+      "labelType": "reported-fact",
+      "text": "Democrat and founding senior pastor of the United Methodist Church of the Resurrection in Leawood, Kansas, started in 1990 and now the largest United Methodist congregation in the United States.",
+      "source": {
+        "title": "Wikipedia: Adam Hamilton",
+        "url": "https://en.wikipedia.org/wiki/Adam_Hamilton"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-08",
+      "confidence": "low",
+      "evidenceQuote": "A member of the Democratic Party, he is senior pastor of the United Methodist Church of the Resurrection, the largest United Methodist congregation in the United States, based in the Greater Kansas City area.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-adam-hamilton-1",
+      "raceId": "ks-senate-2026",
+      "candidateId": "adam-hamilton",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Senate Majority PAC, a super PAC closely aligned with Chuck Schumer, supplied a sizable share of the tens of millions of dollars spent in Kansas to support Hamilton.",
+      "endorser": "Senate Majority PAC",
+      "relation": "spent-for",
+      "aiRelated": false,
+      "source": {
+        "title": "Fox News: Adam Hamilton faces scrutiny over Schumer PAC money in Kansas race",
+        "url": "https://www.foxnews.com/politics/dem-senate-hopeful-rejects-schumer-benefits-from-millions-spending-his-allies"
+      },
+      "publishedDate": "2026-10-26",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "Tens of millions are flowing into Kansas to boost Hamilton, with a sizable chunk coming from Senate Majority PAC, a super PAC closely aligned with Senate Minority Leader Chuck Schumer",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-adam-hamilton-2",
+      "raceId": "ks-senate-2026",
+      "candidateId": "adam-hamilton",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Wikipedia lists Kansas Gov. Laura Kelly among Hamilton's post-primary endorsements.",
+      "endorser": "Laura Kelly (governor of Kansas)",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "Wikipedia: 2026 United States Senate election in Kansas",
+        "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Kansas"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-08",
+      "confidence": "low",
+      "evidenceQuote": "Laura Kelly, governor of Kansas (2019–present)",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-adam-hamilton-3",
+      "raceId": "ks-senate-2026",
+      "candidateId": "adam-hamilton",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Wikipedia lists the Kansas AFL-CIO among the labor unions endorsing Hamilton after the primary.",
+      "endorser": "Kansas AFL-CIO",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "Wikipedia: 2026 United States Senate election in Kansas",
+        "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Kansas"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-08",
+      "confidence": "low",
+      "evidenceQuote": "Kansas AFL-CIO",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "pj-adam-hamilton",
+      "raceId": "ks-senate-2026",
+      "candidateId": "adam-hamilton",
+      "kind": "projection",
+      "labelType": "projection",
+      "text": "In the Senate, Hamilton's record points to pressing for federal AI oversight modeled on the Nuclear Regulatory Commission, though without specific rules yet, and to letting local communities decide on data centers while requiring them to pay for their own power and spare water. The record is silent on federal preemption and chip sales.",
+      "source": {
+        "title": null,
+        "url": null
+      },
+      "basedOn": [
+        "cr-ks-sen-hamilton-1",
+        "cr-ks-sen-hamilton-2",
+        "cr-ks-sen-hamilton-3"
+      ],
+      "publishedDate": "2026-12-08",
+      "lastVerified": "2026-12-08",
+      "confidence": "low",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Written by an AI model from the 3 sourced records listed under Based on and the election result; no new facts. Confidence is Medium when it rests on 3 or more records including at least one High-confidence record, otherwise Low. Not reviewed."
+        }
+      ]
+    },
+    {
+      "id": "pf-roger-marshall",
+      "raceId": "ks-senate-2026",
+      "candidateId": "roger-marshall",
+      "kind": "profile",
+      "labelType": "reported-fact",
+      "text": "Republican U.S. senator from Kansas since 2021 and a physician; U.S. representative for Kansas's 1st congressional district from 2017 to 2021.",
+      "source": {
+        "title": "Wikipedia: Roger Marshall",
+        "url": "https://en.wikipedia.org/wiki/Roger_Marshall"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-08",
+      "confidence": "low",
+      "evidenceQuote": "is an American politician and physician serving since 2021 as the junior United States senator from Kansas. A member of the Republican Party, he served as the U.S. representative for Kansas's 1st congressional district from 2017 until 2021.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-roger-marshall-1",
+      "raceId": "ks-senate-2026",
+      "candidateId": "roger-marshall",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Alliance for a Better Future, a conservative pro-AI group, put millions into ads backing Marshall, Susan Collins and Ashley Hinson, praising their support for AI safeguards and American innovation.",
+      "endorser": "Alliance for a Better Future",
+      "relation": "spent-for",
+      "aiRelated": true,
+      "source": {
+        "title": "Fox News: Pro-AI group props up GOP, targets Bernie Sanders with new ad campaign",
+        "url": "https://www.foxnews.com/politics/seven-figure-blitz-gop-embraces-push-compete-china-booming-new-tech-space"
+      },
+      "publishedDate": "2026-09-15",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "The conservative Alliance for a Better Future (ABF) is pouring millions into backing the campaigns of Sen. Susan Collins, R-Maine, Sen. Roger Marshall, R-Kan., and Rep. Ashley Hinson, R-Iowa, according to new ads shared exclusively with Fox News Digital ahead of their release.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-roger-marshall-2",
+      "raceId": "ks-senate-2026",
+      "candidateId": "roger-marshall",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Trump held a rally for Marshall at Park City, Kansas, asking voters to 'pretend' he was on the ballot.",
+      "endorser": "Donald Trump (president)",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "Fox News: Kansas Senate rivals clash over Trump, party loyalty in heated debate",
+        "url": "https://www.foxnews.com/politics/kansas-senate-rivals-distance-themselves-from-party-leaders-fiery-debate"
+      },
+      "publishedDate": "2026-10-21",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "Trump traveled to Kansas Monday to campaign for Marshall as Republicans work to defend the seat with control of the Senate at stake.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-roger-marshall-3",
+      "raceId": "ks-senate-2026",
+      "candidateId": "roger-marshall",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Teamsters president Sean O'Brien and the Topeka-based Local 696 endorsed Marshall's re-election.",
+      "endorser": "International Brotherhood of Teamsters (General President Sean O'Brien) and Teamsters Local 696",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "Fox News: Teamsters' Sean O'Brien endorses Sen Roger Marshall for Kansas Senate re-election",
+        "url": "https://www.foxnews.com/politics/teamsters-leader-turned-maga-world-darling-backs-republican-key-senate-showdown"
+      },
+      "publishedDate": "2026-09-03",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "Teamsters General President Sean O’Brien is backing Sen. Roger Marshall, R-Kan., in his bid for re-election as Republicans look to solidify their grip in the upper chamber and push back against the headwinds that browbeat the party in power during a midterm election cycle.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "pj-roger-marshall",
+      "raceId": "ks-senate-2026",
+      "candidateId": "roger-marshall",
+      "kind": "projection",
+      "labelType": "projection",
+      "text": "Marshall lost on Nov. 3, 2026, so this is a what-if. A second Marshall term pointed to more of the same: a \"light touch\" on AI focused on national security, transparency, children and privacy; the Ratepayer Protection Act; county-level data center moratoriums and no tax incentives for data centers; work on data about AI's effect on jobs; and a repeat of the July 2025 vote against a federal moratorium on state AI laws.",
+      "source": {
+        "title": null,
+        "url": null
+      },
+      "basedOn": [
+        "cr-ks-sen-marshall-1",
+        "cr-ks-sen-marshall-2",
+        "cr-ks-sen-marshall-3",
+        "cr-ks-sen-marshall-4",
+        "cr-ks-sen-marshall-5",
+        "cr-ks-sen-marshall-6",
+        "cr-ks-sen-marshall-7"
+      ],
+      "publishedDate": "2026-12-08",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Written by an AI model from the 7 sourced records listed under Based on and the election result; no new facts. Confidence is Medium when it rests on 3 or more records including at least one High-confidence record, otherwise Low. Not reviewed."
+        }
+      ]
+    },
+    {
+      "id": "pf-susan-collins",
+      "raceId": "me-senate-2026",
+      "candidateId": "susan-collins",
+      "kind": "profile",
+      "labelType": "reported-fact",
+      "text": "Long-serving Republican U.S. senator from Maine, in office since 1997.",
+      "source": {
+        "title": "Fox News: Former VP Kamala Harris endorses Troy Jackson in Maine US Senate race",
+        "url": "https://www.foxnews.com/politics/kamala-harris-backs-us-senate-candidate-replaced-graham-platner-know-what-like"
+      },
+      "publishedDate": "2026-07-28",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "Jackson is challenging long-serving incumbent Republican Sen. Susan Collins, who has been in office since 1997.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-susan-collins-1",
+      "raceId": "me-senate-2026",
+      "candidateId": "susan-collins",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Alliance for a Better Future, a conservative pro-AI group, put millions into ads backing Collins, Roger Marshall and Ashley Hinson, praising their support for AI safeguards and American innovation.",
+      "endorser": "Alliance for a Better Future",
+      "relation": "spent-for",
+      "aiRelated": true,
+      "source": {
+        "title": "Fox News: Pro-AI group props up GOP, targets Bernie Sanders with new ad campaign",
+        "url": "https://www.foxnews.com/politics/seven-figure-blitz-gop-embraces-push-compete-china-booming-new-tech-space"
+      },
+      "publishedDate": "2026-09-15",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "The conservative Alliance for a Better Future (ABF) is pouring millions into backing the campaigns of Sen. Susan Collins, R-Maine, Sen. Roger Marshall, R-Kan., and Rep. Ashley Hinson, R-Iowa, according to new ads shared exclusively with Fox News Digital ahead of their release.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-susan-collins-2",
+      "raceId": "me-senate-2026",
+      "candidateId": "susan-collins",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Trump said Collins had his support in the Senate race despite ideological differences.",
+      "endorser": "Donald Trump (president)",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "Fox News Video: Trump backs Collins as 'sane woman,' says Maine Dem rival is a 'fake thug'",
+        "url": "https://www.foxnews.com/video/6398083472112"
+      },
+      "publishedDate": "2026-06-10",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "President Donald Trump said Sen. Susan Collins has his support in Maine’s Senate race despite ideological differences, calling her “respected” while ripping Democratic rival Graham Platner as “a real phony.”",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-susan-collins-3",
+      "raceId": "me-senate-2026",
+      "candidateId": "susan-collins",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "The Maine chapter of the Fraternal Order of Police endorsed Collins at an event in Bangor.",
+      "endorser": "Maine Fraternal Order of Police",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "Fox News: Collins insists socialist rival won't beat her (Maine Senate race, FOP endorsement)",
+        "url": "https://www.foxnews.com/politics/collins-insists-socialist-rival-wont-beat-her-maines-money-machine-youll-lose-big-time"
+      },
+      "publishedDate": "2026-10-15",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "The senator was interviewed in Bangor after landing the endorsement of the Maine chapter of the Fraternal Order of Police.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "pj-susan-collins",
+      "raceId": "me-senate-2026",
+      "candidateId": "susan-collins",
+      "kind": "projection",
+      "labelType": "projection",
+      "text": "Collins lost on Nov. 3, 2026, so this is a what-if. A sixth Collins term pointed to more of the same: a ban on deceptive AI election ads, opposition to a federal moratorium on state AI laws, case-by-case review of data centers that protects ratepayers and water, and keeping the U.S. ahead of China on AI.",
+      "source": {
+        "title": null,
+        "url": null
+      },
+      "basedOn": [
+        "cr-me-sen-collins-1",
+        "cr-me-sen-collins-2",
+        "cr-me-sen-collins-3",
+        "cr-me-sen-collins-4",
+        "cr-me-sen-collins-5"
+      ],
+      "publishedDate": "2026-12-08",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Written by an AI model from the 5 sourced records listed under Based on and the election result; no new facts. Confidence is Medium when it rests on 3 or more records including at least one High-confidence record, otherwise Low. Not reviewed."
+        }
+      ]
+    },
+    {
+      "id": "pf-troy-jackson",
+      "raceId": "me-senate-2026",
+      "candidateId": "troy-jackson",
+      "kind": "profile",
+      "labelType": "reported-fact",
+      "text": "Democratic former President of the Maine Senate (2018-2024) who served in the Maine Senate from 2008 to 2014 and from 2016 to 2024, representing northern Aroostook County; a fifth-generation logger from Allagash who finished third in Maine's 2026 Democratic primary for governor before Democrats picked him to replace Graham Platner as their Senate nominee.",
+      "source": {
+        "title": "Wikipedia: Troy Jackson (politician)",
+        "url": "https://en.wikipedia.org/wiki/Troy_Jackson_(politician)"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-08",
+      "confidence": "low",
+      "evidenceQuote": "A member of the Democratic Party, he served in the Maine Senate from 2008 to 2014 and from 2016 to 2024, representing parts of northern Aroostook County. He was the Senate president from 2018 to 2024.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-troy-jackson-1",
+      "raceId": "me-senate-2026",
+      "candidateId": "troy-jackson",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Former Vice President Kamala Harris backed Jackson in a fundraising email.",
+      "endorser": "Kamala Harris",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "Fox News: Former VP Kamala Harris endorses Troy Jackson in Maine US Senate race",
+        "url": "https://www.foxnews.com/politics/kamala-harris-backs-us-senate-candidate-replaced-graham-platner-know-what-like"
+      },
+      "publishedDate": "2026-07-28",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "Former Vice President Kamala Harris backed Democratic Maine U.S. Senate candidate Troy Jackson.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-troy-jackson-2",
+      "raceId": "me-senate-2026",
+      "candidateId": "troy-jackson",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Fox News reported that Barack Obama had recently released an endorsement video urging Maine voters not to sit out the election.",
+      "endorser": "Barack Obama",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "Fox News: Former Obama advisor tells divided Maine Democrats to 'get over your s---' and win the race",
+        "url": "https://www.foxnews.com/media/former-obama-advisor-tells-divided-maine-democrats-get-over-your-s-win-race"
+      },
+      "publishedDate": "2026-10-09",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "Even so, Obama, the former boss of the \"Pod Save America\" hosts, recently released an endorsement video urging Maine voters not to sit out the election.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-troy-jackson-3",
+      "raceId": "me-senate-2026",
+      "candidateId": "troy-jackson",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Sens. Elizabeth Warren and Bernie Sanders joined Jackson on the campaign trail.",
+      "endorser": "Sens. Elizabeth Warren and Bernie Sanders",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "Fox News: Joe Manchin campaigns for Susan Collins in tight Maine Senate race",
+        "url": "https://www.foxnews.com/politics/manchin-bucks-schumer-throws-support-behind-republican-democrats-want-oust"
+      },
+      "publishedDate": "2026-10-19",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "Jackson has had other progressive heavyweights join him on the campaign stump, too, including Sens. Elizabeth Warren, D-Mass., and Bernie Sanders, I-Vt.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "pj-troy-jackson",
+      "raceId": "me-senate-2026",
+      "candidateId": "troy-jackson",
+      "kind": "projection",
+      "labelType": "projection",
+      "text": "In the Senate, Jackson's record points to a hard line on data centers (their own power, paid-for grid upgrades, no higher rates or harm to water), penalties for employers that blame layoffs on AI, and a call to slow or stop the AI race.",
+      "source": {
+        "title": null,
+        "url": null
+      },
+      "basedOn": [
+        "cr-me-sen-jackson-1",
+        "cr-me-sen-jackson-2",
+        "cr-me-sen-jackson-3",
+        "cr-me-sen-jackson-4",
+        "cr-me-sen-jackson-5"
+      ],
+      "publishedDate": "2026-12-08",
+      "lastVerified": "2026-12-08",
+      "confidence": "low",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Written by an AI model from the 5 sourced records listed under Based on and the election result; no new facts. Confidence is Medium when it rests on 3 or more records including at least one High-confidence record, otherwise Low. Not reviewed."
+        }
+      ]
+    },
+    {
+      "id": "pf-jocelyn-benson",
+      "raceId": "mi-governor-2026",
+      "candidateId": "jocelyn-benson",
+      "kind": "profile",
+      "labelType": "reported-fact",
+      "text": "Democrat who served as Michigan's Secretary of State from 2019, and earlier as dean of Wayne State University Law School from 2012 to 2016.",
+      "source": {
+        "title": "Wikipedia: Jocelyn Benson",
+        "url": "https://en.wikipedia.org/wiki/Jocelyn_Benson"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-08",
+      "confidence": "low",
+      "evidenceQuote": "A member of the Democratic Party, Benson has served since 2019 as the 43rd secretary of state of Michigan. She also served as dean of Wayne State University Law School from 2012 to 2016.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-jocelyn-benson-1",
+      "raceId": "mi-governor-2026",
+      "candidateId": "jocelyn-benson",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Former President Barack Obama headlined a Detroit rally on Oct. 24, 2026, urging voters to support Benson for governor along with other Michigan Democrats.",
+      "endorser": "Barack Obama",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "ClickOnDetroit: Obama rallies Detroit voters in final push for Michigan democrats",
+        "url": "https://www.clickondetroit.com/news/local/2026/10/25/obama-rallies-detroit-voters-in-final-push-for-michigan-democrats/"
+      },
+      "publishedDate": "2026-10-25",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "In Detroit on Saturday night, former President Barack Obama headlined a rally urging voters to support Democratic Senate candidate Abdul El-Sayed, gubernatorial candidate Jocelyn Benson and Democrats up and down the ballot as early voting gets underway.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-jocelyn-benson-2",
+      "raceId": "mi-governor-2026",
+      "candidateId": "jocelyn-benson",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Gov. Gretchen Whitmer congratulated Benson and other Democratic primary winners in a post on X the day after the Aug. 4 primary and pledged her support for November.",
+      "endorser": "Gretchen Whitmer",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "Fox News: Michigan Gov Whitmer congratulates El-Sayed, expressing support after backing his opponent in Dem primary",
+        "url": "https://www.foxnews.com/politics/michigan-gov-whitmer-congratulates-el-sayed-expressing-support-backing-opponent-dem-primary"
+      },
+      "publishedDate": "2026-08-06",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "\"Congratulations to Jocelyn Benson, Abdul El-Sayed, and every Democrat who won up and down the ballot in this primary. They’ve got my support as we fight like hell together to win in November,\" Whitmer wrote in a post on X.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-jocelyn-benson-3",
+      "raceId": "mi-governor-2026",
+      "candidateId": "jocelyn-benson",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "The United Auto Workers endorsed Benson for governor in June 2026, in the same announcement as its endorsement of Abdul El-Sayed for U.S. Senate.",
+      "endorser": "United Auto Workers",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "Wikipedia: Jocelyn Benson",
+        "url": "https://en.wikipedia.org/wiki/Jocelyn_Benson"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-08",
+      "confidence": "low",
+      "evidenceQuote": "Her campaign was endorsed by United Auto Workers in June 2026, alongside Abdul El-Sayed's campaign in the 2026 U.S. Senate election.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "pj-jocelyn-benson",
+      "raceId": "mi-governor-2026",
+      "candidateId": "jocelyn-benson",
+      "kind": "projection",
+      "labelType": "projection",
+      "text": "As governor, Benson's record points to a moratorium on data centers and an end to their tax breaks, and to watching for AI-driven election disinformation, which Benson warned about in 2024.",
+      "source": {
+        "title": null,
+        "url": null
+      },
+      "basedOn": [
+        "cr-mi-gov-benson-1",
+        "cr-mi-gov-benson-2"
+      ],
+      "publishedDate": "2026-12-08",
+      "lastVerified": "2026-12-08",
+      "confidence": "low",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Written by an AI model from the 2 sourced records listed under Based on and the election result; no new facts. Confidence is Medium when it rests on 3 or more records including at least one High-confidence record, otherwise Low. Not reviewed."
+        }
+      ]
+    },
+    {
+      "id": "pf-john-james",
+      "raceId": "mi-governor-2026",
+      "candidateId": "john-james",
+      "kind": "profile",
+      "labelType": "reported-fact",
+      "text": "Republican U.S. representative for Michigan's 10th Congressional District since 2023, who served eight years in the U.S. Army as a Ranger-qualified aviation officer.",
+      "source": {
+        "title": "ClickOnDetroit: Meet the candidates running in the 2026 Michigan gubernatorial race",
+        "url": "https://www.clickondetroit.com/news/local/2026/08/08/meet-the-candidates-running-in-the-2026-michigan-gubernatorial-race/"
+      },
+      "publishedDate": "2026-08-08",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "Republican gubernatorial candidate John James has represented Michigan’s 10th Congressional District since 2023. He also served in the U.S. Army for eight years as a Ranger-qualified aviation officer.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-john-james-1",
+      "raceId": "mi-governor-2026",
+      "candidateId": "john-james",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "President Donald Trump endorsed James for governor in a Truth Social post, calling him an 'America First Congressman.'",
+      "endorser": "Donald Trump",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "ClickOnDetroit: Trump endorses John James for Michigan governor in 2026 race, calls him ‘America first’ leader",
+        "url": "https://www.clickondetroit.com/news/local/2026/06/22/trump-endorses-john-james-for-michigan-governor-in-2026-race-calls-him-america-first-leader/"
+      },
+      "publishedDate": "2026-06-22",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "President Donald Trump has endorsed U.S. Rep. John James in his campaign for Michigan governor, calling him a strong candidate who can deliver results for the state.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-john-james-2",
+      "raceId": "mi-governor-2026",
+      "candidateId": "john-james",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Michigan Senate Republican Leader Aric Nesbitt ended his own campaign for governor and endorsed James the day after Trump's endorsement.",
+      "endorser": "Aric Nesbitt",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "ClickOnDetroit: Aric Nesbitt drops out of Michigan governor race, endorses John James",
+        "url": "https://www.clickondetroit.com/news/local/2026/06/23/aric-nesbitt-drops-out-of-michigan-governor-race-endorses-john-james/"
+      },
+      "publishedDate": "2026-06-23",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "Michigan Senate Republican Leader Aric Nesbitt has dropped out of the 2026 race for governor and endorsed Rep. John James.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "pj-john-james",
+      "raceId": "mi-governor-2026",
+      "candidateId": "john-james",
+      "kind": "projection",
+      "labelType": "projection",
+      "text": "James lost on Nov. 3, 2026, so this is a what-if. A James administration pointed to no new data centers until a plan protects communities, under a moratorium described as locally led. The 2025 House vote for a 10-year pause on state AI laws suggests less appetite for new state AI rules.",
+      "source": {
+        "title": null,
+        "url": null
+      },
+      "basedOn": [
+        "cr-mi-gov-james-1",
+        "cr-mi-gov-james-2",
+        "cr-mi-gov-james-3",
+        "cr-mi-gov-james-4"
+      ],
+      "publishedDate": "2026-12-08",
+      "lastVerified": "2026-12-08",
+      "confidence": "low",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Written by an AI model from the 4 sourced records listed under Based on and the election result; no new facts. Confidence is Medium when it rests on 3 or more records including at least one High-confidence record, otherwise Low. Not reviewed."
+        }
+      ]
+    },
+    {
+      "id": "pf-abdul-el-sayed",
+      "raceId": "mi-senate-2026",
+      "candidateId": "abdul-el-sayed",
+      "kind": "profile",
+      "labelType": "reported-fact",
+      "text": "Democrat who was director of the Wayne County Department of Health, Human, and Veterans Services from 2023 to 2025 and executive director of the Detroit Health Department from 2015 to 2017; he previously ran for governor of Michigan in 2018, losing the Democratic primary.",
+      "source": {
+        "title": "Wikipedia: Abdul El-Sayed",
+        "url": "https://en.wikipedia.org/wiki/Abdul_El-Sayed"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-08",
+      "confidence": "low",
+      "evidenceQuote": "A member of the Democratic Party, El-Sayed was the director of the Wayne County Department of Health, Human, and Veterans Services from 2023 to 2025 and the executive director of the Detroit Health Department from 2015 to 2017.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-abdul-el-sayed-1",
+      "raceId": "mi-senate-2026",
+      "candidateId": "abdul-el-sayed",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Sen. Bernie Sanders endorsed El-Sayed shortly after he launched his Senate campaign in 2025, the AP reported.",
+      "endorser": "Bernie Sanders",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "ClickOnDetroit (AP): AP Exclusive: Sen. Van Hollen backs El-Sayed for Michigan Senate in break from Democratic leadership",
+        "url": "https://www.clickondetroit.com/news/politics/2026/06/25/ap-exclusive-sen-van-hollen-backs-el-sayed-for-michigan-senate-in-break-from-democratic-leadership/"
+      },
+      "publishedDate": "2026-06-25",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "Van Hollen’s endorsement, shared first with The Associated Press on the day early voting begins in Michigan, makes him the first senator to back El-Sayed since Sen. Bernie Sanders endorsed him shortly after he launched his campaign last year.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-abdul-el-sayed-2",
+      "raceId": "mi-senate-2026",
+      "candidateId": "abdul-el-sayed",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Former President Barack Obama headlined a Detroit rally on Oct. 24, 2026, urging voters to support El-Sayed and other Michigan Democrats as early voting began.",
+      "endorser": "Barack Obama",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "ClickOnDetroit: Obama rallies Detroit voters in final push for Michigan democrats",
+        "url": "https://www.clickondetroit.com/news/local/2026/10/25/obama-rallies-detroit-voters-in-final-push-for-michigan-democrats/"
+      },
+      "publishedDate": "2026-10-25",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "In Detroit on Saturday night, former President Barack Obama headlined a rally urging voters to support Democratic Senate candidate Abdul El-Sayed, gubernatorial candidate Jocelyn Benson and Democrats up and down the ballot as early voting gets underway.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-abdul-el-sayed-3",
+      "raceId": "mi-senate-2026",
+      "candidateId": "abdul-el-sayed",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Former Vice President Kamala Harris campaigned with El-Sayed in Michigan and spoke in support of him at an NAACP forum in Detroit.",
+      "endorser": "Kamala Harris",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "ClickOnDetroit (AP): Kamala Harris says midterms could be 'stopgap' on Trump and urges Dem unity for El-Sayed in Michigan",
+        "url": "https://www.clickondetroit.com/news/politics/2026/09/22/kamala-harris-seeks-to-boost-progressive-abdul-el-sayed-in-key-michigan-senate-race/"
+      },
+      "publishedDate": "2026-09-22",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "“I’m here to support Dr. El-Sayed because on this subject, I know he will be a champion,” Harris said of the medical doctor and former Detroit public health chief.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "pj-abdul-el-sayed",
+      "raceId": "mi-senate-2026",
+      "candidateId": "abdul-el-sayed",
+      "kind": "projection",
+      "labelType": "projection",
+      "text": "In the Senate, El-Sayed's record points to public ownership and democratic control of AI (\"AI Under Democracy\"), a freeze on powerful AI systems and new data centers, and federal data center standards, with local and state moratoriums until those exist.",
+      "source": {
+        "title": null,
+        "url": null
+      },
+      "basedOn": [
+        "cr-mi-sen-elsayed-1",
+        "cr-mi-sen-elsayed-2",
+        "cr-mi-sen-elsayed-3"
+      ],
+      "publishedDate": "2026-12-08",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Written by an AI model from the 3 sourced records listed under Based on and the election result; no new facts. Confidence is Medium when it rests on 3 or more records including at least one High-confidence record, otherwise Low. Not reviewed."
+        }
+      ]
+    },
+    {
+      "id": "pf-mike-rogers",
+      "raceId": "mi-senate-2026",
+      "candidateId": "mike-rogers",
+      "kind": "profile",
+      "labelType": "reported-fact",
+      "text": "Republican former FBI agent who represented Michigan's 8th Congressional District in the U.S. House from 2001 to 2015 and chaired the House Intelligence Committee from 2011 to 2015; he was the party's U.S. Senate nominee in Michigan in 2024.",
+      "source": {
+        "title": "Wikipedia: Mike Rogers (Michigan politician)",
+        "url": "https://en.wikipedia.org/wiki/Mike_Rogers_(Michigan_politician)"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-08",
+      "confidence": "low",
+      "evidenceQuote": "former Federal Bureau of Investigation (FBI) agent who served as the U.S. representative from Michigan's 8th congressional district from 2001 until 2015. A member of the Republican Party, he chaired the United States House Permanent Select Committee on Intelligence from 2011 to 2015.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-mike-rogers-1",
+      "raceId": "mi-senate-2026",
+      "candidateId": "mike-rogers",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "President Donald Trump endorsed Rogers for the 2026 Michigan Senate race in a Truth Social post, giving him his 'Complete and Total Endorsement.'",
+      "endorser": "Donald Trump",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "Fox News: President Trump endorses former Rep. Mike Rogers for US Senate",
+        "url": "https://www.foxnews.com/politics/trump-backed-republican-who-lost-2024-senate-bid-scores-presidents-endorsement-second-attempt"
+      },
+      "publishedDate": "2025-07-25",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "President Donald Trump endorsed former Rep. Mike Rogers as the Republican tries again to win a U.S. Senate seat in Michigan.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-mike-rogers-2",
+      "raceId": "mi-senate-2026",
+      "candidateId": "mike-rogers",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "U.S. Rep. Haley Stevens, the Democrat who lost the August 2026 Senate primary to El-Sayed, endorsed Rogers two days before the general election.",
+      "endorser": "Haley Stevens",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "ClickOnDetroit (AP): Democrat Haley Stevens endorses GOP’s Mike Rogers in Michigan Senate race 2 days before election",
+        "url": "https://www.clickondetroit.com/news/michigan/2026/11/01/turmoil-in-michigans-senate-race-as-democrat-haley-stevens-appears-with-republican-mike-rogers/"
+      },
+      "publishedDate": "2026-11-01",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "Michigan Democrat Abdul El-Sayed’s former opponent in the U.S. Senate primary, Haley Stevens, stunned party officials Sunday by endorsing Republican Mike Rogers",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-mike-rogers-3",
+      "raceId": "mi-senate-2026",
+      "candidateId": "mike-rogers",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "No Going Back, a new group linked to Trump's MAGA Inc. super PAC, spent $18.5 million in early September 2026 to air and reserve ads in Michigan's Senate race, according to AdImpact as reported by the AP.",
+      "endorser": "No Going Back",
+      "relation": "spent-for",
+      "aiRelated": false,
+      "source": {
+        "title": "ClickOnDetroit (AP): Republican Mike Rogers courts Michigan Democrats and Trump voters as GOP hopes to hold the Senate",
+        "url": "https://www.clickondetroit.com/news/politics/2026/09/20/republican-mike-rogers-courts-michigan-democrats-and-trump-voters-as-gop-hopes-to-hold-the-senate/"
+      },
+      "publishedDate": "2026-09-20",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "No Going Back, a new entity linked to Trump's MAGA Inc. super PAC, early this month spent $18.5 million to air ads and reserve advertising time in Michigan, the most the group has committed to any 2026 Senate race so far, according to AdImpact.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "pj-mike-rogers",
+      "raceId": "mi-senate-2026",
+      "candidateId": "mike-rogers",
+      "kind": "projection",
+      "labelType": "projection",
+      "text": "Rogers lost on Nov. 3, 2026, so this is a what-if. The record is mixed: a March 2026 call for faster data center permits to compete for AI investment, then an August 2026 call for a one-year moratorium on new data centers in Michigan.",
+      "source": {
+        "title": null,
+        "url": null
+      },
+      "basedOn": [
+        "cr-mi-sen-rogers-1",
+        "cr-mi-sen-rogers-2"
+      ],
+      "publishedDate": "2026-12-08",
+      "lastVerified": "2026-12-08",
+      "confidence": "low",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Written by an AI model from the 2 sourced records listed under Based on and the election result; no new facts. Confidence is Medium when it rests on 3 or more records including at least one High-confidence record, otherwise Low. Not reviewed."
+        }
+      ]
+    },
+    {
+      "id": "pf-jon-husted",
+      "raceId": "oh-senate-2026",
+      "candidateId": "jon-husted",
+      "kind": "profile",
+      "labelType": "reported-fact",
+      "text": "Republican U.S. senator from Ohio since January 2025, appointed by Gov. Mike DeWine to the seat JD Vance vacated on becoming vice president; previously Ohio lieutenant governor (2019-2025) and Ohio secretary of state (2011-2019).",
+      "source": {
+        "title": "Wikipedia: Jon Husted",
+        "url": "https://en.wikipedia.org/wiki/Jon_Husted"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-08",
+      "confidence": "low",
+      "evidenceQuote": "is an American politician serving as the junior United States senator from Ohio since 2025. A member of the Republican Party, he served from 2019 to 2025 as the 66th lieutenant governor of Ohio and from 2011 to 2019 as the 50th Ohio secretary of state.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-jon-husted-1",
+      "raceId": "oh-senate-2026",
+      "candidateId": "jon-husted",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "President Trump gave Husted his \"Complete and Total Endorsement\" in a Truth Social post.",
+      "endorser": "Donald Trump",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "Fox News: GOP senator reveals why Trump's 'complete and total endorsement' will be crucial for his midterm race",
+        "url": "https://www.foxnews.com/politics/gop-senator-reveals-why-trumps-complete-total-endorsement-will-be-crucial-midterm-race"
+      },
+      "publishedDate": "2025-04-15",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "\"Jon Husted has my Complete and Total Endorsement — HE WILL NOT LET YOU DOWN!\"",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-jon-husted-2",
+      "raceId": "oh-senate-2026",
+      "candidateId": "jon-husted",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Husted announced that a record 75 Ohio sheriffs, including independents and a Democrat, had endorsed him.",
+      "endorser": "75 Ohio county sheriffs",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "Fox News: Sherrod Brown wins Ohio 2026 Democratic Senate nomination, AP reports",
+        "url": "https://www.foxnews.com/politics/brown-secures-ohio-democrat-nomination-faces-gops-husted-key-battle-senate-majority"
+      },
+      "publishedDate": "2026-05-05",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "Ohio Sen. Jon Husted revealed on Monday that a record 75 sheriffs in the state have endorsed him, including independents and a Democrat.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "pj-jon-husted",
+      "raceId": "oh-senate-2026",
+      "candidateId": "jon-husted",
+      "kind": "projection",
+      "labelType": "projection",
+      "text": "Husted lost on Nov. 3, 2026, so this is a what-if. Staying in the seat pointed to more of the same: the Ratepayer Protection Act, bills on AI chatbots and children, an end to Ohio's data center tax break, and a repeat of the July 2025 vote against a federal moratorium on state AI laws.",
+      "source": {
+        "title": null,
+        "url": null
+      },
+      "basedOn": [
+        "cr-oh-sen-husted-1",
+        "cr-oh-sen-husted-2",
+        "cr-oh-sen-husted-3",
+        "cr-oh-sen-husted-4",
+        "cr-oh-sen-husted-5",
+        "cr-oh-sen-husted-6",
+        "cr-oh-sen-husted-7",
+        "cr-oh-sen-husted-8"
+      ],
+      "publishedDate": "2026-12-08",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Written by an AI model from the 8 sourced records listed under Based on and the election result; no new facts. Confidence is Medium when it rests on 3 or more records including at least one High-confidence record, otherwise Low. Not reviewed."
+        }
+      ]
+    },
+    {
+      "id": "pf-sherrod-brown",
+      "raceId": "oh-senate-2026",
+      "candidateId": "sherrod-brown",
+      "kind": "profile",
+      "labelType": "reported-fact",
+      "text": "Democratic former U.S. senator from Ohio (2007-2025) running in the 2026 special election after losing in 2024; previously U.S. representative for Ohio's 13th district (1993-2007), Ohio secretary of state (1983-1991) and a member of the Ohio House.",
+      "source": {
+        "title": "Wikipedia: Sherrod Brown",
+        "url": "https://en.wikipedia.org/wiki/Sherrod_Brown"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-08",
+      "confidence": "low",
+      "evidenceQuote": "a position he previously served in from 2007 to 2025. Prior to his tenure in the U.S. Senate, he served in the Ohio House of Representatives from 1975 to 1983, was Ohio secretary of state from 1983 to 1991, and was the U.S. representative for Ohio's 13th congressional district from 1993 to 2007.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-sherrod-brown-1",
+      "raceId": "oh-senate-2026",
+      "candidateId": "sherrod-brown",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Obama headlined a Cleveland rally for Brown and gubernatorial candidate Amy Acton 10 days before the election.",
+      "endorser": "Barack Obama (former president)",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "Fox News: Obama compares Trump's White House renovations to 'Saddam Hussein opening a Cheesecake Factory' at Ohio rally",
+        "url": "https://www.foxnews.com/politics/obama-compares-trumps-white-house-renovations-saddam-hussein-opening-cheesecake-factory-ohio-rally"
+      },
+      "publishedDate": "2026-10-24",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "Obama delivered the jab during a Cleveland rally supporting Democrat gubernatorial candidate Amy Acton and Senate candidate Sherrod Brown, criticizing Trump's priorities just 10 days before the midterm elections.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-sherrod-brown-2",
+      "raceId": "oh-senate-2026",
+      "candidateId": "sherrod-brown",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Schumer recruited Brown to run again, and he and DSCC chair Gillibrand praised Brown in a joint statement when he launched his campaign.",
+      "endorser": "Chuck Schumer (Senate Democratic leader) and Kirsten Gillibrand (DSCC chair)",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "Fox News: Sherrod Brown launches 2026 Ohio Senate comeback bid after 2024 loss",
+        "url": "https://www.foxnews.com/politics/ohio-democrat-sherrod-brown-makes-official-challenging-trump-ally-key-senate-battle"
+      },
+      "publishedDate": "2025-08-18",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "Brown, who spent over three decades representing Ohio in the House and later the Senate, was highly recruited by top national Democrats, including Senate Minority Leader Chuck Schumer, who made two trips to the Buckeye state to try and convince Brown to run again.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-sherrod-brown-3",
+      "raceId": "oh-senate-2026",
+      "candidateId": "sherrod-brown",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Fairshake, a cryptocurrency-industry super PAC, spent $55 million against Brown in 2026, according to Wikipedia.",
+      "endorser": "Fairshake",
+      "relation": "spent-against",
+      "aiRelated": false,
+      "source": {
+        "title": "Wikipedia: Fairshake",
+        "url": "https://en.wikipedia.org/wiki/Fairshake"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-08",
+      "confidence": "low",
+      "evidenceQuote": "In 2026, the group spent $55 million against Democrat Sherrod Brown",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "pj-sherrod-brown",
+      "raceId": "oh-senate-2026",
+      "candidateId": "sherrod-brown",
+      "kind": "projection",
+      "labelType": "projection",
+      "text": "In the Senate seat that is up again in 2028, Brown's record points to ending data center tax breaks, giving localities a say on siting and making data centers pay the full cost of their electricity. The record is silent on federal preemption, chip sales and AI safety rules.",
+      "source": {
+        "title": null,
+        "url": null
+      },
+      "basedOn": [
+        "cr-oh-sen-brown-1",
+        "cr-oh-sen-brown-2",
+        "cr-oh-sen-brown-3"
+      ],
+      "publishedDate": "2026-12-08",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Written by an AI model from the 3 sourced records listed under Based on and the election result; no new facts. Confidence is Medium when it rests on 3 or more records including at least one High-confidence record, otherwise Low. Not reviewed."
+        }
+      ]
+    },
+    {
+      "id": "pf-gina-hinojosa",
+      "raceId": "tx-governor-2026",
+      "candidateId": "gina-hinojosa",
+      "kind": "profile",
+      "labelType": "reported-fact",
+      "text": "Democratic member of the Texas House of Representatives for the 49th district since 2017; before that she was a labor and civil rights lawyer and an Austin Independent School District board member.",
+      "source": {
+        "title": "Wikipedia: Gina Hinojosa",
+        "url": "https://en.wikipedia.org/wiki/Gina_Hinojosa"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-08",
+      "confidence": "low",
+      "evidenceQuote": "A member of the Democratic Party, she has represented the 49th district in the Texas House of Representatives since 2017.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-gina-hinojosa-1",
+      "raceId": "tx-governor-2026",
+      "candidateId": "gina-hinojosa",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Former President Barack Obama had lunch with Hinojosa and Senate candidate James Talarico in Austin, a visit the AP said was meant to give the candidates a boost; he had also called her in March to congratulate her on the campaign.",
+      "endorser": "Barack Obama",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "ClickOnDetroit (AP): Obama meets with Talarico, aiming to boost Democrat's bid for US Senate in Texas",
+        "url": "https://www.clickondetroit.com/news/politics/2026/05/12/obama-meets-with-talarico-aiming-to-boost-democrats-bid-for-us-senate-in-texas/"
+      },
+      "publishedDate": "2026-05-12",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "Obama lunched with Talarico and Democratic state Rep. Gina Hinojosa, the nominee running to unseat Texas' Republican Gov. Greg Abbott, at a taco shop in Austin. The visit was meant to give the candidates a boost from one of the more liked figures in the Democratic Party.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-gina-hinojosa-2",
+      "raceId": "tx-governor-2026",
+      "candidateId": "gina-hinojosa",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Illinois Gov. JB Pritzker donated $1.2 million to Hinojosa's campaign, according to campaign-finance disclosures reported by Fox News.",
+      "endorser": "JB Pritzker",
+      "relation": "spent-for",
+      "aiRelated": false,
+      "source": {
+        "title": "Fox News: Pritzker and an unlikely group of allies fueled one of the biggest political flips of 2026: disclosures",
+        "url": "https://www.foxnews.com/politics/pritzker-unlikely-group-allies-fueled-biggest-political-flips-2026-disclosures"
+      },
+      "publishedDate": "2026-11-29",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "Gov. Pritzker, the most prolific of them, donated $1.2 million to Democratic Gov.-elect Gina Hinojosa’s campaign.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-gina-hinojosa-3",
+      "raceId": "tx-governor-2026",
+      "candidateId": "gina-hinojosa",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Wikipedia lists the Texas AFL-CIO among Hinojosa's general-election endorsements, with EMILY's List, the Texas State Teachers Association and the Houston Chronicle editorial board.",
+      "endorser": "Texas AFL-CIO",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "Wikipedia: Gina Hinojosa",
+        "url": "https://en.wikipedia.org/wiki/Gina_Hinojosa"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-08",
+      "confidence": "low",
+      "evidenceQuote": "In the general election, Hinojosa was endorsed by Texas AFL-CIO, the editorial board of the Houston Chronicle,",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "pj-gina-hinojosa",
+      "raceId": "tx-governor-2026",
+      "candidateId": "gina-hinojosa",
+      "kind": "projection",
+      "labelType": "projection",
+      "text": "As governor, Hinojosa's record points to an immediate pause on new data centers until the Legislature passes protections for Texans, with permits blocked where projects are a bad deal or residents had no say, and to more AI guardrails, such as a \"kill switch\" for advanced AI systems. As a legislator Hinojosa voted for HB 149, the bill that became TRAIGA.",
+      "source": {
+        "title": null,
+        "url": null
+      },
+      "basedOn": [
+        "cr-tx-gov-hinojosa-1",
+        "cr-tx-gov-hinojosa-2",
+        "cr-tx-gov-hinojosa-3",
+        "cr-tx-gov-hinojosa-4",
+        "cr-tx-gov-hinojosa-5"
+      ],
+      "publishedDate": "2026-12-08",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Written by an AI model from the 5 sourced records listed under Based on and the election result; no new facts. Confidence is Medium when it rests on 3 or more records including at least one High-confidence record, otherwise Low. Not reviewed."
+        }
+      ]
+    },
+    {
+      "id": "pf-greg-abbott",
+      "raceId": "tx-governor-2026",
+      "candidateId": "greg-abbott",
+      "kind": "profile",
+      "labelType": "reported-fact",
+      "text": "Republican governor of Texas since 2015; he was previously Texas attorney general from 2002 to 2015 and a justice of the Texas Supreme Court from 1996 to 2001.",
+      "source": {
+        "title": "Wikipedia: Greg Abbott",
+        "url": "https://en.wikipedia.org/wiki/Greg_Abbott"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-08",
+      "confidence": "low",
+      "evidenceQuote": "is an American politician and lawyer serving since 2015 as the 48th governor of Texas. A member of the Republican Party, he served from 2002 to 2015 as the 50th attorney general of Texas and from 1996 to 2001 as a justice of the Texas Supreme Court.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-greg-abbott-1",
+      "raceId": "tx-governor-2026",
+      "candidateId": "greg-abbott",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "President Donald Trump gave Abbott a 'Complete and Total' endorsement for re-election as Abbott launched his campaign for a fourth term.",
+      "endorser": "Donald Trump",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "Fox News: Lone Star governor receives 'complete and total' endorsement from Trump",
+        "url": "https://www.foxnews.com/politics/trump-issues-complete-total-endorsement-lone-star-governors-race"
+      },
+      "publishedDate": "2025-11-11",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "President Donald Trump issued a \"Complete and Total\" endorsement of Lone Star State Gov. Greg Abbott on Tuesday.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-greg-abbott-2",
+      "raceId": "tx-governor-2026",
+      "candidateId": "greg-abbott",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Elon Musk donated $5 million toward Abbott's re-election campaign.",
+      "endorser": "Elon Musk",
+      "relation": "spent-for",
+      "aiRelated": false,
+      "source": {
+        "title": "Wikipedia: 2026 Texas gubernatorial election",
+        "url": "https://en.wikipedia.org/wiki/2026_Texas_gubernatorial_election"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-08",
+      "confidence": "low",
+      "evidenceQuote": "Musk has a history of donating heavily to multiple Republican campaigns, including $5 million towards Abbott's reelection.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "pj-greg-abbott",
+      "raceId": "tx-governor-2026",
+      "candidateId": "greg-abbott",
+      "kind": "projection",
+      "labelType": "projection",
+      "text": "Abbott lost on Nov. 3, 2026, so this is a what-if. A fourth Abbott term pointed to carrying out TRAIGA (HB 149), keeping the pause on new data center grid connections pending the audit, and writing data center limits into law with more local say on siting.",
+      "source": {
+        "title": null,
+        "url": null
+      },
+      "basedOn": [
+        "cr-tx-gov-abbott-1",
+        "cr-tx-gov-abbott-2",
+        "cr-tx-gov-abbott-3"
+      ],
+      "publishedDate": "2026-12-08",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Written by an AI model from the 3 sourced records listed under Based on and the election result; no new facts. Confidence is Medium when it rests on 3 or more records including at least one High-confidence record, otherwise Low. Not reviewed."
+        }
+      ]
+    },
+    {
+      "id": "pf-james-talarico",
+      "raceId": "tx-senate-2026",
+      "candidateId": "james-talarico",
+      "kind": "profile",
+      "labelType": "reported-fact",
+      "text": "Democratic Texas state representative, first elected in 2018 by flipping a Republican-held district, and a former middle school teacher.",
+      "source": {
+        "title": "Fox News: Rising star Talarico topples progressive firebrand Crockett in high-stakes Texas Senate Democratic primary",
+        "url": "https://www.foxnews.com/politics/rising-star-talarico-topples-progressive-firebrand-crockett-high-stakes-texas-senate-democratic-primary"
+      },
+      "publishedDate": "2026-03-04",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "first elected to the Texas House in 2018 by flipping a red district",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-james-talarico-1",
+      "raceId": "tx-senate-2026",
+      "candidateId": "james-talarico",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Former President Barack Obama appeared at a Talarico campaign event in Austin to help build support among Black voters after the primary.",
+      "endorser": "Barack Obama",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "Fox News: Obama campaigns for Texas Senate candidate James Talarico in Austin",
+        "url": "https://www.foxnews.com/politics/james-talarico-enlists-barack-obama-help-win-over-black-voters-after-contentious-texas-primary"
+      },
+      "publishedDate": "2026-05-13",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "Obama appeared at a campaign event for Talarico on Tuesday,",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-james-talarico-2",
+      "raceId": "tx-senate-2026",
+      "candidateId": "james-talarico",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Rep. Jasmine Crockett, whom Talarico beat in the March 3 Democratic primary, endorsed him the day after the election, Fox News reported.",
+      "endorser": "Jasmine Crockett",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "Fox News: Jasmine Crockett skips Talarico endorsement, drawing party backlash",
+        "url": "https://www.foxnews.com/politics/jasmine-crockett-torched-ex-dem-colleague-who-left-off-endorsement-list"
+      },
+      "publishedDate": "2026-09-29",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "did endorse Talarico the day after the election after results were finalized",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "pj-james-talarico",
+      "raceId": "tx-senate-2026",
+      "candidateId": "james-talarico",
+      "kind": "projection",
+      "labelType": "projection",
+      "text": "In the Senate, Talarico's record points to holding AI companies accountable, with limits on copyright misuse and workplace surveillance, an \"AI dividend\" that shares AI profits with the public, and tighter data center rules that still welcome the investment. As a Texas legislator Talarico voted for HB 149, the bill that became TRAIGA.",
+      "source": {
+        "title": null,
+        "url": null
+      },
+      "basedOn": [
+        "cr-tx-sen-talarico-1",
+        "cr-tx-sen-talarico-2",
+        "cr-tx-sen-talarico-3",
+        "cr-tx-sen-talarico-4"
+      ],
+      "publishedDate": "2026-12-08",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Written by an AI model from the 4 sourced records listed under Based on and the election result; no new facts. Confidence is Medium when it rests on 3 or more records including at least one High-confidence record, otherwise Low. Not reviewed."
+        }
+      ]
+    },
+    {
+      "id": "pf-ken-paxton",
+      "raceId": "tx-senate-2026",
+      "candidateId": "ken-paxton",
+      "kind": "profile",
+      "labelType": "reported-fact",
+      "text": "Republican Texas attorney general since 2015, in his third term, impeached by the Texas House in 2023 and acquitted; earlier a member of the Texas House and the Texas Senate.",
+      "source": {
+        "title": "Fox News: Texas AG Ken Paxton announces run for US Senate",
+        "url": "https://www.foxnews.com/politics/texas-ag-ken-paxton-announces-run-us-senate"
+      },
+      "publishedDate": "2025-04-08",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "Paxton, who has been Texas' top prosecutor since 2015",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-ken-paxton-1",
+      "raceId": "tx-senate-2026",
+      "candidateId": "ken-paxton",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "President Trump endorsed Paxton over Sen. John Cornyn a week before the May 26, 2026 Republican Senate runoff.",
+      "endorser": "Donald Trump",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "Fox News: Trump endorses Ken Paxton in Texas Senate GOP primary runoff election",
+        "url": "https://www.foxnews.com/politics/trump-backs-paxton-texas-republican-senate-showdown-cornyn"
+      },
+      "publishedDate": "2026-05-19",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "The president on Tuesday, in a highly anticipated announcement, endorsed Paxton, a MAGA champion.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-ken-paxton-2",
+      "raceId": "tx-senate-2026",
+      "candidateId": "ken-paxton",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "MAGA Inc. made a $10 million digital and TV ad buy supporting Paxton, its first major general-election expenditure.",
+      "endorser": "MAGA Inc.",
+      "relation": "spent-for",
+      "aiRelated": false,
+      "source": {
+        "title": "Fox News: Trump-linked MAGA Inc pours $10M into Ken Paxton's Texas Senate race against James Talarico",
+        "url": "https://www.foxnews.com/politics/trump-linked-maga-inc-pours-10m-ken-paxton-texas-senate-race-james-talarico"
+      },
+      "publishedDate": "2026-09-05",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "The $10 million will go toward digital and TV ads across the state.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-ken-paxton-3",
+      "raceId": "tx-senate-2026",
+      "candidateId": "ken-paxton",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "The Senate Leadership Fund, the super PAC tied to Senate Majority Leader John Thune, launched a Texas PAC with an initial eight-figure ad buy to support Paxton.",
+      "endorser": "Senate Leadership Fund",
+      "relation": "spent-for",
+      "aiRelated": false,
+      "source": {
+        "title": "Fox News: Republican cavalry arrives for Ken Paxton as big-bucks Texas offensive opens cash floodgates",
+        "url": "https://www.foxnews.com/politics/republican-cavalry-arrives-ken-paxton-big-bucks-texas-offensive-opens-cash-floodgates"
+      },
+      "publishedDate": "2026-09-11",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "evidenceQuote": "unlocking a war chest of campaign funds to ensure Texas Attorney General Ken Paxton wins out in November",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "pj-ken-paxton",
+      "raceId": "tx-senate-2026",
+      "candidateId": "ken-paxton",
+      "kind": "projection",
+      "labelType": "projection",
+      "text": "Paxton lost on Nov. 3, 2026, so this is a what-if. A Paxton term pointed to using consumer-protection law against AI developers, as in the investigations opened as attorney general, criminal liability for data centers that power chatbots harming children, and federal limits on Chinese technology in data centers.",
+      "source": {
+        "title": null,
+        "url": null
+      },
+      "basedOn": [
+        "cr-tx-sen-paxton-1",
+        "cr-tx-sen-paxton-2"
+      ],
+      "publishedDate": "2026-12-08",
+      "lastVerified": "2026-12-08",
+      "confidence": "low",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Written by an AI model from the 2 sourced records listed under Based on and the election result; no new facts. Confidence is Medium when it rests on 3 or more records including at least one High-confidence record, otherwise Low. Not reviewed."
+        }
+      ]
+    }
+  ]
+}

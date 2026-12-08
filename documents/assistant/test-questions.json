@@ -483,6 +483,40 @@
       "includes": [
         "Deepfakes"
       ]
+    },
+    {
+      "q": "Which AI group spent for Susan Collins?",
+      "links": [
+        "#/state/ME/me-senate-2026"
+      ],
+      "includes": [
+        "Alliance for a Better Future"
+      ]
+    },
+    {
+      "q": "Who endorsed Byron Donalds?",
+      "links": [
+        "#/state/FL/fl-governor-2026"
+      ],
+      "includes": [
+        "Donalds"
+      ]
+    },
+    {
+      "q": "What is Steve Hilton's background?",
+      "links": [
+        "#/state/CA/ca-governor-2026"
+      ],
+      "includes": [
+        "Next Revolution"
+      ]
+    },
+    {
+      "q": "Which candidate does the site endorse?",
+      "covered": false,
+      "includes": [
+        "no predictions or endorsements"
+      ]
     }
   ]
 }

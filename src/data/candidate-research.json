@@ -9943,6 +9943,385 @@
         }
       ],
       "sourceLanguage": "en"
+    },
+    {
+      "id": "cr-ks-sen-hamilton-3",
+      "raceId": "ks-senate-2026",
+      "candidateId": "adam-hamilton",
+      "kind": "statement",
+      "labelType": "source-summary",
+      "text": "At the Kansas Senate debate, Hamilton called for greater federal oversight of AI, comparing it to nuclear power (\"We developed a Nuclear Regulatory Commission. We need to do the same thing with AI\") and calling it a potential existential threat that a \"light touch\" cannot handle. Pressed to name specific federal rules he would support, he said, \"I'm not sure, to be honest.\"",
+      "source": {
+        "title": "Fox News: Trump pushback, Biden 'disaster' and gender surprise: 5 key moments from Kansas Senate debate (Oct. 23, 2026)",
+        "url": "https://www.foxnews.com/politics/trump-pushback-biden-disaster-gender-surprise-5-key-moments-from-kansas-senate-debate"
+      },
+      "publishedDate": "2026-10-23",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "precautionary",
+        "levelOfGovernment": [
+          "federal"
+        ],
+        "instruments": [],
+        "issueAreas": [
+          "safety"
+        ],
+        "specificity": "stated-principle",
+        "evidenceType": "direct-quote",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "categories": [
+        "ai-frontier-safety",
+        "ai-comprehensive"
+      ],
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Added 2026-12-08 from the cited page, read by an AI research agent; the supporting passage was found word for word on the page in an automated check the same day. Coding, stance and categories were assigned by an AI model and have not been reviewed or double-coded."
+        }
+      ],
+      "stances": {
+        "safety-rules": "broad-binding"
+      }
+    },
+    {
+      "id": "cr-ks-sen-marshall-7",
+      "raceId": "ks-senate-2026",
+      "candidateId": "roger-marshall",
+      "kind": "statement",
+      "labelType": "source-summary",
+      "text": "At the Kansas Senate debate, Marshall advocated a \"light touch\" approach to AI focused on national security, transparency, protecting children and privacy, and criticized a one-size-fits-all global order for AI.",
+      "source": {
+        "title": "Fox News: Trump pushback, Biden 'disaster' and gender surprise: 5 key moments from Kansas Senate debate (Oct. 23, 2026)",
+        "url": "https://www.foxnews.com/politics/trump-pushback-biden-disaster-gender-surprise-5-key-moments-from-kansas-senate-debate"
+      },
+      "publishedDate": "2026-10-23",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "innovation-first",
+        "levelOfGovernment": [
+          "federal",
+          "international"
+        ],
+        "instruments": [
+          "disclosure"
+        ],
+        "issueAreas": [
+          "national-security-china",
+          "child-safety",
+          "privacy",
+          "innovation-competitiveness"
+        ],
+        "specificity": "stated-principle",
+        "evidenceType": "reported",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "categories": [
+        "ai-comprehensive",
+        "ai-national-security",
+        "ai-child-safety",
+        "ai-privacy-surveillance"
+      ],
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Added 2026-12-08 from the cited page, read by an AI research agent; the supporting passage was found word for word on the page in an automated check the same day. Coding, stance and categories were assigned by an AI model and have not been reviewed or double-coded."
+        }
+      ]
+    },
+    {
+      "id": "cr-ia-sen-turek-1",
+      "raceId": "ia-senate-2026",
+      "candidateId": "josh-turek",
+      "kind": "position",
+      "labelType": "source-summary",
+      "text": "Turek has criticized the concentration of AI technology among a small number of corporations. He supports regulating data centers, opposes tax incentives for their operators and has called for safeguards so data centers do not drive up home electricity rates; while concerned about AI-related job losses, he says the U.S. should stay competitive with China.",
+      "source": {
+        "title": "Wikipedia: Josh Turek (Artificial intelligence section)",
+        "url": "https://en.wikipedia.org/wiki/Josh_Turek"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-08",
+      "confidence": "low",
+      "coding": {
+        "regulatoryOrientation": "balanced",
+        "levelOfGovernment": [
+          "federal"
+        ],
+        "instruments": [],
+        "issueAreas": [
+          "energy-data-centers",
+          "innovation-competitiveness"
+        ],
+        "specificity": "stated-principle",
+        "evidenceType": "reported",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "categories": [
+        "dc-ratepayer",
+        "dc-tax-incentives"
+      ],
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Added 2026-12-08 from the cited page, read by an AI research agent; the supporting passage was found word for word on the page in an automated check the same day. Coding, stance and categories were assigned by an AI model and have not been reviewed or double-coded."
+        }
+      ],
+      "stances": {
+        "data-centers": "conditional"
+      },
+      "sortDate": "2026",
+      "dateNote": "Undated: Wikipedia summarizes his 2026 campaign positions; the reports it cites were not opened"
+    },
+    {
+      "id": "cr-ia-sen-hinson-2",
+      "raceId": "ia-senate-2026",
+      "candidateId": "ashley-hinson",
+      "kind": "action",
+      "labelType": "reported-fact",
+      "text": "Voted for H.R. 9340, the Ratepayer Protection Act on data centers' power costs, which passed the House 417-3 on Sept. 16, 2026 (roll call 312).",
+      "source": {
+        "title": "Office of the Clerk, U.S. House: Final Vote Results for Roll Call 312 (H.R. 9340, Sept. 16, 2026)",
+        "url": "https://clerk.house.gov/evs/2026/roll312"
+      },
+      "publishedDate": "2026-09-16",
+      "lastVerified": "2026-12-08",
+      "confidence": "high",
+      "coding": {
+        "regulatoryOrientation": "balanced",
+        "levelOfGovernment": [
+          "federal",
+          "state"
+        ],
+        "instruments": [
+          "voluntary-standards"
+        ],
+        "issueAreas": [
+          "energy-data-centers"
+        ],
+        "specificity": "legislative-action",
+        "evidenceType": "voting-record",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "categories": [
+        "dc-ratepayer"
+      ],
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Added 2026-12-08 from the cited page, read by an AI research agent; the supporting passage was found word for word on the page in an automated check the same day. Coding, stance and categories were assigned by an AI model and have not been reviewed or double-coded."
+        }
+      ],
+      "stances": {
+        "data-centers": "conditional"
+      }
+    },
+    {
+      "id": "cr-tx-gov-hinojosa-3",
+      "raceId": "tx-governor-2026",
+      "candidateId": "gina-hinojosa",
+      "kind": "action",
+      "labelType": "reported-fact",
+      "text": "As a state representative, voted for HB 149, the Texas AI bill that became TRAIGA, when it passed the Texas House 146-3 on April 23, 2025 (record 376).",
+      "source": {
+        "title": "Texas House Journal, 89th Legislature, 48th Day (April 23, 2025)",
+        "url": "https://journals.house.texas.gov/hjrnl/89r/html/89RDAY48FINAL.HTM"
+      },
+      "publishedDate": "2025-04-23",
+      "lastVerified": "2026-12-08",
+      "confidence": "high",
+      "coding": {
+        "regulatoryOrientation": "balanced",
+        "levelOfGovernment": [
+          "state"
+        ],
+        "instruments": [
+          "bans",
+          "disclosure"
+        ],
+        "issueAreas": [
+          "safety",
+          "child-safety"
+        ],
+        "specificity": "legislative-action",
+        "evidenceType": "voting-record",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "categories": [
+        "ai-comprehensive",
+        "ai-child-safety"
+      ],
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Added 2026-12-08 from the cited page, read by an AI research agent; the supporting passage was found word for word on the page in an automated check the same day. Coding, stance and categories were assigned by an AI model and have not been reviewed or double-coded."
+        }
+      ],
+      "stances": {
+        "safety-rules": "targeted-binding",
+        "harmful-content": "supports-rules"
+      }
+    },
+    {
+      "id": "cr-tx-sen-talarico-4",
+      "raceId": "tx-senate-2026",
+      "candidateId": "james-talarico",
+      "kind": "action",
+      "labelType": "reported-fact",
+      "text": "As a state representative, voted for HB 149, the Texas AI bill that became TRAIGA, when it passed the Texas House 146-3 on April 23, 2025 (record 376).",
+      "source": {
+        "title": "Texas House Journal, 89th Legislature, 48th Day (April 23, 2025)",
+        "url": "https://journals.house.texas.gov/hjrnl/89r/html/89RDAY48FINAL.HTM"
+      },
+      "publishedDate": "2025-04-23",
+      "lastVerified": "2026-12-08",
+      "confidence": "high",
+      "coding": {
+        "regulatoryOrientation": "balanced",
+        "levelOfGovernment": [
+          "state"
+        ],
+        "instruments": [
+          "bans",
+          "disclosure"
+        ],
+        "issueAreas": [
+          "safety",
+          "child-safety"
+        ],
+        "specificity": "legislative-action",
+        "evidenceType": "voting-record",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "categories": [
+        "ai-comprehensive",
+        "ai-child-safety"
+      ],
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Added 2026-12-08 from the cited page, read by an AI research agent; the supporting passage was found word for word on the page in an automated check the same day. Coding, stance and categories were assigned by an AI model and have not been reviewed or double-coded."
+        }
+      ],
+      "stances": {
+        "safety-rules": "targeted-binding",
+        "harmful-content": "supports-rules"
+      }
+    },
+    {
+      "id": "cr-tx-gov-hinojosa-4",
+      "raceId": "tx-governor-2026",
+      "candidateId": "gina-hinojosa",
+      "kind": "statement",
+      "labelType": "source-summary",
+      "text": "At a Democratic event in Amarillo, Hinojosa said data centers \"are owned by the richest men in the world. We're all footing the bill. There are no rules. It is the wild west of data centers,\" and said that as governor she would block a permit for a data center that was not a good deal for Texans or where residents had not had a say.",
+      "source": {
+        "title": "ClickOnDetroit (AP): Democrats seize on AI data center backlash that's dividing rural Republicans in places like Texas (July 23, 2026)",
+        "url": "https://www.clickondetroit.com/news/politics/2026/07/23/democrats-try-to-harness-data-center-backlash-thats-dividing-rural-republicans-in-places-like-texas/"
+      },
+      "publishedDate": "2026-07-23",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "precautionary",
+        "levelOfGovernment": [
+          "state"
+        ],
+        "instruments": [],
+        "issueAreas": [
+          "energy-data-centers"
+        ],
+        "specificity": "stated-principle",
+        "evidenceType": "direct-quote",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "categories": [
+        "dc-local-control",
+        "dc-ratepayer"
+      ],
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Added 2026-12-08 from the cited page, read by an AI research agent; the supporting passage was found word for word on the page in an automated check the same day. Coding, stance and categories were assigned by an AI model and have not been reviewed or double-coded."
+        }
+      ],
+      "stances": {
+        "data-centers": "conditional"
+      }
+    },
+    {
+      "id": "cr-tx-gov-hinojosa-5",
+      "raceId": "tx-governor-2026",
+      "candidateId": "gina-hinojosa",
+      "kind": "position",
+      "labelType": "source-summary",
+      "text": "Hinojosa has backed more AI guardrails, saying \"the federal government has failed to lead on this issue, and we cannot trust the billionaires profiting off of AI to self-regulate.\" In September 2026 she said she would support requiring a verified \"kill switch\" for advanced AI systems and opposed widespread AI tools in young children's education; in October 2026 she said AI should not replace teachers or nurses.",
+      "source": {
+        "title": "Wikipedia: Gina Hinojosa (Artificial intelligence and Education sections)",
+        "url": "https://en.wikipedia.org/wiki/Gina_Hinojosa"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-08",
+      "confidence": "low",
+      "coding": {
+        "regulatoryOrientation": "precautionary",
+        "levelOfGovernment": [
+          "state",
+          "federal"
+        ],
+        "instruments": [],
+        "issueAreas": [
+          "safety",
+          "labor",
+          "child-safety"
+        ],
+        "specificity": "stated-principle",
+        "evidenceType": "reported",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "categories": [
+        "ai-frontier-safety",
+        "ai-workers",
+        "ai-child-safety"
+      ],
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Added 2026-12-08 from the cited page, read by an AI research agent; the supporting passage was found word for word on the page in an automated check the same day. Coding, stance and categories were assigned by an AI model and have not been reviewed or double-coded."
+        }
+      ],
+      "stances": {
+        "safety-rules": "broad-binding",
+        "workers": "active-protections"
+      },
+      "sortDate": "2026-10",
+      "dateNote": "Interviews of Sept. and Oct. 2026, as summarized by Wikipedia; the original interviews were not opened"
     }
   ]
 }

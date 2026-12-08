@@ -6927,6 +6927,124 @@
           "url": "https://texaspolitics.utexas.edu/files/202610_POLL_TOPLINE-76f91287.pdf"
         }
       ]
+    },
+    "cr-ks-sen-hamilton-3": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-08",
+      "method": "assistant-page-quote",
+      "note": "The passage was found word for word on the Fox News report of the debate (read 2026-12-08). The debate recording was not opened, so Medium.",
+      "sources": [
+        {
+          "title": "Fox News: Trump pushback, Biden 'disaster' and gender surprise: 5 key moments from Kansas Senate debate (Oct. 23, 2026)",
+          "url": "https://www.foxnews.com/politics/trump-pushback-biden-disaster-gender-surprise-5-key-moments-from-kansas-senate-debate"
+        }
+      ],
+      "quote": "\"We developed a Nuclear Regulatory Commission. We need to do the same thing with AI,\" Hamilton said.",
+      "level": "medium"
+    },
+    "cr-ks-sen-marshall-7": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-08",
+      "method": "assistant-page-quote",
+      "note": "The passage was found word for word on the Fox News report of the debate (read 2026-12-08). The debate recording was not opened, so Medium.",
+      "sources": [
+        {
+          "title": "Fox News: Trump pushback, Biden 'disaster' and gender surprise: 5 key moments from Kansas Senate debate (Oct. 23, 2026)",
+          "url": "https://www.foxnews.com/politics/trump-pushback-biden-disaster-gender-surprise-5-key-moments-from-kansas-senate-debate"
+        }
+      ],
+      "quote": "Marshall advocated a \"light touch\" approach focused on national security, transparency, protecting children and privacy",
+      "level": "medium"
+    },
+    "cr-ia-sen-turek-1": {
+      "result": "partly-confirmed",
+      "checkedOn": "2026-12-08",
+      "method": "assistant-page-quote",
+      "note": "The passage was found word for word on the cited Wikipedia section (read 2026-12-08). The news reports it cites (including Newsweek) could not be opened from the build environment, so the wording and dates are unconfirmed: Low.",
+      "sources": [
+        {
+          "title": "Wikipedia: Josh Turek (Artificial intelligence section)",
+          "url": "https://en.wikipedia.org/wiki/Josh_Turek"
+        }
+      ],
+      "quote": "He supports regulating data centers, opposes tax incentives for their operators, and has called for regulatory safeguards to prevent data centers from driving up residential electricity rates.",
+      "level": "low",
+      "unconfirmed": [
+        "The original reports Wikipedia cites, and when Turek said these things."
+      ]
+    },
+    "cr-ia-sen-hinson-2": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-08",
+      "method": "assistant-page-quote",
+      "note": "Read on the official House Clerk roll call 312 (2026-12-08): Hinson is listed among the Yeas on H.R. 9340, which passed 417-3. Coding follows the Senate vote records on the same bill.",
+      "sources": [
+        {
+          "title": "Office of the Clerk, U.S. House: Final Vote Results for Roll Call 312 (H.R. 9340, Sept. 16, 2026)",
+          "url": "https://clerk.house.gov/evs/2026/roll312"
+        }
+      ],
+      "quote": "BILL TITLE: Ratepayer Protection Act",
+      "level": "high"
+    },
+    "cr-tx-gov-hinojosa-3": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-08",
+      "method": "assistant-page-quote",
+      "note": "Read on the official Texas House Journal (2026-12-08): Hinojosa is listed among the 146 Yeas on record 376. Coding and stances follow the record of the governor signing the same bill.",
+      "sources": [
+        {
+          "title": "Texas House Journal, 89th Legislature, 48th Day (April 23, 2025)",
+          "url": "https://journals.house.texas.gov/hjrnl/89r/html/89RDAY48FINAL.HTM"
+        }
+      ],
+      "quote": "HB 149, as amended, was passed by (Record 376): 146 Yeas, 3 Nays, 1 Present, not voting.",
+      "level": "high"
+    },
+    "cr-tx-sen-talarico-4": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-08",
+      "method": "assistant-page-quote",
+      "note": "Read on the official Texas House Journal (2026-12-08): Talarico is listed among the 146 Yeas on record 376. Coding and stances follow the record of the governor signing the same bill.",
+      "sources": [
+        {
+          "title": "Texas House Journal, 89th Legislature, 48th Day (April 23, 2025)",
+          "url": "https://journals.house.texas.gov/hjrnl/89r/html/89RDAY48FINAL.HTM"
+        }
+      ],
+      "quote": "HB 149, as amended, was passed by (Record 376): 146 Yeas, 3 Nays, 1 Present, not voting.",
+      "level": "high"
+    },
+    "cr-tx-gov-hinojosa-4": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-08",
+      "method": "assistant-page-quote",
+      "note": "The passages were found word for word on the AP report (read 2026-12-08). The event recording was not opened, so Medium.",
+      "sources": [
+        {
+          "title": "ClickOnDetroit (AP): Democrats seize on AI data center backlash that's dividing rural Republicans in places like Texas (July 23, 2026)",
+          "url": "https://www.clickondetroit.com/news/politics/2026/07/23/democrats-try-to-harness-data-center-backlash-thats-dividing-rural-republicans-in-places-like-texas/"
+        }
+      ],
+      "quote": "As governor, she said she'd block a permit for a data center if it wasn't a good deal for Texans or residents hadn't gotten a say in the matter.",
+      "level": "medium"
+    },
+    "cr-tx-gov-hinojosa-5": {
+      "result": "partly-confirmed",
+      "checkedOn": "2026-12-08",
+      "method": "assistant-page-quote",
+      "note": "The passages were found word for word on the cited Wikipedia sections (read 2026-12-08). The interviews and reports Wikipedia cites (Politico, The New Yorker, Houston Chronicle) could not be opened from the build environment, so wording and dates are unconfirmed: Low.",
+      "sources": [
+        {
+          "title": "Wikipedia: Gina Hinojosa (Artificial intelligence and Education sections)",
+          "url": "https://en.wikipedia.org/wiki/Gina_Hinojosa"
+        }
+      ],
+      "quote": "In a September 2026 interview, she stated she would support a requirement that a verified \"kill switch\" be included for advanced AI systems, establishing AI capability control.",
+      "level": "low",
+      "unconfirmed": [
+        "The original interviews and their exact dates."
+      ]
     }
   },
   "relays": [

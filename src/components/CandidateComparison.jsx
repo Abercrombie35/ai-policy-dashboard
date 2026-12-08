@@ -1,7 +1,8 @@
 import React, { useState } from 'react';
 import ItemCard, { HiddenDraftsNotice } from './ItemCard';
 import { PolicyBox, SourceList, makeSourceIndex } from './PolicyBox';
-import { filterDrafts, itemsForRace, domainsOf, trackOf, domains, tracks, categoriesInDomain, primaryCategory } from '../lib/data';
+import { filterDrafts, itemsForRace, profileItemsForRace, domainsOf, trackOf, domains, tracks, categoriesInDomain, primaryCategory } from '../lib/data';
+import { StanceSummaryCard, AlignmentCard } from './CandidateOverview';
 import { useDrafts } from '../lib/drafts';
 import '../styles/CandidateComparison.css';
 
@@ -96,6 +97,18 @@ const inTab = (tab, item) =>
 
 const initials = (name) => name.split(/\s+/).map((p) => p[0]).slice(0, 2).join('').toUpperCase();
 
+// Within a candidate's column: profile before anything else, then endorsements
+// tied to AI groups first, newest first.
+const KIND_ORDER = ['profile', 'stance', 'alignment', 'endorsement', 'projection'];
+const byKindThenDate = (a, b) =>
+  KIND_ORDER.indexOf(a.kind) - KIND_ORDER.indexOf(b.kind) ||
+  Number(Boolean(b.aiRelated)) - Number(Boolean(a.aiRelated)) ||
+  (b.publishedDate || '').localeCompare(a.publishedDate || '');
+
+// U.S. races: a summary worked out from the records leads the Overview and
+// Alignment & endorsements tabs.
+const DERIVED = { overview: StanceSummaryCard, alignment: AlignmentCard };
+
 function QuestionnaireStatus({ q }) {
   if (!q) return null;
   switch (q.status) {
@@ -118,7 +131,9 @@ function CandidateComparison({ race }) {
   const tab = tabs.find((t) => t.id === activeTab) || tabs[0];
   const candidates = race.candidates || [];
 
-  const tabItems = itemsForRace(race).filter((i) => inTab(tab, i));
+  // U.S. races add the profiles, endorsements and projections file.
+  const tabItems = [...itemsForRace(race), ...(race.country ? [] : profileItemsForRace(race))].filter((i) => inTab(tab, i));
+  const Derived = race.country ? null : DERIVED[tab.id];
   const shown = filterDrafts(tabItems, includeDrafts);
 
   return (
@@ -165,18 +180,23 @@ function CandidateComparison({ race }) {
         ) : (
           <div className="comparison-row" style={{ '--cols': candidates.length }}>
             {candidates.map((c) => {
-              const mine = shown.filter((i) => i.candidateId === c.id);
+              const mine = shown.filter((i) => i.candidateId === c.id).sort(byKindThenDate);
               const anyAtAll = tabItems.some((i) => i.candidateId === c.id);
+              // The worked-out summary follows the profile on Overview and leads Alignment & endorsements.
+              const lead = mine.filter((i) => i.kind === 'profile');
+              const rest = mine.filter((i) => i.kind !== 'profile');
               return (
                 <div key={c.id} className="candidate-column" aria-label={c.name}>
                   <div className="column-name">{c.name}</div>
-                  {mine.length ? (
-                    mine.map((item) => <ItemCard key={item.id} item={item} />)
-                  ) : (
+                  {lead.map((item) => <ItemCard key={item.id} item={item} />)}
+                  {Derived && <Derived race={race} candidate={c} />}
+                  {rest.map((item) => <ItemCard key={item.id} item={item} />)}
+                  {!mine.length && !Derived && (
                     <p className="empty-note">
                       {anyAtAll ? 'Only unverified drafts here so far.' : 'No records in this category yet.'}
                     </p>
                   )}
+                  {!mine.length && Derived && anyAtAll && <p className="empty-note">Only unverified drafts here so far.</p>}
                 </div>
               );
             })}

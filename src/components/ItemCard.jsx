@@ -1,8 +1,8 @@
 import React from 'react';
-import { labelInfo, confidenceLevels, dimensions, categoryLabel, isVerified, trackOf, domainsOf, domains, stanceLabel, questionById, categoryById, categoriesOf } from '../lib/data';
+import { labelInfo, confidenceLevels, dimensions, categoryLabel, isVerified, trackOf, domainsOf, domains, stanceLabel, questionById, categoryById, categoriesOf, researchRecordById } from '../lib/data';
 import { TrackTag } from './Analysis';
 import { CheckNote, OriginalTag } from './PolicyBox';
-import { Cite } from '../lib/references';
+import { Cite, onePerSource } from '../lib/references';
 import { useDrafts } from '../lib/drafts';
 import '../styles/ItemCard.css';
 
@@ -21,12 +21,18 @@ export function LabelBadges({ record }) {
 
 export function RecordMeta({ record }) {
   const src = record.source || {};
+  // A projection cites the researched records it is built from (basedOn).
+  const basis = !src.url && record.basedOn ? record.basedOn.map(researchRecordById).filter(Boolean) : null;
   return (
     <dl className="record-meta">
       <div>
-        <dt>Source</dt>
+        <dt>{basis ? 'Based on' : 'Source'}</dt>
         <dd>
-          {src.url ? (
+          {basis ? (
+            <>
+              {basis.length} record{basis.length === 1 ? '' : 's'} {onePerSource(basis).map((r) => <Cite key={r.id} record={r} />)}
+            </>
+          ) : src.url ? (
             <>
               {src.title || 'Source'}
               <Cite record={record} />
@@ -37,7 +43,7 @@ export function RecordMeta({ record }) {
         </dd>
       </div>
       <div>
-        <dt>Published</dt>
+        <dt>{basis ? 'Written' : 'Published'}</dt>
         <dd>{record.publishedDate || <span className="missing">Unknown</span>}</dd>
       </div>
       <div>

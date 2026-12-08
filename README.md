@@ -254,6 +254,13 @@ All data lives in src/data/:
 - results.json: election results (separate "Election result" label).
 - candidate-research.json: sourced candidate records with stances on the
   policy questions (kept apart from the race files, which are not edited).
+- candidate-profiles.json: for U.S. candidates, a sourced profile, up to three
+  endorsements ("endorser", "relation": endorsed, spent-for or spent-against,
+  "aiRelated") and one projection that cites the records it rests on
+  ("basedOn"). Shown on the Overview, Alignment & endorsements and Projections
+  tabs; kept out of salience, analyses and record counts. The AI stance
+  summary and party alignment cards on those tabs are computed from the
+  records (src/lib/candidateOverview.js), not stored.
 - party-lines.json: the Republican and Democratic party lines, one per policy
   question, each with dated, sourced evidence.
 - legislation.json: state and federal AI bills, plus French and EU laws

@@ -40,7 +40,7 @@ const ok = (c) => c.result === 'confirmed' || c.result === 'corrected';
 const confirmed = claimChecks.filter(([, c]) => ok(c));
 const high = confirmed.filter(([, c]) => c.level === 'high');
 const byResult = count(checks.map(([, c]) => c), (c) => c.result);
-const METHOD_NAMES = { 'chatgpt-primary-source': 'primary source (relayed)', 'assistant-official-source': 'primary source (AI research assistant)' };
+const METHOD_NAMES = { 'chatgpt-primary-source': 'primary source (relayed)', 'assistant-official-source': 'primary source (AI research assistant)', 'assistant-page-quote': 'passage found on the source page (AI research assistant)' };
 const byMethod = count(checks.map(([, c]) => c), (c) => METHOD_NAMES[c.method] || 'web search, other reports');
 const candidates = races.flatMap((r) => r.candidates.map((c) => ({ ...c, race: r })));
 const reviewed = research.filter((r) => r.coding?.reviewed).length;

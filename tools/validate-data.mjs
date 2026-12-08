@@ -104,7 +104,7 @@ function checkCoding(where, coding) {
 }
 
 // Rules shared by race items, context signals, bills and election results.
-function checkLabeledRecord(where, rec, allowedLabels = LABEL_TYPES) {
+function checkLabeledRecord(where, rec, allowedLabels = LABEL_TYPES, { basedOn = false } = {}) {
   if (!rec.id) fail(where, 'missing id');
   else if (seenIds.has(rec.id)) fail(where, `duplicate id "${rec.id}"`);
   else seenIds.add(rec.id);
@@ -115,7 +115,8 @@ function checkLabeledRecord(where, rec, allowedLabels = LABEL_TYPES) {
   checkDate(where, 'lastVerified', rec.lastVerified);
   if (rec.confidence !== 'unverified') {
     if (!rec.lastVerified) fail(where, 'verified records need lastVerified');
-    if (!rec.source?.url) fail(where, 'verified records need source.url');
+    // A projection may cite the researched records it rests on (basedOn) instead of one page.
+    if (!rec.source?.url && !(basedOn && rec.basedOn?.length)) fail(where, 'verified records need source.url');
   } else if (rec.lastVerified) {
     fail(where, 'an unverified record cannot have lastVerified; set a confidence level');
   }
@@ -246,6 +247,51 @@ read('candidate-research.json').records.forEach((rec, i) => {
   // Every researched record is categorized, statements as well as proposals.
   checkCategories(w, rec, true);
   raceItemsById[rec.id] = rec;
+});
+
+// Profiles, endorsements and projections for the U.S. candidates (the race
+// page's Overview, Alignment & endorsements and Projections tabs). Kept apart
+// from the race files and from the researched policy records.
+const PROFILE_LABELS = {
+  profile: new Set(['reported-fact', 'source-summary']),
+  endorsement: new Set(['reported-fact']),
+  projection: new Set(['projection']),
+};
+const RELATIONS = new Set(['endorsed', 'spent-for', 'spent-against']);
+const profiled = new Set();
+read('candidate-profiles.json').records.forEach((rec, i) => {
+  const w = `candidate-profiles.json records[${i}] (${rec.id})`;
+  if (!raceIds.has(rec.raceId)) fail(w, `raceId "${rec.raceId}" has no race file`);
+  else if (raceCountry[rec.raceId]) fail(w, 'these tabs are only filled for U.S. races');
+  else if (!raceCandidates[rec.raceId].has(rec.candidateId)) fail(w, `candidateId "${rec.candidateId}" is not in ${rec.raceId}`);
+  const labels = PROFILE_LABELS[rec.kind];
+  if (!labels) fail(w, `kind "${rec.kind}" is not allowed here (profile, endorsement or projection)`);
+  if (!rec.text) fail(w, 'missing text');
+  if (rec.coding != null || rec.stances != null || rec.categories != null) {
+    fail(w, 'these records are not coded; statements, plans and votes belong in candidate-research.json');
+  }
+  if (rec.evidenceQuote != null && typeof rec.evidenceQuote !== 'string') fail(w, 'evidenceQuote must be the supporting passage as text');
+  if (rec.kind === 'profile') {
+    const key = `${rec.raceId}/${rec.candidateId}`;
+    if (profiled.has(key)) fail(w, 'one profile per candidate');
+    profiled.add(key);
+  }
+  if (rec.kind === 'endorsement') {
+    if (!rec.endorser) fail(w, 'endorsements name the endorser');
+    if (!RELATIONS.has(rec.relation)) fail(w, `relation must be one of ${[...RELATIONS].join(', ')}`);
+    if (typeof rec.aiRelated !== 'boolean') fail(w, 'aiRelated must be true or false');
+  } else if (rec.endorser != null || rec.relation != null || rec.aiRelated != null) {
+    fail(w, 'endorser, relation and aiRelated are only for endorsements');
+  }
+  if (rec.kind === 'projection') {
+    if (!Array.isArray(rec.basedOn) || !rec.basedOn.length) fail(w, 'projections list the researched records they rest on in basedOn');
+    for (const id of rec.basedOn || []) {
+      const r = raceItemsById[id];
+      if (!r) fail(w, `basedOn ${id} is not a researched record`);
+      else if (r.raceId !== rec.raceId || r.candidateId !== rec.candidateId) fail(w, `basedOn ${id} is another candidate's record`);
+    }
+  } else if (rec.basedOn != null) fail(w, 'only projections use basedOn');
+  checkLabeledRecord(w, rec, labels || LABEL_TYPES, { basedOn: rec.kind === 'projection' });
 });
 
 // Categories for coded items stored in the race files (kept in a separate
