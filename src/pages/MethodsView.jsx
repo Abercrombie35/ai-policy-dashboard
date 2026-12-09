@@ -580,6 +580,18 @@ function MethodsView() {
         </p>
       </section>
 
+      <section id="search">
+        <h3>Search</h3>
+        <p>
+          The search box at the top of every page finds people (candidates and bill sponsors), races and bills by name, place,
+          title or bill number; a bill number can be typed with or without spaces and dots (HB 149, HB149). It matches the
+          words typed against the site's own data, with no AI model, and lists up to eight results, people first among equally
+          good matches. Choosing a bill opens it on the Legislation page and resets that page's filters, the party filter
+          included, if they would hide it. Unverified bills are listed only when "Show unverified drafts" is on. The words
+          typed are not stored or sent anywhere.
+        </p>
+      </section>
+
       <section id="assistant">
         <h3>The assistant (Ask button)</h3>
         <p>

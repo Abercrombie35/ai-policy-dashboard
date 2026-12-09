@@ -18,6 +18,7 @@ import ProposalsPanel from './components/ProposalsPanel';
 import WebsiteTour from './components/WebsiteTour';
 import ErrorBoundary from './components/ErrorBoundary';
 import Assistant from './components/Assistant';
+import SiteSearch from './components/SiteSearch';
 import { APP_VERSION } from './version';
 import { usRaces, usBills, results, geo, europeGeo, countRecords, datasetUpdated, allCodedRecords, domainsOf, trackOf, proposals, domains, raceById, officeType, racesForCountry, countryName, checkSummary } from './lib/data';
 import { allCandidates, questionsInDomain, deviationCell } from './lib/analysis';
@@ -219,10 +220,14 @@ function App() {
           <h1>Mapping the AI Policy Divide</h1>
           <p className="subtitle">Candidate positions, state legislation and party approaches to AI regulation</p>
         </div>
-        <label className="drafts-toggle">
-          <input type="checkbox" checked={includeDrafts} onChange={(e) => setIncludeDrafts(e.target.checked)} />
-          <span>Show unverified drafts</span>
-        </label>
+        <div className="topbar-tools">
+          {/* AIPD-602: search for people, races and bills, on every page. */}
+          <SiteSearch />
+          <label className="drafts-toggle">
+            <input type="checkbox" checked={includeDrafts} onChange={(e) => setIncludeDrafts(e.target.checked)} />
+            <span>Show unverified drafts</span>
+          </label>
+        </div>
       </header>
 
       <nav className="main-nav" aria-label="Sections">

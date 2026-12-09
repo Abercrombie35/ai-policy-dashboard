@@ -194,6 +194,13 @@ Built:
   runs in the browser. Answers are labelled "Matched from the site's data" or,
   when an AI model wrote them, "AI-generated answer". See "The assistant"
   in section 6 for switching on AI answers.
+- Search (AIPD-602): a search box at the top of every page finds people, races
+  and bills by name, place, title or bill number (typed with or without spaces
+  and dots). The up and down arrows move through the results, Enter opens one
+  and Escape closes the list. A bill opens on the Legislation page, whose
+  filters (the party filter included) reset if they would hide it. Matching
+  runs in the browser on the site's own data; nothing is sent anywhere. See
+  "Search" on the Methodology page (#/methods#search).
 - Corrections and replies (AIPD-206): a public GitHub form
   (.github/ISSUE_TEMPLATE/correction-or-reply.yml), a stated response time and a
   corrections log (#/corrections) built from every record's version history.
@@ -426,7 +433,14 @@ Requirements: Node.js 20 and npm.
   npm run preview    preview the production build
 
 On GitHub, every push and pull request runs the data checks, the assistant's
-index check and test set, and a build (.github/workflows/ci.yml).
+index check and test set, the bill sync and search tests, and a build
+(.github/workflows/ci.yml).
+
+Search (AIPD-602). src/lib/siteSearch.js builds the search index from the
+people, race and bill data and ranks matches; src/components/SiteSearch.jsx is
+the box. "npm run test:search" (tools/test_search.mjs) checks that every result
+links to a page that exists and that names, places and bill numbers find the
+right entry.
 
 Vercel: the repository is connected to Vercel, which deploys every push to
 main (and a preview for every pull request). vercel.json pins the settings:

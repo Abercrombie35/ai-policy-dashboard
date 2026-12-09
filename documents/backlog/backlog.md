@@ -77,7 +77,7 @@ Built from the project proposal and the dashboard as deployed on Nov. 26, 2026 (
 | AIPD-403 | Track C: elections outside the U.S. (2027) | EU AI Act implementation stance | 5 | **Should** | Done (Dec. 2; codebook 1.1 adds the EU-only question 'EU AI Act implementation'; 9 French records added; 5 of 8 French candidates coded (Le Pen, Bardella, Philippe: delay or simplify; Mélenchon: strengthen; Tondelier: implement as adopted; Bardella shifted from his 2024 vote for the Act); Attal, Retailleau and Ruffin: no evidence found; Poland's Konfederacja and KKP also coded; shown in 'where the candidates stand') | - |
 | AIPD-502 | Analysis and paper | RQ2 deviation patterns | 5 | **Should** | To do | AIPD-107 |
 | AIPD-505 | Analysis and paper | Versioned dataset release | 3 | **Should** | To do | AIPD-204, AIPD-302 |
-| AIPD-602 | Dashboard experience and context | Search for people, races and bills | 5 | **Should** | To do | AIPD-301 |
+| AIPD-602 | Dashboard experience and context | Search for people, races and bills | 5 | **Should** | Done (Dec. 9; search box at the top of every page for people, races and bills, by name, place, title or bill number; keyboard operable; 30 tests in CI) | AIPD-301 |
 | AIPD-605 | Dashboard experience and context | One public address for the live site | 1 | **Should** | To do | - |
 | AIPD-205 | Verification, coding and reliability | Let the cloud environment open source sites | 1 | **Could** | To do | - |
 | AIPD-307 | Track B: officeholders and state legislation | Notable officials beyond candidates | 8 | **Could** | To do | AIPD-301 |
@@ -563,13 +563,15 @@ Acceptance criteria:
 - [ ] Any formal survey goes through consent and IRB review
 
 #### AIPD-602: Search for people, races and bills
-*Should · 5 points · To do · Proposal: §1 (one-stop shop) · Depends on: AIPD-301*
+*Should · 5 points · Done (Dec. 9; search box at the top of every page for people, races and bills, by name, place, title or bill number; keyboard operable; 30 tests in CI) · Proposal: §1 (one-stop shop) · Depends on: AIPD-301*
 
 As a reader, I want to search by name or bill number so that I can find anything quickly.
 
 Acceptance criteria:
-- [ ] A search box covering candidates, officeholders, bills and races
-- [ ] Works by keyboard; results link to the right page
+- [x] A search box covering candidates, officeholders, bills and races
+- [x] Works by keyboard; results link to the right page
+
+Note: Dec. 9, 2026, at the project owner's request. The box sits above "Show unverified drafts" in the page header. It covers all 157 people (candidates and bill sponsors), 19 races and 117 bills, matching names with or without accents and hyphens, and bill numbers with or without spaces and dots; packages match any of their bill numbers (HB 5595 finds HB 5594-5596). It follows the combobox pattern: the up and down arrows choose, Enter opens, Escape closes and then clears. A bill opens on the Legislation page, whose filters and party filter reset if they would hide it. Unverified bills are listed only with drafts switched on. Matching runs in the browser; nothing typed is sent anywhere. Code: src/lib/siteSearch.js and src/components/SiteSearch.jsx; tests: tools/test_search.mjs (in CI). Described on the Methodology page (#/methods#search).
 
 #### AIPD-603: Polling and prediction markets as labelled context
 *Could · 8 points · To do · Proposal: §7*

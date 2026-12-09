@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import { PolicyBox, SourceList, makeSourceIndex } from '../components/PolicyBox';
 import { HiddenDraftsNotice } from '../components/ItemCard';
 import TrackerCoverage from '../components/TrackerCoverage';
@@ -6,6 +6,7 @@ import CampaignBills from '../components/CampaignBills';
 import { bills, billStatuses, filterDrafts, jurisdictionKey, jurisdictionLabel, blocOf, legislationNote, domainsOf, domains, DOMAIN_IDS, categoriesInDomain, primaryCategory, categoriesOf, billParty } from '../lib/data';
 import { useDrafts } from '../lib/drafts';
 import { usePartyFilter, groupOfBill } from '../lib/partyFilter';
+import { useHashRoute } from '../lib/router';
 
 function LegislationView() {
   const { includeDrafts } = useDrafts();
@@ -13,7 +14,8 @@ function LegislationView() {
   const [status, setStatus] = useState('all');
   const [domain, setDomain] = useState('all');
   const [category, setCategory] = useState('all');
-  const { matches } = usePartyFilter();
+  const { matches, clear } = usePartyFilter();
+  const { anchor } = useHashRoute();
 
   // U.S. jurisdictions first (federal, then states), then France and the EU.
   const states = useMemo(
@@ -33,6 +35,23 @@ function LegislationView() {
   );
   const shown = filterDrafts(inScope, includeDrafts);
   const areas = domain === 'all' ? DOMAIN_IDS : [domain];
+  // A link to one bill (#/legislation#bill-<id>, from search or the assistant)
+  // shows that bill even if a filter on this page would hide it: the filters
+  // go back to "all", then the page scrolls to the bill.
+  const [scrollTo, setScrollTo] = useState(null);
+  useEffect(() => {
+    const bill = anchor?.startsWith('bill-') ? bills.find((b) => `bill-${b.id}` === anchor) : null;
+    if (!bill || shown.includes(bill)) return;
+    const pageFiltered = state !== 'all' || status !== 'all' || domain !== 'all' || category !== 'all';
+    if (pageFiltered) { setState('all'); setStatus('all'); setDomain('all'); setCategory('all'); }
+    if (!matches(groupOfBill(bill))) clear();
+    if (pageFiltered || !matches(groupOfBill(bill))) setScrollTo(anchor);
+  }, [anchor]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => {
+    if (!scrollTo) return;
+    const el = document.getElementById(scrollTo);
+    if (el) { el.scrollIntoView(); setScrollTo(null); }
+  });
   const anchored = new Set();
   const anchorFor = (bill) => {
     if (anchored.has(bill.id)) return undefined;
