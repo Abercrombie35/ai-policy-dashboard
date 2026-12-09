@@ -1,0 +1,225 @@
+# Gemini relay gemini-01: prompt sent by the project owner to Gemini, and Gemini's reply as relayed on 2026-12-09.
+# Decisions on each claim: decisions/gemini-01.md
+
+===== PROMPT =====
+
+Please check each numbered item below against published sources on the web. Open the pages yourself; do not answer from memory. If you cannot open a page, say so rather than guessing.
+
+For EVERY item, reply in exactly this format:
+
+#<number>
+Verdict: confirmed / partly confirmed / not found / contradicted
+URL: <the page you read>
+Outlet and date published: <outlet>, <YYYY-MM-DD>
+Quote: "<the exact sentence(s) from that page that support the verdict, copied word for word, 300 characters or less>"
+Note: <one line: anything that differs from the claim, e.g. a different amount or date>
+
+Prefer, in this order: the candidate's or group's own page, an official government page (FEC, state election office, legislature), then an established news outlet. Use Wikipedia only to find the original source, never as the source itself.
+
+PART A - claims we have only from Wikipedia (find the original source)
+
+1. Josh Turek (Iowa, Democratic U.S. Senate nominee, 2026) supports regulating data centers, opposes tax incentives for their operators, and wants safeguards so data centers do not raise residential electricity rates.
+2. Josh Turek has criticized the concentration of AI technology among a small number of corporations.
+3. Gina Hinojosa (Texas, Democratic nominee for governor, 2026) said: "The federal government has failed to lead on this issue, and we cannot trust the billionaires profiting off of AI to self-regulate."
+4. In a September 2026 interview, Gina Hinojosa said she would support requiring a verified "kill switch" for advanced AI systems.
+5. In an October 2026 interview, Gina Hinojosa said AI should not replace teachers or nurses.
+6. The Alaska AFL-CIO endorsed Mary Peltola for U.S. Senate in 2026.
+7. The U.S. Chamber of Commerce endorsed Sen. Dan Sullivan (Alaska) for re-election in 2026.
+8. The Florida AFL-CIO endorsed David Jolly for Florida governor in 2026.
+9. The super PAC Leading the Future backed Byron Donalds for Florida governor (reported Feb. 12, 2026 as pledging $5 million).
+10. Kansas Gov. Laura Kelly endorsed Adam Hamilton for U.S. Senate in 2026.
+11. The Kansas AFL-CIO endorsed Adam Hamilton for U.S. Senate in 2026.
+12. The crypto super PAC Fairshake spent about $55 million against Sherrod Brown in the 2026 Ohio Senate special election.
+13. The United Auto Workers endorsed Jocelyn Benson for Michigan governor in June 2026.
+14. The Texas AFL-CIO endorsed Gina Hinojosa for Texas governor in 2026.
+15. Elon Musk gave $5 million toward Greg Abbott's 2026 re-election.
+
+PART B - reports we could not open (AI-industry money and endorsements)
+
+16. Public First Action ran an ad campaign of about $7 million (around July 17, 2026) that featured Ashley Moody and/or Byron Donalds.
+17. Tomorrow Together, a Democratic-aligned AI PAC, spent about $2.5 million on ads against Jon Husted (Ohio) and Roger Marshall (Kansas) in 2026.
+18. Alliance for a Better Future ran a seven-figure ad campaign in Michigan in 2026 praising Mike Rogers.
+19. Employees of Anthropic (individually or through a PAC) donated to Mary Peltola's 2026 Senate campaign.
+20. Anthropic's employee PAC gave about $200,000, and Anthropic co-founder Tom Brown about $300,000, to support Greg Abbott in 2026.
+21. Encode AI (or people tied to it) donated to Xavier Becerra's 2026 campaign for California governor, as reported by CalMatters around September 2026.
+22. Abdul El-Sayed said "Big AI" spent money against him in the 2026 Michigan Senate race; and whether any AI super PAC actually reported spending in that race.
+23. Mary Peltola said Alaska should take its "cue from the people of that region" on data centers (or similar remarks on data centers in 2026).
+24. Gov. Gavin Newsom, SEIU California and the California Democratic Party endorsed Xavier Becerra for governor after the June 2, 2026 primary.
+25. Endorsements of Rep. Jim Himes (Connecticut 4th District) in the 2026 general election by AFGE, the League of Conservation Voters or Planned Parenthood.
+
+===== REPLY (verbatim) =====
+
+#1
+Verdict: confirmed
+URL: https://www.iowapbs.org/shows/iowapress/special/14524/iowa-press-debates-us-senate
+Outlet and date published: Iowa PBS, 2026-10-07
+Quote: "I am absolutely in favor of some regulations on data centers... And I think one, we need to have no more tax breaks to these corporations. Pay their fair share. Secondly, we need to make sure that these data centers are not driving up the energy rates to the end user."
+Note: Turek said "energy rates to the end user" rather than specifically "residential electricity rates," and he won the November 3, 2026 U.S. Senate election.
+
+#2
+Verdict: partly confirmed
+URL: https://www.iowapbs.org/shows/iowapress/special/14524/iowa-press-debates-us-senate
+Outlet and date published: Iowa PBS, 2026-10-07
+Quote: "Well, AI is going to fundamentally transform this society. The question is, is it going to benefit all of us, or is this going to be a continuation of consolidation of wealth and power into the hands of a few?"
+Note: In the openable debate transcript, Turek warned of AI driving "consolidation of wealth and power into the hands of a few" rather than explicitly citing "concentration of AI technology among a small number of corporations"; a Sept. 21, 2026 C-SPAN clip referenced elsewhere could not be located on C-SPAN's site.
+
+#3
+Verdict: not found
+URL: none
+Outlet and date published: N/A
+Quote: ""
+Note: No openable primary or news source outside Wikipedia was found containing this exact quote; an identical opening phrase ("The federal government has failed to lead on this issue") appears in a July 2025 press release from California State Sen. Steve Padilla, while Hinojosa voiced general skepticism of federal inaction in her Sept. 25, 2026 Politico interview.
+
+#4
+Verdict: confirmed
+URL: https://www.youtube.com/watch?v=t4nFQ5rrF9U
+Outlet and date published: POLITICO, 2026-09-25
+Quote: "we need to have protections at the state to um make sure Texans are protected yes I would get on board with that with with a plan to make sure we are doing what we can as a state"
+Note: Spoken at 40:10–40:35 in response to Dasha Burns asking whether she would get on board with Gov. Gavin Newsom's proposal for "a verified kill switch for AI systems" (the exchange said "AI systems" rather than "advanced AI systems").
+
+#5
+Verdict: confirmed
+URL: https://www.wnycstudios.org/podcasts/tnyradiohour/articles/f1ff16858068cd6bb09aba44
+Outlet and date published: The New Yorker Radio Hour (WNYC Studios), 2026-10-21
+Quote: "What it is not for is to replace human beings. It is not to replace teachers. It is not to replace nurses."
+Note: Matches the claim verbatim from David Remnick's October 2026 interview with Hinojosa.
+
+#6
+Verdict: confirmed
+URL: https://marypeltola.com/press/releases/alaska-afl-cio-endorses-mary-peltola/
+Outlet and date published: Mary Peltola for U.S. Senate, 2026-06-18
+Quote: "ALASKA – Yesterday, the Alaska AFL-CIO endorsed lifelong Alaskan and former fishing boat captain Mary Peltola for U.S. Senate, citing her tireless advocacy on behalf of Alaska workers and recognizing her as the candidate who will fight for Alaska working families."
+Note: Matches the claim; the campaign's June 18, 2026 press release states the endorsement occurred the previous day.
+
+#7
+Verdict: confirmed
+URL: https://www.uschamber.com/improving-government/u-s-chamber-endorses-sen-dan-sullivan-for-u-s-senate-in-alaska
+Outlet and date published: U.S. Chamber of Commerce, 2026-08-14
+Quote: "WASHINGTON, D.C. – Today, the U.S. Chamber of Commerce announced its endorsement of Sen. Dan Sullivan for U.S. Senate in Alaska."
+Note: Matches the claim; the release also quotes the Chamber looking forward to working with him in "another successful term in the U.S. Senate."
+
+#8
+Verdict: confirmed
+URL: https://flaflcio.org/florida-labor-letter-the-primary-results-are-in-week-of-8-21/
+Outlet and date published: Florida AFL-CIO, 2026-08-26
+Quote: "In the Governor's race, the FL AFL-CIO's endorsed candidate David Jolly took home the Democratic nomination with 61% of the vote, solidifying his place as the presumed party front runner."
+Note: Matches the claim; the Florida AFL-CIO's undated 2026 endorsements page also lists David Jolly (with running mate Gwen Graham) for governor.
+
+#9
+Verdict: partly confirmed
+URL: https://wusf.org/text/politics-issues/2026-07-20/as-ai-grows-so-does-its-influence-on-florida-politics
+Outlet and date published: WUSF, 2026-07-20
+Quote: "Leading the Future, a pro-AI super PAC that pledged $5 million to support Donalds, gave $3 million to American Mission Florida on March 4, about a month following NBC News reporting about the commitment."
+Note: Confirms the super PAC's backing of Donalds and $5 million pledge, but could not locate an openable original NBC News report (and the Los Angeles Times article could not be opened) to verify the exact Feb. 12, 2026 reporting date.
+
+#10
+Verdict: confirmed
+URL: https://www.hppr.org/hppr-news/2026-10-13/former-kansas-gov-sam-brownback-steps-into-us-senate-campaign-to-endorse-roger-marshall
+Outlet and date published: High Plains Public Radio (Kansas Reflector), 2026-10-13
+Quote: "Hamilton has been endorsed by Democratic Gov. Laura Kelly and former Democratic Govs. Mark Parkinson, Kathleen Sebelius and John Carlin."
+Note: Matches the claim; the article originally appeared on Kansas Reflector and was republished by High Plains Public Radio.
+
+#11
+Verdict: confirmed
+URL: https://imvotingunion.com/slate/
+Outlet and date published: Kansas AFL-CIO (I'm Voting Union), 2026 (no exact date listed)
+Quote: "Kansas AFL-CIO I'm Voting Union 2026 General Election The Full Slate Every race Kansas labor weighed in on. Enter your address to see just your ballot. Federal Adam Hamilton U.S. Senate Download share graphic ↓ ★ Labor Endorsed"
+Note: Matches the claim for the 2026 general election; the Kansas AFL-CIO's endorsement slate page lists only the year 2026 rather than a specific publication date.
+
+#12
+Verdict: confirmed
+URL: https://www.fastcompany.com/91634768/the-midterms-werent-the-rebuke-of-ai-money-many-expected
+Outlet and date published: Fast Company, 2026-11-05
+Quote: "Fairshake likewise saw some of its biggest bets fail. The group spent $36.8 million supporting Ohio Sen. Jon Husted and another $19.7 million opposing his Democratic challenger, Sherrod Brown."
+Note: Fairshake spent about $56.5 million total in the race (via its affiliate Defend American Jobs), split between $36.8 million supporting Jon Husted and $19.7 million directly opposing Sherrod Brown.
+
+#13
+Verdict: confirmed
+URL: https://uaw.org/uaw-endorses-secretary-jocelyn-benson-and-dr-abdul-el-sayed-in-critical-michigan-races-for-governor-and-u-s-senate/
+Outlet and date published: UAW, 2026-06-05
+Quote: "For Governor of Michigan, the UAW is proud to endorse Secretary Jocelyn Benson. Michigan's 2026 Gubernatorial election is a critical race that sets us up for our May Day 2028 plans."
+Note: Matches the claim; the endorsement was announced on June 5, 2026.
+
+#14
+Verdict: confirmed
+URL: https://texasaflcio.org/news/lone-star-labor-our-slate-statewide-endorsements
+Outlet and date published: Texas AFL-CIO, 2026-01-29
+Quote: "These candidates have proven to us that they have the backs of working people, and the Texas labor movement will have their backs in the March primary: Statewide Endorsements U.S. Senate: No Action Governor: Gina Hinojosa (D),Member of TSEU (CWA 6186)"
+Note: Matches the claim; Texas AFL-CIO COPE endorsed Hinojosa for the 2026 primary in January 2026.
+
+#15
+Verdict: confirmed
+URL: https://www.pbs.org/newshour/politics/elon-musk-gambled-445-million-to-boost-republicans-in-the-midterms-it-came-up-short
+Outlet and date published: PBS News (Associated Press), 2026-11-05
+Quote: "Musk spent at least $5 million to try to reelect Republican Gov. Greg Abbott, who lost."
+Note: Matches the claim, with PBS News/AP reporting "at least $5 million" (a Houston Chronicle article on the donation could not be opened due to access restrictions, so PBS News was used instead).
+
+#16
+Verdict: confirmed
+URL: https://publicfirstaction.us/news/public-first-action-launches-15-million-conservative-ai-consensus-project
+Outlet and date published: Public First Action, 2026-07-17
+Quote: "The project opens with more than $7 million in advertising, going live this week, featuring four Republican members of Congress ... Sen. Josh Hawley, Sen. Tom Cotton,Rep. Byron Donalds, and Sen. Ashley Moody."
+Note: The press release specifies "more than $7 million" (opening a $15 million project) and features both Byron Donalds and Ashley Moody alongside Josh Hawley and Tom Cotton.
+
+#17
+Verdict: confirmed
+URL: https://www.cfodive.com/news/ai-regulation-push-gains-steam-ahead-midterms/872834/
+Outlet and date published: CFO Dive, 2026-10-27
+Quote: "In a report published Oct. 23, Semafor said the Democratic-aligned political group Tomorrow Together was launching $2.5 million in advertising targeting Republican Sens. Jon Husted of Ohio and Roger Marshall of Kansas over their ties to data-center projects and technology investors."
+Note: FEC filings tracked by Transformer (C00958603) similarly show about $2.53 million in independent expenditures opposing Jon Husted ($1.52M) and Roger Marshall ($1.01M).
+
+#18
+Verdict: partly confirmed
+URL: https://punchbowl.news/article/tech/ai-spending-senate/
+Outlet and date published: Punchbowl News, 2026-09-27
+Quote: "The Alliance for a Better Future is spending “seven figures” on issue ads praising Republican Senate candidates ... highlighting GOP Sens. Susan Collins (Maine) and Roger Marshall (Kan.) plus Rep. Ashley Hinson (R-Iowa) and former Rep. Mike Rogers (R-Mich.)."
+Note: The seven-figure spend covered four Republican Senate candidates across Maine, Kansas, Iowa, and Michigan rather than Michigan alone (full Punchbowl News article is paywalled beyond the preview).
+
+#19
+Verdict: not found
+URL: https://thealaskacurrent.com/2026/07/22/jkt-reports-big-haul-heading-into-governors-race-primary/
+Outlet and date published: The Alaska Current, 2026-07-22
+Quote: "Kreiss-Tomkins' out-of-state contributions include more than 40 five-figure contributions, with some of the largest contributions coming from employees of AI company Anthropic..."
+Note: No published news or FEC-tracked AnthroPAC/Anthropic records were found showing donations to Mary Peltola's 2026 Senate campaign; Anthropic employees donated to Alaska gubernatorial candidate Jonathan Kreiss-Tomkins instead.
+
+#20
+Verdict: confirmed
+URL: https://www.texastribune.org/2026/10/27/texas-governor-election-abbott-hinojosa-campaign-finance-fundraising/
+Outlet and date published: The Texas Tribune, 2026-10-27
+Quote: "Artificial intelligence interests contributed to Abbott, too, as the governor has sought to rein in data center development in response to rural backlash to their rapid influx. Tom Brown, the co-founder of Anthropic, donated $300,000, while Anthropic's employee-funded PAC gave $200,000."
+Note: Exact amounts confirmed in Texas campaign finance filings covering Sept. 25 through Oct. 24, 2026.
+
+#21
+Verdict: confirmed
+URL: https://calmatters.org/politics/2026/09/california-governor-race-ai-safety/
+Outlet and date published: CalMatters, 2026-09-18
+Quote: "Christian said the group is “cautiously optimistic” about Becerra's general call for stricter regulations. Encode AI is a donor to Becerra's campaign."
+Note: CalMatters reported on September 18, 2026 that Encode AI itself is a donor to Becerra's campaign, without citing a specific dollar amount.
+
+#22
+Verdict: partly confirmed
+URL: https://www.pbs.org/newshour/politics/fact-checking-abdul-el-sayed-and-haley-stevens-claims-ahead-of-the-michigan-democratic-senate-primary
+Outlet and date published: PBS News (via PolitiFact), 2026-08-03
+Quote: "There are two major artificial intelligence industry super PACs involved in the 2026 midterms: Leading the Future and Public Action First. Neither group has been involved with any Michigan Senate race spending, nor have any other significant AI-industry super PACs."
+Note: El-Sayed did say "Big AI is spending big against me" in an Oct. 17, 2026 campaign release (abdulforsenate.com) and made a similar primary debate claim, but neither primary FEC filings nor post-election FEC trackers (VoteLog, Dec. 5, 2026) show any AI super PAC reporting spending in the race.
+
+#23
+Verdict: confirmed
+URL: https://time.com/article/2026/09/25/the-data-center-debate-taking-over-native-american-tribes/
+Outlet and date published: TIME, 2026-09-25
+Quote: "Asked about data centers at a Fairbanks Labor Day event, she said she takes her “cue from the people of that region,” deferring to local support provided it doesn't strain the grid for existing ratepayers."
+Note: Peltola said she herself takes her "cue from the people of that region" (rather than saying "Alaska should"), provided data centers do not strain the grid for existing ratepayers.
+
+#24
+Verdict: partly confirmed
+URL: https://www.seiu-usww.org/press_release/seiu-california-makes-dual-endorsement-for-governor-xavier-becerra-tom-steyer/
+Outlet and date published: SEIU-USWW (SEIU California press release), 2026-05-12
+Quote: "Sacramento, CA – The Service Employees International Union (SEIU) California today announced the 750,000 member organization's dual endorsement of Tom Steyer and Xavier Becerra in the race for California's next governor."
+Note: All three endorsed Becerra, and Gov. Gavin Newsom (June 9, 2026, per Courthouse News/TIME; an LA Times article was paywalled) and CADEM (July 13, 2026, cadem.org) did so after the June 2 primary, but SEIU California issued a dual endorsement of Becerra and Tom Steyer on May 12, 2026, before the primary.
+
+#25
+Verdict: confirmed
+URL: https://www.afge.org/publication/largest-federal-employee-union-endorses-5-connecticut-incumbents-for-reelection-to-congress/
+Outlet and date published: American Federation of Government Employees (AFGE), 2026-08-06
+Quote: "The endorsed candidates are Reps. John Larson (CT-1), Joe Courtney (CT-2), Rosa DeLauro (CT-3), Jim Himes (CT-4), and Jahana Hayes (CT-5)."
+Note: AFGE (Aug. 6, 2026) and Planned Parenthood Action Fund (plannedparenthoodaction.org/endorsements) both endorsed Himes for the 2026 election; no 2026 League of Conservation Voters endorsement of Himes was found (lcv.org/endorsements is paginated and searches only returned a 2020 LCV endorsement).

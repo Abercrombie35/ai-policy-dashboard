@@ -85,24 +85,29 @@
       "candidateId": "dan-sullivan",
       "kind": "endorsement",
       "labelType": "reported-fact",
-      "text": "The U.S. Chamber of Commerce is listed among organizations endorsing Sullivan.",
+      "text": "The U.S. Chamber of Commerce announced its endorsement of Sullivan for re-election on Aug. 14, 2026.",
       "endorser": "U.S. Chamber of Commerce",
       "relation": "endorsed",
       "aiRelated": false,
       "source": {
-        "title": "Wikipedia: 2026 United States Senate election in Alaska (Endorsements, Organizations)",
-        "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Alaska"
+        "title": "U.S. Chamber of Commerce: U.S. Chamber Endorses Sen. Dan Sullivan for U.S. Senate in Alaska (Aug. 14, 2026)",
+        "url": "https://www.uschamber.com/improving-government/u-s-chamber-endorses-sen-dan-sullivan-for-u-s-senate-in-alaska"
       },
-      "publishedDate": null,
-      "lastVerified": "2026-12-08",
-      "confidence": "low",
-      "evidenceQuote": "United States Chamber of Commerce",
-      "version": 1,
+      "publishedDate": "2026-08-14",
+      "lastVerified": "2026-12-09",
+      "confidence": "medium",
+      "evidenceQuote": "WASHINGTON, D.C. – Today, the U.S. Chamber of Commerce announced its endorsement of Sen. Dan Sullivan for U.S. Senate in Alaska.",
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-12-08",
           "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        },
+        {
+          "version": 2,
+          "date": "2026-12-09",
+          "note": "Re-sourced on 2026-12-09 from Wikipedia: 2026 United States Senate election in Alaska (Endorsements, Organizations) to the page cited, where the supporting passage (evidenceQuote) was found word for word; the project owner's Gemini check (relay gemini-01, claim 7) pointed to it. Not reviewed by a person."
         }
       ]
     },
@@ -220,24 +225,29 @@
       "candidateId": "mary-peltola",
       "kind": "endorsement",
       "labelType": "reported-fact",
-      "text": "The Alaska AFL-CIO, the state's labor federation, is listed among the labor unions endorsing Peltola.",
+      "text": "The Alaska AFL-CIO endorsed Peltola for U.S. Senate on June 17, 2026, citing her advocacy on behalf of Alaska workers, her campaign announced.",
       "endorser": "Alaska AFL-CIO",
       "relation": "endorsed",
       "aiRelated": false,
       "source": {
-        "title": "Wikipedia: 2026 United States Senate election in Alaska (Endorsements, Labor unions)",
-        "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Alaska"
+        "title": "Mary Peltola for U.S. Senate: Alaska AFL-CIO Endorses Mary Peltola (June 18, 2026)",
+        "url": "https://marypeltola.com/press/releases/alaska-afl-cio-endorses-mary-peltola/"
       },
-      "publishedDate": null,
-      "lastVerified": "2026-12-08",
-      "confidence": "low",
-      "evidenceQuote": "Alaska AFL-CIO",
-      "version": 1,
+      "publishedDate": "2026-06-18",
+      "lastVerified": "2026-12-09",
+      "confidence": "medium",
+      "evidenceQuote": "ALASKA – Yesterday, the Alaska AFL-CIO endorsed lifelong Alaskan and former fishing boat captain Mary Peltola for U.S. Senate, citing her tireless advocacy on behalf of Alaska workers and recognizing her as the candidate who will fight for Alaska working families.",
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-12-08",
           "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        },
+        {
+          "version": 2,
+          "date": "2026-12-09",
+          "note": "Re-sourced on 2026-12-09 from Wikipedia: 2026 United States Senate election in Alaska (Endorsements, Labor unions) to the page cited, where the supporting passage (evidenceQuote) was found word for word; the project owner's Gemini check (relay gemini-01, claim 6) pointed to it. Not reviewed by a person."
         }
       ]
     },
@@ -247,23 +257,29 @@
       "candidateId": "mary-peltola",
       "kind": "projection",
       "labelType": "projection",
-      "text": "In the Senate, Peltola's one sourced AI record points to backing data centers only where they cover their own costs and local voices are heard. The record is silent on federal preemption, chip sales to China and AI safety rules, so votes on those are hard to call.",
+      "text": "In the Senate, Peltola's two sourced AI records point to backing data centers only where local communities want them and where they pay their own way without straining the grid for existing ratepayers. The records are silent on federal preemption, chip sales to China and AI safety rules, so votes on those are hard to call.",
       "source": {
         "title": null,
         "url": null
       },
       "basedOn": [
-        "cr-ak-sen-peltola-1"
+        "cr-ak-sen-peltola-1",
+        "cr-ak-sen-peltola-2"
       ],
-      "publishedDate": "2026-12-08",
-      "lastVerified": "2026-12-08",
+      "publishedDate": "2026-12-09",
+      "lastVerified": "2026-12-09",
       "confidence": "low",
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-12-08",
           "note": "Written by an AI model from the 1 sourced record listed under Based on and the election result; no new facts. Confidence is Medium when it rests on 3 or more records including at least one High-confidence record, otherwise Low. Not reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-12-09",
+          "note": "Rewritten on 2026-12-09 after the records it rests on were corrected or added following the project owner's Gemini check (relay gemini-01); now rests on 2 records. No new facts. Not reviewed."
         }
       ]
     },
@@ -448,6 +464,60 @@
           "version": 1,
           "date": "2026-12-08",
           "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-xavier-becerra-2",
+      "raceId": "ca-governor-2026",
+      "candidateId": "xavier-becerra",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Encode AI, which sponsored the California law requiring AI companies to disclose how they handle catastrophic risks, is a donor to Becerra's campaign, CalMatters reported.",
+      "endorser": "Encode AI",
+      "relation": "spent-for",
+      "aiRelated": true,
+      "source": {
+        "title": "CalMatters: Where do Xavier Becerra and Steve Hilton stand on AI safety? (Sept. 18, 2026)",
+        "url": "https://calmatters.org/politics/2026/09/california-governor-race-ai-safety/"
+      },
+      "publishedDate": "2026-09-18",
+      "lastVerified": "2026-12-09",
+      "confidence": "medium",
+      "evidenceQuote": "Christian said the group is \"cautiously optimistic\" about Becerra's general call for stricter regulations. Encode AI is a donor to Becerra's campaign.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-09",
+          "note": "Added 2026-12-09 after the project owner's Gemini check (relay gemini-01, claim 21). The supporting passage (evidenceQuote) was found word for word on the cited page the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-xavier-becerra-3",
+      "raceId": "ca-governor-2026",
+      "candidateId": "xavier-becerra",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "SEIU California, with 750,000 members, made a dual endorsement of Becerra and Tom Steyer for governor on May 12, 2026, before the primary.",
+      "endorser": "SEIU California",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "SEIU-USWW: SEIU California Makes Dual Endorsement for Governor: Xavier Becerra + Tom Steyer (May 12, 2026)",
+        "url": "https://www.seiu-usww.org/press_release/seiu-california-makes-dual-endorsement-for-governor-xavier-becerra-tom-steyer/"
+      },
+      "publishedDate": "2026-05-12",
+      "lastVerified": "2026-12-09",
+      "confidence": "medium",
+      "evidenceQuote": "Sacramento, CA – The Service Employees International Union (SEIU) California today announced the 750,000 member organization's dual endorsement of Tom Steyer and Xavier Becerra in the race for California's next governor.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-09",
+          "note": "Added 2026-12-09 after the project owner's Gemini check (relay gemini-01, claim 24). The supporting passage (evidenceQuote) was found word for word on the cited page the same day. Not reviewed by a person."
         }
       ]
     },
@@ -797,6 +867,33 @@
       ]
     },
     {
+      "id": "en-jim-himes-2",
+      "raceId": "ct-house-04-2026",
+      "candidateId": "jim-himes",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "The American Federation of Government Employees endorsed Himes and Connecticut's four other House incumbents for re-election in August 2026.",
+      "endorser": "American Federation of Government Employees",
+      "relation": "endorsed",
+      "aiRelated": false,
+      "source": {
+        "title": "AFGE: Largest federal employee union endorses 5 Connecticut incumbents for reelection to Congress (Aug. 6, 2026)",
+        "url": "https://www.afge.org/publication/largest-federal-employee-union-endorses-5-connecticut-incumbents-for-reelection-to-congress/"
+      },
+      "publishedDate": "2026-08-06",
+      "lastVerified": "2026-12-09",
+      "confidence": "medium",
+      "evidenceQuote": "The endorsed candidates are Reps. John Larson (CT-1), Joe Courtney (CT-2), Rosa DeLauro (CT-3), Jim Himes (CT-4), and Jahana Hayes (CT-5).",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-09",
+          "note": "Added 2026-12-09 from the project owner's Gemini check (relay gemini-01, claim 25). The page refuses automated readers, so the supporting passage (evidenceQuote) rests on the relay: Medium at most. Not reviewed by a person."
+        }
+      ]
+    },
+    {
       "id": "pj-jim-himes",
       "raceId": "ct-house-04-2026",
       "candidateId": "jim-himes",
@@ -932,24 +1029,29 @@
       "candidateId": "byron-donalds",
       "kind": "endorsement",
       "labelType": "reported-fact",
-      "text": "Wikipedia lists the super PAC Leading the Future among organizations endorsing Donalds in the Republican primary, citing a Feb. 12, 2026 report headlined \"AI Titans Back Byron Donalds: Super PAC Pledges $5M for Florida Governor Race.\"",
+      "text": "Leading the Future, a pro-AI super PAC that pledged $5 million to support Donalds, gave $3 million on March 4, 2026 to American Mission Florida, some of which soon paid for pro-Donalds TV ads, WUSF reported.",
       "endorser": "Leading the Future",
-      "relation": "endorsed",
+      "relation": "spent-for",
       "aiRelated": true,
       "source": {
-        "title": "Wikipedia: 2026 Florida gubernatorial election (Republican primary endorsements, Organizations)",
-        "url": "https://en.wikipedia.org/wiki/2026_Florida_gubernatorial_election"
+        "title": "WUSF: As AI grows, so does its influence on Florida politics (July 20, 2026)",
+        "url": "https://wusf.org/text/politics-issues/2026-07-20/as-ai-grows-so-does-its-influence-on-florida-politics"
       },
-      "publishedDate": null,
-      "lastVerified": "2026-12-08",
-      "confidence": "low",
-      "evidenceQuote": "AI Titans Back Byron Donalds: Super PAC Pledges $5M for Florida Governor Race",
-      "version": 1,
+      "publishedDate": "2026-07-20",
+      "lastVerified": "2026-12-09",
+      "confidence": "medium",
+      "evidenceQuote": "Leading the Future, a pro-AI super PAC that pledged $5 million to support Donalds, gave $3 million to American Mission Florida on March 4, about a month following NBC News reporting about the commitment.",
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-12-08",
           "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        },
+        {
+          "version": 2,
+          "date": "2026-12-09",
+          "note": "Re-sourced on 2026-12-09 from Wikipedia: 2026 Florida gubernatorial election (Republican primary endorsements, Organizations) to the page cited, where the supporting passage (evidenceQuote) was found word for word; the project owner's Gemini check (relay gemini-01, claim 9) pointed to it. Not reviewed by a person. The Feb. 12, 2026 date of the original pledge report could not be confirmed, so it was dropped; relation changed from endorsed to spent-for."
         }
       ]
     },
@@ -1004,6 +1106,33 @@
           "version": 1,
           "date": "2026-12-08",
           "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-byron-donalds-4",
+      "raceId": "fl-governor-2026",
+      "candidateId": "byron-donalds",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Public First Action opened its $15 million Conservative Consensus Project in July 2026 with more than $7 million in ads featuring Donalds, Ashley Moody, Josh Hawley and Tom Cotton, whom it credits with leading \"the fight to keep America's most advanced technology out of the hands of our adversaries and to hold AI companies accountable.\"",
+      "endorser": "Public First Action",
+      "relation": "spent-for",
+      "aiRelated": true,
+      "source": {
+        "title": "Public First Action: Public First Action Launches $15 Million Conservative AI Consensus Project (July 17, 2026)",
+        "url": "https://publicfirstaction.us/news/public-first-action-launches-15-million-conservative-ai-consensus-project"
+      },
+      "publishedDate": "2026-07-17",
+      "lastVerified": "2026-12-09",
+      "confidence": "medium",
+      "evidenceQuote": "The project opens with more than $7 million in advertising, going live this week, featuring four Republican members of Congress who have led the fight to keep America's most advanced technology out of the hands of our adversaries and to hold AI companies accountable to the people they serve: Sen. Josh Hawley, Sen. Tom Cotton, Rep. Byron Donalds, and Sen. Ashley Moody.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-09",
+          "note": "Added 2026-12-09 after the project owner's Gemini check (relay gemini-01, claim 16). The supporting passage (evidenceQuote) was found word for word on the cited page the same day. Not reviewed by a person."
         }
       ]
     },
@@ -1121,24 +1250,29 @@
       "candidateId": "david-jolly",
       "kind": "endorsement",
       "labelType": "reported-fact",
-      "text": "The Florida AFL-CIO, the state's labor federation, is listed among unions endorsing Jolly.",
+      "text": "The Florida AFL-CIO endorsed Jolly for governor; its Aug. 26, 2026 labor letter called him its endorsed candidate after he won the Democratic nomination with 61% of the vote.",
       "endorser": "Florida AFL-CIO",
       "relation": "endorsed",
       "aiRelated": false,
       "source": {
-        "title": "Wikipedia: 2026 Florida gubernatorial election (Democratic endorsements, Labor unions)",
-        "url": "https://en.wikipedia.org/wiki/2026_Florida_gubernatorial_election"
+        "title": "Florida AFL-CIO: Florida Labor Letter – The (Primary) Results Are In! (Week of 8/21) (Aug. 26, 2026)",
+        "url": "https://flaflcio.org/florida-labor-letter-the-primary-results-are-in-week-of-8-21/"
       },
-      "publishedDate": null,
-      "lastVerified": "2026-12-08",
-      "confidence": "low",
-      "evidenceQuote": "Florida AFL-CIO",
-      "version": 1,
+      "publishedDate": "2026-08-26",
+      "lastVerified": "2026-12-09",
+      "confidence": "medium",
+      "evidenceQuote": "In the Governor's race, the FL AFL-CIO's endorsed candidate David Jolly took home the Democratic nomination with 61% of the vote, solidifying his place as the presumed party front runner.",
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-12-08",
           "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        },
+        {
+          "version": 2,
+          "date": "2026-12-09",
+          "note": "Re-sourced on 2026-12-09 from Wikipedia: 2026 Florida gubernatorial election (Democratic endorsements, Labor unions) to the page cited, where the supporting passage (evidenceQuote) was found word for word; the project owner's Gemini check (relay gemini-01, claim 8) pointed to it. Not reviewed by a person."
         }
       ]
     },
@@ -1378,6 +1512,33 @@
           "version": 1,
           "date": "2026-12-08",
           "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-ashley-moody-3",
+      "raceId": "fl-senate-2026",
+      "candidateId": "ashley-moody",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Public First Action opened its $15 million Conservative Consensus Project in July 2026 with more than $7 million in ads featuring Moody, Byron Donalds, Josh Hawley and Tom Cotton, whom it credits with leading \"the fight to keep America's most advanced technology out of the hands of our adversaries and to hold AI companies accountable.\"",
+      "endorser": "Public First Action",
+      "relation": "spent-for",
+      "aiRelated": true,
+      "source": {
+        "title": "Public First Action: Public First Action Launches $15 Million Conservative AI Consensus Project (July 17, 2026)",
+        "url": "https://publicfirstaction.us/news/public-first-action-launches-15-million-conservative-ai-consensus-project"
+      },
+      "publishedDate": "2026-07-17",
+      "lastVerified": "2026-12-09",
+      "confidence": "medium",
+      "evidenceQuote": "The project opens with more than $7 million in advertising, going live this week, featuring four Republican members of Congress who have led the fight to keep America's most advanced technology out of the hands of our adversaries and to hold AI companies accountable to the people they serve: Sen. Josh Hawley, Sen. Tom Cotton, Rep. Byron Donalds, and Sen. Ashley Moody.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-09",
+          "note": "Added 2026-12-09 after the project owner's Gemini check (relay gemini-01, claim 16). The supporting passage (evidenceQuote) was found word for word on the cited page the same day. Not reviewed by a person."
         }
       ]
     },
@@ -1652,23 +1813,29 @@
       "candidateId": "josh-turek",
       "kind": "projection",
       "labelType": "projection",
-      "text": "In the Senate, Turek's record, which comes only from Wikipedia's summary, points to regulating data centers, ending tax incentives for them and shielding home electricity rates, with wariness of AI's concentration in a few corporations. The record is silent on federal preemption, chip sales and AI safety rules.",
+      "text": "In the Senate, Turek's debate remarks point to binding conditions on data centers: no more tax breaks, no higher power bills for consumers and closed-loop cooling to save water. On AI he has called for protections for jobs, children, data security and elections without ceding ground to China. The record is silent on federal preemption, chip sales and safety rules for AI developers.",
       "source": {
         "title": null,
         "url": null
       },
       "basedOn": [
-        "cr-ia-sen-turek-1"
+        "cr-ia-sen-turek-1",
+        "cr-ia-sen-turek-2"
       ],
-      "publishedDate": "2026-12-08",
-      "lastVerified": "2026-12-08",
+      "publishedDate": "2026-12-09",
+      "lastVerified": "2026-12-09",
       "confidence": "low",
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-12-08",
           "note": "Written by an AI model from the 1 sourced record listed under Based on and the election result; no new facts. Confidence is Medium when it rests on 3 or more records including at least one High-confidence record, otherwise Low. Not reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-12-09",
+          "note": "Rewritten on 2026-12-09 after the records it rests on were corrected or added following the project owner's Gemini check (relay gemini-01); now rests on 2 records. No new facts. Not reviewed."
         }
       ]
     },
@@ -1729,24 +1896,29 @@
       "candidateId": "adam-hamilton",
       "kind": "endorsement",
       "labelType": "reported-fact",
-      "text": "Wikipedia lists Kansas Gov. Laura Kelly among Hamilton's post-primary endorsements.",
+      "text": "Hamilton has been endorsed by Gov. Laura Kelly and former Govs. Mark Parkinson, Kathleen Sebelius and John Carlin, the Kansas Reflector reported.",
       "endorser": "Laura Kelly (governor of Kansas)",
       "relation": "endorsed",
       "aiRelated": false,
       "source": {
-        "title": "Wikipedia: 2026 United States Senate election in Kansas",
-        "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Kansas"
+        "title": "High Plains Public Radio (Kansas Reflector): Former Kansas Gov. Sam Brownback steps into US Senate campaign to endorse Roger Marshall (Oct. 13, 2026)",
+        "url": "https://www.hppr.org/hppr-news/2026-10-13/former-kansas-gov-sam-brownback-steps-into-us-senate-campaign-to-endorse-roger-marshall"
       },
-      "publishedDate": null,
-      "lastVerified": "2026-12-08",
-      "confidence": "low",
-      "evidenceQuote": "Laura Kelly, governor of Kansas (2019–present)",
-      "version": 1,
+      "publishedDate": "2026-10-13",
+      "lastVerified": "2026-12-09",
+      "confidence": "medium",
+      "evidenceQuote": "Hamilton has been endorsed by Democratic Gov. Laura Kelly and former Democratic Govs. Mark Parkinson, Kathleen Sebelius and John Carlin.",
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-12-08",
           "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        },
+        {
+          "version": 2,
+          "date": "2026-12-09",
+          "note": "Re-sourced on 2026-12-09 from Wikipedia: 2026 United States Senate election in Kansas to the page cited, where the supporting passage (evidenceQuote) was found word for word; the project owner's Gemini check (relay gemini-01, claim 10) pointed to it. Not reviewed by a person."
         }
       ]
     },
@@ -1756,24 +1928,29 @@
       "candidateId": "adam-hamilton",
       "kind": "endorsement",
       "labelType": "reported-fact",
-      "text": "Wikipedia lists the Kansas AFL-CIO among the labor unions endorsing Hamilton after the primary.",
+      "text": "The Kansas AFL-CIO lists Hamilton as \"Labor Endorsed\" for U.S. Senate on its 2026 general-election slate.",
       "endorser": "Kansas AFL-CIO",
       "relation": "endorsed",
       "aiRelated": false,
       "source": {
-        "title": "Wikipedia: 2026 United States Senate election in Kansas",
-        "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Kansas"
+        "title": "Kansas AFL-CIO (I'm Voting Union): The Full Slate, 2026 general election (undated)",
+        "url": "https://imvotingunion.com/slate/"
       },
       "publishedDate": null,
-      "lastVerified": "2026-12-08",
-      "confidence": "low",
-      "evidenceQuote": "Kansas AFL-CIO",
-      "version": 1,
+      "lastVerified": "2026-12-09",
+      "confidence": "medium",
+      "evidenceQuote": "Kansas AFL-CIO I'm Voting Union 2026 General Election The Full Slate Every race Kansas labor weighed in on. Enter your address to see just your ballot. Federal Adam Hamilton U.S. Senate Download share graphic ↓ ★ Labor Endorsed",
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-12-08",
           "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        },
+        {
+          "version": 2,
+          "date": "2026-12-09",
+          "note": "Re-sourced on 2026-12-09 from Wikipedia: 2026 United States Senate election in Kansas to the page cited, where the supporting passage (evidenceQuote) was found word for word; the project owner's Gemini check (relay gemini-01, claim 11) pointed to it. Not reviewed by a person."
         }
       ]
     },
@@ -1907,6 +2084,33 @@
           "version": 1,
           "date": "2026-12-08",
           "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-roger-marshall-4",
+      "raceId": "ks-senate-2026",
+      "candidateId": "roger-marshall",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Tomorrow Together, a Democratic-aligned group, launched $2.5 million in ads against Marshall and Sen. Jon Husted of Ohio over their ties to data-center projects and technology investors, Semafor reported (via CFO Dive).",
+      "endorser": "Tomorrow Together",
+      "relation": "spent-against",
+      "aiRelated": true,
+      "source": {
+        "title": "CFO Dive: AI regulation push gains steam ahead of midterms (Oct. 27, 2026)",
+        "url": "https://www.cfodive.com/news/ai-regulation-push-gains-steam-ahead-midterms/872834/"
+      },
+      "publishedDate": "2026-10-27",
+      "lastVerified": "2026-12-09",
+      "confidence": "medium",
+      "evidenceQuote": "In a report published Oct. 23, Semafor said the Democratic-aligned political group Tomorrow Together was launching $2.5 million in advertising targeting Republican Sens. Jon Husted of Ohio and Roger Marshall of Kansas over their ties to data-center projects and technology investors.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-09",
+          "note": "Added 2026-12-09 after the project owner's Gemini check (relay gemini-01, claim 17). The supporting passage (evidenceQuote) was found word for word on the cited page the same day. Not reviewed by a person."
         }
       ]
     },
@@ -2296,24 +2500,29 @@
       "candidateId": "jocelyn-benson",
       "kind": "endorsement",
       "labelType": "reported-fact",
-      "text": "The United Auto Workers endorsed Benson for governor in June 2026, in the same announcement as its endorsement of Abdul El-Sayed for U.S. Senate.",
+      "text": "The United Auto Workers endorsed Benson for governor on June 5, 2026, in the same announcement as its endorsement of Abdul El-Sayed for U.S. Senate.",
       "endorser": "United Auto Workers",
       "relation": "endorsed",
       "aiRelated": false,
       "source": {
-        "title": "Wikipedia: Jocelyn Benson",
-        "url": "https://en.wikipedia.org/wiki/Jocelyn_Benson"
+        "title": "UAW: UAW Endorses Secretary Jocelyn Benson and Dr. Abdul El-Sayed in Critical Michigan Races for Governor and U.S. Senate (June 5, 2026)",
+        "url": "https://uaw.org/uaw-endorses-secretary-jocelyn-benson-and-dr-abdul-el-sayed-in-critical-michigan-races-for-governor-and-u-s-senate/"
       },
-      "publishedDate": null,
-      "lastVerified": "2026-12-08",
-      "confidence": "low",
-      "evidenceQuote": "Her campaign was endorsed by United Auto Workers in June 2026, alongside Abdul El-Sayed's campaign in the 2026 U.S. Senate election.",
-      "version": 1,
+      "publishedDate": "2026-06-05",
+      "lastVerified": "2026-12-09",
+      "confidence": "medium",
+      "evidenceQuote": "For Governor of Michigan, the UAW is proud to endorse Secretary Jocelyn Benson. Michigan's 2026 Gubernatorial election is a critical race that sets us up for our May Day 2028 plans.",
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-12-08",
           "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        },
+        {
+          "version": 2,
+          "date": "2026-12-09",
+          "note": "Re-sourced on 2026-12-09 from Wikipedia: Jocelyn Benson to the page cited, as checked with Gemini by the project owner (relay gemini-01, claim 13). The page refuses automated readers, so the supporting passage (evidenceQuote) rests on the relay: Medium at most. Not reviewed by a person."
         }
       ]
     },
@@ -2690,6 +2899,33 @@
       ]
     },
     {
+      "id": "en-mike-rogers-4",
+      "raceId": "mi-senate-2026",
+      "candidateId": "mike-rogers",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Alliance for a Better Future spent \"seven figures\" on issue ads praising Republican Senate candidates, including Rogers, Susan Collins, Roger Marshall and Ashley Hinson, Punchbowl News reported.",
+      "endorser": "Alliance for a Better Future",
+      "relation": "spent-for",
+      "aiRelated": true,
+      "source": {
+        "title": "Punchbowl News: report on AI groups' Senate ad spending (Sept. 27, 2026)",
+        "url": "https://punchbowl.news/article/tech/ai-spending-senate/"
+      },
+      "publishedDate": "2026-09-27",
+      "lastVerified": "2026-12-09",
+      "confidence": "medium",
+      "evidenceQuote": "The Alliance for a Better Future is spending \"seven figures\" on issue ads praising Republican Senate candidates ... highlighting GOP Sens. Susan Collins (Maine) and Roger Marshall (Kan.) plus Rep. Ashley Hinson (R-Iowa) and former Rep. Mike Rogers (R-Mich.).",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-09",
+          "note": "Added 2026-12-09 from the project owner's Gemini check (relay gemini-01, claim 18). The page refuses automated readers, so the supporting passage (evidenceQuote) rests on the relay: Medium at most. Not reviewed by a person."
+        }
+      ]
+    },
+    {
       "id": "pj-mike-rogers",
       "raceId": "mi-senate-2026",
       "candidateId": "mike-rogers",
@@ -2791,6 +3027,33 @@
           "version": 1,
           "date": "2026-12-08",
           "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-jon-husted-3",
+      "raceId": "oh-senate-2026",
+      "candidateId": "jon-husted",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Tomorrow Together, a Democratic-aligned group, launched $2.5 million in ads against Husted and Sen. Roger Marshall of Kansas over their ties to data-center projects and technology investors, Semafor reported (via CFO Dive).",
+      "endorser": "Tomorrow Together",
+      "relation": "spent-against",
+      "aiRelated": true,
+      "source": {
+        "title": "CFO Dive: AI regulation push gains steam ahead of midterms (Oct. 27, 2026)",
+        "url": "https://www.cfodive.com/news/ai-regulation-push-gains-steam-ahead-midterms/872834/"
+      },
+      "publishedDate": "2026-10-27",
+      "lastVerified": "2026-12-09",
+      "confidence": "medium",
+      "evidenceQuote": "In a report published Oct. 23, Semafor said the Democratic-aligned political group Tomorrow Together was launching $2.5 million in advertising targeting Republican Sens. Jon Husted of Ohio and Roger Marshall of Kansas over their ties to data-center projects and technology investors.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-09",
+          "note": "Added 2026-12-09 after the project owner's Gemini check (relay gemini-01, claim 17). The supporting passage (evidenceQuote) was found word for word on the cited page the same day. Not reviewed by a person."
         }
       ]
     },
@@ -2911,24 +3174,29 @@
       "candidateId": "sherrod-brown",
       "kind": "endorsement",
       "labelType": "reported-fact",
-      "text": "Fairshake, a cryptocurrency-industry super PAC, spent $55 million against Brown in 2026, according to Wikipedia.",
+      "text": "Fairshake spent $19.7 million opposing Brown and $36.8 million supporting his opponent, Sen. Jon Husted, Fast Company reported after the election.",
       "endorser": "Fairshake",
       "relation": "spent-against",
       "aiRelated": false,
       "source": {
-        "title": "Wikipedia: Fairshake",
-        "url": "https://en.wikipedia.org/wiki/Fairshake"
+        "title": "Fast Company: The midterms weren't the rebuke of AI money many expected (Nov. 5, 2026)",
+        "url": "https://www.fastcompany.com/91634768/the-midterms-werent-the-rebuke-of-ai-money-many-expected"
       },
-      "publishedDate": null,
-      "lastVerified": "2026-12-08",
-      "confidence": "low",
-      "evidenceQuote": "In 2026, the group spent $55 million against Democrat Sherrod Brown",
-      "version": 1,
+      "publishedDate": "2026-11-05",
+      "lastVerified": "2026-12-09",
+      "confidence": "medium",
+      "evidenceQuote": "Fairshake likewise saw some of its biggest bets fail. The group spent $36.8 million supporting Ohio Sen. Jon Husted and another $19.7 million opposing his Democratic challenger, Sherrod Brown.",
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-12-08",
           "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        },
+        {
+          "version": 2,
+          "date": "2026-12-09",
+          "note": "Re-sourced on 2026-12-09 from Wikipedia: Fairshake to the page cited, as checked with Gemini by the project owner (relay gemini-01, claim 12). The page refuses automated readers, so the supporting passage (evidenceQuote) rests on the relay: Medium at most. Not reviewed by a person. Corrected: v1 said $55 million against Brown; Fast Company splits it into $19.7 million against Brown and $36.8 million for Husted."
         }
       ]
     },
@@ -3044,24 +3312,29 @@
       "candidateId": "gina-hinojosa",
       "kind": "endorsement",
       "labelType": "reported-fact",
-      "text": "Wikipedia lists the Texas AFL-CIO among Hinojosa's general-election endorsements, with EMILY's List, the Texas State Teachers Association and the Houston Chronicle editorial board.",
+      "text": "The Texas AFL-CIO's Committee on Political Education endorsed Hinojosa for governor ahead of the March 2026 primary.",
       "endorser": "Texas AFL-CIO",
       "relation": "endorsed",
       "aiRelated": false,
       "source": {
-        "title": "Wikipedia: Gina Hinojosa",
-        "url": "https://en.wikipedia.org/wiki/Gina_Hinojosa"
+        "title": "Texas AFL-CIO: Lone Star Labor: Our Slate of Statewide Endorsements (Jan. 29, 2026)",
+        "url": "https://texasaflcio.org/news/lone-star-labor-our-slate-statewide-endorsements"
       },
-      "publishedDate": null,
-      "lastVerified": "2026-12-08",
-      "confidence": "low",
-      "evidenceQuote": "In the general election, Hinojosa was endorsed by Texas AFL-CIO, the editorial board of the Houston Chronicle,",
-      "version": 1,
+      "publishedDate": "2026-01-29",
+      "lastVerified": "2026-12-09",
+      "confidence": "medium",
+      "evidenceQuote": "These candidates have proven to us that they have the backs of working people, and the Texas labor movement will have their backs in the March primary: Statewide Endorsements U.S. Senate: No Action Governor: Gina Hinojosa (D), Member of TSEU (CWA 6186)",
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-12-08",
           "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        },
+        {
+          "version": 2,
+          "date": "2026-12-09",
+          "note": "Re-sourced on 2026-12-09 from Wikipedia: Gina Hinojosa to the page cited, where the supporting passage (evidenceQuote) was found word for word; the project owner's Gemini check (relay gemini-01, claim 14) pointed to it. Not reviewed by a person."
         }
       ]
     },
@@ -3071,7 +3344,7 @@
       "candidateId": "gina-hinojosa",
       "kind": "projection",
       "labelType": "projection",
-      "text": "As governor, Hinojosa's record points to an immediate pause on new data centers until the Legislature passes protections for Texans, with permits blocked where projects are a bad deal or residents had no say, and to more AI guardrails, such as a \"kill switch\" for advanced AI systems. As a legislator Hinojosa voted for HB 149, the bill that became TRAIGA.",
+      "text": "As governor, Hinojosa's record points to an immediate pause on new data centers until the Legislature passes protections for Texans, with permits blocked where projects are a bad deal or residents had no say. On AI she has said she would back a verified \"kill switch\" for AI systems and that AI should not replace teachers or nurses or block job seekers. As a legislator Hinojosa voted for HB 149, the bill that became TRAIGA.",
       "source": {
         "title": null,
         "url": null
@@ -3081,17 +3354,24 @@
         "cr-tx-gov-hinojosa-2",
         "cr-tx-gov-hinojosa-3",
         "cr-tx-gov-hinojosa-4",
-        "cr-tx-gov-hinojosa-5"
+        "cr-tx-gov-hinojosa-5",
+        "cr-tx-gov-hinojosa-6",
+        "cr-tx-gov-hinojosa-7"
       ],
-      "publishedDate": "2026-12-08",
-      "lastVerified": "2026-12-08",
+      "publishedDate": "2026-12-09",
+      "lastVerified": "2026-12-09",
       "confidence": "medium",
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-12-08",
           "note": "Written by an AI model from the 5 sourced records listed under Based on and the election result; no new facts. Confidence is Medium when it rests on 3 or more records including at least one High-confidence record, otherwise Low. Not reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-12-09",
+          "note": "Rewritten on 2026-12-09 after the records it rests on were corrected or added following the project owner's Gemini check (relay gemini-01); now rests on 7 records. No new facts. Not reviewed."
         }
       ]
     },
@@ -3152,24 +3432,56 @@
       "candidateId": "greg-abbott",
       "kind": "endorsement",
       "labelType": "reported-fact",
-      "text": "Elon Musk donated $5 million toward Abbott's re-election campaign.",
+      "text": "Musk spent at least $5 million to try to re-elect Abbott, the AP reported after the election.",
       "endorser": "Elon Musk",
       "relation": "spent-for",
       "aiRelated": false,
       "source": {
-        "title": "Wikipedia: 2026 Texas gubernatorial election",
-        "url": "https://en.wikipedia.org/wiki/2026_Texas_gubernatorial_election"
+        "title": "PBS News (AP): Elon Musk gambled $445 million to boost Republicans in the midterms. It came up short (Nov. 5, 2026)",
+        "url": "https://www.pbs.org/newshour/politics/elon-musk-gambled-445-million-to-boost-republicans-in-the-midterms-it-came-up-short"
       },
-      "publishedDate": null,
-      "lastVerified": "2026-12-08",
-      "confidence": "low",
-      "evidenceQuote": "Musk has a history of donating heavily to multiple Republican campaigns, including $5 million towards Abbott's reelection.",
-      "version": 1,
+      "publishedDate": "2026-11-05",
+      "lastVerified": "2026-12-09",
+      "confidence": "medium",
+      "evidenceQuote": "Musk spent at least $5 million to try to reelect Republican Gov. Greg Abbott, who lost.",
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-12-08",
           "note": "Drawn from the cited page by an AI research agent on 2026-12-08. The supporting passage (evidenceQuote) was found word for word on the page in an automated check the same day. Not reviewed by a person."
+        },
+        {
+          "version": 2,
+          "date": "2026-12-09",
+          "note": "Re-sourced on 2026-12-09 from Wikipedia: 2026 Texas gubernatorial election to the page cited, where the supporting passage (evidenceQuote) was found word for word; the project owner's Gemini check (relay gemini-01, claim 15) pointed to it. Not reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "en-greg-abbott-3",
+      "raceId": "tx-governor-2026",
+      "candidateId": "greg-abbott",
+      "kind": "endorsement",
+      "labelType": "reported-fact",
+      "text": "Anthropic co-founder Tom Brown donated $300,000 to Abbott and Anthropic's employee-funded PAC gave $200,000, the Texas Tribune reported in October 2026, noting that Abbott had sought to rein in data center development.",
+      "endorser": "Tom Brown (Anthropic co-founder) and Anthropic's employee PAC",
+      "relation": "spent-for",
+      "aiRelated": true,
+      "source": {
+        "title": "The Texas Tribune: Abbott, Hinojosa post biggest hauls in last leg of governor race (Oct. 27, 2026)",
+        "url": "https://www.texastribune.org/2026/10/27/texas-governor-election-abbott-hinojosa-campaign-finance-fundraising/"
+      },
+      "publishedDate": "2026-10-27",
+      "lastVerified": "2026-12-09",
+      "confidence": "medium",
+      "evidenceQuote": "Artificial intelligence interests contributed to Abbott, too, as the governor has sought to rein in data center development in response to rural backlash to their rapid influx. Tom Brown, the co-founder of Anthropic, donated $300,000, while Anthropic's employee-funded PAC gave $200,000.",
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-09",
+          "note": "Added 2026-12-09 after the project owner's Gemini check (relay gemini-01, claim 20). The supporting passage (evidenceQuote) was found word for word on the cited page the same day. Not reviewed by a person."
         }
       ]
     },

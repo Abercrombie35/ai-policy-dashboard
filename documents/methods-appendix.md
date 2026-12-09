@@ -1,14 +1,14 @@
 # Methods appendix
 
-Generated from the dashboard's data on 2026-12-08 (site version 2026-12-08.1, codebook 1.1) by `npm run appendix`. The Methodology page on the site is the readable version of the same definitions; this appendix adds the current counts, the reliability results (when available) and the limitations.
+Generated from the dashboard's data on 2026-12-09 (site version 2026-12-09.1, codebook 1.1) by `npm run appendix`. The Methodology page on the site is the readable version of the same definitions; this appendix adds the current counts, the reliability results (when available) and the limitations.
 
 ## 1. Scope and sample
 
-19 races (14 in the United States, 5 abroad), 60 candidates, 179 candidate records, 117 bills and announced proposals, 12 party-line positions and 15 election results.
+19 races (14 in the United States, 5 abroad), 60 candidates, 183 candidate records, 117 bills and announced proposals, 12 party-line positions and 15 election results.
 
 | Race | Place | Election | Candidates | Records |
 |---|---|---|---|---|
-| U.S. Senate | AK | 2026-11-03 | 2 | 6 |
+| U.S. Senate | AK | 2026-11-03 | 2 | 7 |
 | Governor | CA | 2026-11-03 | 2 | 5 |
 | Governor | CT | 2026-11-03 | 2 | 7 |
 | U.S. House (CT-4) | CT | 2026-11-03 | 2 | 5 |
@@ -17,7 +17,7 @@ Generated from the dashboard's data on 2026-12-08 (site version 2026-12-08.1, co
 | Governor | FL | 2026-11-03 | 2 | 9 |
 | U.S. Senate (special) | FL | 2026-11-03 | 2 | 5 |
 | President | FR | 2027-04-18 / runoff 2027-05-02 | 8 | 19 |
-| U.S. Senate | IA | 2026-11-03 | 2 | 3 |
+| U.S. Senate | IA | 2026-11-03 | 2 | 4 |
 | Parliament | IT | 2027-12-22 | 6 | 14 |
 | U.S. Senate | KS | 2026-11-03 | 2 | 10 |
 | U.S. Senate | ME | 2026-11-03 | 2 | 10 |
@@ -25,7 +25,7 @@ Generated from the dashboard's data on 2026-12-08 (site version 2026-12-08.1, co
 | U.S. Senate | MI | 2026-11-03 | 2 | 5 |
 | U.S. Senate (special) | OH | 2026-11-03 | 2 | 11 |
 | Parliament (Sejm and Senate) | PL | 2027-11-11 | 7 | 16 |
-| Governor | TX | 2026-11-03 | 2 | 8 |
+| Governor | TX | 2026-11-03 | 2 | 10 |
 | U.S. Senate | TX | 2026-11-03 | 2 | 6 |
 
 ### Senate race selection
@@ -58,7 +58,7 @@ Every record has exactly one label type, a source, a publication date, a last-ve
 |---|---|---|
 | Direct quote | The speaker's exact words, from a cited source. | 0 |
 | Reported fact | A factual claim reported by a cited source. | 3 |
-| Source-based summary | A summary written by the project from cited sources. | 176 |
+| Source-based summary | A summary written by the project from cited sources. | 180 |
 | Model-generated analysis | Analysis produced with an AI model; not a statement by the candidate. | 0 |
 | Projection | A conditional, forward-looking estimate. Not a prediction or a fact. | 0 |
 | Editorial judgment | A judgment by the project team, with criteria disclosed in the methodology. | 0 |
@@ -66,8 +66,8 @@ Every record has exactly one label type, a source, a publication date, a last-ve
 | Confidence | Meaning | Records |
 |---|---|---|
 | High | Checked against a primary source; wording and date confirmed. | 36 |
-| Medium | Checked against a reliable secondary source. | 100 |
-| Low | Checked, but the source is weak or the context is incomplete. | 43 |
+| Medium | Checked against a reliable secondary source. | 106 |
+| Low | Checked, but the source is weak or the context is incomplete. | 41 |
 | Unverified draft | Not yet checked against any source. Hidden from the public view by default. | 0 |
 
 Two policy areas (Data centers; Everything else in AI) and two tracks (What is said; What is proposed) split every view; 22 policy categories group statements and proposals.
@@ -85,21 +85,21 @@ Codebook 1.1. Version 1.1 (Dec. 2, 2026): version 1.0 (frozen Nov. 30, 2026, aft
 | Specificity | General rhetoric; Stated principle; Concrete proposal; Legislative action |
 | Evidence type | Direct quote; Reported; Voting record; Bill; Questionnaire response |
 
-Coding status: 179 of 179 candidate records carry AI-drafted coding not yet reviewed by a person (AIPD-202).
+Coding status: 183 of 183 candidate records carry AI-drafted coding not yet reviewed by a person (AIPD-202).
 
 ## 4. Verification
 
 Each claim was searched on the web and compared with what reliable sources (official legislature and government sites, established news outlets, law-firm and policy analyses) report, in two rounds on 2026-11-24: a first pass over every claim, then a second pass over every claim not yet searched or only partly confirmed. The source pages themselves could not be opened from the build environment, so checks rest on search results and their summaries: confirmed claims are raised to Medium confidence, never High, which needs the primary source to be read. Claims are then checked against their primary source by the project owner using ChatGPT with web browsing, batch by batch, and relayed here with the source, a verbatim quote and the date: verified from a primary source with a confirmed date is High confidence; verified without a confirmed date, or only from news reports, is Medium.
 
-Primary-source checks: the build environment cannot open most source sites, so the project owner checks claims against the primary source with ChatGPT (web browsing) and relays the results, which are imported claim by claim with recorded decisions (documents/chatgpt-verification). Relays so far: 01 (12 claims, 2026-11-26); 02 (12 claims, 2026-11-27); 03 (12 claims, 2026-11-27); 04 (12 claims, 2026-11-27); 05 (12 claims, 2026-11-27); 06 (12 claims, 2026-11-27); 07 (12 claims, 2026-11-27); 08 (12 claims, 2026-11-27); 09 (12 claims, 2026-11-27); 10 (12 claims, 2026-11-27); 11 (12 claims, 2026-11-27); 12 (6 claims, 2026-11-27); 13 (21 claims, 2026-11-29); 14 (25 claims, 2026-11-29); 15 (17 claims, 2026-11-29); 16 (17 claims, 2026-11-29); certified-01 (14 claims, 2026-12-02); 17 (16 claims, 2026-12-02).
+Primary-source checks: the build environment cannot open most source sites, so the project owner checks claims against the primary source with ChatGPT (web browsing) or Gemini and relays the results, which are imported claim by claim with recorded decisions (documents/chatgpt-verification). Where a relayed page could be opened from the build environment, the passage was then found on it word for word and the claim rests on that check instead. Relays so far: 01 (12 claims, 2026-11-26); 02 (12 claims, 2026-11-27); 03 (12 claims, 2026-11-27); 04 (12 claims, 2026-11-27); 05 (12 claims, 2026-11-27); 06 (12 claims, 2026-11-27); 07 (12 claims, 2026-11-27); 08 (12 claims, 2026-11-27); 09 (12 claims, 2026-11-27); 10 (12 claims, 2026-11-27); 11 (12 claims, 2026-11-27); 12 (6 claims, 2026-11-27); 13 (21 claims, 2026-11-29); 14 (25 claims, 2026-11-29); 15 (17 claims, 2026-11-29); 16 (17 claims, 2026-11-29); certified-01 (14 claims, 2026-12-02); 17 (16 claims, 2026-12-02); gemini-01 (25 claims, 2026-12-09).
 
 | Check result | Claims |
 |---|---|
-| confirmed | 260 |
-| corrected | 92 |
+| confirmed | 265 |
+| corrected | 93 |
 | not-checked | 35 |
 | not-confirmed | 34 |
-| partly-confirmed | 27 |
+| partly-confirmed | 25 |
 | not-checkable | 14 |
 | contradicted | 3 |
 
@@ -108,9 +108,10 @@ Primary-source checks: the build environment cannot open most source sites, so t
 | primary source (relayed) | 235 |
 | primary source (AI research assistant) | 10 |
 | web search, other reports | 212 |
-| passage found on the source page (AI research assistant) | 8 |
+| passage found on the source page (AI research assistant) | 10 |
+| primary source (relayed, Gemini) | 2 |
 
-Of 451 checkable claims, 352 (78%) are confirmed or corrected, and 115 (25%) are at High confidence (wording and date checked against the primary source).
+Of 455 checkable claims, 358 (79%) are confirmed or corrected, and 115 (25%) are at High confidence (wording and date checked against the primary source).
 
 ## 5. Election results and certification
 
@@ -161,7 +162,7 @@ Words are records coded as general rhetoric, a stated principle or a concrete pr
 
 ## 8. Archived sources
 
-1 of 158 pages cited by candidate records has an archived copy (AIPD-101); 0 campaign pages are archived.
+1 of 160 pages cited by candidate records has an archived copy (AIPD-101); 0 campaign pages are archived.
 
 ## 9. Reliability
 
@@ -195,7 +196,7 @@ Inter-coder reliability, 2026-11-29: 2 coders, 37 items coded by both. Round 2: 
 
 - Sample size: 19 races and 60 candidates; findings describe these races, not all 2026 contests.
 - Search-based checks: 212 claims were last checked by comparing other published reports on the web, not the primary source; these are at most Medium confidence.
-- Relayed primary-source checks: primary sources were opened by the project owner through ChatGPT, not directly by the build environment; each relay and decision is kept in documents/chatgpt-verification so it can be audited.
+- Relayed primary-source checks: primary sources were opened by the project owner through ChatGPT or Gemini, not directly by the build environment; each relay and decision is kept in documents/chatgpt-verification so it can be audited.
 - Assistant primary-source checks: 10 claims were last checked by the AI research assistant against the official or pollster's own release, opened directly; each check names that release in src/data/verification.json.
 - Coding: no person has reviewed the codes. By the project owner's decision the AI draft was checked by an independent, blind AI recode with AI adjudication of disagreements (documents/coding-review/adjudication-log.csv); agreement between two AI coders can overstate accuracy because their errors may be correlated.
 - Election results: 8 of 15 results still show unofficial figures until certified figures are entered.

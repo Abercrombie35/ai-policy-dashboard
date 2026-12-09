@@ -499,8 +499,8 @@ function MethodsView() {
           </li>
           <li>
             <strong>Alignment &amp; endorsements:</strong> the candidate's latest stance on each policy question compared
-            with their party's line (the same comparison as the deviation table), then up to three endorsements. AI-industry
-            and AI-policy groups, including super PACs that spent for or against the candidate, are listed first.
+            with their party's line (the same comparison as the deviation table), then up to three endorsements, plus any
+            AI-industry or AI-policy group, super PAC or donor that spent for or against the candidate; those are listed first.
           </li>
           <li>
             <strong>Projections:</strong> one conditional estimate per candidate, written by an AI model only from that
@@ -511,8 +511,9 @@ function MethodsView() {
           <li>
             Each profile and endorsement was kept only if its supporting passage was found, word for word, on the cited
             page. Official pages give High confidence, news reports Medium, and Wikipedia, used only where no other
-            reachable page stated the fact, Low. A candidate with nothing that passed this check shows an empty tab rather
-            than an unsourced claim.
+            reachable page stated the fact, Low. Where the page refuses automated readers, the passage was instead checked
+            on the page by the project owner with Gemini and relayed (Medium at most); the item's history says so. A
+            candidate with nothing that passed either check shows an empty tab rather than an unsourced claim.
           </li>
         </ul>
       </section>

@@ -40,7 +40,7 @@ const ok = (c) => c.result === 'confirmed' || c.result === 'corrected';
 const confirmed = claimChecks.filter(([, c]) => ok(c));
 const high = confirmed.filter(([, c]) => c.level === 'high');
 const byResult = count(checks.map(([, c]) => c), (c) => c.result);
-const METHOD_NAMES = { 'chatgpt-primary-source': 'primary source (relayed)', 'assistant-official-source': 'primary source (AI research assistant)', 'assistant-page-quote': 'passage found on the source page (AI research assistant)' };
+const METHOD_NAMES = { 'chatgpt-primary-source': 'primary source (relayed)', 'assistant-official-source': 'primary source (AI research assistant)', 'assistant-page-quote': 'passage found on the source page (AI research assistant)', 'gemini-primary-source': 'primary source (relayed, Gemini)' };
 const byMethod = count(checks.map(([, c]) => c), (c) => METHOD_NAMES[c.method] || 'web search, other reports');
 const candidates = races.flatMap((r) => r.candidates.map((c) => ({ ...c, race: r })));
 const reviewed = research.filter((r) => r.coding?.reviewed).length;
@@ -88,7 +88,7 @@ p('## 4. Verification');
 p();
 p(`${verification.method}`);
 p();
-p(`Primary-source checks: the build environment cannot open most source sites, so the project owner checks claims against the primary source with ChatGPT (web browsing) and relays the results, which are imported claim by claim with recorded decisions (documents/chatgpt-verification). Relays so far: ${(verification.relays || []).map((r) => `${r.batch} (${r.claims} claims, ${r.date})`).join('; ')}.`);
+p(`Primary-source checks: the build environment cannot open most source sites, so the project owner checks claims against the primary source with ChatGPT (web browsing) or Gemini and relays the results, which are imported claim by claim with recorded decisions (documents/chatgpt-verification). Where a relayed page could be opened from the build environment, the passage was then found on it word for word and the claim rests on that check instead. Relays so far: ${(verification.relays || []).map((r) => `${r.batch} (${r.claims} claims, ${r.date})`).join('; ')}.`);
 p();
 table(['Check result', 'Claims'], Object.entries(byResult).sort((a, b) => b[1] - a[1]));
 table(['Method of the latest check', 'Claims'], Object.entries(byMethod));
@@ -156,7 +156,7 @@ p();
 [
   `Sample size: ${races.length} races and ${candidates.length} candidates; findings describe these races, not all 2026 contests.`,
   `Search-based checks: ${byMethod['web search, other reports'] || 0} claims were last checked by comparing other published reports on the web, not the primary source; these are at most Medium confidence.`,
-  'Relayed primary-source checks: primary sources were opened by the project owner through ChatGPT, not directly by the build environment; each relay and decision is kept in documents/chatgpt-verification so it can be audited.',
+  'Relayed primary-source checks: primary sources were opened by the project owner through ChatGPT or Gemini, not directly by the build environment; each relay and decision is kept in documents/chatgpt-verification so it can be audited.',
   ...(byMethod['primary source (AI research assistant)']
     ? [`Assistant primary-source checks: ${byMethod['primary source (AI research assistant)']} claims were last checked by the AI research assistant against the official or pollster's own release, opened directly; each check names that release in src/data/verification.json.`]
     : []),
