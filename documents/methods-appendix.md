@@ -1,6 +1,6 @@
 # Methods appendix
 
-Generated from the dashboard's data on 2026-12-09 (site version 2026-12-09.1, codebook 1.1) by `npm run appendix`. The Methodology page on the site is the readable version of the same definitions; this appendix adds the current counts, the reliability results (when available) and the limitations.
+Generated from the dashboard's data on 2026-12-09 (site version 2026-12-09.2, codebook 1.1) by `npm run appendix`. The Methodology page on the site is the readable version of the same definitions; this appendix adds the current counts, the reliability results (when available) and the limitations.
 
 ## 1. Scope and sample
 

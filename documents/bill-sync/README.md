@@ -8,10 +8,11 @@ request and merges it.
 - State bills (Michigan and Texas for now): the **Open States API** (Plural), open data collected from the legislatures' own sites.
 
 Which bills are checked, and how they are looked up, is set by the `sync` block on each bill in
-`src/data/legislation.json` (28 bills on Dec. 4, 2026: 14 federal, 10 Michigan, 4 Texas prefiled for 2027). Bills
-whose status is final (enacted, vetoed, failed), bills with no number yet, and two federal records that cannot be
-looked up automatically (S. 5653, passed as an amendment to H.R. 2347; the Senate bill whose number is still to be
-verified) have no `sync` block and are kept up to date by hand.
+`src/data/legislation.json` (29 bills on Dec. 9, 2026: 15 federal, 10 Michigan, 4 Texas prefiled for 2027). Bills
+whose status is final (enacted, vetoed, failed), bills with no number yet, and one federal record that cannot be
+looked up automatically (S. 5653, passed as an amendment to H.R. 2347) have no `sync` block and are kept up to date by
+hand. The States' Right to Regulate AI Act was added to the sync on Dec. 9, 2026, once its number (S. 3557) was
+confirmed on the official record.
 
 ## What a run does
 

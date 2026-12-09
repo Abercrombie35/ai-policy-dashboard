@@ -609,8 +609,8 @@
           "linkedCandidateId": null
         }
       ],
-      "status": "introduced",
-      "statusDate": "2026-09-17",
+      "status": "in-committee",
+      "statusDate": "2026-07-30",
       "sync": {
         "source": "congress-gov",
         "congress": 119,
@@ -621,7 +621,7 @@
           }
         ]
       },
-      "statusNote": "Heinrich asked for unanimous consent to pass it on Sept. 17, 2026; Sen. Bernie Moreno (R) objected. No later action confirmed.",
+      "statusNote": "Introduced July 30, 2026 and referred to the Senate Energy and Natural Resources Committee. On Sept. 17, 2026 Heinrich asked for unanimous consent to pass it; Sen. Bernie Moreno (R) objected. No later action.",
       "categories": [
         "dc-ratepayer"
       ],
@@ -632,7 +632,7 @@
         "url": "https://www.heinrich.senate.gov/newsroom/press-releases/heinrich-offers-his-grid-savings-act-to-force-ai-data-centers-to-pay-for-grid-upgrades-highlights-how-husted-backed-bill-falls-short"
       },
       "publishedDate": null,
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-12-09",
       "confidence": "high",
       "coding": {
         "regulatoryOrientation": "balanced",
@@ -653,7 +653,7 @@
           "changed": 2
         }
       },
-      "version": 5,
+      "version": 6,
       "history": [
         {
           "version": 1,
@@ -679,6 +679,11 @@
           "version": 5,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced; instruments: funding -> none."
+        },
+        {
+          "version": 6,
+          "date": "2026-12-09",
+          "note": "Status checked on the official GPO bill status file for S. 5199 (read 2026-12-09): introduced July 30, 2026 and referred to the Energy and Natural Resources Committee, with no later recorded action. Status changed from introduced (dated Sept. 17, the unanimous-consent request) to in-committee."
         }
       ]
     },
@@ -708,7 +713,7 @@
           "linkedCandidateId": null
         }
       ],
-      "status": "introduced",
+      "status": "in-committee",
       "statusDate": "2026-02-26",
       "sync": {
         "source": "openstates",
@@ -734,7 +739,7 @@
         "url": "https://www.themidwesterner.news/2026/02/bipartisan-house-bills-put-1-year-statewide-moratorium-on-data-centers/"
       },
       "publishedDate": null,
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-12-09",
       "confidence": "low",
       "coding": {
         "regulatoryOrientation": "precautionary",
@@ -757,7 +762,7 @@
           "changed": 1
         }
       },
-      "version": 6,
+      "version": 7,
       "history": [
         {
           "version": 1,
@@ -788,6 +793,11 @@
           "version": 6,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: categories: dc-moratorium;dc-ratepayer -> dc-moratorium."
+        },
+        {
+          "version": 7,
+          "date": "2026-12-09",
+          "note": "Status checked on the Michigan Legislature's bill histories (legislature.mi.gov) (read 2026-12-09): referred to committee on introduction, with no later action. Status changed from introduced to in-committee, as for other referred bills."
         }
       ]
     },
@@ -805,7 +815,7 @@
           "linkedCandidateId": null
         }
       ],
-      "status": "introduced",
+      "status": "in-committee",
       "statusDate": "2026-06-04",
       "sync": {
         "source": "openstates",
@@ -831,7 +841,7 @@
         "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1018"
       },
       "publishedDate": null,
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-12-09",
       "confidence": "high",
       "coding": {
         "regulatoryOrientation": "precautionary",
@@ -854,7 +864,7 @@
           "changed": 0
         }
       },
-      "version": 6,
+      "version": 7,
       "history": [
         {
           "version": 1,
@@ -885,6 +895,11 @@
           "version": 6,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. The draft codes were kept."
+        },
+        {
+          "version": 7,
+          "date": "2026-12-09",
+          "note": "Status checked on the Michigan Legislature's bill histories (legislature.mi.gov) (read 2026-12-09): referred to committee on introduction, with no later action. Status changed from introduced to in-committee, as for other referred bills."
         }
       ],
       "sponsorsNote": "Sen. Ruth Johnson (R) was also reported as a sponsor; her role is not confirmed on the official record."
@@ -915,7 +930,7 @@
           "linkedCandidateId": null
         }
       ],
-      "status": "introduced",
+      "status": "in-committee",
       "statusDate": "2025-12-17",
       "sync": {
         "source": "openstates",
@@ -938,7 +953,7 @@
         "url": "https://bridgemi.com/michigan-environment-watch/michigan-lawmakers-unveil-plan-to-repeal-data-center-tax-breaks/"
       },
       "publishedDate": null,
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-12-09",
       "confidence": "high",
       "coding": {
         "regulatoryOrientation": "balanced",
@@ -961,7 +976,7 @@
           "changed": 1
         }
       },
-      "version": 5,
+      "version": 6,
       "history": [
         {
           "version": 1,
@@ -987,6 +1002,11 @@
           "version": 5,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced."
+        },
+        {
+          "version": 6,
+          "date": "2026-12-09",
+          "note": "Status checked on the Michigan Legislature's bill histories (legislature.mi.gov) (read 2026-12-09): referred to committee on introduction, with no later action. Status changed from introduced to in-committee, as for other referred bills."
         }
       ]
     },
@@ -1375,7 +1395,7 @@
       "id": "us-states-right-to-regulate-ai",
       "state": "US",
       "session": "119th Congress (2025-2026)",
-      "billNumber": "Number to verify",
+      "billNumber": "S. 3557",
       "title": "States' Right to Regulate AI Act",
       "sponsors": [
         {
@@ -1385,7 +1405,7 @@
           "linkedCandidateId": null
         }
       ],
-      "status": "introduced",
+      "status": "in-committee",
       "statusDate": "2025-12-17",
       "categories": [
         "ai-preemption"
@@ -1397,7 +1417,7 @@
         "url": "https://www.markey.senate.gov/news/press-releases/senator-markey-introduces-legislation-to-block-trumps-executive-order-blocking-state-ai-regulation"
       },
       "publishedDate": null,
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-12-09",
       "confidence": "medium",
       "coding": {
         "regulatoryOrientation": "balanced",
@@ -1420,7 +1440,7 @@
           "changed": 2
         }
       },
-      "version": 5,
+      "version": 6,
       "history": [
         {
           "version": 1,
@@ -1446,9 +1466,24 @@
           "version": 5,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced; levelOfGovernment: state;preemption -> federal;state;preemption."
+        },
+        {
+          "version": 6,
+          "date": "2026-12-09",
+          "note": "Bill number and status confirmed on the official GPO bill status file for S. 3557 (read 2026-12-09): the States' Right to Regulate AI Act, introduced by Sen. Markey Dec. 17, 2025 and referred to the Commerce Committee, with no later action. Number set to S. 3557 (was \"Number to verify\"); status changed from introduced to in-committee; added to the bill sync."
         }
       ],
-      "statusNote": "Introduced Dec. 17, 2025; reported as S. 3557, a number not yet confirmed on Congress.gov."
+      "statusNote": "Introduced Dec. 17, 2025 and referred to the Senate Commerce, Science, and Transportation Committee; no later action.",
+      "sync": {
+        "source": "congress-gov",
+        "congress": 119,
+        "bills": [
+          {
+            "type": "s",
+            "number": 3557
+          }
+        ]
+      }
     },
     {
       "id": "us-hr3447",
@@ -6033,7 +6068,7 @@
         }
       ],
       "status": "in-committee",
-      "statusDate": "2026-04-30",
+      "statusDate": "2026-05-11",
       "sync": {
         "source": "congress-gov",
         "congress": 119,
@@ -6044,7 +6079,7 @@
           }
         ]
       },
-      "statusNote": "Reported 22-0 by the Senate Judiciary Committee on Apr. 30, 2026; no floor vote found.",
+      "statusNote": "Ordered reported by the Senate Judiciary Committee on Apr. 30, 2026 (22-0, per Sen. Hawley) and placed on the Senate calendar on May 11, 2026 (Calendar No. 406); no floor vote.",
       "categories": [
         "ai-child-safety"
       ],
@@ -6055,7 +6090,7 @@
         "url": "https://www.hawley.senate.gov/senator-hawleys-guard-act-to-protect-kids-from-ai-chatbots-passes-committee-unanimously/"
       },
       "publishedDate": null,
-      "lastVerified": "2026-11-29",
+      "lastVerified": "2026-12-09",
       "confidence": "medium",
       "coding": {
         "regulatoryOrientation": "balanced",
@@ -6086,7 +6121,7 @@
           "url": "https://iapp.org/news/a/us-senate-judiciary-tees-up-ai-chatbot-companion-safety-debate"
         }
       ],
-      "version": 3,
+      "version": 4,
       "history": [
         {
           "version": 1,
@@ -6102,6 +6137,11 @@
           "version": 3,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced; instruments: bans -> bans;disclosure;liability."
+        },
+        {
+          "version": 4,
+          "date": "2026-12-09",
+          "note": "Status note made precise from the official GPO bill status file for S. 3062 (read 2026-12-09): reported May 11, 2026 and placed on the Senate calendar (No. 406), with no floor vote. Status left as in-committee: the codebook has no separate stage for a bill reported from committee."
         }
       ]
     },
@@ -6153,7 +6193,7 @@
           }
         ]
       },
-      "statusNote": "Introduced May 20, 2026; reported by the Senate Judiciary Committee (reported text dated June 24, 2026). A request to pass it by unanimous consent was reported blocked in October 2026.",
+      "statusNote": "Introduced May 20, 2026; ordered reported by the Senate Judiciary Committee on June 18 and placed on the Senate calendar on June 24, 2026 (Calendar No. 446); no floor vote. A request to pass it by unanimous consent was reported blocked in October 2026.",
       "categories": [
         "ai-deepfakes",
         "ai-privacy-surveillance"
@@ -6165,7 +6205,7 @@
         "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4591rs/pdf/BILLS-119s4591rs.pdf"
       },
       "publishedDate": null,
-      "lastVerified": "2026-11-29",
+      "lastVerified": "2026-12-09",
       "confidence": "medium",
       "coding": {
         "regulatoryOrientation": "balanced",
@@ -6195,7 +6235,7 @@
           "url": "https://iapp.org/news/a/us-sen-blackburn-proposes-ai-framework-to-protect-children-copyrights"
         }
       ],
-      "version": 3,
+      "version": 4,
       "history": [
         {
           "version": 1,
@@ -6211,6 +6251,11 @@
           "version": 3,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: issueAreas: deepfakes-elections -> privacy;deepfakes-elections; categories: ai-deepfakes;ai-copyright -> ai-deepfakes;ai-privacy-surveillance."
+        },
+        {
+          "version": 4,
+          "date": "2026-12-09",
+          "note": "Status note made precise from the official GPO bill status files for S. 4591 and H.R. 8915 (read 2026-12-09): ordered reported June 18, placed on the Senate calendar June 24 (No. 446), no floor vote; H.R. 8915 sponsored by Rep. Salazar with Rep. Dean. Status left as in-committee: the codebook has no separate stage for a bill reported from committee."
         }
       ]
     },
@@ -6725,9 +6770,9 @@
       "title": "Artificial Intelligence Bill of Rights",
       "sponsors": [],
       "sponsorsNote": "Sponsor to verify (reported as Sen. Jason Brodeur, R).",
-      "status": "passed-one-chamber",
-      "statusDate": "2026-04-28",
-      "statusNote": "Filed April 24, 2026, it passed the Senate 37-1 during the April special session (Sen. Erin Grall voting no), but the House declined to consider AI legislation and the bill did not become law.",
+      "status": "failed",
+      "statusDate": "2026-04-29",
+      "statusNote": "Filed April 24, 2026, it passed the Senate 37-1 on April 28 during the special session (Sen. Erin Grall voting no), then died in the House Information Technology Budget & Policy Subcommittee on April 29, 2026.",
       "categories": [
         "ai-child-safety",
         "ai-consumer-protection"
@@ -6739,7 +6784,7 @@
         "url": "https://www.flsenate.gov/Session/Bill/2026D/2D"
       },
       "publishedDate": null,
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-12-09",
       "confidence": "medium",
       "coding": {
         "regulatoryOrientation": "balanced",
@@ -6764,7 +6809,7 @@
           "changed": 2
         }
       },
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -6775,6 +6820,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced; instruments: disclosure;bans -> disclosure;liability."
+        },
+        {
+          "version": 3,
+          "date": "2026-12-09",
+          "note": "Status checked on the official Florida Senate bill page (read 2026-12-09): passed the Senate 37-1 on Apr. 28, 2026; last action Apr. 29, 2026, \"Died in Information Technology Budget & Policy Subcommittee\". Status changed from passed-one-chamber to failed."
         }
       ]
     },
@@ -7118,7 +7168,7 @@
           "linkedCandidateId": "byron-donalds"
         }
       ],
-      "status": "introduced",
+      "status": "in-committee",
       "statusDate": "2026-07-20",
       "sync": {
         "source": "congress-gov",
@@ -7130,7 +7180,7 @@
           }
         ]
       },
-      "statusNote": "Announced by Rep. Donalds, a 2026 candidate for Florida governor, on Monday, July 20, 2026; no further action found.",
+      "statusNote": "Introduced July 20, 2026 by Rep. Byron Donalds, a 2026 candidate for Florida governor, and referred to the House Energy and Commerce Committee; no further action.",
       "categories": [
         "dc-ratepayer",
         "dc-water-environment"
@@ -7142,7 +7192,7 @@
         "url": "https://www.wptv.com/news/local-news/our-community/west-palm-beach/florida-rep-byron-donalds-pushes-bill-requiring-ai-data-centers-to-supply-their-own-power-water"
       },
       "publishedDate": null,
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-12-09",
       "confidence": "medium",
       "coding": {
         "regulatoryOrientation": "balanced",
@@ -7163,7 +7213,7 @@
           "changed": 0
         }
       },
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -7174,6 +7224,11 @@
           "version": 2,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. The draft codes were kept."
+        },
+        {
+          "version": 3,
+          "date": "2026-12-09",
+          "note": "Status checked on the official GPO bill status file for H.R. 9777 (read 2026-12-09): introduced by Rep. Donalds July 20, 2026 and referred to the Energy and Commerce Committee the same day. Status changed from introduced to in-committee, as for other referred bills."
         }
       ]
     },
