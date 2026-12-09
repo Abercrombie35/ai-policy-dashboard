@@ -3196,7 +3196,7 @@
       "checkedOn": "2026-11-27",
       "method": "chatgpt-primary-source",
       "relay": "11",
-      "note": "Confirmed in Sen. Martin Heinrich's release of Sept. 17, 2026: S. 5199, the GRID Savings Act, would make large new loads such as AI data centers pay the cost of connecting them, and Sen. Bernie Moreno blocked his unanimous-consent request. Corrected: the bill number (S. 5199) and its status. No later action was confirmed.",
+      "note": "Confirmed in Sen. Martin Heinrich's release of Sept. 17, 2026: S. 5199, the GRID Savings Act, would make large new loads such as AI data centers pay the cost of connecting them, and Sen. Bernie Moreno blocked his unanimous-consent request. Corrected: the bill number (S. 5199) and its status. No later action was confirmed. Dec. 9, 2026: the official GPO bill status file confirms S. 5199 was introduced July 30, 2026 and referred to committee, with no later recorded action.",
       "sources": [
         {
           "title": "Heinrich Offers His GRID Savings Act to Force AI Data Centers to Pay for Grid Upgrades",
@@ -3342,7 +3342,7 @@
       "checkedOn": "2026-11-29",
       "method": "chatgpt-primary-source",
       "relay": "14",
-      "note": "Confirmed in Sen. Josh Hawley's Apr. 30, 2026 release: the GUARD Act passed the Judiciary Committee unanimously and would \"Ban AI companies from providing AI companions ... to minors\", with age verification and disclosure. Its floor status and criminal provisions were not checked (Medium).",
+      "note": "Confirmed in Sen. Josh Hawley's Apr. 30, 2026 release: the GUARD Act passed the Judiciary Committee unanimously and would \"Ban AI companies from providing AI companions ... to minors\", with age verification and disclosure. Its floor status and criminal provisions were not checked (Medium). Dec. 9, 2026: floor status confirmed on the official GPO bill status file: placed on the Senate calendar May 11, 2026 (No. 406); no floor vote.",
       "sources": [
         {
           "title": "Senator Hawley’s GUARD Act to Protect Kids from AI Chatbots Passes Committee Unanimously",
@@ -3350,7 +3350,6 @@
         }
       ],
       "unconfirmed": [
-        "Its floor status.",
         "Every criminal-liability element, against the reported text."
       ],
       "quote": "Ban AI companies from providing AI companions that simulate interpersonal relationships or emotional interactions to minors",
@@ -3416,7 +3415,7 @@
       "checkedOn": "2026-11-29",
       "method": "chatgpt-primary-source",
       "relay": "14",
-      "note": "Confirmed on the reported Senate text: the NO FAKES Act of 2026 creates a federal right over digital replicas. Corrected the date: the reported text is dated June 24, 2026 (introduced May 20). The June 18 committee vote, the House companion's sponsors and the October objection rest on news reports (Medium).",
+      "note": "Confirmed on the reported Senate text: the NO FAKES Act of 2026 creates a federal right over digital replicas. Corrected the date: the reported text is dated June 24, 2026 (introduced May 20). The June 18 committee vote, the House companion's sponsors and the October objection rest on news reports (Medium). Dec. 9, 2026: the June 18 committee vote, the floor status (Senate calendar No. 446, no floor vote) and H.R. 8915's sponsors (Rep. Salazar, with Rep. Dean) were confirmed on the official GPO bill status files.",
       "sources": [
         {
           "title": "S. 4591 — NO FAKES Act of 2026, reported Senate text",
@@ -3424,9 +3423,8 @@
         }
       ],
       "unconfirmed": [
-        "The June 18 committee vote and its unanimity.",
-        "H.R. 8915's sponsors.",
-        "The October objection and floor status."
+        "Whether the June 18 committee vote was unanimous.",
+        "The October objection."
       ],
       "quote": "NO FAKES Act of 2026",
       "level": "medium"
@@ -3477,16 +3475,12 @@
       "checkedOn": "2026-11-27",
       "method": "chatgpt-primary-source",
       "relay": "12",
-      "note": "Confirmed in Sen. Ed Markey's release: he introduced the States' Right to Regulate AI Act on Dec. 17, 2025 (date made precise) to stop the December 2025 executive order targeting state AI laws from being carried out. The bill number (reported as S. 3557) and status were not checked on Congress.gov, so Medium; the release is now the source.",
+      "note": "Confirmed in Sen. Ed Markey's release: he introduced the States' Right to Regulate AI Act on Dec. 17, 2025 (date made precise) to stop the December 2025 executive order targeting state AI laws from being carried out. The bill number (reported as S. 3557) and status were not checked on Congress.gov, so Medium; the release is now the source. Dec. 9, 2026: the bill number (S. 3557), sponsor, date and status (referred to the Commerce Committee, no later action) were confirmed on the official GPO bill status file.",
       "sources": [
         {
           "title": "Senator Markey Introduces Legislation to Block Trump’s Executive Order Blocking State AI Regulation",
           "url": "https://www.markey.senate.gov/news/press-releases/senator-markey-introduces-legislation-to-block-trumps-executive-order-blocking-state-ai-regulation"
         }
-      ],
-      "unconfirmed": [
-        "The Senate bill number (reported as S. 3557).",
-        "Current status."
       ],
       "quote": "introducing the States’ Right to Regulate AI Act",
       "level": "medium"
@@ -4113,7 +4107,7 @@
     "fl-2026d-sb2d": {
       "result": "confirmed",
       "checkedOn": "2026-11-27",
-      "note": "Confirmed by other published reports found by web search (The Florida Channel, The Floridian). Not yet checked against the primary source.",
+      "note": "Confirmed by other published reports found by web search (The Florida Channel, The Floridian). Not yet checked against the primary source. Dec. 9, 2026: the official Florida Senate bill page confirms passage 37-1 on Apr. 28, 2026 and records that the bill died in a House subcommittee on Apr. 29, 2026.",
       "sources": [
         {
           "title": "The Florida Channel: 4/28/26 Capitol Update Extended - Senate passes 'AI Bill of Rights' during special session",
@@ -4203,7 +4197,7 @@
     "us-hr9777": {
       "result": "confirmed",
       "checkedOn": "2026-11-27",
-      "note": "Confirmed by other published reports found by web search (WLRN (AP), Fortune). Not yet checked against the primary source.",
+      "note": "Confirmed by other published reports found by web search (WLRN (AP), Fortune). Not yet checked against the primary source. Dec. 9, 2026: the number, title, sponsor (Rep. Byron Donalds), date and committee referral were confirmed on the official GPO bill status file.",
       "sources": [
         {
           "title": "WLRN (AP): Florida GOP lawmaker and governor candidate says AI data center legislation keeps utility costs down (July 21, 2026)",

@@ -1,24 +1,24 @@
 {
   "note": "Conditional regulatory scenarios (AIPD-503). Each is a projection by the project, labelled as such: it states its assumptions, the coded evidence it rests on (record, bill and party-line ids) and what would change it. These are not predictions; confidence is never higher than Medium, and the assumptions matter more than the conclusion.",
-  "asOf": "2026-11-27",
+  "asOf": "2026-12-09",
   "scenarios": [
     {
       "id": "sc-dc-cost-recovery",
       "domain": "data-centers",
       "level": "federal",
-      "title": "A federal law making data centers pay their own grid costs",
-      "projection": "If the new Congress takes up data center electricity costs, the likeliest area of agreement is a law requiring large new loads such as AI data centers to pay for the grid upgrades they need, stronger than the 2026 House bill but short of a moratorium.",
+      "title": "After the data center cost law: a mandatory grid-connection rule next",
+      "projection": "The cost rule this scenario expected is now law: the outgoing Congress enacted it on Dec. 3, 2026 inside a permitting package (Public Law 119-155), with most Democrats voting no. In the new Congress, the likelier next step is a narrower bill making large new loads such as AI data centers pay their own grid connection costs, like the GRID Savings Act, rather than repeal or a moratorium.",
       "assumptions": [
         "Democrats hold majorities in both chambers from January 2027, as reported after the 2026 election.",
-        "The president continues to back his voluntary Ratepayer Protection Pledge and signs a bill presented as codifying it.",
+        "Democrats who voted against the package objected mainly to its permitting provisions, not to its data center cost rule.",
         "No court or regulatory ruling settles cost allocation first."
       ],
-      "evidence": ["us-ratepayer-protection-act", "us-grid-savings-act", "us-hr9777", "pl-d-data-centers", "pl-r-data-centers", "cr-oh-sen-husted-1", "cr-ks-sen-marshall-5", "cr-me-sen-collins-2", "cr-oh-sen-brown-3"],
-      "reasoning": "Both parties' candidates and leaders in the tracked races say data centers should not raise other customers' bills. The House passed the Ratepayer Protection Act 417-3, and Senate Democrats blocked it only because they wanted the duty to be mandatory (the GRID Savings Act). The president has urged Congress to codify his pledge.",
-      "wouldChangeIf": ["Leaders of either party make a moratorium, not cost recovery, their priority.", "The administration opposes mandatory cost recovery.", "Federal regulators (FERC) adopt large-load interconnection rules that make a law unnecessary."],
+      "evidence": ["us-s5653", "us-grid-savings-act", "us-ratepayer-protection-act", "us-hr9777", "pl-d-data-centers", "pl-r-data-centers", "cr-oh-sen-husted-1", "cr-ks-sen-marshall-5", "cr-me-sen-collins-2", "cr-oh-sen-brown-3"],
+      "reasoning": "Revised Dec. 9, 2026: the Nov. 27 version expected the new Congress to pass a cost-recovery law; the outgoing Congress passed one first. It bars utilities from passing the extra retail costs of serving data centers on to other customers. It passed the Senate 62-33 (Democrats 14-30) and the House 249-176 (Democrats 46-165), so it rests mainly on Republican votes. Heinrich's GRID Savings Act, which would make large new loads pay for the grid upgrades needed to connect them, is still in committee.",
+      "wouldChangeIf": ["Democratic leaders make repealing or rewriting the permitting package a priority.", "Leaders of either party make a moratorium, not cost recovery, their priority.", "Federal regulators (FERC) adopt large-load interconnection rules that make a further law unnecessary."],
       "labelType": "projection",
-      "confidence": "medium",
-      "lastReviewed": "2026-11-27"
+      "confidence": "low",
+      "lastReviewed": "2026-12-09"
     },
     {
       "id": "sc-preemption-stalls",
@@ -36,7 +36,7 @@
       "wouldChangeIf": ["A bipartisan federal framework passes with preemption as its price.", "An appeals court upholds the order's approach.", "States roll back laws under funding pressure."],
       "labelType": "projection",
       "confidence": "medium",
-      "lastReviewed": "2026-11-27"
+      "lastReviewed": "2026-12-09"
     },
     {
       "id": "sc-local-control",
@@ -53,7 +53,7 @@
       "wouldChangeIf": ["A statewide moratorium is enacted (for example Connecticut's planned 2027 bill).", "Polls showing large local opposition translate into governors backing bans."],
       "labelType": "projection",
       "confidence": "low",
-      "lastReviewed": "2026-11-27"
+      "lastReviewed": "2026-12-09"
     },
     {
       "id": "sc-binding-safety",
@@ -71,7 +71,7 @@
       "wouldChangeIf": ["Republican leaders back a testing requirement.", "A major AI incident shifts positions.", "The administration's voluntary approach is confirmed or reversed."],
       "labelType": "projection",
       "confidence": "low",
-      "lastReviewed": "2026-11-27"
+      "lastReviewed": "2026-12-09"
     }
   ]
 }
