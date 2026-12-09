@@ -512,6 +512,25 @@
       ]
     },
     {
+      "q": "Did Anthropic give money to Greg Abbott?",
+      "links": [
+        "#/state/TX/tx-governor-2026"
+      ],
+      "includes": [
+        "Tom Brown"
+      ]
+    },
+    {
+      "q": "What did Gina Hinojosa say about a kill switch?",
+      "links": [
+        "#/person/gina-hinojosa",
+        "#/state/TX/tx-governor-2026"
+      ],
+      "includes": [
+        "kill switch"
+      ]
+    },
+    {
       "q": "Which candidate does the site endorse?",
       "covered": false,
       "includes": [

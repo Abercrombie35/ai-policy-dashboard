@@ -6957,21 +6957,18 @@
       "level": "medium"
     },
     "cr-ia-sen-turek-1": {
-      "result": "partly-confirmed",
-      "checkedOn": "2026-12-08",
+      "result": "confirmed",
+      "checkedOn": "2026-12-09",
       "method": "assistant-page-quote",
-      "note": "The passage was found word for word on the cited Wikipedia section (read 2026-12-08). The news reports it cites (including Newsweek) could not be opened from the build environment, so the wording and dates are unconfirmed: Low.",
+      "note": "The passages were found word for word in the Iowa PBS debate transcript (read 2026-12-09), the page the project owner's Gemini check pointed to (relay gemini-01, claim 1). A transcript published by the broadcaster, so Medium.",
       "sources": [
         {
-          "title": "Wikipedia: Josh Turek (Artificial intelligence section)",
-          "url": "https://en.wikipedia.org/wiki/Josh_Turek"
+          "title": "Iowa PBS: Iowa Press Debates: U.S. Senate (Oct. 7, 2026)",
+          "url": "https://www.iowapbs.org/shows/iowapress/special/14524/iowa-press-debates-us-senate"
         }
       ],
-      "quote": "He supports regulating data centers, opposes tax incentives for their operators, and has called for regulatory safeguards to prevent data centers from driving up residential electricity rates.",
-      "level": "low",
-      "unconfirmed": [
-        "The original reports Wikipedia cites, and when Turek said these things."
-      ]
+      "quote": "I am absolutely in favor of some regulations on data centers",
+      "level": "medium"
     },
     "cr-ia-sen-hinson-2": {
       "result": "confirmed",
@@ -7030,21 +7027,74 @@
       "level": "medium"
     },
     "cr-tx-gov-hinojosa-5": {
-      "result": "partly-confirmed",
-      "checkedOn": "2026-12-08",
-      "method": "assistant-page-quote",
-      "note": "The passages were found word for word on the cited Wikipedia sections (read 2026-12-08). The interviews and reports Wikipedia cites (Politico, The New Yorker, Houston Chronicle) could not be opened from the build environment, so wording and dates are unconfirmed: Low.",
+      "result": "corrected",
+      "checkedOn": "2026-12-09",
+      "method": "gemini-primary-source",
+      "note": "Checked against the POLITICO interview video with Gemini, relayed by the project owner (relay gemini-01, claim 4): the answer is at 40:10-40:35 and was to a question about \"AI systems\", not \"advanced AI systems\". The video cannot be read from the build environment, so the quote rests on the relay: Medium. The quote \"the federal government has failed to lead on this issue...\" was found in no original source (claim 3) and has been removed.",
       "sources": [
         {
-          "title": "Wikipedia: Gina Hinojosa (Artificial intelligence and Education sections)",
-          "url": "https://en.wikipedia.org/wiki/Gina_Hinojosa"
+          "title": "POLITICO: interview with Gina Hinojosa by Dasha Burns (YouTube video, Sept. 25, 2026)",
+          "url": "https://www.youtube.com/watch?v=t4nFQ5rrF9U"
         }
       ],
-      "quote": "In a September 2026 interview, she stated she would support a requirement that a verified \"kill switch\" be included for advanced AI systems, establishing AI capability control.",
-      "level": "low",
-      "unconfirmed": [
-        "The original interviews and their exact dates."
-      ]
+      "quote": "we need to have protections at the state to um make sure Texans are protected yes I would get on board with that with with a plan to make sure we are doing what we can as a state",
+      "level": "medium"
+    },
+    "cr-ia-sen-turek-2": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-09",
+      "method": "assistant-page-quote",
+      "note": "The passages were found word for word in the Iowa PBS debate transcript (read 2026-12-09). The project owner's Gemini check (relay gemini-01, claim 2) rated the earlier Wikipedia wording (\"concentration of AI technology among a small number of corporations\") only partly confirmed, so this record quotes what he said instead. Medium.",
+      "sources": [
+        {
+          "title": "Iowa PBS: Iowa Press Debates: U.S. Senate (Oct. 7, 2026)",
+          "url": "https://www.iowapbs.org/shows/iowapress/special/14524/iowa-press-debates-us-senate"
+        }
+      ],
+      "quote": "The question is, is it going to benefit all of us, or is this going to be a continuation of consolidation of wealth and power into the hands of a few?",
+      "level": "medium"
+    },
+    "cr-tx-gov-hinojosa-6": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-09",
+      "method": "assistant-page-quote",
+      "note": "Found word for word in the interview transcript on the WNYC Studios page (read 2026-12-09), the page the project owner's Gemini check pointed to (relay gemini-01, claim 5). Medium.",
+      "sources": [
+        {
+          "title": "The New Yorker Radio Hour (WNYC Studios): Gina Hinojosa Aims to Make Texas Blue Again (Oct. 21, 2026)",
+          "url": "https://www.wnycstudios.org/podcasts/tnyradiohour/articles/f1ff16858068cd6bb09aba44"
+        }
+      ],
+      "quote": "My position is there should be a moratorium until we can pass laws to protect Texans.",
+      "level": "medium"
+    },
+    "cr-tx-gov-hinojosa-7": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-09",
+      "method": "assistant-page-quote",
+      "note": "Found word for word in the interview transcript on the WNYC Studios page (read 2026-12-09); the project owner's Gemini check confirmed it (relay gemini-01, claim 5). Medium.",
+      "sources": [
+        {
+          "title": "The New Yorker Radio Hour (WNYC Studios): Gina Hinojosa Aims to Make Texas Blue Again (Oct. 21, 2026)",
+          "url": "https://www.wnycstudios.org/podcasts/tnyradiohour/articles/f1ff16858068cd6bb09aba44"
+        }
+      ],
+      "quote": "What it is not for is to replace human beings. It is not to replace teachers. It is not to replace nurses.",
+      "level": "medium"
+    },
+    "cr-ak-sen-peltola-2": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-09",
+      "method": "gemini-primary-source",
+      "note": "Checked against the TIME article with Gemini, relayed by the project owner (relay gemini-01, claim 23). TIME refuses automated readers, so the build environment could not open it: Medium, resting on the relay.",
+      "sources": [
+        {
+          "title": "TIME: report on the data center debate among Native American tribes (Sept. 25, 2026)",
+          "url": "https://time.com/article/2026/09/25/the-data-center-debate-taking-over-native-american-tribes/"
+        }
+      ],
+      "quote": "Asked about data centers at a Fairbanks Labor Day event, she said she takes her \"cue from the people of that region,\" deferring to local support provided it doesn't strain the grid for existing ratepayers.",
+      "level": "medium"
     }
   },
   "relays": [
@@ -7172,6 +7222,13 @@
       "date": "2026-12-02",
       "claims": 16,
       "tool": "ChatGPT (web browsing)",
+      "relayedBy": "project owner"
+    },
+    {
+      "batch": "gemini-01",
+      "date": "2026-12-09",
+      "claims": 25,
+      "tool": "Gemini",
       "relayedBy": "project owner"
     }
   ]

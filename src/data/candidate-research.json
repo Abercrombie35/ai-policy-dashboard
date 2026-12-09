@@ -6618,6 +6618,50 @@
       ]
     },
     {
+      "id": "cr-ak-sen-peltola-2",
+      "raceId": "ak-senate-2026",
+      "candidateId": "mary-peltola",
+      "kind": "statement",
+      "labelType": "source-summary",
+      "text": "TIME reported that, asked about data centers at a Fairbanks Labor Day event, Peltola said she takes her \"cue from the people of that region,\" deferring to local support provided data centers do not strain the grid for existing ratepayers.",
+      "source": {
+        "title": "TIME: report on the data center debate among Native American tribes (Sept. 25, 2026)",
+        "url": "https://time.com/article/2026/09/25/the-data-center-debate-taking-over-native-american-tribes/"
+      },
+      "publishedDate": "2026-09-25",
+      "lastVerified": "2026-12-09",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "balanced",
+        "levelOfGovernment": [
+          "state"
+        ],
+        "instruments": [],
+        "issueAreas": [
+          "energy-data-centers"
+        ],
+        "specificity": "stated-principle",
+        "evidenceType": "reported",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "categories": [
+        "dc-local-control",
+        "dc-ratepayer"
+      ],
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-09",
+          "note": "Added 2026-12-09 from the project owner's Gemini check of the TIME article (relay gemini-01, claim 23); the page refuses automated readers, so the passage rests on the relay. Coding, stance and categories were assigned by an AI model and have not been reviewed or double-coded."
+        }
+      ],
+      "stances": {
+        "data-centers": "conditional"
+      }
+    },
+    {
       "id": "cr-es-gen-sanchez-1",
       "raceId": "es-general-2026",
       "candidateId": "pedro-sanchez",
@@ -10041,16 +10085,66 @@
       "id": "cr-ia-sen-turek-1",
       "raceId": "ia-senate-2026",
       "candidateId": "josh-turek",
-      "kind": "position",
+      "kind": "statement",
       "labelType": "source-summary",
-      "text": "Turek has criticized the concentration of AI technology among a small number of corporations. He supports regulating data centers, opposes tax incentives for their operators and has called for safeguards so data centers do not drive up home electricity rates; while concerned about AI-related job losses, he says the U.S. should stay competitive with China.",
+      "text": "At the Iowa Press Senate debate, Turek said he is \"absolutely in favor of some regulations on data centers\": \"no more tax breaks to these corporations,\" making sure data centers \"are not driving up the energy rates to the end user,\" and, in a state with a water quality crisis, requiring them to be \"on a closed loop circuit\" to cut water use.",
       "source": {
-        "title": "Wikipedia: Josh Turek (Artificial intelligence section)",
-        "url": "https://en.wikipedia.org/wiki/Josh_Turek"
+        "title": "Iowa PBS: Iowa Press Debates: U.S. Senate (Oct. 7, 2026)",
+        "url": "https://www.iowapbs.org/shows/iowapress/special/14524/iowa-press-debates-us-senate"
       },
-      "publishedDate": null,
-      "lastVerified": "2026-12-08",
-      "confidence": "low",
+      "publishedDate": "2026-10-07",
+      "lastVerified": "2026-12-09",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "precautionary",
+        "levelOfGovernment": [
+          "federal"
+        ],
+        "instruments": [],
+        "issueAreas": [
+          "energy-data-centers"
+        ],
+        "specificity": "stated-principle",
+        "evidenceType": "direct-quote",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "categories": [
+        "dc-tax-incentives",
+        "dc-ratepayer",
+        "dc-water-environment"
+      ],
+      "version": 2,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-08",
+          "note": "Added 2026-12-08 from the cited page, read by an AI research agent; the supporting passage was found word for word on the page in an automated check the same day. Coding, stance and categories were assigned by an AI model and have not been reviewed or double-coded."
+        },
+        {
+          "version": 2,
+          "date": "2026-12-09",
+          "note": "Re-sourced on 2026-12-09 from the Wikipedia summary (v1, Low) to the Iowa PBS debate transcript, where the quoted passages were found word for word; the project owner's Gemini check (relay gemini-01, claim 1) pointed to the page. His remarks on AI itself are now a separate record (cr-ia-sen-turek-2). Coding, stance and categories were assigned by an AI model and have not been reviewed or double-coded."
+        }
+      ],
+      "stances": {
+        "data-centers": "conditional"
+      }
+    },
+    {
+      "id": "cr-ia-sen-turek-2",
+      "raceId": "ia-senate-2026",
+      "candidateId": "josh-turek",
+      "kind": "statement",
+      "labelType": "source-summary",
+      "text": "At the same debate, Turek said AI \"is going to fundamentally transform this society\" and asked whether it is \"going to benefit all of us, or is this going to be a continuation of consolidation of wealth and power into the hands of a few.\" He agreed the U.S. should not cede ground to China, but said \"we've got to have protections\" for jobs, children, data security and elections.",
+      "source": {
+        "title": "Iowa PBS: Iowa Press Debates: U.S. Senate (Oct. 7, 2026)",
+        "url": "https://www.iowapbs.org/shows/iowapress/special/14524/iowa-press-debates-us-senate"
+      },
+      "publishedDate": "2026-10-07",
+      "lastVerified": "2026-12-09",
+      "confidence": "medium",
       "coding": {
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
@@ -10058,31 +10152,34 @@
         ],
         "instruments": [],
         "issueAreas": [
-          "energy-data-centers",
-          "innovation-competitiveness"
+          "labor",
+          "child-safety",
+          "privacy",
+          "deepfakes-elections",
+          "national-security-china"
         ],
         "specificity": "stated-principle",
-        "evidenceType": "reported",
+        "evidenceType": "direct-quote",
         "coder": "model-draft",
         "reviewed": false
       },
       "categories": [
-        "dc-ratepayer",
-        "dc-tax-incentives"
+        "ai-workers",
+        "ai-child-safety",
+        "ai-privacy-surveillance",
+        "ai-deepfakes"
       ],
       "version": 1,
       "history": [
         {
           "version": 1,
-          "date": "2026-12-08",
-          "note": "Added 2026-12-08 from the cited page, read by an AI research agent; the supporting passage was found word for word on the page in an automated check the same day. Coding, stance and categories were assigned by an AI model and have not been reviewed or double-coded."
+          "date": "2026-12-09",
+          "note": "Added 2026-12-09 from the Iowa PBS debate transcript; the passages were found word for word on the page. Coding, stance and categories were assigned by an AI model and have not been reviewed or double-coded."
         }
       ],
       "stances": {
-        "data-centers": "conditional"
-      },
-      "sortDate": "2026",
-      "dateNote": "Undated: Wikipedia summarizes his 2026 campaign positions; the reports it cites were not opened"
+        "workers": "active-protections"
+      }
     },
     {
       "id": "cr-ia-sen-hinson-2",
@@ -10276,52 +10373,138 @@
       "id": "cr-tx-gov-hinojosa-5",
       "raceId": "tx-governor-2026",
       "candidateId": "gina-hinojosa",
-      "kind": "position",
+      "kind": "statement",
       "labelType": "source-summary",
-      "text": "Hinojosa has backed more AI guardrails, saying \"the federal government has failed to lead on this issue, and we cannot trust the billionaires profiting off of AI to self-regulate.\" In September 2026 she said she would support requiring a verified \"kill switch\" for advanced AI systems and opposed widespread AI tools in young children's education; in October 2026 she said AI should not replace teachers or nurses.",
+      "text": "In a POLITICO interview, asked whether she would get on board with Gov. Gavin Newsom's proposal for a verified \"kill switch\" for AI systems, Hinojosa said \"we need to have protections at the state to ... make sure Texans are protected\" and \"yes I would get on board with that,\" with a plan for what Texas can do as a state.",
       "source": {
-        "title": "Wikipedia: Gina Hinojosa (Artificial intelligence and Education sections)",
-        "url": "https://en.wikipedia.org/wiki/Gina_Hinojosa"
+        "title": "POLITICO: interview with Gina Hinojosa by Dasha Burns (YouTube video, Sept. 25, 2026)",
+        "url": "https://www.youtube.com/watch?v=t4nFQ5rrF9U"
       },
-      "publishedDate": null,
-      "lastVerified": "2026-12-08",
-      "confidence": "low",
+      "publishedDate": "2026-09-25",
+      "lastVerified": "2026-12-09",
+      "confidence": "medium",
       "coding": {
         "regulatoryOrientation": "precautionary",
         "levelOfGovernment": [
-          "state",
-          "federal"
+          "state"
         ],
         "instruments": [],
         "issueAreas": [
-          "safety",
-          "labor",
-          "child-safety"
+          "safety"
         ],
         "specificity": "stated-principle",
-        "evidenceType": "reported",
+        "evidenceType": "direct-quote",
         "coder": "model-draft",
         "reviewed": false
       },
       "categories": [
-        "ai-frontier-safety",
-        "ai-workers",
-        "ai-child-safety"
+        "ai-frontier-safety"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-12-08",
           "note": "Added 2026-12-08 from the cited page, read by an AI research agent; the supporting passage was found word for word on the page in an automated check the same day. Coding, stance and categories were assigned by an AI model and have not been reviewed or double-coded."
+        },
+        {
+          "version": 2,
+          "date": "2026-12-09",
+          "note": "Corrected on 2026-12-09 after the project owner's Gemini check (relay gemini-01, claims 3-5). Removed the quote \"the federal government has failed to lead on this issue, and we cannot trust the billionaires profiting off of AI to self-regulate\": Gemini found it in no source but Wikipedia, and its opening matches a July 2025 press release by California state Sen. Steve Padilla. Re-sourced the \"kill switch\" answer to the POLITICO interview and narrowed \"advanced AI systems\" to \"AI systems\", as asked. The October remarks on teachers and nurses are now cr-tx-gov-hinojosa-7, sourced to the interview itself; the line on young children's education rested on Wikipedia alone and was dropped. Safety-rules stance changed from broad-binding to targeted-binding (one required safeguard, not testing or licensing across developers); the workers stance moved to cr-tx-gov-hinojosa-7. Coding, stance and categories were assigned by an AI model and have not been reviewed or double-coded."
         }
       ],
       "stances": {
-        "safety-rules": "broad-binding",
-        "workers": "active-protections"
+        "safety-rules": "targeted-binding"
+      }
+    },
+    {
+      "id": "cr-tx-gov-hinojosa-6",
+      "raceId": "tx-governor-2026",
+      "candidateId": "gina-hinojosa",
+      "kind": "statement",
+      "labelType": "source-summary",
+      "text": "Asked by David Remnick whether she agreed with Bernie Sanders that there should be an extended moratorium \"where AI and data centers are concerned,\" Hinojosa said: \"My position is there should be a moratorium until we can pass laws to protect Texans.\" She cited Project Matador near Amarillo, which she said takes its water from the municipal supply in an area that \"struggles with drought pretty regularly.\"",
+      "source": {
+        "title": "The New Yorker Radio Hour (WNYC Studios): Gina Hinojosa Aims to Make Texas Blue Again (Oct. 21, 2026)",
+        "url": "https://www.wnycstudios.org/podcasts/tnyradiohour/articles/f1ff16858068cd6bb09aba44"
       },
-      "sortDate": "2026-10",
-      "dateNote": "Interviews of Sept. and Oct. 2026, as summarized by Wikipedia; the original interviews were not opened"
+      "publishedDate": "2026-10-21",
+      "lastVerified": "2026-12-09",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "precautionary",
+        "levelOfGovernment": [
+          "state"
+        ],
+        "instruments": [
+          "bans"
+        ],
+        "issueAreas": [
+          "energy-data-centers"
+        ],
+        "specificity": "stated-principle",
+        "evidenceType": "direct-quote",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "categories": [
+        "dc-moratorium",
+        "dc-water-environment"
+      ],
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-09",
+          "note": "Added 2026-12-09 from the New Yorker Radio Hour transcript; the passages were found word for word on the page. Coding, stance and categories were assigned by an AI model and have not been reviewed or double-coded."
+        }
+      ],
+      "stances": {
+        "data-centers": "pause"
+      }
+    },
+    {
+      "id": "cr-tx-gov-hinojosa-7",
+      "raceId": "tx-governor-2026",
+      "candidateId": "gina-hinojosa",
+      "kind": "statement",
+      "labelType": "source-summary",
+      "text": "In the same interview, Hinojosa said young Texans are \"blocked by an AI interview system\" when applying for jobs, and that AI \"is not to replace teachers. It is not to replace nurses. It should not be making life-and-death decisions. It should not be blocking opportunities for jobs.\"",
+      "source": {
+        "title": "The New Yorker Radio Hour (WNYC Studios): Gina Hinojosa Aims to Make Texas Blue Again (Oct. 21, 2026)",
+        "url": "https://www.wnycstudios.org/podcasts/tnyradiohour/articles/f1ff16858068cd6bb09aba44"
+      },
+      "publishedDate": "2026-10-21",
+      "lastVerified": "2026-12-09",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "precautionary",
+        "levelOfGovernment": [
+          "state"
+        ],
+        "instruments": [],
+        "issueAreas": [
+          "labor"
+        ],
+        "specificity": "stated-principle",
+        "evidenceType": "direct-quote",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "categories": [
+        "ai-workers"
+      ],
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-09",
+          "note": "Added 2026-12-09 from the New Yorker Radio Hour transcript; the passages were found word for word on the page. Replaces the Wikipedia summary of these remarks in cr-tx-gov-hinojosa-5 v1. Coding, stance and categories were assigned by an AI model and have not been reviewed or double-coded."
+        }
+      ],
+      "stances": {
+        "workers": "active-protections"
+      }
     }
   ]
 }

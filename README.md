@@ -307,6 +307,12 @@ Checking claims (verification.json):
   "chatgpt-primary-source", the batch, the source, a verbatim quote and the
   level given (High with a primary source and confirmed date; otherwise
   Medium or Low).
+- Primary-source checks relayed from Gemini: the prompt and reply are in
+  documents/chatgpt-verification/gemini-01.txt and the decision on each
+  claim in documents/chatgpt-verification/decisions/gemini-01.md. Where the
+  cited page could be opened from the build environment, the passage was
+  found on it word for word ("method": "assistant-page-quote"); otherwise the
+  check carries "method": "gemini-primary-source" and is Medium at most.
 
 To verify a record:
 1. Find the primary source and check the wording, speaker, and date.
