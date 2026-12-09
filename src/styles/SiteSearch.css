@@ -1,0 +1,52 @@
+/* AIPD-602: header search for people, races and bills. */
+.topbar-tools { display: flex; flex-direction: column; align-items: flex-end; gap: 10px; }
+.site-search { position: relative; width: 320px; max-width: 100%; }
+.site-search input {
+  width: 100%;
+  padding: 9px 12px;
+  border: 1px solid var(--research-control, #b9c9c3);
+  border-radius: 6px;
+  background: var(--research-card, #fcfaf5);
+  color: var(--research-ink, #253e46);
+  font: inherit;
+  font-size: 0.88rem;
+}
+.site-search input::placeholder { color: var(--research-muted, #5b6d72); }
+.site-search input:focus-visible { outline: 3px solid var(--research-focus, #ae8b48); outline-offset: 1px; }
+.site-search-panel {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  z-index: 40;
+  width: min(460px, calc(100vw - 32px));
+  border: 1px solid var(--research-rule, #d6ddd7);
+  border-radius: 8px;
+  background: var(--research-card, #fcfaf5);
+  color: var(--research-ink, #253e46);
+  box-shadow: 0 10px 28px rgba(37, 62, 70, 0.16);
+  overflow: hidden;
+}
+.site-search-panel[hidden], .site-search-results[hidden] { display: none; }
+.site-search-results { list-style: none; margin: 0; padding: 4px 0; max-height: min(420px, 60vh); overflow-y: auto; }
+.site-search-option { display: flex; gap: 10px; align-items: baseline; padding: 8px 12px; cursor: pointer; }
+.site-search-option.active { background: var(--research-hover, #e6ede7); }
+.site-search-kind {
+  flex: none;
+  width: 44px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--research-muted, #5b6d72);
+}
+.site-search-text { display: flex; flex-direction: column; min-width: 0; }
+.site-search-title { font-size: 0.9rem; line-height: 1.3; }
+.site-search-detail { font-size: 0.78rem; line-height: 1.3; color: var(--research-muted, #5b6d72); }
+.site-search-empty, .site-search-more { margin: 0; padding: 8px 12px; font-size: 0.8rem; color: var(--research-muted, #5b6d72); }
+.site-search-more { border-top: 1px solid var(--research-rule, #d6ddd7); }
+
+@media (max-width: 980px) {
+  .topbar-tools { align-items: flex-start; width: 100%; }
+  .site-search { width: 100%; }
+  .site-search-panel { left: 0; right: auto; width: 100%; }
+}

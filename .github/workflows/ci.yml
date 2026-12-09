@@ -23,4 +23,6 @@ jobs:
       - run: node tools/test_assistant.mjs
       # AIPD-303: the bill status sync's mapping and rules.
       - run: node tools/test_sync_bills.mjs
+      # AIPD-602: the header search finds the right people, races and bills, and every result links to a real page.
+      - run: node tools/test_search.mjs
       - run: npm run build

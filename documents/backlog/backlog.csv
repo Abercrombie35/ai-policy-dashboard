@@ -137,7 +137,7 @@ AIPD-506,To do,Analysis and paper,Paper draft,"As the author, I want a full draf
 AIPD-601,"In progress (Nov. 30; test kit ready in documents/usability: protocol, eight tasks, five comprehension questions, templates and a summary tool; needs 5-8 participants)",Dashboard experience and context,Usability and comprehension testing,"As the project owner, I want readers tested on key tasks so that the dashboard is understood as intended.","- 5-8 participants complete set tasks (find a race, read a label, find a source)
 - Findings turned into backlog items
 - Any formal survey goes through consent and IRB review",5,Must,"§9 (May-Jun 2027), §8 (privacy)",,
-AIPD-602,To do,Dashboard experience and context,"Search for people, races and bills","As a reader, I want to search by name or bill number so that I can find anything quickly.","- A search box covering candidates, officeholders, bills and races
+AIPD-602,"Done (Dec. 9; search box at the top of every page for people, races and bills, by name, place, title or bill number; keyboard operable; 30 tests in CI)",Dashboard experience and context,"Search for people, races and bills","As a reader, I want to search by name or bill number so that I can find anything quickly.","- A search box covering candidates, officeholders, bills and races
 - Works by keyboard; results link to the right page",5,Should,§1 (one-stop shop),AIPD-301,
 AIPD-603,To do,Dashboard experience and context,Polling and prediction markets as labelled context,"As a reader, I want polls and market odds shown as forecasts so that I get context without mistaking it for fact.","- A backend proxy for market data (e.g. Kalshi), with terms checked
 - Labelled ""Forecast, not fact"" and kept apart from records",8,Could,§7,,
