@@ -148,6 +148,8 @@ Acceptance criteria:
 
 Note: Starts when you paste the first batch of results.
 
+Note: Dec. 10, 2026: by the project owner's decision, a claim a ChatGPT or Gemini relay confirms in full is now High whatever kind of page confirmed it (codebook 1.2; tools/import_chatgpt.py applies the same rule to future batches). 40 ChatGPT-checked records (34 candidate records, 3 bills, 3 election results), 11 pieces of party-line evidence and all 25 Gemini items moved from Medium to High; 41 stay Medium because the relay's reply lists part of what they state (a date, an effective date, a bill's provisions, a reported remark) as not confirmed. Four projections moved from Low to Medium under the projection rule. Decisions: documents/chatgpt-verification/decisions/confidence-2026-12-10.md.
+
 #### AIPD-311: Public opinion on AI by party from Gallup and Pew
 *Must-Must · 5 points · Done (Nov. 26) · Proposal: RQ1, RQ2, §4 Track B · Depends on: AIPD-211*
 

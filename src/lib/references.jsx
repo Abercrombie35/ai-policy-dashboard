@@ -125,7 +125,7 @@ export function ReferenceList({ title = 'References' }) {
             <span className="src-n">[{n}]</span>{' '}
             <a href={source.url} target="_blank" rel="noopener noreferrer">{source.title || source.url}</a>
             <Archived url={source.url} />
-            {primary && <span className="src-primary" title="Wording and date checked against this primary source (High confidence)"> · primary source checked</span>}
+            {primary && <span className="src-primary" title="High confidence: the wording was checked against this source, directly or in the project owner's ChatGPT or Gemini check"> · source checked</span>}
             {also.length > 0 && (
               <span className="src-check">
                 {' '}· confirmed by{' '}

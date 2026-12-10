@@ -37,3 +37,9 @@ at most). Profiles and endorsements record this in their history; research recor
 
 Projections rewritten because their records changed: pj-josh-turek, pj-mary-peltola, pj-gina-hinojosa
 (version 2 each; no new facts).
+
+Dec. 10, 2026: by the project owner's decision, every item above that Gemini's reply confirms is High, including the
+six that rest on the relay alone and the items found on a news page (all 25 records and endorsements, which were
+Medium). Gemini's reply states no confidence level of its own, and each record states only what its quoted passage
+supports (for the four "partly confirmed" claims, the parts Gemini could not confirm were left out on Dec. 9). See
+`confidence-2026-12-10.md`.

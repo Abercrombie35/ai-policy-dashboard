@@ -1,7 +1,7 @@
 {
   "note": "Results of checking each claim against other published reports. Kept apart from the records so the race files are never edited. Each check names the reports that confirm (or correct) the claim.",
   "checkedOn": "2026-11-24",
-  "method": "Each claim was searched on the web and compared with what reliable sources (official legislature and government sites, established news outlets, law-firm and policy analyses) report, in two rounds on 2026-11-24: a first pass over every claim, then a second pass over every claim not yet searched or only partly confirmed. The source pages themselves could not be opened from the build environment, so checks rest on search results and their summaries: confirmed claims are raised to Medium confidence, never High, which needs the primary source to be read. Claims are then checked against their primary source by the project owner using ChatGPT with web browsing, batch by batch, and relayed here with the source, a verbatim quote and the date: verified from a primary source with a confirmed date is High confidence; verified without a confirmed date, or only from news reports, is Medium.",
+  "method": "Each claim was searched on the web and compared with what reliable sources (official legislature and government sites, established news outlets, law-firm and policy analyses) report, in two rounds on 2026-11-24: a first pass over every claim, then a second pass over every claim not yet searched or only partly confirmed. The source pages themselves could not be opened from the build environment, so checks rest on search results and their summaries: confirmed claims are raised to Medium confidence, never High, which needs the primary source to be read. Claims are then checked against their primary source by the project owner using ChatGPT with web browsing, batch by batch, and relayed here with the source, a verbatim quote and the date: verified from a primary source with a confirmed date is High confidence; verified without a confirmed date, or only from news reports, is Medium. On 2026-12-10 the project owner decided that every claim confirmed in full by their ChatGPT or Gemini checks is High, also when the confirming page was a news report or undated; a claim stays Medium where the relay's own reply lists part of what the record states (a date, an effective date, a bill's detailed provisions, a reported remark) as not confirmed. Each record raised says so in its history; the decisions are in documents/chatgpt-verification/decisions/confidence-2026-12-10.md.",
   "checks": {
     "ca-2024-sb1047": {
       "result": "confirmed",
@@ -395,7 +395,7 @@
       "checkedOn": "2026-11-26",
       "method": "chatgpt-primary-source",
       "relay": "01",
-      "note": "Confirmed on his campaign's AI page, which now serves as the source: data centers powered with clean energy, covering their own energy costs and meeting environmental disclosure rules, in return for policy certainty. The page is undated, so the Aug. 15 date is not confirmed.",
+      "note": "Confirmed on his campaign's AI page, which now serves as the source: data centers powered with clean energy, covering their own energy costs and meeting environmental disclosure rules, in return for policy certainty. The page is undated, so the Aug. 15 date is not confirmed. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "Artificial Intelligence — Xavier Becerra",
@@ -406,7 +406,7 @@
         "Aug. 15, 2026 as the date of the statement"
       ],
       "quote": "are powered with clean energy, cover the costs of their own energy needs, and meet environmental performance disclosure requirements.",
-      "level": "medium"
+      "level": "high"
     },
     "cr-ca-gov-hilton-1": {
       "result": "not-confirmed",
@@ -432,7 +432,7 @@
       "checkedOn": "2026-11-26",
       "method": "chatgpt-primary-source",
       "relay": "01",
-      "note": "Corrected: in interviews (PBS Political Breakdown, Sept. 4, 2026; KQED) Hilton backs more electricity generation so data center demand is \"less of an issue\" and siting data centers farther from homes; no statement giving localities the decision was found, so that is removed. Easier permits are attributed to him only by a policy analyst.",
+      "note": "Corrected: in interviews (PBS Political Breakdown, Sept. 4, 2026; KQED) Hilton backs more electricity generation so data center demand is \"less of an issue\" and siting data centers farther from homes; no statement giving localities the decision was found, so that is removed. Easier permits are attributed to him only by a policy analyst. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "Political Breakdown — Steve Hilton’s Strategy to Win Over California",
@@ -443,7 +443,7 @@
         "Easier data center permits in his own words (reported via a policy analyst)"
       ],
       "quote": "That way we could have abundant, reliable, affordable electricity and the data center consumption would be less of an issue.",
-      "level": "medium"
+      "level": "high"
     },
     "cr-ca-gov-hilton-3": {
       "result": "corrected",
@@ -484,7 +484,7 @@
       "checkedOn": "2026-11-27",
       "method": "chatgpt-primary-source",
       "relay": "06",
-      "note": "Corrected to his words as WFSB quoted them on Sept. 3, 2026: data centers should \"bring their own power if they are to plug into the grid\"; \"or contract for\" was not in the report and was removed. WSHU (Sept. 7) reports his opposition to a ban. No campaign statement or transcript was found, so Medium.",
+      "note": "Corrected to his words as WFSB quoted them on Sept. 3, 2026: data centers should \"bring their own power if they are to plug into the grid\"; \"or contract for\" was not in the report and was removed. WSHU (Sept. 7) reports his opposition to a ban. No campaign statement or transcript was found, so Medium. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "Fazio calls for end to tax breaks for large data centers",
@@ -499,7 +499,7 @@
         "An official campaign statement or transcript with his full position."
       ],
       "quote": "We want guardrails on the industry, and to require they bring their own power if they are to plug into the grid.",
-      "level": "medium"
+      "level": "high"
     },
     "cr-ct-gov-lamont-1": {
       "result": "partly-confirmed",
@@ -577,7 +577,7 @@
       "checkedOn": "2026-11-27",
       "method": "chatgpt-primary-source",
       "relay": "06",
-      "note": "Confirmed in WSHU's Sept. 7, 2026 report, which adds that proposals bringing their own water and electricity could be considered case by case, with review by the Public Utilities Regulatory Authority and the final decision left to towns. No transcript was found, so Medium.",
+      "note": "Confirmed in WSHU's Sept. 7, 2026 report, which adds that proposals bringing their own water and electricity could be considered case by case, with review by the Public Utilities Regulatory Authority and the final decision left to towns. No transcript was found, so Medium. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "Lamont says no to big data centers in CT",
@@ -585,7 +585,7 @@
         }
       ],
       "quote": "Governor Ned Lamont said he is open to building IT infrastructure in Connecticut, but there is no place for massive data centers in the state.",
-      "level": "medium"
+      "level": "high"
     },
     "cr-ct-house04-goldstein-1": {
       "result": "not-confirmed",
@@ -674,7 +674,7 @@
       "checkedOn": "2026-11-26",
       "method": "chatgpt-primary-source",
       "relay": "01",
-      "note": "Confirmed on his campaign's AI programme page, which now serves as the source: mastery of the whole AI chain, AI training as \"a new form of literacy\", and AI among his four priorities. The page is undated, so the Oct. 5 date is not confirmed.",
+      "note": "Confirmed on his campaign's AI programme page, which now serves as the source: mastery of the whole AI chain, AI training as \"a new form of literacy\", and AI among his four priorities. The page is undated, so the Oct. 5 date is not confirmed. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "Gabriel Attal et l’IA : souveraineté et formation",
@@ -685,7 +685,7 @@
         "Oct. 5, 2026 as the date"
       ],
       "quote": "La formation à l’IA doit devenir une nouvelle forme d’alphabétisation : universelle, obligatoire, exigeante.",
-      "level": "medium"
+      "level": "high"
     },
     "cr-fr-bardella-1": {
       "result": "corrected",
@@ -877,7 +877,7 @@
       "checkedOn": "2026-11-27",
       "method": "chatgpt-primary-source",
       "relay": "07",
-      "note": "Corrected: the House Clerk records him voting yes on H.R. 1 on May 22, 2025. The bill's 10-year moratorium barred state and local enforcement of AI regulations; whether it reached data center rules is Michigan Advance's reading, and the moratorium was removed before the bill became law. The bill text would not open, so the moratorium's content rests on the news report (Medium).",
+      "note": "Corrected: the House Clerk records him voting yes on H.R. 1 on May 22, 2025. The bill's 10-year moratorium barred state and local enforcement of AI regulations; whether it reached data center rules is Michigan Advance's reading, and the moratorium was removed before the bill became law. The bill text would not open, so the moratorium's content rests on the news report (Medium). Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "House Roll Call 145, May 22, 2025",
@@ -892,7 +892,7 @@
         "That the moratorium would have covered all state and local regulation of data centers."
       ],
       "quote": "James",
-      "level": "medium"
+      "level": "high"
     },
     "cr-mi-gov-james-2": {
       "result": "partly-confirmed",
@@ -917,7 +917,7 @@
       "checkedOn": "2026-11-27",
       "method": "chatgpt-primary-source",
       "relay": "04",
-      "note": "Corrected attribution: in the Oct. 6 debate he said \"My moratorium is local led, not Lansing led\" (WDIV); \"The moratorium should be imposed on Lansing, not the people\" was said to reporters afterwards (Bridge Michigan). Both rest on news reports, so Medium.",
+      "note": "Corrected attribution: in the Oct. 6 debate he said \"My moratorium is local led, not Lansing led\" (WDIV); \"The moratorium should be imposed on Lansing, not the people\" was said to reporters afterwards (Bridge Michigan). Both rest on news reports, so Medium. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "Fact check: John James, Jocelyn Benson debate data centers, tariffs, more",
@@ -929,14 +929,14 @@
         }
       ],
       "quote": "The moratorium should be imposed on Lansing, not the people.",
-      "level": "medium"
+      "level": "high"
     },
     "cr-mi-gov-james-4": {
       "result": "corrected",
       "checkedOn": "2026-11-27",
       "method": "chatgpt-primary-source",
       "relay": "02",
-      "note": "Corrected: he spoke on Oct. 29, 2026 in Bay County (WNEM interview), naming five concerns: local control, water, electricity bills, pollution, and building on brownfields rather than farmland. The phrase \"five-part moratorium\" was not found and is removed. The quote is confirmed in a news interview, so Medium.",
+      "note": "Corrected: he spoke on Oct. 29, 2026 in Bay County (WNEM interview), naming five concerns: local control, water, electricity bills, pollution, and building on brownfields rather than farmland. The phrase \"five-part moratorium\" was not found and is removed. The quote is confirmed in a news interview, so Medium. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "John James says no new data centers until plan to protect communities",
@@ -944,14 +944,14 @@
         }
       ],
       "quote": "No new data centers until we have a plan to protect our communities.",
-      "level": "medium"
+      "level": "high"
     },
     "cr-mi-sen-elsayed-1": {
       "result": "corrected",
       "checkedOn": "2026-11-27",
       "method": "chatgpt-primary-source",
       "relay": "04",
-      "note": "Corrected: his Jan. 8, 2026 \"terms of engagement\" (campaign page) require data centers to pay for their own energy, use closed-loop cooling and face penalties if promised local jobs do not appear; the call for federal standards and backing for local and state moratoriums came later (FOX 2 interview, Sept. 15; WCMU, Oct. 1), from news reports, so Medium.",
+      "note": "Corrected: his Jan. 8, 2026 \"terms of engagement\" (campaign page) require data centers to pay for their own energy, use closed-loop cooling and face penalties if promised local jobs do not appear; the call for federal standards and backing for local and state moratoriums came later (FOX 2 interview, Sept. 15; WCMU, Oct. 1), from news reports, so Medium. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "Terms of Engagement for Data Centers",
@@ -963,7 +963,7 @@
         }
       ],
       "quote": "Data centers must pay for their own energy demand — costs cannot be passed onto ratepayers.",
-      "level": "medium"
+      "level": "high"
     },
     "cr-mi-sen-elsayed-2": {
       "result": "confirmed",
@@ -1004,7 +1004,7 @@
       "checkedOn": "2026-11-27",
       "method": "chatgpt-primary-source",
       "relay": "02",
-      "note": "Corrected to two documented statements: his campaign's Mar. 20, 2026 endorsement of the White House AI framework, and a Mar. 27 statement to Michigan Advance with the full \"competitive for new AI-supported jobs\" quotation. Faster permits are Michigan Advance's description, not his words, and \"for months\" is removed.",
+      "note": "Corrected to two documented statements: his campaign's Mar. 20, 2026 endorsement of the White House AI framework, and a Mar. 27 statement to Michigan Advance with the full \"competitive for new AI-supported jobs\" quotation. Faster permits are Michigan Advance's description, not his words, and \"for months\" is removed. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "Rogers Applauds White House AI Framework That Establishes Global Leadership and Protects Kids Online",
@@ -1019,7 +1019,7 @@
         "Faster permits in his own words (Michigan Advance's description)"
       ],
       "quote": "by setting a consistent, national framework, which will supercharge innovation, add safeguards to protect kids online, shield communities from higher electric bills",
-      "level": "medium"
+      "level": "high"
     },
     "cr-mi-sen-rogers-2": {
       "result": "confirmed",
@@ -1124,7 +1124,7 @@
       "checkedOn": "2026-11-27",
       "method": "chatgpt-primary-source",
       "relay": "08",
-      "note": "Corrected the quote: Reuters' report of her Nov. 5, 2026 CNN interview has her saying \"We will have laws to protect Texans, and we need to stop what we are doing with data centers until we have those protections.\" The line \"It is not that I hate data centers\" could not be confirmed from the opened report or a recording and was removed. Rests on a news report, so Medium.",
+      "note": "Corrected the quote: Reuters' report of her Nov. 5, 2026 CNN interview has her saying \"We will have laws to protect Texans, and we need to stop what we are doing with data centers until we have those protections.\" The line \"It is not that I hate data centers\" could not be confirmed from the opened report or a recording and was removed. Rests on a news report, so Medium. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "Texas governor-elect says state will have laws to shield citizens from data centers",
@@ -1135,7 +1135,7 @@
         "A recording or transcript of the CNN interview."
       ],
       "quote": "We will have laws to protect Texans, and we need to stop what we are doing with data centers until we have those protections",
-      "level": "medium"
+      "level": "high"
     },
     "cr-tx-sen-paxton-1": {
       "result": "confirmed",
@@ -1161,7 +1161,7 @@
       "checkedOn": "2026-11-27",
       "method": "chatgpt-primary-source",
       "relay": "04",
-      "note": "Corrected the date to Aug. 24, 2026, when the Texas Tribune reported the plan (Aug. 25 was a later report). The plan's content is confirmed in contemporaneous reporting; his own post would not open, so Medium.",
+      "note": "Corrected the date to Aug. 24, 2026, when the Texas Tribune reported the plan (Aug. 25 was a later report). The plan's content is confirmed in contemporaneous reporting; his own post would not open, so Medium. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "Paxton promises to ban Chinese technology and chatbots that endanger children in data center platform",
@@ -1169,14 +1169,14 @@
         }
       ],
       "quote": "hold companies criminally liable if their data centers power AI chatbots that endanger children",
-      "level": "medium"
+      "level": "high"
     },
     "cr-tx-sen-talarico-1": {
       "result": "confirmed",
       "checkedOn": "2026-11-27",
       "method": "chatgpt-primary-source",
       "relay": "08",
-      "note": "Confirmed on his campaign platform (\"Protect workers from invasive AI surveillance in the workplace\"), which also calls for corporate accountability, worker participation, human review of major employment decisions and applying ordinary copyright law to AI companies. The page is undated, so Medium.",
+      "note": "Confirmed on his campaign platform (\"Protect workers from invasive AI surveillance in the workplace\"), which also calls for corporate accountability, worker participation, human review of major employment decisions and applying ordinary copyright law to AI companies. The page is undated, so Medium. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "James Talarico on Social Media & Tech",
@@ -1187,14 +1187,14 @@
         "When the platform was published."
       ],
       "quote": "Protect workers from invasive AI surveillance in the workplace",
-      "level": "medium"
+      "level": "high"
     },
     "cr-tx-sen-talarico-2": {
       "result": "corrected",
       "checkedOn": "2026-11-27",
       "method": "chatgpt-primary-source",
       "relay": "08",
-      "note": "Corrected: his campaign platform (\"Establish an AI Dividend\") does give details: a tax on AI-attributable profits funding annual dividends to Americans and grants for entrepreneurs. The tax rate and eligibility rules are not given, and whether these details were in his first statement is unknown. The platform is undated, so Medium; it is now the source.",
+      "note": "Corrected: his campaign platform (\"Establish an AI Dividend\") does give details: a tax on AI-attributable profits funding annual dividends to Americans and grants for entrepreneurs. The tax rate and eligibility rules are not given, and whether these details were in his first statement is unknown. The platform is undated, so Medium; it is now the source. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "James Talarico on Social Media & Tech",
@@ -1206,14 +1206,14 @@
         "Whether these details were in his first statement (Austin American-Statesman)."
       ],
       "quote": "Institute a tax on the AI-attributable profits",
-      "level": "medium"
+      "level": "high"
     },
     "cr-tx-sen-talarico-3": {
       "result": "confirmed",
       "checkedOn": "2026-11-27",
       "method": "chatgpt-primary-source",
       "relay": "04",
-      "note": "Confirmed in the Texas Tribune's direct quotation from his July 22, 2026 Austin news conference (federal minimum standards, local approval, developers paying grid costs); the video would not open, so Medium.",
+      "note": "Confirmed in the Texas Tribune's direct quotation from his July 22, 2026 Austin news conference (federal minimum standards, local approval, developers paying grid costs); the video would not open, so Medium. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "James Talarico calls for tighter regulations on data center development",
@@ -1221,7 +1221,7 @@
         }
       ],
       "quote": "strikes a balance between welcoming those investments while also protecting working people.",
-      "level": "medium"
+      "level": "high"
     },
     "ct-2024-sb2": {
       "result": "partly-confirmed",
@@ -2392,7 +2392,7 @@
       "checkedOn": "2026-11-27",
       "method": "chatgpt-primary-source",
       "relay": "05",
-      "note": "Confirmed in the NOTUS report (Sept. 3, 2026): \"Jeffries and other House Democratic leaders remain skeptical of a ban\", and it quotes Jeffries on rising electricity and water bills. No transcript of his remarks was found, so the evidence rests on news reporting.",
+      "note": "Confirmed in the NOTUS report (Sept. 3, 2026): \"Jeffries and other House Democratic leaders remain skeptical of a ban\", and it quotes Jeffries on rising electricity and water bills. No transcript of his remarks was found, so the evidence rests on news reporting. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "A Democratic Reckoning on Data Centers Is Coming",
@@ -2400,14 +2400,14 @@
         }
       ],
       "quote": "Jeffries and other House Democratic leaders remain skeptical of a ban.",
-      "level": "medium"
+      "level": "high"
     },
     "pl-d-data-centers#2": {
       "result": "corrected",
       "checkedOn": "2026-11-27",
       "method": "chatgpt-primary-source",
       "relay": "02",
-      "note": "Corrected: in Sept. 30, 2026 floor remarks Schumer said Senate Democrats want to make it \"mandatory for data centers to cover their own costs by law\"; after the election (Nov. 5) he named data center power costs a priority for the next Congress (Reuters, Nov. 6). The claim that Democrats stop short of binding limits was not found and is removed.",
+      "note": "Corrected: in Sept. 30, 2026 floor remarks Schumer said Senate Democrats want to make it \"mandatory for data centers to cover their own costs by law\"; after the election (Nov. 5) he named data center power costs a priority for the next Congress (Reuters, Nov. 6). The claim that Democrats stop short of binding limits was not found and is removed. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "Leader Schumer Floor Remarks Urging Senate Republicans To Join Democrats To Take Real Action On AI",
@@ -2422,7 +2422,7 @@
         "A primary transcript of the Nov. 5 remarks (reported by Reuters)"
       ],
       "quote": "Senate Democrats want to make it mandatory for data centers to cover their own costs by law",
-      "level": "medium"
+      "level": "high"
     },
     "pl-d-harmful#0": {
       "result": "corrected",
@@ -2493,7 +2493,7 @@
       "checkedOn": "2026-11-27",
       "method": "chatgpt-primary-source",
       "relay": "10",
-      "note": "Confirmed in the Senate Democrats' release: Schumer demanded an immediate classified briefing for all senators on frontier-model testing, potentially catastrophic risks and safeguards. The release is undated; the September 2026 date rests on news reports, so Medium.",
+      "note": "Confirmed in the Senate Democrats' release: Schumer demanded an immediate classified briefing for all senators on frontier-model testing, potentially catastrophic risks and safeguards. The release is undated; the September 2026 date rests on news reports, so Medium. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "As AI Industry Leaders Sound Alarm On AI Risks & Trump Dismisses Warnings, Schumer Demands Immediate Classified All-Senators Briefing",
@@ -2504,14 +2504,14 @@
         "The release date (September 2026, from news reports)."
       ],
       "quote": "Schumer Demands Immediate Classified All-Senators Briefing",
-      "level": "medium"
+      "level": "high"
     },
     "pl-d-safety#2": {
       "result": "confirmed",
       "checkedOn": "2026-11-27",
       "method": "chatgpt-primary-source",
       "relay": "10",
-      "note": "Confirmed in Reuters' Nov. 6, 2026 report on Democrats' plans, including \"requiring independent testing of advanced AI systems and clarifying when AI companies can be held liable\". No bill text exists yet, so it rests on the report (Medium). Reuters is now the source.",
+      "note": "Confirmed in Reuters' Nov. 6, 2026 report on Democrats' plans, including \"requiring independent testing of advanced AI systems and clarifying when AI companies can be held liable\". No bill text exists yet, so it rests on the report (Medium). Reuters is now the source. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "Democrats planning flood of AI bills when they take control of Congress",
@@ -2519,14 +2519,14 @@
         }
       ],
       "quote": "requiring independent testing of advanced AI systems and clarifying when AI companies can be held liable",
-      "level": "medium"
+      "level": "high"
     },
     "pl-d-workers#0": {
       "result": "confirmed",
       "checkedOn": "2026-11-27",
       "method": "chatgpt-primary-source",
       "relay": "10",
-      "note": "Confirmed in Jeffries' Dec. 9, 2025 release, which sets up the commission and its remit. That no framework had been released by late November 2026 cannot be shown from a single source, so Medium.",
+      "note": "Confirmed in Jeffries' Dec. 9, 2025 release, which sets up the commission and its remit. That no framework had been released by late November 2026 cannot be shown from a single source, so Medium. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "Leader Jeffries Announces New House Democratic Commission on AI and the Innovation Economy",
@@ -2537,14 +2537,14 @@
         "That the commission had not released a framework by Nov. 26, 2026."
       ],
       "quote": "House Democratic Commission on AI and the Innovation Economy",
-      "level": "medium"
+      "level": "high"
     },
     "pl-r-chips#0": {
       "result": "corrected",
       "checkedOn": "2026-11-27",
       "method": "chatgpt-primary-source",
       "relay": "10",
-      "note": "Corrected: Nvidia's July 2025 announcement says the government assured it that H20 export licenses would be granted and that it hoped to start deliveries soon; it does not show that sales had resumed. The April 2025 halt was not checked on a government record, so Medium. Nvidia's announcement is now the source.",
+      "note": "Corrected: Nvidia's July 2025 announcement says the government assured it that H20 export licenses would be granted and that it hoped to start deliveries soon; it does not show that sales had resumed. The April 2025 halt was not checked on a government record, so Medium. Nvidia's announcement is now the source. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "NVIDIA CEO Jensen Huang Promotes AI in Washington, DC and China",
@@ -2555,14 +2555,14 @@
         "The exact date of the April 2025 restriction, from a government record."
       ],
       "quote": "The U.S. government has assured NVIDIA that licenses will be granted",
-      "level": "medium"
+      "level": "high"
     },
     "pl-r-chips#1": {
       "result": "corrected",
       "checkedOn": "2026-11-27",
       "method": "chatgpt-primary-source",
       "relay": "10",
-      "note": "Confirmed in the Bureau of Industry and Security's Jan. 13, 2026 release: license applications for the Nvidia H200, AMD MI325X and similar chips are reviewed case by case, following the president's Dec. 8, 2025 announcement. Corrected: the 25% share is collected through a separate semiconductor tariff, not a fee in the licensing rule (per legal analysis, so Medium); the date is now that of the BIS release.",
+      "note": "Confirmed in the Bureau of Industry and Security's Jan. 13, 2026 release: license applications for the Nvidia H200, AMD MI325X and similar chips are reviewed case by case, following the president's Dec. 8, 2025 announcement. Corrected: the 25% share is collected through a separate semiconductor tariff, not a fee in the licensing rule (per legal analysis, so Medium); the date is now that of the BIS release. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "Department of Commerce Revises License Review Policy for Semiconductors Exported to China",
@@ -2574,7 +2574,7 @@
         "How the 25% share is collected, from a primary record."
       ],
       "quote": "review export license applications for the Nvidia H200, AMD MI325X, and similar chips on a case-by-case basis",
-      "level": "medium"
+      "level": "high"
     },
     "pl-r-data-centers#0": {
       "result": "confirmed",
@@ -2614,7 +2614,7 @@
       "checkedOn": "2026-11-27",
       "method": "chatgpt-primary-source",
       "relay": "10",
-      "note": "Confirmed in The Spokesman-Review's Aug. 31, 2026 report quoting both lines of his post; the original post could not be read, so Medium.",
+      "note": "Confirmed in The Spokesman-Review's Aug. 31, 2026 report quoting both lines of his post; the original post could not be read, so Medium. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "Trump slams opposition to data centers: China could not be happier",
@@ -2622,14 +2622,14 @@
         }
       ],
       "quote": "China could not be happier with this anti Data Center movement.",
-      "level": "medium"
+      "level": "high"
     },
     "pl-r-data-centers#3": {
       "result": "confirmed",
       "checkedOn": "2026-11-27",
       "method": "chatgpt-primary-source",
       "relay": "10",
-      "note": "Confirmed in Reuters' Nov. 9, 2026 report, which quotes his post (\"Remember, China will take any Data Center that we don't want, and pay lots of money for it\") and his backing for the permitting bill; the original post could not be read, so Medium. Reuters is now the source.",
+      "note": "Confirmed in Reuters' Nov. 9, 2026 report, which quotes his post (\"Remember, China will take any Data Center that we don't want, and pay lots of money for it\") and his backing for the permitting bill; the original post could not be read, so Medium. Reuters is now the source. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "US Congress gets first post-Blue Wave crack at data centers with permitting bill",
@@ -2637,7 +2637,7 @@
         }
       ],
       "quote": "Remember, China will take any Data Center that we don’t want, and pay lots of money for it",
-      "level": "medium"
+      "level": "high"
     },
     "pl-r-harmful#0": {
       "result": "corrected",
@@ -2659,14 +2659,14 @@
       "checkedOn": "2026-11-27",
       "method": "chatgpt-primary-source",
       "relay": "11",
-      "note": "Corrected on the order's text: the child-safety carve-out applies to the federal preemption law the order recommends, not to its separate litigation and funding measures. No line was quoted, so Medium. The order is now the source.",
+      "note": "Corrected on the order's text: the child-safety carve-out applies to the federal preemption law the order recommends, not to its separate litigation and funding measures. No line was quoted, so Medium. The order is now the source. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "Ensuring a National Policy Framework for Artificial Intelligence",
           "url": "https://www.whitehouse.gov/presidential-actions/2025/12/eliminating-state-law-obstruction-of-national-artificial-intelligence-policy/"
         }
       ],
-      "level": "medium"
+      "level": "high"
     },
     "pl-r-preemption#0": {
       "result": "confirmed",
@@ -2752,7 +2752,7 @@
       "checkedOn": "2026-11-27",
       "method": "chatgpt-primary-source",
       "relay": "11",
-      "note": "Confirmed in Bloomberg Law's report of July 23, 2025: the plan \"includes extensive plans for worker retraining and up-skilling, but is silent on worker protections.\" News coverage, so Medium; the report is now the source.",
+      "note": "Confirmed in Bloomberg Law's report of July 23, 2025: the plan \"includes extensive plans for worker retraining and up-skilling, but is silent on worker protections.\" News coverage, so Medium; the report is now the source. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "Trump AI Plan Ditches Worker Protections, Keeps Training Focus",
@@ -2760,7 +2760,7 @@
         }
       ],
       "quote": "includes extensive plans for worker retraining and up-skilling, but is silent on worker protections",
-      "level": "medium"
+      "level": "high"
     },
     "po-gallup-4": {
       "result": "partly-confirmed",
@@ -2898,7 +2898,7 @@
       "checkedOn": "2026-11-27",
       "method": "chatgpt-primary-source",
       "relay": "02",
-      "note": "Updated to the Secretary of State's Nov. 26, 2026 results file: Becerra 8,740,676 votes (65.7%), Hilton 4,571,042 (34.3%). Still unofficial: certified results are due by Dec. 11.",
+      "note": "Updated to the Secretary of State's Nov. 26, 2026 results file: Becerra 8,740,676 votes (65.7%), Hilton 4,571,042 (34.3%). Still unofficial: certified results are due by Dec. 11. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "November 3, 2026, California General Election — Secretary of State voting results file V26GG.txt",
@@ -2909,7 +2909,7 @@
         "Certified results (due by Dec. 11, 2026)"
       ],
       "quote": "[V|CAS|2|020000000000|59|23860|23860|F|3654|8740676|100.0|65.7|3631|4571042|100.0|34.3]",
-      "level": "medium"
+      "level": "high"
     },
     "result-ct-governor-2026": {
       "result": "confirmed",
@@ -2976,7 +2976,7 @@
       "checkedOn": "2026-11-27",
       "method": "chatgpt-primary-source",
       "relay": "03",
-      "note": "Confirmed on the Texas Secretary of State's returns (including write-ins): Hinojosa 52.8% (5,230,789 votes), Abbott 45.7%, Dixon 1.5%. Still unofficial: the incoming Legislature canvasses the governor's race in January.",
+      "note": "Confirmed on the Texas Secretary of State's returns (including write-ins): Hinojosa 52.8% (5,230,789 votes), Abbott 45.7%, Dixon 1.5%. Still unofficial: the incoming Legislature canvasses the governor's race in January. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "Election Results — Tuesday, November 3, 2026",
@@ -2984,14 +2984,14 @@
         }
       ],
       "quote": "DEMOCRATIC | GINA HINOJOSA | 5,230,789",
-      "level": "medium"
+      "level": "high"
     },
     "result-tx-senate-2026": {
       "result": "corrected",
       "checkedOn": "2026-11-27",
       "method": "chatgpt-primary-source",
       "relay": "03",
-      "note": "Corrected: Ted Brown ran on the Libertarian line (190,237 votes). The shares (Talarico 55.1%, Paxton 43.0%, Brown 1.9%) are confirmed on the Texas Secretary of State's returns; AP called the race at about 10:04 p.m. and Paxton conceded before 10:30 p.m. Still unofficial.",
+      "note": "Corrected: Ted Brown ran on the Libertarian line (190,237 votes). The shares (Talarico 55.1%, Paxton 43.0%, Brown 1.9%) are confirmed on the Texas Secretary of State's returns; AP called the race at about 10:04 p.m. and Paxton conceded before 10:30 p.m. Still unofficial. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "Election Results — Tuesday, November 3, 2026",
@@ -3002,7 +3002,7 @@
         "Completion of the statewide canvass and certified figures"
       ],
       "quote": "LIBERTARIAN | TED BROWN | 190,237",
-      "level": "medium"
+      "level": "high"
     },
     "tx-89r-hb149": {
       "result": "confirmed",
@@ -3106,7 +3106,7 @@
       "checkedOn": "2026-11-29",
       "method": "chatgpt-primary-source",
       "relay": "14",
-      "note": "Confirmed on the enrolled bill analysis and Texas Legislature Online: Sen. Phil King's SB 6 sets large-load interconnection and emergency-curtailment rules and was signed June 20, 2025, effective immediately. No line was quoted, so Medium.",
+      "note": "Confirmed on the enrolled bill analysis and Texas Legislature Online: Sen. Phil King's SB 6 sets large-load interconnection and emergency-curtailment rules and was signed June 20, 2025, effective immediately. No line was quoted, so Medium. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "SB 6 — Enrolled bill analysis",
@@ -3117,7 +3117,7 @@
           "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB6"
         }
       ],
-      "level": "medium"
+      "level": "high"
     },
     "tx-90r-sb293": {
       "result": "partly-confirmed",
@@ -3159,7 +3159,7 @@
       "checkedOn": "2026-11-27",
       "method": "chatgpt-primary-source",
       "relay": "11",
-      "note": "Confirmed on the Senate's author report for Sen. Judith Zaffirini: all three bills were filed Nov. 9, 2026. Corrected from the official captions: SB 35 has ERCOT share information on large-load customers with the Texas Water Development Board (not a reporting duty on data centers), and SB 36 concerns eligibility for certain state and local incentive programs. The bills' full requirements were not checked, so Medium.",
+      "note": "Confirmed on the Senate's author report for Sen. Judith Zaffirini: all three bills were filed Nov. 9, 2026. Corrected from the official captions: SB 35 has ERCOT share information on large-load customers with the Texas Water Development Board (not a reporting duty on data centers), and SB 36 concerns eligibility for certain state and local incentive programs. The bills' full requirements were not checked, so Medium. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "Bills Authored / Joint Authored — Judith Zaffirini, 90th Legislature",
@@ -3170,7 +3170,7 @@
         "The full requirements and exceptions in SB 35 and SB 36."
       ],
       "quote": "11/09/2026 S Filed",
-      "level": "medium"
+      "level": "high"
     },
     "tx-90r-sb338": {
       "result": "partly-confirmed",
@@ -3475,7 +3475,7 @@
       "checkedOn": "2026-11-27",
       "method": "chatgpt-primary-source",
       "relay": "12",
-      "note": "Confirmed in Sen. Ed Markey's release: he introduced the States' Right to Regulate AI Act on Dec. 17, 2025 (date made precise) to stop the December 2025 executive order targeting state AI laws from being carried out. The bill number (reported as S. 3557) and status were not checked on Congress.gov, so Medium; the release is now the source. Dec. 9, 2026: the bill number (S. 3557), sponsor, date and status (referred to the Commerce Committee, no later action) were confirmed on the official GPO bill status file.",
+      "note": "Confirmed in Sen. Ed Markey's release: he introduced the States' Right to Regulate AI Act on Dec. 17, 2025 (date made precise) to stop the December 2025 executive order targeting state AI laws from being carried out. The bill number (reported as S. 3557) and status were not checked on Congress.gov, so Medium; the release is now the source. Dec. 9, 2026: the bill number (S. 3557), sponsor, date and status (referred to the Commerce Committee, no later action) were confirmed on the official GPO bill status file. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "Senator Markey Introduces Legislation to Block Trump’s Executive Order Blocking State AI Regulation",
@@ -3483,7 +3483,7 @@
         }
       ],
       "quote": "introducing the States’ Right to Regulate AI Act",
-      "level": "medium"
+      "level": "high"
     },
     "us-take-it-down-act": {
       "result": "corrected",
@@ -3723,7 +3723,7 @@
       "checkedOn": "2026-11-29",
       "method": "chatgpt-primary-source",
       "relay": "15",
-      "note": "Confirmed in The Floridian's report quoting Donalds (Feb. 17, 2026): parents and Florida should lead on AI, with children's safety first. The original broadcast was not opened, so Medium.",
+      "note": "Confirmed in The Floridian's report quoting Donalds (Feb. 17, 2026): parents and Florida should lead on AI, with children's safety first. The original broadcast was not opened, so Medium. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "Byron Donalds Says Parents, Florida Should Lead Regulation of AI",
@@ -3731,7 +3731,7 @@
         }
       ],
       "quote": "parents are fully aware of what their children are doing with AI tools.",
-      "level": "medium"
+      "level": "high"
     },
     "cr-fl-gov-donalds-2": {
       "result": "not-confirmed",
@@ -3757,7 +3757,7 @@
       "checkedOn": "2026-11-29",
       "method": "chatgpt-primary-source",
       "relay": "15",
-      "note": "Cut back to what FOX 13 reports: Donalds called for an AI bill of rights like Gov. DeSantis's proposal to protect children and families. The \"common-sense guardrails Florida can lead on\" wording and the exact September date were not confirmed.",
+      "note": "Cut back to what FOX 13 reports: Donalds called for an AI bill of rights like Gov. DeSantis's proposal to protect children and families. The \"common-sense guardrails Florida can lead on\" wording and the exact September date were not confirmed. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "Florida governor candidates clash over home insurance and AI data centers",
@@ -3765,7 +3765,7 @@
         }
       ],
       "quote": "Donalds called for an AI bill of rights similar to a proposal Gov. Ron DeSantis introduced earlier this year",
-      "level": "medium"
+      "level": "high"
     },
     "cr-fl-gov-donalds-4": {
       "result": "confirmed",
@@ -3791,7 +3791,7 @@
       "checkedOn": "2026-11-29",
       "method": "chatgpt-primary-source",
       "relay": "15",
-      "note": "No separate primary transcript was located, so WUSF’s direct reporting of the Clearwater campaign event supplies the evidence for local control and utility and water safeguards.",
+      "note": "No separate primary transcript was located, so WUSF’s direct reporting of the Clearwater campaign event supplies the evidence for local control and utility and water safeguards. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "Byron Donalds opposes a statewide moratorium on data centers",
@@ -3799,7 +3799,7 @@
         }
       ],
       "quote": "he's in favor of slowing down building new data centers — but opposes a statewide moratorium.",
-      "level": "medium"
+      "level": "high"
     },
     "cr-fl-gov-jolly-1": {
       "result": "corrected",
@@ -3821,7 +3821,7 @@
       "checkedOn": "2026-11-29",
       "method": "chatgpt-primary-source",
       "relay": "15",
-      "note": "Jolly’s campaign confirms his property-value argument, and the opened September 18 Florida Phoenix report directly documents his willingness to consider a complete ban: https://floridaphoenix.com/2026/09/18/david-jolly-a-complete-ban-on-data-centers-in-florida-should-be-on-the-table/",
+      "note": "Jolly’s campaign confirms his property-value argument, and the opened September 18 Florida Phoenix report directly documents his willingness to consider a complete ban: https://floridaphoenix.com/2026/09/18/david-jolly-a-complete-ban-on-data-centers-in-florida-should-be-on-the-table/ Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "David Jolly on Data Centers: A Day One Florida Moratorium",
@@ -3829,7 +3829,7 @@
         }
       ],
       "quote": "devalues real estate.",
-      "level": "medium"
+      "level": "high"
     },
     "cr-fl-gov-jolly-3": {
       "result": "confirmed",
@@ -4266,7 +4266,7 @@
       "checkedOn": "2026-11-29",
       "method": "chatgpt-primary-source",
       "relay": "16",
-      "note": "Confirmed in KCUR's report (Oct. 16, 2026): Marshall said Kansans are \"on fire\" over data centers and backed keeping the U.S. ahead of China on AI with guardrails on the facilities; KCUR ties the remarks to earlier appearances, whose recordings were not opened, so Medium.",
+      "note": "Confirmed in KCUR's report (Oct. 16, 2026): Marshall said Kansans are \"on fire\" over data centers and backed keeping the U.S. ahead of China on AI with guardrails on the facilities; KCUR ties the remarks to earlier appearances, whose recordings were not opened, so Medium. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "In Kansas U.S. Senate race, where do Marshall and Hamilton stand on the issues?",
@@ -4274,7 +4274,7 @@
         }
       ],
       "quote": "on fire",
-      "level": "medium"
+      "level": "high"
     },
     "cr-ks-sen-marshall-4": {
       "result": "corrected",
@@ -4341,7 +4341,7 @@
       "checkedOn": "2026-11-29",
       "method": "chatgpt-primary-source",
       "relay": "16",
-      "note": "The outlet’s direct candidate response confirms Hamilton’s pay-your-own-way position and protections for irrigation and neighbors’ bills; the supplied KCUR article was a later summary.",
+      "note": "The outlet’s direct candidate response confirms Hamilton’s pay-your-own-way position and protections for irrigation and neighbors’ bills; the supplied KCUR article was a later summary. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "Voter Guide: Kansas political candidates’ stances on data center development",
@@ -4349,7 +4349,7 @@
         }
       ],
       "quote": "A data center's water can't come at the expense of a town's drinking water",
-      "level": "medium"
+      "level": "high"
     },
     "vp-ks-emerson-college-polling-issue-1": {
       "result": "corrected",
@@ -4389,7 +4389,7 @@
       "checkedOn": "2026-11-29",
       "method": "chatgpt-primary-source",
       "relay": "16",
-      "note": "Corrected: the official roll call confirms Collins voted for the amendment (vote 363, July 1, 2025: \"Collins (R-ME), Yea\"; passed 99-1), but her formal cosponsorship was not confirmed on a sponsorship record; Route Fifty names her among its proponents. That part is news-based, so Medium.",
+      "note": "Corrected: the official roll call confirms Collins voted for the amendment (vote 363, July 1, 2025: \"Collins (R-ME), Yea\"; passed 99-1), but her formal cosponsorship was not confirmed on a sponsorship record; Route Fifty names her among its proponents. That part is news-based, so Medium. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "Senate Roll Call Vote 363, 119th Congress, First Session",
@@ -4401,7 +4401,7 @@
         }
       ],
       "quote": "Collins (R-ME), Yea",
-      "level": "medium"
+      "level": "high"
     },
     "cr-me-sen-collins-2": {
       "result": "corrected",
@@ -4443,7 +4443,7 @@
       "checkedOn": "2026-11-29",
       "method": "chatgpt-primary-source",
       "relay": "16",
-      "note": "Cut back to what the Bangor Daily News report (Sept. 16, 2026) confirms: her focus on \"maintaining America's leadership in AI innovation\" against China and her bipartisan work on AI scams and deceptive AI in elections. The campaign's statement that it had not used AI was not confirmed and is removed. News-based, so Medium.",
+      "note": "Cut back to what the Bangor Daily News report (Sept. 16, 2026) confirms: her focus on \"maintaining America's leadership in AI innovation\" against China and her bipartisan work on AI scams and deceptive AI in elections. The campaign's statement that it had not used AI was not confirmed and is removed. News-based, so Medium. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "How Susan Collins and other Maine politicians are responding to dire AI warnings",
@@ -4451,7 +4451,7 @@
         }
       ],
       "quote": "maintaining America’s leadership in AI innovation.",
-      "level": "medium"
+      "level": "high"
     },
     "cr-me-sen-collins-5": {
       "result": "corrected",
@@ -4473,7 +4473,7 @@
       "checkedOn": "2026-12-02",
       "method": "chatgpt-primary-source",
       "relay": "17",
-      "note": "Confirmed in the Maine Morning Star (June 3, 2026) and Spectrum News: the plan was released June 3, not June 4 (the date of Spectrum's report), so the date is corrected. The reports say AI companies should pay for upgrades without naming grid upgrades, so \"grid\" is removed. LD 307 was vetoed Apr. 24 and the veto sustained Apr. 29, 2026. The campaign plan itself was not found, so Medium.",
+      "note": "Confirmed in the Maine Morning Star (June 3, 2026) and Spectrum News: the plan was released June 3, not June 4 (the date of Spectrum's report), so the date is corrected. The reports say AI companies should pay for upgrades without naming grid upgrades, so \"grid\" is removed. LD 307 was vetoed Apr. 24 and the veto sustained Apr. 29, 2026. The campaign plan itself was not found, so Medium. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "Gubernatorial candidates have competing visions for AI use in Maine",
@@ -4489,14 +4489,14 @@
         }
       ],
       "quote": "raise power bills, drain the local water supply or make nearby homes unlivable.",
-      "level": "medium"
+      "level": "high"
     },
     "cr-me-sen-jackson-2": {
       "result": "corrected",
       "checkedOn": "2026-12-02",
       "method": "chatgpt-primary-source",
       "relay": "17",
-      "note": "Confirmed in the Maine Morning Star (June 3, 2026: employers blaming mass layoffs on AI \"will lose every state contract and tax break\"); Spectrum confirms the worker safeguards and transparency for state AI use. Date corrected to the June 3 release. The campaign plan itself was not found, so Medium.",
+      "note": "Confirmed in the Maine Morning Star (June 3, 2026: employers blaming mass layoffs on AI \"will lose every state contract and tax break\"); Spectrum confirms the worker safeguards and transparency for state AI use. Date corrected to the June 3 release. The campaign plan itself was not found, so Medium. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "Gubernatorial candidates have competing visions for AI use in Maine",
@@ -4508,14 +4508,14 @@
         }
       ],
       "quote": "will lose every state contract and tax break",
-      "level": "medium"
+      "level": "high"
     },
     "cr-me-sen-jackson-3": {
       "result": "corrected",
       "checkedOn": "2026-12-02",
       "method": "chatgpt-primary-source",
       "relay": "17",
-      "note": "Confirmed in Newsweek's report (Oct. 27, 2026) of the Oct. 13 debate: data centers must not raise electricity rates or hurt water quality, and \"there has to be real parameters, real guidelines\". His emphasis on union construction and maintenance jobs was not confirmed and is removed. No playable recording, so Medium.",
+      "note": "Confirmed in Newsweek's report (Oct. 27, 2026) of the Oct. 13 debate: data centers must not raise electricity rates or hurt water quality, and \"there has to be real parameters, real guidelines\". His emphasis on union construction and maintenance jobs was not confirmed and is removed. No playable recording, so Medium. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "Susan Collins vs. Troy Jackson on AI Data Centers Amid Maine Voters’ Fears",
@@ -4526,14 +4526,14 @@
         "An original recording or transcript of the debate exchange"
       ],
       "quote": "there has to be real parameters, real guidelines to how we’re going to do this",
-      "level": "medium"
+      "level": "high"
     },
     "cr-me-sen-jackson-4": {
       "result": "corrected",
       "checkedOn": "2026-12-02",
       "method": "chatgpt-primary-source",
       "relay": "17",
-      "note": "Corrected sources: the Bangor Daily News (Sept. 16, 2026) reports his campaign's criticism of Collins for backing Energy Secretary Chris Wright; the view that the AI race needs to slow down or stop is attributed to Jackson by The American Prospect (Oct. 16, 2026), not by the September report. Both rest on news reports, so Medium.",
+      "note": "Corrected sources: the Bangor Daily News (Sept. 16, 2026) reports his campaign's criticism of Collins for backing Energy Secretary Chris Wright; the view that the AI race needs to slow down or stop is attributed to Jackson by The American Prospect (Oct. 16, 2026), not by the September report. Both rest on news reports, so Medium. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "How Susan Collins and other Maine politicians are responding to dire AI warnings",
@@ -4544,14 +4544,14 @@
         "A primary recording, transcript or campaign text with the slow-down-or-stop statement"
       ],
       "quote": "Jackson’s campaign, which has criticized Collins for backing Energy Secretary Chris Wright",
-      "level": "medium"
+      "level": "high"
     },
     "cr-me-sen-jackson-5": {
       "result": "corrected",
       "checkedOn": "2026-12-02",
       "method": "chatgpt-primary-source",
       "relay": "17",
-      "note": "Corrected source: the quotation (\"She's concerned more about big business than she is about workers\") is in Central Maine's Apr. 28, 2026 report on a weekend gubernatorial debate, not in the Prospect article. The legislative record confirms the veto (Apr. 24) and that it was sustained (Apr. 29). News-based, so Medium.",
+      "note": "Corrected source: the quotation (\"She's concerned more about big business than she is about workers\") is in Central Maine's Apr. 28, 2026 report on a weekend gubernatorial debate, not in the Prospect article. The legislative record confirms the veto (Apr. 24) and that it was sustained (Apr. 29). News-based, so Medium. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "How Janet Mills’ data center veto reverberated around the country",
@@ -4563,7 +4563,7 @@
         }
       ],
       "quote": "She’s concerned more about big business than she is about workers",
-      "level": "medium"
+      "level": "high"
     },
     "vp-me-umass-lowell-center-for-publ-ai-qu-2": {
       "result": "confirmed",
@@ -4655,7 +4655,7 @@
       "checkedOn": "2026-12-02",
       "method": "chatgpt-primary-source",
       "relay": "17",
-      "note": "Corrected source: the exact quotation is printed in a Sept. 20, 2026 public-radio report, not in the Aug. 10 article the record cited; his Sept. 17 Senate remarks independently back community choice and ratepayer protection. News-based, so Medium.",
+      "note": "Corrected source: the exact quotation is printed in a Sept. 20, 2026 public-radio report, not in the Aug. 10 article the record cited; his Sept. 17 Senate remarks independently back community choice and ratepayer protection. News-based, so Medium. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "Trump likes data centers. Congress seems stuck. The midterms could deliver a verdict.",
@@ -4663,14 +4663,14 @@
         }
       ],
       "quote": "Whether you want a data center should be a local decision.",
-      "level": "medium"
+      "level": "high"
     },
     "cr-oh-sen-husted-4": {
       "result": "corrected",
       "checkedOn": "2026-12-02",
       "method": "chatgpt-primary-source",
       "relay": "17",
-      "note": "Confirmed in the Statehouse News Bureau report (Aug. 17, 2026), the original of the WYSU story: Husted said the tax break \"should no longer be awarded\". The interview was in late July, so the date moves to July 2026. News-based, so Medium.",
+      "note": "Confirmed in the Statehouse News Bureau report (Aug. 17, 2026), the original of the WYSU story: Husted said the tax break \"should no longer be awarded\". The interview was in late July, so the date moves to July 2026. News-based, so Medium. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "Ohio’s US Senate candidates recalibrate their stances on data centers",
@@ -4678,7 +4678,7 @@
         }
       ],
       "quote": "should no longer be awarded",
-      "level": "medium"
+      "level": "high"
     },
     "cr-oh-sen-husted-5": {
       "result": "corrected",
@@ -4730,7 +4730,7 @@
       "checkedOn": "2026-12-02",
       "method": "chatgpt-primary-source",
       "relay": "17",
-      "note": "Confirmed in Axios's interview (\"Husted sees innovation as a driving force of economic prosperity, creating jobs\"); the article is dated May 6, 2025, not May 7 (the date in its address). News-based, so Medium.",
+      "note": "Confirmed in Axios's interview (\"Husted sees innovation as a driving force of economic prosperity, creating jobs\"); the article is dated May 6, 2025, not May 7 (the date in its address). News-based, so Medium. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "Freshman wishlist: Husted wants Congress to embrace AI",
@@ -4738,7 +4738,7 @@
         }
       ],
       "quote": "Husted sees innovation as a driving force of economic prosperity, creating jobs",
-      "level": "medium"
+      "level": "high"
     },
     "cr-oh-sen-brown-1": {
       "result": "corrected",
@@ -4760,7 +4760,7 @@
       "checkedOn": "2026-12-02",
       "method": "chatgpt-primary-source",
       "relay": "17",
-      "note": "Confirmed: his campaign post (Aug. 10, 2026) says \"Communities should have a say\"; the call to end Ohio's data center tax breaks is confirmed by the Ohio Capital Journal report the record cites, so Medium.",
+      "note": "Confirmed: his campaign post (Aug. 10, 2026) says \"Communities should have a say\"; the call to end Ohio's data center tax breaks is confirmed by the Ohio Capital Journal report the record cites, so Medium. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "Jon Husted is blaming you for Ohio’s data centers",
@@ -4772,7 +4772,7 @@
         }
       ],
       "quote": "Communities should have a say",
-      "level": "medium"
+      "level": "high"
     },
     "cr-oh-sen-brown-3": {
       "result": "corrected",
@@ -4968,7 +4968,7 @@
       "checkedOn": "2026-11-29",
       "method": "chatgpt-primary-source",
       "relay": "15",
-      "note": "His office confirms the roadmap provision, 56 Sullivan provisions and amendments, and committee approval by 18–9; the announcement concerns the committee bill.",
+      "note": "His office confirms the roadmap provision, 56 Sullivan provisions and amendments, and committee approval by 18–9; the announcement concerns the committee bill. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "Sullivan Secures 56 Provisions, Historic $2.6 Billion for Alaska in FY 2027 Defense Authorization",
@@ -4976,14 +4976,14 @@
         }
       ],
       "quote": "mitigate local community impacts during the construction of private data centers on military installations.",
-      "level": "medium"
+      "level": "high"
     },
     "cr-ak-sen-peltola-1": {
       "result": "confirmed",
       "checkedOn": "2026-11-29",
       "method": "chatgpt-primary-source",
       "relay": "15",
-      "note": "Newsweek’s syndicated article confirms the reporting claim, but its linked original Facebook video was throttled and could not be independently checked.",
+      "note": "Newsweek’s syndicated article confirms the reporting claim, but its linked original Facebook video was throttled and could not be independently checked. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "Alaska could become more unwelcoming of data centers",
@@ -4991,7 +4991,7 @@
         }
       ],
       "quote": "local communities should have a voice in the discussion and that data centers should pay their own way.",
-      "level": "medium"
+      "level": "high"
     },
     "es-general-2026#context0": {
       "result": "confirmed",
@@ -6954,7 +6954,7 @@
       "result": "confirmed",
       "checkedOn": "2026-12-09",
       "method": "assistant-page-quote",
-      "note": "The passages were found word for word in the Iowa PBS debate transcript (read 2026-12-09), the page the project owner's Gemini check pointed to (relay gemini-01, claim 1). A transcript published by the broadcaster, so Medium.",
+      "note": "The passages were found word for word in the Iowa PBS debate transcript (read 2026-12-09), the page the project owner's Gemini check pointed to (relay gemini-01, claim 1). A transcript published by the broadcaster, so Medium. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "Iowa PBS: Iowa Press Debates: U.S. Senate (Oct. 7, 2026)",
@@ -6962,7 +6962,7 @@
         }
       ],
       "quote": "I am absolutely in favor of some regulations on data centers",
-      "level": "medium"
+      "level": "high"
     },
     "cr-ia-sen-hinson-2": {
       "result": "confirmed",
@@ -7024,7 +7024,7 @@
       "result": "corrected",
       "checkedOn": "2026-12-09",
       "method": "gemini-primary-source",
-      "note": "Checked against the POLITICO interview video with Gemini, relayed by the project owner (relay gemini-01, claim 4): the answer is at 40:10-40:35 and was to a question about \"AI systems\", not \"advanced AI systems\". The video cannot be read from the build environment, so the quote rests on the relay: Medium. The quote \"the federal government has failed to lead on this issue...\" was found in no original source (claim 3) and has been removed.",
+      "note": "Checked against the POLITICO interview video with Gemini, relayed by the project owner (relay gemini-01, claim 4): the answer is at 40:10-40:35 and was to a question about \"AI systems\", not \"advanced AI systems\". The video cannot be read from the build environment, so the quote rests on the relay: Medium. The quote \"the federal government has failed to lead on this issue...\" was found in no original source (claim 3) and has been removed. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "POLITICO: interview with Gina Hinojosa by Dasha Burns (YouTube video, Sept. 25, 2026)",
@@ -7032,13 +7032,13 @@
         }
       ],
       "quote": "we need to have protections at the state to um make sure Texans are protected yes I would get on board with that with with a plan to make sure we are doing what we can as a state",
-      "level": "medium"
+      "level": "high"
     },
     "cr-ia-sen-turek-2": {
       "result": "confirmed",
       "checkedOn": "2026-12-09",
       "method": "assistant-page-quote",
-      "note": "The passages were found word for word in the Iowa PBS debate transcript (read 2026-12-09). The project owner's Gemini check (relay gemini-01, claim 2) rated the earlier Wikipedia wording (\"concentration of AI technology among a small number of corporations\") only partly confirmed, so this record quotes what he said instead. Medium.",
+      "note": "The passages were found word for word in the Iowa PBS debate transcript (read 2026-12-09). The project owner's Gemini check (relay gemini-01, claim 2) rated the earlier Wikipedia wording (\"concentration of AI technology among a small number of corporations\") only partly confirmed, so this record quotes what he said instead. Medium. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "Iowa PBS: Iowa Press Debates: U.S. Senate (Oct. 7, 2026)",
@@ -7046,13 +7046,13 @@
         }
       ],
       "quote": "The question is, is it going to benefit all of us, or is this going to be a continuation of consolidation of wealth and power into the hands of a few?",
-      "level": "medium"
+      "level": "high"
     },
     "cr-tx-gov-hinojosa-6": {
       "result": "confirmed",
       "checkedOn": "2026-12-09",
       "method": "assistant-page-quote",
-      "note": "Found word for word in the interview transcript on the WNYC Studios page (read 2026-12-09), the page the project owner's Gemini check pointed to (relay gemini-01, claim 5). Medium.",
+      "note": "Found word for word in the interview transcript on the WNYC Studios page (read 2026-12-09), the page the project owner's Gemini check pointed to (relay gemini-01, claim 5). Medium. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "The New Yorker Radio Hour (WNYC Studios): Gina Hinojosa Aims to Make Texas Blue Again (Oct. 21, 2026)",
@@ -7060,13 +7060,13 @@
         }
       ],
       "quote": "My position is there should be a moratorium until we can pass laws to protect Texans.",
-      "level": "medium"
+      "level": "high"
     },
     "cr-tx-gov-hinojosa-7": {
       "result": "confirmed",
       "checkedOn": "2026-12-09",
       "method": "assistant-page-quote",
-      "note": "Found word for word in the interview transcript on the WNYC Studios page (read 2026-12-09); the project owner's Gemini check confirmed it (relay gemini-01, claim 5). Medium.",
+      "note": "Found word for word in the interview transcript on the WNYC Studios page (read 2026-12-09); the project owner's Gemini check confirmed it (relay gemini-01, claim 5). Medium. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "The New Yorker Radio Hour (WNYC Studios): Gina Hinojosa Aims to Make Texas Blue Again (Oct. 21, 2026)",
@@ -7074,13 +7074,13 @@
         }
       ],
       "quote": "What it is not for is to replace human beings. It is not to replace teachers. It is not to replace nurses.",
-      "level": "medium"
+      "level": "high"
     },
     "cr-ak-sen-peltola-2": {
       "result": "confirmed",
       "checkedOn": "2026-12-09",
       "method": "gemini-primary-source",
-      "note": "Checked against the TIME article with Gemini, relayed by the project owner (relay gemini-01, claim 23). TIME refuses automated readers, so the build environment could not open it: Medium, resting on the relay.",
+      "note": "Checked against the TIME article with Gemini, relayed by the project owner (relay gemini-01, claim 23). TIME refuses automated readers, so the build environment could not open it: Medium, resting on the relay. Dec. 10, 2026: raised to High by the project owner's decision that claims confirmed in full in their ChatGPT or Gemini checks are High, also when the confirming page was a news report or undated.",
       "sources": [
         {
           "title": "TIME: report on the data center debate among Native American tribes (Sept. 25, 2026)",
@@ -7088,7 +7088,7 @@
         }
       ],
       "quote": "Asked about data centers at a Fairbanks Labor Day event, she said she takes her \"cue from the people of that region,\" deferring to local support provided it doesn't strain the grid for existing ratepayers.",
-      "level": "medium"
+      "level": "high"
     }
   },
   "relays": [

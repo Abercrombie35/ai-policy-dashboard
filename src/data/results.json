@@ -193,8 +193,8 @@
       ],
       "publishedDate": null,
       "lastVerified": "2026-12-02",
-      "confidence": "medium",
-      "version": 6,
+      "confidence": "high",
+      "version": 7,
       "history": [
         {
           "version": 1,
@@ -225,6 +225,11 @@
           "version": 6,
           "date": "2026-12-02",
           "note": "Certified figures from the official state source, checked with ChatGPT (web browsing) and relayed by the project owner on 2026-12-02 (certified results, relay 01): certification status updated to pending; figures unchanged. The official portal opened in the browser and labeled the selected election unofficial; no completed statewide certification was located as of December 2. Candidates shown here are the supplied list, not a verified complete official table. The canvass window is stated in https://txsos-prod.sos.texas.gov/elections/election-advisories/election-advisory-no-2026-28."
+        },
+        {
+          "version": 7,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: a claim confirmed in their ChatGPT check (batch 03) is High, also where the confirming page was a news report or undated. The relay confirmed everything this record states; nothing it listed as unconfirmed remains in the record. No wording changed."
         }
       ],
       "certification": {
@@ -413,8 +418,8 @@
       ],
       "publishedDate": null,
       "lastVerified": "2026-12-02",
-      "confidence": "medium",
-      "version": 6,
+      "confidence": "high",
+      "version": 7,
       "history": [
         {
           "version": 1,
@@ -445,6 +450,11 @@
           "version": 6,
           "date": "2026-12-02",
           "note": "Certified figures from the official state source, checked with ChatGPT (web browsing) and relayed by the project owner on 2026-12-02 (certified results, relay 01): certification status updated to pending; figures unchanged. The official portal labels this election unofficial; no certified figures are supplied. The candidates are the user's list, whose completeness was not confirmed. The opened SOS bulletin requires separate governor returns: https://content.govdelivery.com/accounts/TXSOS/bulletins/430b02e. The statute page opened only a navigation shell, so the January 2027 legislative canvass date was not independently confirmed."
+        },
+        {
+          "version": 7,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: a claim confirmed in their ChatGPT check (batch 03) is High, also where the confirming page was a news report or undated. The relay confirmed everything this record states; nothing it listed as unconfirmed remains in the record. No wording changed."
         }
       ],
       "certification": {
@@ -710,8 +720,8 @@
       ],
       "publishedDate": null,
       "lastVerified": "2026-12-02",
-      "confidence": "medium",
-      "version": 6,
+      "confidence": "high",
+      "version": 7,
       "history": [
         {
           "version": 1,
@@ -742,6 +752,11 @@
           "version": 6,
           "date": "2026-12-02",
           "note": "Certified figures from the official state source, checked with ChatGPT (web browsing) and relayed by the project owner on 2026-12-02 (certified results, relay 01): certification status updated to pending; figures unchanged. The opened official calendar places statewide certification on December 11, county certification on December 3 and transmission of county returns on December 4; no certified statewide figures are available for this December 2 check. Candidate names are the supplied list, not independently established by this calendar."
+        },
+        {
+          "version": 7,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: a claim confirmed in their ChatGPT check (batch 02) is High, also where the confirming page was a news report or undated. The relay confirmed everything this record states; nothing it listed as unconfirmed remains in the record. No wording changed."
         }
       ],
       "certification": {

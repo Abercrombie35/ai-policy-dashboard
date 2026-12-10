@@ -1237,7 +1237,7 @@
       },
       "publishedDate": null,
       "lastVerified": "2026-11-27",
-      "confidence": "medium",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
@@ -1260,7 +1260,7 @@
           "changed": 2
         }
       },
-      "version": 5,
+      "version": 6,
       "history": [
         {
           "version": 1,
@@ -1286,6 +1286,11 @@
           "version": 5,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: precautionary -> balanced; categories: dc-ratepayer;dc-water-environment;dc-tax-incentives -> dc-ratepayer;dc-transparency;dc-water-environment;dc-tax-incentives."
+        },
+        {
+          "version": 6,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: a claim confirmed in their ChatGPT check (batch 11) is High, also where the confirming page was a news report or undated. The relay confirmed everything this record states; nothing it listed as unconfirmed remains in the record. No wording changed."
         }
       ]
     },
@@ -1418,7 +1423,7 @@
       },
       "publishedDate": null,
       "lastVerified": "2026-12-09",
-      "confidence": "medium",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
@@ -1440,7 +1445,7 @@
           "changed": 2
         }
       },
-      "version": 6,
+      "version": 7,
       "history": [
         {
           "version": 1,
@@ -1471,6 +1476,11 @@
           "version": 6,
           "date": "2026-12-09",
           "note": "Bill number and status confirmed on the official GPO bill status file for S. 3557 (read 2026-12-09): the States' Right to Regulate AI Act, introduced by Sen. Markey Dec. 17, 2025 and referred to the Commerce Committee, with no later action. Number set to S. 3557 (was \"Number to verify\"); status changed from introduced to in-committee; added to the bill sync."
+        },
+        {
+          "version": 7,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: a claim confirmed in their ChatGPT check (batch 12) is High, also where the confirming page was a news report or undated. The relay confirmed everything this record states; nothing it listed as unconfirmed remains in the record. No wording changed."
         }
       ],
       "statusNote": "Introduced Dec. 17, 2025 and referred to the Senate Commerce, Science, and Transportation Committee; no later action.",
@@ -4323,7 +4333,7 @@
       },
       "publishedDate": null,
       "lastVerified": "2026-11-29",
-      "confidence": "medium",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
@@ -4351,7 +4361,7 @@
           "url": "https://www.multistate.us/insider/2026/10/13/state-lawmakers-look-to-behind-the-meter-policies-for-data-centers"
         }
       ],
-      "version": 3,
+      "version": 4,
       "history": [
         {
           "version": 1,
@@ -4367,6 +4377,11 @@
           "version": 3,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: instruments: none -> licensing."
+        },
+        {
+          "version": 4,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: a claim confirmed in their ChatGPT check (batch 14) is High, also where the confirming page was a news report or undated. The relay confirmed everything this record states; nothing it listed as unconfirmed remains in the record. No wording changed."
         }
       ],
       "statusNote": "Signed June 20, 2025; effective immediately."

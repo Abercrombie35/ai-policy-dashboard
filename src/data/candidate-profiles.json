@@ -95,9 +95,9 @@
       },
       "publishedDate": "2026-08-14",
       "lastVerified": "2026-12-09",
-      "confidence": "medium",
+      "confidence": "high",
       "evidenceQuote": "WASHINGTON, D.C. – Today, the U.S. Chamber of Commerce announced its endorsement of Sen. Dan Sullivan for U.S. Senate in Alaska.",
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -108,6 +108,11 @@
           "version": 2,
           "date": "2026-12-09",
           "note": "Re-sourced on 2026-12-09 from Wikipedia: 2026 United States Senate election in Alaska (Endorsements, Organizations) to the page cited, where the supporting passage (evidenceQuote) was found word for word; the project owner's Gemini check (relay gemini-01, claim 7) pointed to it. Not reviewed by a person."
+        },
+        {
+          "version": 3,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: an item confirmed in their Gemini check (relay gemini-01, claim 7) is High. Gemini's reply gives no confidence level of its own, and this item states only what its quoted passage supports. No wording changed."
         }
       ]
     },
@@ -235,9 +240,9 @@
       },
       "publishedDate": "2026-06-18",
       "lastVerified": "2026-12-09",
-      "confidence": "medium",
+      "confidence": "high",
       "evidenceQuote": "ALASKA – Yesterday, the Alaska AFL-CIO endorsed lifelong Alaskan and former fishing boat captain Mary Peltola for U.S. Senate, citing her tireless advocacy on behalf of Alaska workers and recognizing her as the candidate who will fight for Alaska working families.",
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -248,6 +253,11 @@
           "version": 2,
           "date": "2026-12-09",
           "note": "Re-sourced on 2026-12-09 from Wikipedia: 2026 United States Senate election in Alaska (Endorsements, Labor unions) to the page cited, where the supporting passage (evidenceQuote) was found word for word; the project owner's Gemini check (relay gemini-01, claim 6) pointed to it. Not reviewed by a person."
+        },
+        {
+          "version": 3,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: an item confirmed in their Gemini check (relay gemini-01, claim 6) is High. Gemini's reply gives no confidence level of its own, and this item states only what its quoted passage supports. No wording changed."
         }
       ]
     },
@@ -483,14 +493,19 @@
       },
       "publishedDate": "2026-09-18",
       "lastVerified": "2026-12-09",
-      "confidence": "medium",
+      "confidence": "high",
       "evidenceQuote": "Christian said the group is \"cautiously optimistic\" about Becerra's general call for stricter regulations. Encode AI is a donor to Becerra's campaign.",
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-12-09",
           "note": "Added 2026-12-09 after the project owner's Gemini check (relay gemini-01, claim 21). The supporting passage (evidenceQuote) was found word for word on the cited page the same day. Not reviewed by a person."
+        },
+        {
+          "version": 2,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: an item confirmed in their Gemini check (relay gemini-01, claim 21) is High. Gemini's reply gives no confidence level of its own, and this item states only what its quoted passage supports. No wording changed."
         }
       ]
     },
@@ -510,14 +525,19 @@
       },
       "publishedDate": "2026-05-12",
       "lastVerified": "2026-12-09",
-      "confidence": "medium",
+      "confidence": "high",
       "evidenceQuote": "Sacramento, CA – The Service Employees International Union (SEIU) California today announced the 750,000 member organization's dual endorsement of Tom Steyer and Xavier Becerra in the race for California's next governor.",
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-12-09",
           "note": "Added 2026-12-09 after the project owner's Gemini check (relay gemini-01, claim 24). The supporting passage (evidenceQuote) was found word for word on the cited page the same day. Not reviewed by a person."
+        },
+        {
+          "version": 2,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: an item confirmed in their Gemini check (relay gemini-01, claim 24) is High. Gemini's reply gives no confidence level of its own, and this item states only what its quoted passage supports. No wording changed."
         }
       ]
     },
@@ -882,14 +902,19 @@
       },
       "publishedDate": "2026-08-06",
       "lastVerified": "2026-12-09",
-      "confidence": "medium",
+      "confidence": "high",
       "evidenceQuote": "The endorsed candidates are Reps. John Larson (CT-1), Joe Courtney (CT-2), Rosa DeLauro (CT-3), Jim Himes (CT-4), and Jahana Hayes (CT-5).",
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-12-09",
           "note": "Added 2026-12-09 from the project owner's Gemini check (relay gemini-01, claim 25). The page refuses automated readers, so the supporting passage (evidenceQuote) rests on the relay: Medium at most. Not reviewed by a person."
+        },
+        {
+          "version": 2,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: an item confirmed in their Gemini check (relay gemini-01, claim 25) is High. Gemini's reply gives no confidence level of its own, and this item states only what its quoted passage supports. No wording changed."
         }
       ]
     },
@@ -1039,9 +1064,9 @@
       },
       "publishedDate": "2026-07-20",
       "lastVerified": "2026-12-09",
-      "confidence": "medium",
+      "confidence": "high",
       "evidenceQuote": "Leading the Future, a pro-AI super PAC that pledged $5 million to support Donalds, gave $3 million to American Mission Florida on March 4, about a month following NBC News reporting about the commitment.",
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -1052,6 +1077,11 @@
           "version": 2,
           "date": "2026-12-09",
           "note": "Re-sourced on 2026-12-09 from Wikipedia: 2026 Florida gubernatorial election (Republican primary endorsements, Organizations) to the page cited, where the supporting passage (evidenceQuote) was found word for word; the project owner's Gemini check (relay gemini-01, claim 9) pointed to it. Not reviewed by a person. The Feb. 12, 2026 date of the original pledge report could not be confirmed, so it was dropped; relation changed from endorsed to spent-for."
+        },
+        {
+          "version": 3,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: an item confirmed in their Gemini check (relay gemini-01, claim 9) is High. Gemini's reply gives no confidence level of its own, and this item states only what its quoted passage supports. No wording changed."
         }
       ]
     },
@@ -1125,14 +1155,19 @@
       },
       "publishedDate": "2026-07-17",
       "lastVerified": "2026-12-09",
-      "confidence": "medium",
+      "confidence": "high",
       "evidenceQuote": "The project opens with more than $7 million in advertising, going live this week, featuring four Republican members of Congress who have led the fight to keep America's most advanced technology out of the hands of our adversaries and to hold AI companies accountable to the people they serve: Sen. Josh Hawley, Sen. Tom Cotton, Rep. Byron Donalds, and Sen. Ashley Moody.",
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-12-09",
           "note": "Added 2026-12-09 after the project owner's Gemini check (relay gemini-01, claim 16). The supporting passage (evidenceQuote) was found word for word on the cited page the same day. Not reviewed by a person."
+        },
+        {
+          "version": 2,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: an item confirmed in their Gemini check (relay gemini-01, claim 16) is High. Gemini's reply gives no confidence level of its own, and this item states only what its quoted passage supports. No wording changed."
         }
       ]
     },
@@ -1260,9 +1295,9 @@
       },
       "publishedDate": "2026-08-26",
       "lastVerified": "2026-12-09",
-      "confidence": "medium",
+      "confidence": "high",
       "evidenceQuote": "In the Governor's race, the FL AFL-CIO's endorsed candidate David Jolly took home the Democratic nomination with 61% of the vote, solidifying his place as the presumed party front runner.",
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -1273,6 +1308,11 @@
           "version": 2,
           "date": "2026-12-09",
           "note": "Re-sourced on 2026-12-09 from Wikipedia: 2026 Florida gubernatorial election (Democratic endorsements, Labor unions) to the page cited, where the supporting passage (evidenceQuote) was found word for word; the project owner's Gemini check (relay gemini-01, claim 8) pointed to it. Not reviewed by a person."
+        },
+        {
+          "version": 3,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: an item confirmed in their Gemini check (relay gemini-01, claim 8) is High. Gemini's reply gives no confidence level of its own, and this item states only what its quoted passage supports. No wording changed."
         }
       ]
     },
@@ -1295,13 +1335,18 @@
       ],
       "publishedDate": "2026-12-08",
       "lastVerified": "2026-12-08",
-      "confidence": "low",
-      "version": 1,
+      "confidence": "medium",
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-12-08",
           "note": "Written by an AI model from the 4 sourced records listed under Based on and the election result; no new facts. Confidence is Medium when it rests on 3 or more records including at least one High-confidence record, otherwise Low. Not reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-12-10",
+          "note": "Confidence Low to Medium on 2026-12-10: a record it rests on was raised to High by the project owner's decision on ChatGPT and Gemini checks, so it now rests on three or more records including a High-confidence one. No new facts; the projection text is unchanged."
         }
       ]
     },
@@ -1531,14 +1576,19 @@
       },
       "publishedDate": "2026-07-17",
       "lastVerified": "2026-12-09",
-      "confidence": "medium",
+      "confidence": "high",
       "evidenceQuote": "The project opens with more than $7 million in advertising, going live this week, featuring four Republican members of Congress who have led the fight to keep America's most advanced technology out of the hands of our adversaries and to hold AI companies accountable to the people they serve: Sen. Josh Hawley, Sen. Tom Cotton, Rep. Byron Donalds, and Sen. Ashley Moody.",
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-12-09",
           "note": "Added 2026-12-09 after the project owner's Gemini check (relay gemini-01, claim 16). The supporting passage (evidenceQuote) was found word for word on the cited page the same day. Not reviewed by a person."
+        },
+        {
+          "version": 2,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: an item confirmed in their Gemini check (relay gemini-01, claim 16) is High. Gemini's reply gives no confidence level of its own, and this item states only what its quoted passage supports. No wording changed."
         }
       ]
     },
@@ -1906,9 +1956,9 @@
       },
       "publishedDate": "2026-10-13",
       "lastVerified": "2026-12-09",
-      "confidence": "medium",
+      "confidence": "high",
       "evidenceQuote": "Hamilton has been endorsed by Democratic Gov. Laura Kelly and former Democratic Govs. Mark Parkinson, Kathleen Sebelius and John Carlin.",
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -1919,6 +1969,11 @@
           "version": 2,
           "date": "2026-12-09",
           "note": "Re-sourced on 2026-12-09 from Wikipedia: 2026 United States Senate election in Kansas to the page cited, where the supporting passage (evidenceQuote) was found word for word; the project owner's Gemini check (relay gemini-01, claim 10) pointed to it. Not reviewed by a person."
+        },
+        {
+          "version": 3,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: an item confirmed in their Gemini check (relay gemini-01, claim 10) is High. Gemini's reply gives no confidence level of its own, and this item states only what its quoted passage supports. No wording changed."
         }
       ]
     },
@@ -1938,9 +1993,9 @@
       },
       "publishedDate": null,
       "lastVerified": "2026-12-09",
-      "confidence": "medium",
+      "confidence": "high",
       "evidenceQuote": "Kansas AFL-CIO I'm Voting Union 2026 General Election The Full Slate Every race Kansas labor weighed in on. Enter your address to see just your ballot. Federal Adam Hamilton U.S. Senate Download share graphic ↓ ★ Labor Endorsed",
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -1951,6 +2006,11 @@
           "version": 2,
           "date": "2026-12-09",
           "note": "Re-sourced on 2026-12-09 from Wikipedia: 2026 United States Senate election in Kansas to the page cited, where the supporting passage (evidenceQuote) was found word for word; the project owner's Gemini check (relay gemini-01, claim 11) pointed to it. Not reviewed by a person."
+        },
+        {
+          "version": 3,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: an item confirmed in their Gemini check (relay gemini-01, claim 11) is High. Gemini's reply gives no confidence level of its own, and this item states only what its quoted passage supports. No wording changed."
         }
       ]
     },
@@ -1972,13 +2032,18 @@
       ],
       "publishedDate": "2026-12-08",
       "lastVerified": "2026-12-08",
-      "confidence": "low",
-      "version": 1,
+      "confidence": "medium",
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-12-08",
           "note": "Written by an AI model from the 3 sourced records listed under Based on and the election result; no new facts. Confidence is Medium when it rests on 3 or more records including at least one High-confidence record, otherwise Low. Not reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-12-10",
+          "note": "Confidence Low to Medium on 2026-12-10: a record it rests on was raised to High by the project owner's decision on ChatGPT and Gemini checks, so it now rests on three or more records including a High-confidence one. No new facts; the projection text is unchanged."
         }
       ]
     },
@@ -2103,14 +2168,19 @@
       },
       "publishedDate": "2026-10-27",
       "lastVerified": "2026-12-09",
-      "confidence": "medium",
+      "confidence": "high",
       "evidenceQuote": "In a report published Oct. 23, Semafor said the Democratic-aligned political group Tomorrow Together was launching $2.5 million in advertising targeting Republican Sens. Jon Husted of Ohio and Roger Marshall of Kansas over their ties to data-center projects and technology investors.",
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-12-09",
           "note": "Added 2026-12-09 after the project owner's Gemini check (relay gemini-01, claim 17). The supporting passage (evidenceQuote) was found word for word on the cited page the same day. Not reviewed by a person."
+        },
+        {
+          "version": 2,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: an item confirmed in their Gemini check (relay gemini-01, claim 17) is High. Gemini's reply gives no confidence level of its own, and this item states only what its quoted passage supports. No wording changed."
         }
       ]
     },
@@ -2406,13 +2476,18 @@
       ],
       "publishedDate": "2026-12-08",
       "lastVerified": "2026-12-08",
-      "confidence": "low",
-      "version": 1,
+      "confidence": "medium",
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-12-08",
           "note": "Written by an AI model from the 5 sourced records listed under Based on and the election result; no new facts. Confidence is Medium when it rests on 3 or more records including at least one High-confidence record, otherwise Low. Not reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-12-10",
+          "note": "Confidence Low to Medium on 2026-12-10: a record it rests on was raised to High by the project owner's decision on ChatGPT and Gemini checks, so it now rests on three or more records including a High-confidence one. No new facts; the projection text is unchanged."
         }
       ]
     },
@@ -2510,9 +2585,9 @@
       },
       "publishedDate": "2026-06-05",
       "lastVerified": "2026-12-09",
-      "confidence": "medium",
+      "confidence": "high",
       "evidenceQuote": "For Governor of Michigan, the UAW is proud to endorse Secretary Jocelyn Benson. Michigan's 2026 Gubernatorial election is a critical race that sets us up for our May Day 2028 plans.",
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -2523,6 +2598,11 @@
           "version": 2,
           "date": "2026-12-09",
           "note": "Re-sourced on 2026-12-09 from Wikipedia: Jocelyn Benson to the page cited, as checked with Gemini by the project owner (relay gemini-01, claim 13). The page refuses automated readers, so the supporting passage (evidenceQuote) rests on the relay: Medium at most. Not reviewed by a person."
+        },
+        {
+          "version": 3,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: an item confirmed in their Gemini check (relay gemini-01, claim 13) is High. Gemini's reply gives no confidence level of its own, and this item states only what its quoted passage supports. No wording changed."
         }
       ]
     },
@@ -2650,13 +2730,18 @@
       ],
       "publishedDate": "2026-12-08",
       "lastVerified": "2026-12-08",
-      "confidence": "low",
-      "version": 1,
+      "confidence": "medium",
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-12-08",
           "note": "Written by an AI model from the 4 sourced records listed under Based on and the election result; no new facts. Confidence is Medium when it rests on 3 or more records including at least one High-confidence record, otherwise Low. Not reviewed."
+        },
+        {
+          "version": 2,
+          "date": "2026-12-10",
+          "note": "Confidence Low to Medium on 2026-12-10: a record it rests on was raised to High by the project owner's decision on ChatGPT and Gemini checks, so it now rests on three or more records including a High-confidence one. No new facts; the projection text is unchanged."
         }
       ]
     },
@@ -2914,14 +2999,19 @@
       },
       "publishedDate": "2026-09-27",
       "lastVerified": "2026-12-09",
-      "confidence": "medium",
+      "confidence": "high",
       "evidenceQuote": "The Alliance for a Better Future is spending \"seven figures\" on issue ads praising Republican Senate candidates ... highlighting GOP Sens. Susan Collins (Maine) and Roger Marshall (Kan.) plus Rep. Ashley Hinson (R-Iowa) and former Rep. Mike Rogers (R-Mich.).",
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-12-09",
           "note": "Added 2026-12-09 from the project owner's Gemini check (relay gemini-01, claim 18). The page refuses automated readers, so the supporting passage (evidenceQuote) rests on the relay: Medium at most. Not reviewed by a person."
+        },
+        {
+          "version": 2,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: an item confirmed in their Gemini check (relay gemini-01, claim 18) is High. Gemini's reply gives no confidence level of its own, and this item states only what its quoted passage supports. No wording changed."
         }
       ]
     },
@@ -3046,14 +3136,19 @@
       },
       "publishedDate": "2026-10-27",
       "lastVerified": "2026-12-09",
-      "confidence": "medium",
+      "confidence": "high",
       "evidenceQuote": "In a report published Oct. 23, Semafor said the Democratic-aligned political group Tomorrow Together was launching $2.5 million in advertising targeting Republican Sens. Jon Husted of Ohio and Roger Marshall of Kansas over their ties to data-center projects and technology investors.",
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-12-09",
           "note": "Added 2026-12-09 after the project owner's Gemini check (relay gemini-01, claim 17). The supporting passage (evidenceQuote) was found word for word on the cited page the same day. Not reviewed by a person."
+        },
+        {
+          "version": 2,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: an item confirmed in their Gemini check (relay gemini-01, claim 17) is High. Gemini's reply gives no confidence level of its own, and this item states only what its quoted passage supports. No wording changed."
         }
       ]
     },
@@ -3184,9 +3279,9 @@
       },
       "publishedDate": "2026-11-05",
       "lastVerified": "2026-12-09",
-      "confidence": "medium",
+      "confidence": "high",
       "evidenceQuote": "Fairshake likewise saw some of its biggest bets fail. The group spent $36.8 million supporting Ohio Sen. Jon Husted and another $19.7 million opposing his Democratic challenger, Sherrod Brown.",
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -3197,6 +3292,11 @@
           "version": 2,
           "date": "2026-12-09",
           "note": "Re-sourced on 2026-12-09 from Wikipedia: Fairshake to the page cited, as checked with Gemini by the project owner (relay gemini-01, claim 12). The page refuses automated readers, so the supporting passage (evidenceQuote) rests on the relay: Medium at most. Not reviewed by a person. Corrected: v1 said $55 million against Brown; Fast Company splits it into $19.7 million against Brown and $36.8 million for Husted."
+        },
+        {
+          "version": 3,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: an item confirmed in their Gemini check (relay gemini-01, claim 12) is High. Gemini's reply gives no confidence level of its own, and this item states only what its quoted passage supports. No wording changed."
         }
       ]
     },
@@ -3322,9 +3422,9 @@
       },
       "publishedDate": "2026-01-29",
       "lastVerified": "2026-12-09",
-      "confidence": "medium",
+      "confidence": "high",
       "evidenceQuote": "These candidates have proven to us that they have the backs of working people, and the Texas labor movement will have their backs in the March primary: Statewide Endorsements U.S. Senate: No Action Governor: Gina Hinojosa (D), Member of TSEU (CWA 6186)",
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -3335,6 +3435,11 @@
           "version": 2,
           "date": "2026-12-09",
           "note": "Re-sourced on 2026-12-09 from Wikipedia: Gina Hinojosa to the page cited, where the supporting passage (evidenceQuote) was found word for word; the project owner's Gemini check (relay gemini-01, claim 14) pointed to it. Not reviewed by a person."
+        },
+        {
+          "version": 3,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: an item confirmed in their Gemini check (relay gemini-01, claim 14) is High. Gemini's reply gives no confidence level of its own, and this item states only what its quoted passage supports. No wording changed."
         }
       ]
     },
@@ -3442,9 +3547,9 @@
       },
       "publishedDate": "2026-11-05",
       "lastVerified": "2026-12-09",
-      "confidence": "medium",
+      "confidence": "high",
       "evidenceQuote": "Musk spent at least $5 million to try to reelect Republican Gov. Greg Abbott, who lost.",
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -3455,6 +3560,11 @@
           "version": 2,
           "date": "2026-12-09",
           "note": "Re-sourced on 2026-12-09 from Wikipedia: 2026 Texas gubernatorial election to the page cited, where the supporting passage (evidenceQuote) was found word for word; the project owner's Gemini check (relay gemini-01, claim 15) pointed to it. Not reviewed by a person."
+        },
+        {
+          "version": 3,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: an item confirmed in their Gemini check (relay gemini-01, claim 15) is High. Gemini's reply gives no confidence level of its own, and this item states only what its quoted passage supports. No wording changed."
         }
       ]
     },
@@ -3474,14 +3584,19 @@
       },
       "publishedDate": "2026-10-27",
       "lastVerified": "2026-12-09",
-      "confidence": "medium",
+      "confidence": "high",
       "evidenceQuote": "Artificial intelligence interests contributed to Abbott, too, as the governor has sought to rein in data center development in response to rural backlash to their rapid influx. Tom Brown, the co-founder of Anthropic, donated $300,000, while Anthropic's employee-funded PAC gave $200,000.",
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-12-09",
           "note": "Added 2026-12-09 after the project owner's Gemini check (relay gemini-01, claim 20). The supporting passage (evidenceQuote) was found word for word on the cited page the same day. Not reviewed by a person."
+        },
+        {
+          "version": 2,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: an item confirmed in their Gemini check (relay gemini-01, claim 20) is High. Gemini's reply gives no confidence level of its own, and this item states only what its quoted passage supports. No wording changed."
         }
       ]
     },

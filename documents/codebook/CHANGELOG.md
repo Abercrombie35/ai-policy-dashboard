@@ -3,6 +3,16 @@
 The codebook is `src/data/codebook.json`. The Methodology page shows it, and the dataset downloads include it. Every
 record's coding uses the version listed here. The validator rejects any value that is not in the codebook.
 
+## 1.2 (2026-12-10): confidence levels
+
+By the project owner's decision, a claim confirmed in full by their ChatGPT or Gemini check of the cited page is
+**High**, also where the confirming page was a news report or undated (before, such claims were Medium at most). A claim
+stays **Medium** where the relay's own reply lists part of what the record states, such as a date, an effective date, a
+bill's detailed provisions or a reported remark, as not confirmed. Neither tool's reply states a confidence level of its
+own, so that list is what marks a claim as only partly confirmed. Low is unchanged. No coding dimension, category,
+policy question or code changed. The record-by-record decisions are in
+`documents/chatgpt-verification/decisions/confidence-2026-12-10.md`.
+
 ## 1.1 (2026-12-02): EU AI Act implementation
 
 One policy question added for EU member states (scope `eu`), because EU members do not decide whether to regulate AI,

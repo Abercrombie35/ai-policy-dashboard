@@ -1,6 +1,6 @@
 # Methods appendix
 
-Generated from the dashboard's data on 2026-12-09 (site version 2026-12-09.3, codebook 1.1) by `npm run appendix`. The Methodology page on the site is the readable version of the same definitions; this appendix adds the current counts, the reliability results (when available) and the limitations.
+Generated from the dashboard's data on 2026-12-10 (site version 2026-12-10.1, codebook 1.2) by `npm run appendix`. The Methodology page on the site is the readable version of the same definitions; this appendix adds the current counts, the reliability results (when available) and the limitations.
 
 ## 1. Scope and sample
 
@@ -65,8 +65,8 @@ Every record has exactly one label type, a source, a publication date, a last-ve
 
 | Confidence | Meaning | Records |
 |---|---|---|
-| High | Checked against a primary source; wording and date confirmed. | 36 |
-| Medium | Checked against a reliable secondary source. | 106 |
+| High | Checked against a primary source, wording and date confirmed; or confirmed in full by the project owner's ChatGPT or Gemini check of the cited page, including a news report or an undated page. | 76 |
+| Medium | Checked against a reliable secondary source, or only partly confirmed by the project owner's ChatGPT or Gemini check (part of what the record states, such as a date or a bill's detailed provisions, was not confirmed). | 66 |
 | Low | Checked, but the source is weak or the context is incomplete. | 41 |
 | Unverified draft | Not yet checked against any source. Hidden from the public view by default. | 0 |
 
@@ -74,7 +74,7 @@ Two policy areas (Data centers; Everything else in AI) and two tracks (What is s
 
 ## 3. Coding scheme
 
-Codebook 1.1. Version 1.1 (Dec. 2, 2026): version 1.0 (frozen Nov. 30, 2026, after the coding check, AIPD-202, and the reliability test, AIPD-203: Krippendorff's alpha 0.90 to 1.0 on every dimension in round 2, between AI coders) plus one policy question for EU member states, EU AI Act implementation (AIPD-403), with its decision rule in documents/coding-review/coding-guide.md (revision rc3). No existing code changed. Any later change is a new version, listed in documents/codebook/CHANGELOG.md.
+Codebook 1.2. Version 1.2 (Dec. 10, 2026): version 1.1 with the confidence levels redefined by the project owner's decision: a claim confirmed in full by their ChatGPT or Gemini check is High, also where the confirming page was a news report or undated. No coding dimension, category, policy question or code changed. Version 1.1 (Dec. 2, 2026): version 1.0 (frozen Nov. 30, 2026, after the coding check, AIPD-202, and the reliability test, AIPD-203: Krippendorff's alpha 0.90 to 1.0 on every dimension in round 2, between AI coders) plus one policy question for EU member states, EU AI Act implementation (AIPD-403), with its decision rule in documents/coding-review/coding-guide.md (revision rc3). No existing code changed. Any later change is a new version, listed in documents/codebook/CHANGELOG.md.
 
 | Dimension | Categories |
 |---|---|
@@ -89,7 +89,7 @@ Coding status: 183 of 183 candidate records carry AI-drafted coding not yet revi
 
 ## 4. Verification
 
-Each claim was searched on the web and compared with what reliable sources (official legislature and government sites, established news outlets, law-firm and policy analyses) report, in two rounds on 2026-11-24: a first pass over every claim, then a second pass over every claim not yet searched or only partly confirmed. The source pages themselves could not be opened from the build environment, so checks rest on search results and their summaries: confirmed claims are raised to Medium confidence, never High, which needs the primary source to be read. Claims are then checked against their primary source by the project owner using ChatGPT with web browsing, batch by batch, and relayed here with the source, a verbatim quote and the date: verified from a primary source with a confirmed date is High confidence; verified without a confirmed date, or only from news reports, is Medium.
+Each claim was searched on the web and compared with what reliable sources (official legislature and government sites, established news outlets, law-firm and policy analyses) report, in two rounds on 2026-11-24: a first pass over every claim, then a second pass over every claim not yet searched or only partly confirmed. The source pages themselves could not be opened from the build environment, so checks rest on search results and their summaries: confirmed claims are raised to Medium confidence, never High, which needs the primary source to be read. Claims are then checked against their primary source by the project owner using ChatGPT with web browsing, batch by batch, and relayed here with the source, a verbatim quote and the date: verified from a primary source with a confirmed date is High confidence; verified without a confirmed date, or only from news reports, is Medium. On 2026-12-10 the project owner decided that every claim confirmed in full by their ChatGPT or Gemini checks is High, also when the confirming page was a news report or undated; a claim stays Medium where the relay's own reply lists part of what the record states (a date, an effective date, a bill's detailed provisions, a reported remark) as not confirmed. Each record raised says so in its history; the decisions are in documents/chatgpt-verification/decisions/confidence-2026-12-10.md.
 
 Primary-source checks: the build environment cannot open most source sites, so the project owner checks claims against the primary source with ChatGPT (web browsing) or Gemini and relays the results, which are imported claim by claim with recorded decisions (documents/chatgpt-verification). Where a relayed page could be opened from the build environment, the passage was then found on it word for word and the claim rests on that check instead. Relays so far: 01 (12 claims, 2026-11-26); 02 (12 claims, 2026-11-27); 03 (12 claims, 2026-11-27); 04 (12 claims, 2026-11-27); 05 (12 claims, 2026-11-27); 06 (12 claims, 2026-11-27); 07 (12 claims, 2026-11-27); 08 (12 claims, 2026-11-27); 09 (12 claims, 2026-11-27); 10 (12 claims, 2026-11-27); 11 (12 claims, 2026-11-27); 12 (6 claims, 2026-11-27); 13 (21 claims, 2026-11-29); 14 (25 claims, 2026-11-29); 15 (17 claims, 2026-11-29); 16 (17 claims, 2026-11-29); certified-01 (14 claims, 2026-12-02); 17 (16 claims, 2026-12-02); gemini-01 (25 claims, 2026-12-09).
 
@@ -111,7 +111,7 @@ Primary-source checks: the build environment cannot open most source sites, so t
 | passage found on the source page (AI research assistant) | 10 |
 | primary source (relayed, Gemini) | 2 |
 
-Of 455 checkable claims, 358 (79%) are confirmed or corrected, and 115 (25%) are at High confidence (wording and date checked against the primary source).
+Of 455 checkable claims, 358 (79%) are confirmed or corrected, and 172 (38%) are at High confidence (wording and date checked against the primary source).
 
 ## 5. Election results and certification
 
@@ -196,7 +196,7 @@ Inter-coder reliability, 2026-11-29: 2 coders, 37 items coded by both. Round 2: 
 
 - Sample size: 19 races and 60 candidates; findings describe these races, not all 2026 contests.
 - Search-based checks: 212 claims were last checked by comparing other published reports on the web, not the primary source; these are at most Medium confidence.
-- Relayed primary-source checks: primary sources were opened by the project owner through ChatGPT or Gemini, not directly by the build environment; each relay and decision is kept in documents/chatgpt-verification so it can be audited.
+- Relayed primary-source checks: primary sources were opened by the project owner through ChatGPT or Gemini, not directly by the build environment; each relay and decision is kept in documents/chatgpt-verification so it can be audited. By the project owner's decision (Dec. 10, 2026), a claim a relay confirms in full is High even when the confirming page was a news report or undated, so High does not always mean the primary source itself was read; such records say so in their history.
 - Assistant primary-source checks: 10 claims were last checked by the AI research assistant against the official or pollster's own release, opened directly; each check names that release in src/data/verification.json.
 - Coding: no person has reviewed the codes. By the project owner's decision the AI draft was checked by an independent, blind AI recode with AI adjudication of disagreements (documents/coding-review/adjudication-log.csv); agreement between two AI coders can overstate accuracy because their errors may be correlated.
 - Election results: 8 of 15 results still show unofficial figures until certified figures are entered.

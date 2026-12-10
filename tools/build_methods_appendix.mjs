@@ -156,7 +156,7 @@ p();
 [
   `Sample size: ${races.length} races and ${candidates.length} candidates; findings describe these races, not all 2026 contests.`,
   `Search-based checks: ${byMethod['web search, other reports'] || 0} claims were last checked by comparing other published reports on the web, not the primary source; these are at most Medium confidence.`,
-  'Relayed primary-source checks: primary sources were opened by the project owner through ChatGPT or Gemini, not directly by the build environment; each relay and decision is kept in documents/chatgpt-verification so it can be audited.',
+  'Relayed primary-source checks: primary sources were opened by the project owner through ChatGPT or Gemini, not directly by the build environment; each relay and decision is kept in documents/chatgpt-verification so it can be audited. By the project owner\'s decision (Dec. 10, 2026), a claim a relay confirms in full is High even when the confirming page was a news report or undated, so High does not always mean the primary source itself was read; such records say so in their history.',
   ...(byMethod['primary source (AI research assistant)']
     ? [`Assistant primary-source checks: ${byMethod['primary source (AI research assistant)']} claims were last checked by the AI research assistant against the official or pollster's own release, opened directly; each check names that release in src/data/verification.json.`]
     : []),

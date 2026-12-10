@@ -540,8 +540,9 @@ read('international.json').elections.forEach((e, i) => {
 
 // Checks against other published reports (verification.json). Every
 // researched record, bill, result and piece of party-line evidence carries a
-// check; confirmed claims are Medium confidence (never High: the source pages
-// were not read), and claims that could not be confirmed stay Low.
+// check; confirmed claims are Medium or High (High once the source itself was
+// read, directly or in the project owner's ChatGPT or Gemini check), and claims
+// that could not be confirmed stay Low.
 const verification = read('verification.json');
 const CHECK_RESULTS = new Set(['confirmed', 'corrected', 'partly-confirmed', 'contradicted', 'not-confirmed', 'not-checked', 'not-checkable']);
 // Records that can be edited are corrected rather than left contradicted.
