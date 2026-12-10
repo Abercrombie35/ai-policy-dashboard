@@ -14,7 +14,7 @@
       },
       "publishedDate": "2026-01-08",
       "lastVerified": "2026-11-27",
-      "confidence": "medium",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "precautionary",
         "levelOfGovernment": [
@@ -48,7 +48,7 @@
         "dc-water-environment",
         "dc-economy-jobs"
       ],
-      "version": 7,
+      "version": 8,
       "history": [
         {
           "version": 1,
@@ -84,6 +84,11 @@
           "version": 7,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: instruments: bans -> liability;bans; evidenceType: reported -> direct-quote."
+        },
+        {
+          "version": 8,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: a claim confirmed in their ChatGPT check (batch 04) is High, also where the confirming page was a news report or undated. The relay confirmed everything this record states; nothing it listed as unconfirmed remains in the record. No wording changed."
         }
       ],
       "dateNote": "Platform of Jan. 8, 2026; federal standards and moratoriums from Sept.-Oct. 2026"
@@ -251,7 +256,7 @@
       "publishedDate": "2026-03-20",
       "dateNote": "Statements of Mar. 20 and Mar. 27, 2026",
       "lastVerified": "2026-11-27",
-      "confidence": "medium",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "innovation-first",
         "levelOfGovernment": [
@@ -289,7 +294,7 @@
         "dc-permitting",
         "dc-ratepayer"
       ],
-      "version": 6,
+      "version": 7,
       "history": [
         {
           "version": 1,
@@ -320,6 +325,11 @@
           "version": 6,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: levelOfGovernment: federal;preemption -> federal;state;preemption; instruments: none -> licensing; issueAreas: energy-data-centers;innovation-competitiveness -> innovation-competitiveness;energy-data-centers;labor;safety;privacy; evidenceType: reported -> direct-quote; categories: dc-permitting;dc-economy-jobs;ai-preemption -> ai-preemption;ai-innovation;dc-permitting;dc-ratepayer."
+        },
+        {
+          "version": 7,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: a claim confirmed in their ChatGPT check (batch 02) is High, also where the confirming page was a news report or undated. The relay confirmed everything this record states; nothing it listed as unconfirmed remains in the record. No wording changed."
         }
       ]
     },
@@ -411,7 +421,7 @@
       "dateNote": "Campaign platform, 2026",
       "sortDate": "2026",
       "lastVerified": "2026-11-27",
-      "confidence": "medium",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "precautionary",
         "levelOfGovernment": [
@@ -445,7 +455,7 @@
         "ai-copyright",
         "ai-privacy-surveillance"
       ],
-      "version": 6,
+      "version": 7,
       "history": [
         {
           "version": 1,
@@ -476,6 +486,11 @@
           "version": 6,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: issueAreas: labor;privacy -> safety;labor;privacy; evidenceType: reported -> direct-quote; categories: ai-comprehensive;ai-copyright;ai-privacy-surveillance -> ai-comprehensive;ai-workers;ai-copyright;ai-privacy-surveillance."
+        },
+        {
+          "version": 7,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: a claim confirmed in their ChatGPT check (batch 08) is High, also where the confirming page was a news report or undated. The relay confirmed everything this record states; nothing it listed as unconfirmed remains in the record. No wording changed."
         }
       ]
     },
@@ -494,7 +509,7 @@
       "dateNote": "First proposed in Aug. 2026 (Austin American-Statesman); details from the current campaign platform",
       "sortDate": "2026",
       "lastVerified": "2026-11-27",
-      "confidence": "medium",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
@@ -524,7 +539,7 @@
         "ai-workers",
         "ai-innovation"
       ],
-      "version": 5,
+      "version": 6,
       "history": [
         {
           "version": 1,
@@ -550,6 +565,11 @@
           "version": 5,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: issueAreas: labor -> labor;innovation-competitiveness; evidenceType: reported -> direct-quote; categories: ai-workers -> ai-workers;ai-innovation."
+        },
+        {
+          "version": 6,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: a claim confirmed in their ChatGPT check (batch 08) is High, also where the confirming page was a news report or undated. The relay confirmed everything this record states; nothing it listed as unconfirmed remains in the record. No wording changed."
         }
       ]
     },
@@ -566,7 +586,7 @@
       },
       "publishedDate": "2026-07-22",
       "lastVerified": "2026-11-27",
-      "confidence": "medium",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
@@ -593,7 +613,7 @@
       "categories": [
         "dc-economy-jobs"
       ],
-      "version": 5,
+      "version": 6,
       "history": [
         {
           "version": 1,
@@ -619,6 +639,11 @@
           "version": 5,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: levelOfGovernment: none -> federal."
+        },
+        {
+          "version": 6,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: a claim confirmed in their ChatGPT check (batch 04) is High, also where the confirming page was a news report or undated. The relay confirmed everything this record states; nothing it listed as unconfirmed remains in the record. No wording changed."
         }
       ]
     },
@@ -708,7 +733,7 @@
       },
       "publishedDate": "2026-08-24",
       "lastVerified": "2026-11-27",
-      "confidence": "medium",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
@@ -743,7 +768,7 @@
         "dc-security",
         "ai-child-safety"
       ],
-      "version": 6,
+      "version": 7,
       "history": [
         {
           "version": 1,
@@ -774,6 +799,11 @@
           "version": 6,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: levelOfGovernment: federal -> federal;state."
+        },
+        {
+          "version": 7,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: a claim confirmed in their ChatGPT check (batch 04) is High, also where the confirming page was a news report or undated. The relay confirmed everything this record states; nothing it listed as unconfirmed remains in the record. No wording changed."
         }
       ]
     },
@@ -934,7 +964,7 @@
       "publishedDate": "2025-05-22",
       "dateNote": "House vote of May 22, 2025, on a broad budget bill, not a standalone AI measure",
       "lastVerified": "2026-11-27",
-      "confidence": "medium",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "innovation-first",
         "levelOfGovernment": [
@@ -962,7 +992,7 @@
       "categories": [
         "ai-preemption"
       ],
-      "version": 5,
+      "version": 6,
       "history": [
         {
           "version": 1,
@@ -988,6 +1018,11 @@
           "version": 5,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: issueAreas: energy-data-centers -> safety;energy-data-centers."
+        },
+        {
+          "version": 6,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: a claim confirmed in their ChatGPT check (batch 07) is High, also where the confirming page was a news report or undated. The relay confirmed everything this record states; nothing it listed as unconfirmed remains in the record. No wording changed."
         }
       ]
     },
@@ -1083,7 +1118,7 @@
       },
       "publishedDate": "2026-10-06",
       "lastVerified": "2026-11-27",
-      "confidence": "medium",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
@@ -1112,7 +1147,7 @@
         "dc-local-control",
         "dc-moratorium"
       ],
-      "version": 6,
+      "version": 7,
       "history": [
         {
           "version": 1,
@@ -1143,6 +1178,11 @@
           "version": 6,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: instruments: none -> bans; categories: dc-local-control -> dc-local-control;dc-moratorium."
+        },
+        {
+          "version": 7,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: a claim confirmed in their ChatGPT check (batch 04) is High, also where the confirming page was a news report or undated. The relay confirmed everything this record states; nothing it listed as unconfirmed remains in the record. No wording changed."
         }
       ]
     },
@@ -1159,7 +1199,7 @@
       },
       "publishedDate": "2026-10-29",
       "lastVerified": "2026-11-27",
-      "confidence": "medium",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "precautionary",
         "levelOfGovernment": [
@@ -1190,7 +1230,7 @@
         "dc-water-environment",
         "dc-ratepayer"
       ],
-      "version": 6,
+      "version": 7,
       "history": [
         {
           "version": 1,
@@ -1221,6 +1261,11 @@
           "version": 6,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: regulatoryOrientation: balanced -> precautionary; evidenceType: reported -> direct-quote; categories: dc-moratorium;dc-local-control -> dc-moratorium;dc-local-control;dc-water-environment;dc-ratepayer."
+        },
+        {
+          "version": 7,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: a claim confirmed in their ChatGPT check (batch 02) is High, also where the confirming page was a news report or undated. The relay confirmed everything this record states; nothing it listed as unconfirmed remains in the record. No wording changed."
         }
       ]
     },
@@ -1328,7 +1373,7 @@
       },
       "publishedDate": "2026-11-05",
       "lastVerified": "2026-11-27",
-      "confidence": "medium",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "precautionary",
         "levelOfGovernment": [
@@ -1356,7 +1401,7 @@
       "categories": [
         "dc-moratorium"
       ],
-      "version": 5,
+      "version": 6,
       "history": [
         {
           "version": 1,
@@ -1382,6 +1427,11 @@
           "version": 5,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: instruments: none -> bans; specificity: stated-principle -> concrete-proposal; evidenceType: reported -> direct-quote."
+        },
+        {
+          "version": 6,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: a claim confirmed in their ChatGPT check (batch 08) is High, also where the confirming page was a news report or undated. The relay confirmed everything this record states; nothing it listed as unconfirmed remains in the record. No wording changed."
         }
       ]
     },
@@ -1904,7 +1954,7 @@
       },
       "publishedDate": "2026-09-07",
       "lastVerified": "2026-11-27",
-      "confidence": "medium",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "precautionary",
         "levelOfGovernment": [
@@ -1934,7 +1984,7 @@
         "dc-water-environment",
         "dc-local-control"
       ],
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -1955,6 +2005,11 @@
           "version": 4,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: instruments: bans -> licensing; categories: dc-moratorium;dc-ratepayer -> dc-ratepayer;dc-water-environment;dc-local-control; stances: data-centers=pause -> data-centers=conditional."
+        },
+        {
+          "version": 5,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: a claim confirmed in their ChatGPT check (batch 06) is High, also where the confirming page was a news report or undated. The relay confirmed everything this record states; nothing it listed as unconfirmed remains in the record. No wording changed."
         }
       ]
     },
@@ -2037,7 +2092,7 @@
       },
       "publishedDate": "2026-09-03",
       "lastVerified": "2026-11-27",
-      "confidence": "medium",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
@@ -2066,7 +2121,7 @@
         "dc-tax-incentives",
         "dc-ratepayer"
       ],
-      "version": 4,
+      "version": 5,
       "history": [
         {
           "version": 1,
@@ -2087,6 +2142,11 @@
           "version": 4,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. The draft codes were kept."
+        },
+        {
+          "version": 5,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: a claim confirmed in their ChatGPT check (batch 06) is High, also where the confirming page was a news report or undated. The relay confirmed everything this record states; nothing it listed as unconfirmed remains in the record. No wording changed."
         }
       ]
     },
@@ -2535,7 +2595,7 @@
         "url": "https://www.xavierbecerra2026.com/priorities/ai/"
       },
       "lastVerified": "2026-11-26",
-      "confidence": "medium",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
@@ -2565,7 +2625,7 @@
         "dc-water-environment",
         "dc-transparency"
       ],
-      "version": 5,
+      "version": 6,
       "history": [
         {
           "version": 1,
@@ -2591,6 +2651,11 @@
           "version": 5,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: instruments: none -> disclosure; evidenceType: reported -> direct-quote; categories: dc-ratepayer;dc-water-environment -> dc-ratepayer;dc-water-environment;dc-transparency."
+        },
+        {
+          "version": 6,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: a claim confirmed in their ChatGPT check (batch 01) is High, also where the confirming page was a news report or undated. The relay confirmed everything this record states; nothing it listed as unconfirmed remains in the record. No wording changed."
         }
       ],
       "dateNote": "Campaign AI plan (page undated; reported Aug. 15, 2026)",
@@ -2682,7 +2747,7 @@
       },
       "publishedDate": "2026-09-04",
       "lastVerified": "2026-11-26",
-      "confidence": "medium",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "innovation-first",
         "levelOfGovernment": [
@@ -2711,7 +2776,7 @@
         "dc-permitting",
         "dc-local-control"
       ],
-      "version": 5,
+      "version": 6,
       "history": [
         {
           "version": 1,
@@ -2737,6 +2802,11 @@
           "version": 5,
           "date": "2026-11-29",
           "note": "Coding checked by an independent, blind AI recode against the coding guide, with disagreements adjudicated by an AI model; not reviewed by a person. Changed: instruments: none -> licensing; issueAreas: energy-data-centers;innovation-competitiveness -> energy-data-centers; specificity: concrete-proposal -> stated-principle."
+        },
+        {
+          "version": 6,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: a claim confirmed in their ChatGPT check (batch 01) is High, also where the confirming page was a news report or undated. The relay confirmed everything this record states; nothing it listed as unconfirmed remains in the record. No wording changed."
         }
       ]
     },
@@ -3049,7 +3119,7 @@
         "url": "https://attalpresident.fr/programme/intelligence-artificielle"
       },
       "lastVerified": "2026-12-02",
-      "confidence": "medium",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "innovation-first",
         "levelOfGovernment": [
@@ -3074,7 +3144,7 @@
         "ai-sovereignty",
         "ai-workers"
       ],
-      "version": 6,
+      "version": 7,
       "history": [
         {
           "version": 1,
@@ -3105,6 +3175,11 @@
           "version": 6,
           "date": "2026-12-02",
           "note": "Original French words added (AIPD-402), as shown in search results for Attal campaign: Gabriel Attal et l'IA : souveraineté et formation on 2026-12-02. English text corrected to match the original: the French says \"the entire AI chain\", not \"value chain\", and the campaign calls its priorities «chantiers capitaux»."
+        },
+        {
+          "version": 7,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: a claim confirmed in their ChatGPT check (batch 01) is High, also where the confirming page was a news report or undated. The relay confirmed everything this record states; nothing it listed as unconfirmed remains in the record. No wording changed."
         }
       ],
       "dateNote": "Campaign programme page (undated; reported Oct. 5, 2026)",
@@ -3607,7 +3682,7 @@
       },
       "publishedDate": "2026-02-17",
       "lastVerified": "2026-11-29",
-      "confidence": "medium",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
@@ -3636,7 +3711,7 @@
         "ai-child-safety",
         "ai-preemption"
       ],
-      "version": 3,
+      "version": 4,
       "history": [
         {
           "version": 1,
@@ -3652,6 +3727,11 @@
           "version": 3,
           "date": "2026-11-29",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 15): confirmed, Medium confidence. Confirmed in The Floridian's report quoting Donalds (Feb. 17, 2026): parents and Florida should lead on AI, with children's safety first. The original broadcast was not opened, so Medium."
+        },
+        {
+          "version": 4,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: a claim confirmed in their ChatGPT check (batch 15) is High, also where the confirming page was a news report or undated. The relay confirmed everything this record states; nothing it listed as unconfirmed remains in the record. No wording changed."
         }
       ]
     },
@@ -3727,7 +3807,7 @@
       },
       "publishedDate": "2026-09",
       "lastVerified": "2026-11-29",
-      "confidence": "medium",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
@@ -3755,7 +3835,7 @@
         "ai-child-safety",
         "ai-comprehensive"
       ],
-      "version": 3,
+      "version": 4,
       "history": [
         {
           "version": 1,
@@ -3771,6 +3851,11 @@
           "version": 3,
           "date": "2026-11-29",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 15): corrected, Medium confidence. Cut back to what FOX 13 reports: Donalds called for an AI bill of rights like Gov. DeSantis's proposal to protect children and families. The \"common-sense guardrails Florida can lead on\" wording and the exact September date were not confirmed."
+        },
+        {
+          "version": 4,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: a claim confirmed in their ChatGPT check (batch 15) is High, also where the confirming page was a news report or undated. The relay confirmed everything this record states; nothing it listed as unconfirmed remains in the record. No wording changed."
         }
       ]
     },
@@ -3846,7 +3931,7 @@
       },
       "publishedDate": "2026-07-24",
       "lastVerified": "2026-11-29",
-      "confidence": "medium",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
@@ -3877,7 +3962,7 @@
         "dc-water-environment",
         "dc-ratepayer"
       ],
-      "version": 3,
+      "version": 4,
       "history": [
         {
           "version": 1,
@@ -3893,6 +3978,11 @@
           "version": 3,
           "date": "2026-11-29",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 15): confirmed, Medium confidence. No separate primary transcript was located, so WUSF’s direct reporting of the Clearwater campaign event supplies the evidence for local control and utility and water safeguards."
+        },
+        {
+          "version": 4,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: a claim confirmed in their ChatGPT check (batch 15) is High, also where the confirming page was a news report or undated. The relay confirmed everything this record states; nothing it listed as unconfirmed remains in the record. No wording changed."
         }
       ]
     },
@@ -3977,7 +4067,7 @@
       },
       "publishedDate": "2026-09-18",
       "lastVerified": "2026-11-29",
-      "confidence": "medium",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "precautionary",
         "levelOfGovernment": [
@@ -4005,7 +4095,7 @@
       "categories": [
         "dc-moratorium"
       ],
-      "version": 3,
+      "version": 4,
       "history": [
         {
           "version": 1,
@@ -4021,6 +4111,11 @@
           "version": 3,
           "date": "2026-11-29",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 15): confirmed, Medium confidence. Jolly’s campaign confirms his property-value argument, and the opened September 18 Florida Phoenix report directly documents his willingness to consider a complete ban: https://floridaphoenix.com/2026/09/18/david-jolly-a-complete-ban-on-data-centers-in-florida-should-be-on-the-table/"
+        },
+        {
+          "version": 4,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: a claim confirmed in their ChatGPT check (batch 15) is High, also where the confirming page was a news report or undated. The relay confirmed everything this record states; nothing it listed as unconfirmed remains in the record. No wording changed."
         }
       ]
     },
@@ -4593,7 +4688,7 @@
       },
       "publishedDate": "2026-10-16",
       "lastVerified": "2026-11-29",
-      "confidence": "medium",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
@@ -4620,7 +4715,7 @@
       "categories": [
         "dc-local-control"
       ],
-      "version": 3,
+      "version": 4,
       "history": [
         {
           "version": 1,
@@ -4636,6 +4731,11 @@
           "version": 3,
           "date": "2026-11-29",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 16): confirmed, Medium confidence. Confirmed in KCUR's report (Oct. 16, 2026): Marshall said Kansans are \"on fire\" over data centers and backed keeping the U.S. ahead of China on AI with guardrails on the facilities; KCUR ties the remarks to earlier appearances, whose recordings were not opened, so Medium."
+        },
+        {
+          "version": 4,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: a claim confirmed in their ChatGPT check (batch 16) is High, also where the confirming page was a news report or undated. The relay confirmed everything this record states; nothing it listed as unconfirmed remains in the record. No wording changed."
         }
       ]
     },
@@ -4892,7 +4992,7 @@
       },
       "publishedDate": "2026-10-16",
       "lastVerified": "2026-11-29",
-      "confidence": "medium",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
@@ -4919,7 +5019,7 @@
         "dc-ratepayer",
         "dc-water-environment"
       ],
-      "version": 3,
+      "version": 4,
       "history": [
         {
           "version": 1,
@@ -4935,6 +5035,11 @@
           "version": 3,
           "date": "2026-11-29",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 16): confirmed, Medium confidence. The outlet’s direct candidate response confirms Hamilton’s pay-your-own-way position and protections for irrigation and neighbors’ bills; the supplied KCUR article was a later summary."
+        },
+        {
+          "version": 4,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: a claim confirmed in their ChatGPT check (batch 16) is High, also where the confirming page was a news report or undated. The relay confirmed everything this record states; nothing it listed as unconfirmed remains in the record. No wording changed."
         }
       ]
     },
@@ -4951,7 +5056,7 @@
       },
       "publishedDate": "2025-07-01",
       "lastVerified": "2026-11-29",
-      "confidence": "medium",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
@@ -4979,7 +5084,7 @@
       "categories": [
         "ai-preemption"
       ],
-      "version": 3,
+      "version": 4,
       "history": [
         {
           "version": 1,
@@ -4995,6 +5100,11 @@
           "version": 3,
           "date": "2026-11-29",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 16): corrected, Medium confidence. Corrected: the official roll call confirms Collins voted for the amendment (vote 363, July 1, 2025: \"Collins (R-ME), Yea\"; passed 99-1), but her formal cosponsorship was not confirmed on a sponsorship record; Route Fifty names her among its proponents. That part is news-based, so Medium."
+        },
+        {
+          "version": 4,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: a claim confirmed in their ChatGPT check (batch 16) is High, also where the confirming page was a news report or undated. The relay confirmed everything this record states; nothing it listed as unconfirmed remains in the record. No wording changed."
         }
       ]
     },
@@ -5133,7 +5243,7 @@
       },
       "publishedDate": "2026-09-16",
       "lastVerified": "2026-11-29",
-      "confidence": "medium",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
@@ -5161,7 +5271,7 @@
         "ai-national-security",
         "ai-deepfakes"
       ],
-      "version": 3,
+      "version": 4,
       "history": [
         {
           "version": 1,
@@ -5177,6 +5287,11 @@
           "version": 3,
           "date": "2026-11-29",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 16): corrected, Medium confidence. Cut back to what the Bangor Daily News report (Sept. 16, 2026) confirms: her focus on \"maintaining America's leadership in AI innovation\" against China and her bipartisan work on AI scams and deceptive AI in elections. The campaign's statement that it had not used AI was not confirmed and is removed. News-based, so Medium."
+        },
+        {
+          "version": 4,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: a claim confirmed in their ChatGPT check (batch 16) is High, also where the confirming page was a news report or undated. The relay confirmed everything this record states; nothing it listed as unconfirmed remains in the record. No wording changed."
         }
       ]
     },
@@ -5253,7 +5368,7 @@
       },
       "publishedDate": "2026-06-03",
       "lastVerified": "2026-12-02",
-      "confidence": "medium",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "precautionary",
         "levelOfGovernment": [
@@ -5283,7 +5398,7 @@
         "dc-water-environment",
         "dc-moratorium"
       ],
-      "version": 3,
+      "version": 4,
       "history": [
         {
           "version": 1,
@@ -5299,6 +5414,11 @@
           "version": 3,
           "date": "2026-12-02",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-12-02 (batch 17): corrected, Medium confidence. Confirmed in the Maine Morning Star (June 3, 2026) and Spectrum News: the plan was released June 3, not June 4 (the date of Spectrum's report), so the date is corrected. The reports say AI companies should pay for upgrades without naming grid upgrades, so \"grid\" is removed. LD 307 was vetoed Apr. 24 and the veto sustained Apr. 29, 2026. The campaign plan itself was not found, so Medium."
+        },
+        {
+          "version": 4,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: a claim confirmed in their ChatGPT check (batch 17) is High, also where the confirming page was a news report or undated. The relay confirmed everything this record states; nothing it listed as unconfirmed remains in the record. No wording changed."
         }
       ]
     },
@@ -5315,7 +5435,7 @@
       },
       "publishedDate": "2026-06-03",
       "lastVerified": "2026-12-02",
-      "confidence": "medium",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
@@ -5345,7 +5465,7 @@
       "categories": [
         "ai-workers"
       ],
-      "version": 3,
+      "version": 4,
       "history": [
         {
           "version": 1,
@@ -5361,6 +5481,11 @@
           "version": 3,
           "date": "2026-12-02",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-12-02 (batch 17): corrected, Medium confidence. Confirmed in the Maine Morning Star (June 3, 2026: employers blaming mass layoffs on AI \"will lose every state contract and tax break\"); Spectrum confirms the worker safeguards and transparency for state AI use. Date corrected to the June 3 release. The campaign plan itself was not found, so Medium."
+        },
+        {
+          "version": 4,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: a claim confirmed in their ChatGPT check (batch 17) is High, also where the confirming page was a news report or undated. The relay confirmed everything this record states; nothing it listed as unconfirmed remains in the record. No wording changed."
         }
       ]
     },
@@ -5377,7 +5502,7 @@
       },
       "publishedDate": "2026-10-13",
       "lastVerified": "2026-12-02",
-      "confidence": "medium",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
@@ -5404,7 +5529,7 @@
         "dc-ratepayer",
         "dc-water-environment"
       ],
-      "version": 3,
+      "version": 4,
       "history": [
         {
           "version": 1,
@@ -5420,6 +5545,11 @@
           "version": 3,
           "date": "2026-12-02",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-12-02 (batch 17): corrected, Medium confidence. Confirmed in Newsweek's report (Oct. 27, 2026) of the Oct. 13 debate: data centers must not raise electricity rates or hurt water quality, and \"there has to be real parameters, real guidelines\". His emphasis on union construction and maintenance jobs was not confirmed and is removed. No playable recording, so Medium. Coding adjusted: the labor issue area and the investment-and-jobs category came from the union-jobs remark, which was not confirmed, so they are removed (adjudication-log.csv)."
+        },
+        {
+          "version": 4,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: a claim confirmed in their ChatGPT check (batch 17) is High, also where the confirming page was a news report or undated. The relay confirmed everything this record states; nothing it listed as unconfirmed remains in the record. No wording changed."
         }
       ]
     },
@@ -5436,7 +5566,7 @@
       },
       "publishedDate": "2026-10-16",
       "lastVerified": "2026-12-02",
-      "confidence": "medium",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "precautionary",
         "levelOfGovernment": [
@@ -5462,7 +5592,7 @@
       "categories": [
         "ai-frontier-safety"
       ],
-      "version": 3,
+      "version": 4,
       "history": [
         {
           "version": 1,
@@ -5478,6 +5608,11 @@
           "version": 3,
           "date": "2026-12-02",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-12-02 (batch 17): corrected, Medium confidence. Corrected sources: the Bangor Daily News (Sept. 16, 2026) reports his campaign's criticism of Collins for backing Energy Secretary Chris Wright; the view that the AI race needs to slow down or stop is attributed to Jackson by The American Prospect (Oct. 16, 2026), not by the September report. Both rest on news reports, so Medium."
+        },
+        {
+          "version": 4,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: a claim confirmed in their ChatGPT check (batch 17) is High, also where the confirming page was a news report or undated. The relay confirmed everything this record states; nothing it listed as unconfirmed remains in the record. No wording changed."
         }
       ]
     },
@@ -5494,7 +5629,7 @@
       },
       "publishedDate": "2026-04",
       "lastVerified": "2026-12-02",
-      "confidence": "medium",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "precautionary",
         "levelOfGovernment": [
@@ -5522,7 +5657,7 @@
       "categories": [
         "dc-moratorium"
       ],
-      "version": 3,
+      "version": 4,
       "history": [
         {
           "version": 1,
@@ -5538,6 +5673,11 @@
           "version": 3,
           "date": "2026-12-02",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-12-02 (batch 17): corrected, Medium confidence. Corrected source: the quotation (\"She's concerned more about big business than she is about workers\") is in Central Maine's Apr. 28, 2026 report on a weekend gubernatorial debate, not in the Prospect article. The legislative record confirms the veto (Apr. 24) and that it was sustained (Apr. 29). News-based, so Medium."
+        },
+        {
+          "version": 4,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: a claim confirmed in their ChatGPT check (batch 17) is High, also where the confirming page was a news report or undated. The relay confirmed everything this record states; nothing it listed as unconfirmed remains in the record. No wording changed."
         }
       ]
     },
@@ -5676,7 +5816,7 @@
       },
       "publishedDate": "2026-09-20",
       "lastVerified": "2026-12-02",
-      "confidence": "medium",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
@@ -5704,7 +5844,7 @@
         "dc-local-control",
         "dc-ratepayer"
       ],
-      "version": 3,
+      "version": 4,
       "history": [
         {
           "version": 1,
@@ -5720,6 +5860,11 @@
           "version": 3,
           "date": "2026-12-02",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-12-02 (batch 17): corrected, Medium confidence. Corrected source: the exact quotation is printed in a Sept. 20, 2026 public-radio report, not in the Aug. 10 article the record cited; his Sept. 17 Senate remarks independently back community choice and ratepayer protection. News-based, so Medium."
+        },
+        {
+          "version": 4,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: a claim confirmed in their ChatGPT check (batch 17) is High, also where the confirming page was a news report or undated. The relay confirmed everything this record states; nothing it listed as unconfirmed remains in the record. No wording changed."
         }
       ]
     },
@@ -5736,7 +5881,7 @@
       },
       "publishedDate": "2026-07",
       "lastVerified": "2026-12-02",
-      "confidence": "medium",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
@@ -5764,7 +5909,7 @@
       "categories": [
         "dc-tax-incentives"
       ],
-      "version": 3,
+      "version": 4,
       "history": [
         {
           "version": 1,
@@ -5780,6 +5925,11 @@
           "version": 3,
           "date": "2026-12-02",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-12-02 (batch 17): corrected, Medium confidence. Confirmed in the Statehouse News Bureau report (Aug. 17, 2026), the original of the WYSU story: Husted said the tax break \"should no longer be awarded\". The interview was in late July, so the date moves to July 2026. News-based, so Medium."
+        },
+        {
+          "version": 4,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: a claim confirmed in their ChatGPT check (batch 17) is High, also where the confirming page was a news report or undated. The relay confirmed everything this record states; nothing it listed as unconfirmed remains in the record. No wording changed."
         }
       ]
     },
@@ -5980,7 +6130,7 @@
       },
       "publishedDate": "2025-05-06",
       "lastVerified": "2026-12-02",
-      "confidence": "medium",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "innovation-first",
         "levelOfGovernment": [
@@ -6003,7 +6153,7 @@
       "categories": [
         "ai-innovation"
       ],
-      "version": 3,
+      "version": 4,
       "history": [
         {
           "version": 1,
@@ -6019,6 +6169,11 @@
           "version": 3,
           "date": "2026-12-02",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-12-02 (batch 17): corrected, Medium confidence. Confirmed in Axios's interview (\"Husted sees innovation as a driving force of economic prosperity, creating jobs\"); the article is dated May 6, 2025, not May 7 (the date in its address). News-based, so Medium."
+        },
+        {
+          "version": 4,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: a claim confirmed in their ChatGPT check (batch 17) is High, also where the confirming page was a news report or undated. The relay confirmed everything this record states; nothing it listed as unconfirmed remains in the record. No wording changed."
         }
       ]
     },
@@ -6095,7 +6250,7 @@
       },
       "publishedDate": "2026-08-10",
       "lastVerified": "2026-12-02",
-      "confidence": "medium",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
@@ -6124,7 +6279,7 @@
         "dc-tax-incentives",
         "dc-local-control"
       ],
-      "version": 3,
+      "version": 4,
       "history": [
         {
           "version": 1,
@@ -6140,6 +6295,11 @@
           "version": 3,
           "date": "2026-12-02",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-12-02 (batch 17): confirmed, Medium confidence. Confirmed: his campaign post (Aug. 10, 2026) says \"Communities should have a say\"; the call to end Ohio's data center tax breaks is confirmed by the Ohio Capital Journal report the record cites, so Medium."
+        },
+        {
+          "version": 4,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: a claim confirmed in their ChatGPT check (batch 17) is High, also where the confirming page was a news report or undated. The relay confirmed everything this record states; nothing it listed as unconfirmed remains in the record. No wording changed."
         }
       ]
     },
@@ -6513,7 +6673,7 @@
       },
       "publishedDate": "2026-06",
       "lastVerified": "2026-11-29",
-      "confidence": "medium",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
@@ -6539,7 +6699,7 @@
       "categories": [
         "dc-local-control"
       ],
-      "version": 3,
+      "version": 4,
       "history": [
         {
           "version": 1,
@@ -6555,6 +6715,11 @@
           "version": 3,
           "date": "2026-11-29",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 15): confirmed, Medium confidence. His office confirms the roadmap provision, 56 Sullivan provisions and amendments, and committee approval by 18–9; the announcement concerns the committee bill."
+        },
+        {
+          "version": 4,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: a claim confirmed in their ChatGPT check (batch 15) is High, also where the confirming page was a news report or undated. The relay confirmed everything this record states; nothing it listed as unconfirmed remains in the record. No wording changed."
         }
       ]
     },
@@ -6571,7 +6736,7 @@
       },
       "publishedDate": "2026-11",
       "lastVerified": "2026-11-29",
-      "confidence": "medium",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
@@ -6598,7 +6763,7 @@
         "dc-ratepayer",
         "dc-local-control"
       ],
-      "version": 3,
+      "version": 4,
       "history": [
         {
           "version": 1,
@@ -6614,6 +6779,11 @@
           "version": 3,
           "date": "2026-11-29",
           "note": "Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on 2026-11-29 (batch 15): confirmed, Medium confidence. Newsweek’s syndicated article confirms the reporting claim, but its linked original Facebook video was throttled and could not be independently checked."
+        },
+        {
+          "version": 4,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: a claim confirmed in their ChatGPT check (batch 15) is High, also where the confirming page was a news report or undated. The relay confirmed everything this record states; nothing it listed as unconfirmed remains in the record. No wording changed."
         }
       ]
     },
@@ -6630,7 +6800,7 @@
       },
       "publishedDate": "2026-09-25",
       "lastVerified": "2026-12-09",
-      "confidence": "medium",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
@@ -6649,12 +6819,17 @@
         "dc-local-control",
         "dc-ratepayer"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-12-09",
           "note": "Added 2026-12-09 from the project owner's Gemini check of the TIME article (relay gemini-01, claim 23); the page refuses automated readers, so the passage rests on the relay. Coding, stance and categories were assigned by an AI model and have not been reviewed or double-coded."
+        },
+        {
+          "version": 2,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: an item confirmed in their Gemini check (relay gemini-01, claim 23) is High. Gemini's reply gives no confidence level of its own, and this item states only what its quoted passage supports. No wording changed."
         }
       ],
       "stances": {
@@ -10094,7 +10269,7 @@
       },
       "publishedDate": "2026-10-07",
       "lastVerified": "2026-12-09",
-      "confidence": "medium",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "precautionary",
         "levelOfGovernment": [
@@ -10114,7 +10289,7 @@
         "dc-ratepayer",
         "dc-water-environment"
       ],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -10125,6 +10300,11 @@
           "version": 2,
           "date": "2026-12-09",
           "note": "Re-sourced on 2026-12-09 from the Wikipedia summary (v1, Low) to the Iowa PBS debate transcript, where the quoted passages were found word for word; the project owner's Gemini check (relay gemini-01, claim 1) pointed to the page. His remarks on AI itself are now a separate record (cr-ia-sen-turek-2). Coding, stance and categories were assigned by an AI model and have not been reviewed or double-coded."
+        },
+        {
+          "version": 3,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: an item confirmed in their Gemini check (relay gemini-01, claim 1) is High. Gemini's reply gives no confidence level of its own, and this item states only what its quoted passage supports. No wording changed."
         }
       ],
       "stances": {
@@ -10144,7 +10324,7 @@
       },
       "publishedDate": "2026-10-07",
       "lastVerified": "2026-12-09",
-      "confidence": "medium",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "balanced",
         "levelOfGovernment": [
@@ -10169,12 +10349,17 @@
         "ai-privacy-surveillance",
         "ai-deepfakes"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-12-09",
           "note": "Added 2026-12-09 from the Iowa PBS debate transcript; the passages were found word for word on the page. Coding, stance and categories were assigned by an AI model and have not been reviewed or double-coded."
+        },
+        {
+          "version": 2,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: an item confirmed in their Gemini check (relay gemini-01, claim 2) is High. Gemini's reply gives no confidence level of its own, and this item states only what its quoted passage supports. No wording changed."
         }
       ],
       "stances": {
@@ -10382,7 +10567,7 @@
       },
       "publishedDate": "2026-09-25",
       "lastVerified": "2026-12-09",
-      "confidence": "medium",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "precautionary",
         "levelOfGovernment": [
@@ -10400,7 +10585,7 @@
       "categories": [
         "ai-frontier-safety"
       ],
-      "version": 2,
+      "version": 3,
       "history": [
         {
           "version": 1,
@@ -10411,6 +10596,11 @@
           "version": 2,
           "date": "2026-12-09",
           "note": "Corrected on 2026-12-09 after the project owner's Gemini check (relay gemini-01, claims 3-5). Removed the quote \"the federal government has failed to lead on this issue, and we cannot trust the billionaires profiting off of AI to self-regulate\": Gemini found it in no source but Wikipedia, and its opening matches a July 2025 press release by California state Sen. Steve Padilla. Re-sourced the \"kill switch\" answer to the POLITICO interview and narrowed \"advanced AI systems\" to \"AI systems\", as asked. The October remarks on teachers and nurses are now cr-tx-gov-hinojosa-7, sourced to the interview itself; the line on young children's education rested on Wikipedia alone and was dropped. Safety-rules stance changed from broad-binding to targeted-binding (one required safeguard, not testing or licensing across developers); the workers stance moved to cr-tx-gov-hinojosa-7. Coding, stance and categories were assigned by an AI model and have not been reviewed or double-coded."
+        },
+        {
+          "version": 3,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: an item confirmed in their Gemini check (relay gemini-01, claim 4) is High. Gemini's reply gives no confidence level of its own, and this item states only what its quoted passage supports. No wording changed."
         }
       ],
       "stances": {
@@ -10430,7 +10620,7 @@
       },
       "publishedDate": "2026-10-21",
       "lastVerified": "2026-12-09",
-      "confidence": "medium",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "precautionary",
         "levelOfGovernment": [
@@ -10451,12 +10641,17 @@
         "dc-moratorium",
         "dc-water-environment"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-12-09",
           "note": "Added 2026-12-09 from the New Yorker Radio Hour transcript; the passages were found word for word on the page. Coding, stance and categories were assigned by an AI model and have not been reviewed or double-coded."
+        },
+        {
+          "version": 2,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: an item confirmed in their Gemini check (relay gemini-01, claim 5) is High. Gemini's reply gives no confidence level of its own, and this item states only what its quoted passage supports. No wording changed."
         }
       ],
       "stances": {
@@ -10476,7 +10671,7 @@
       },
       "publishedDate": "2026-10-21",
       "lastVerified": "2026-12-09",
-      "confidence": "medium",
+      "confidence": "high",
       "coding": {
         "regulatoryOrientation": "precautionary",
         "levelOfGovernment": [
@@ -10494,12 +10689,17 @@
       "categories": [
         "ai-workers"
       ],
-      "version": 1,
+      "version": 2,
       "history": [
         {
           "version": 1,
           "date": "2026-12-09",
           "note": "Added 2026-12-09 from the New Yorker Radio Hour transcript; the passages were found word for word on the page. Replaces the Wikipedia summary of these remarks in cr-tx-gov-hinojosa-5 v1. Coding, stance and categories were assigned by an AI model and have not been reviewed or double-coded."
+        },
+        {
+          "version": 2,
+          "date": "2026-12-10",
+          "note": "Confidence raised from Medium to High on 2026-12-10 by the project owner's decision: an item confirmed in their Gemini check (relay gemini-01, claim 5) is High. Gemini's reply gives no confidence level of its own, and this item states only what its quoted passage supports. No wording changed."
         }
       ],
       "stances": {

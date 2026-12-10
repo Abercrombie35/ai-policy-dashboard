@@ -512,8 +512,9 @@ function MethodsView() {
             Each profile and endorsement was kept only if its supporting passage was found, word for word, on the cited
             page. Official pages give High confidence, news reports Medium, and Wikipedia, used only where no other
             reachable page stated the fact, Low. Where the page refuses automated readers, the passage was instead checked
-            on the page by the project owner with Gemini and relayed (Medium at most); the item's history says so. A
-            candidate with nothing that passed either check shows an empty tab rather than an unsourced claim.
+            on the page by the project owner with Gemini and relayed; the item's history says so. By the project owner's
+            decision of Dec. 10, 2026, an item confirmed in full by that Gemini check is High, whatever kind of page it is
+            on. A candidate with nothing that passed either check shows an empty tab rather than an unsourced claim.
           </li>
         </ul>
       </section>

@@ -189,7 +189,8 @@ export function checkSummary() {
   return {
     total: all.length,
     confirmed: all.filter(ok).length,
-    // High confidence: wording and date checked against the primary source.
+    // High confidence: checked against the primary source, or confirmed in full
+    // by the project owner's ChatGPT or Gemini check (codebook 1.2).
     primary: all.filter((c) => ok(c) && c.level === 'high').length,
   };
 }

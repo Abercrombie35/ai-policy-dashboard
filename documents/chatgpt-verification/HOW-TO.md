@@ -28,14 +28,26 @@ Steps:
 
 What Claude does with your results:
 - Checks the reply format, that every id exists, and that every verified or contradicted claim has a URL.
-- "verified" with an official, campaign, transcript or election-office source, a verbatim quote and a date:
-  High confidence. Verified from a news report only: Medium.
-- "contradicted": the record is corrected, with a new version and a note.
-- "partly-verified" or "not-found": stays Low, with the tiny note on the site.
+- "verified": High confidence, whatever kind of page confirmed it (since Dec. 10, 2026, by the project owner's
+  decision; before, a claim verified only from a news report or an undated page was Medium). It is Medium if the
+  reply's "not_confirmed" list names something the record still states, such as a date or a bill's provisions.
+- "contradicted": the record is corrected, with a new version and a note, and is High when the reply confirms the
+  corrected wording in full.
+- "partly-verified": the record is cut back to what the reply confirms and is then High; Medium if it keeps
+  something the reply lists as not confirmed; Low, with the tiny note on the site, if the main point is unconfirmed.
+- "not-found": stays Low, with the tiny note on the site.
+- Neither ChatGPT's nor Gemini's reply states a confidence level of its own, so the "not_confirmed" list (Gemini:
+  "partly confirmed" and its note) is what marks a claim as only partly confirmed. The Dec. 10 decision on every
+  record checked so far is in `decisions/confidence-2026-12-10.md`.
 - Every change records the method: "checked against the primary source with ChatGPT (web browsing), relayed by
   the project owner on [date]", so readers can see how each claim was verified.
 
 ## Progress
+
+The levels below are those given when each batch was imported. On Dec. 10, 2026, by the project owner's decision,
+every claim a relay confirmed in full was raised to High: 37 records and 3 election results from the ChatGPT
+batches, 11 pieces of party-line evidence and all 25 Gemini items. 41 stay Medium because the relay's reply lists
+part of what they state as not confirmed. See `decisions/confidence-2026-12-10.md`.
 
 | Batch | Claims | Relayed | Result |
 |---|---|---|---|

@@ -9,10 +9,13 @@ The decisions file records, claim by claim, any correction or confidence level t
 differs from the default rules below (see decisions-01.py for the format).
 
 Default rules (decisions-NN.py can override any claim, and must cover every
-"contradicted" verdict):
-- verified + official/campaign/transcript/election-office source + quote + date -> confirmed, High
-- verified otherwise (news, or no date)                                           -> confirmed, Medium
-- partly-verified / not-found                                                     -> partly-confirmed / not-confirmed, Low
+"contradicted" verdict). Since 2026-12-10, by the project owner's decision, a claim
+the relay confirms in full is High whatever kind of page confirmed it (before, a
+claim verified from a news report or without a date was Medium):
+- verified, with nothing in not_confirmed                -> confirmed, High
+- verified, with items in not_confirmed                  -> confirmed, Medium (a decision can
+                                                            raise it once the record no longer states them)
+- partly-verified / not-found                            -> partly-confirmed / not-confirmed, Low
 Every touched record gets a new version and a history note naming the method.
 """
 import json
@@ -24,7 +27,6 @@ REPO, BATCH, DECISIONS, LABEL = sys.argv[1:5]
 D = f'{REPO}/src/data/'
 TODAY = sys.argv[5] if len(sys.argv) > 5 else datetime.date.today().isoformat()
 METHOD = f'Checked against the primary source with ChatGPT (web browsing), relayed by the project owner on {TODAY} (batch {LABEL})'
-PRIMARY = {'official', 'campaign', 'transcript', 'election-office'}
 
 
 def load(p):
@@ -89,11 +91,10 @@ for v in results:
     dec = DECISIONS.get(cid, {})
     if v['verdict'] == 'contradicted' and not dec:
         raise SystemExit(f'contradicted without a decision: {cid}')
-    primary = v.get('source_type') in PRIMARY and v.get('exact_quote') and v.get('source_date')
     if 'result' in dec:
         result, conf = dec['result'], dec['confidence']
     elif v['verdict'] == 'verified':
-        result, conf = 'confirmed', 'high' if primary else 'medium'
+        result, conf = 'confirmed', 'medium' if v.get('not_confirmed') else 'high'
     elif v['verdict'] == 'partly-verified':
         result, conf = 'partly-confirmed', 'low'
     else:

@@ -312,14 +312,22 @@ Checking claims (verification.json):
   in documents/chatgpt-verification (batch-NN.txt) and the replies in
   documents/chatgpt-verification/results. Imported checks carry "method":
   "chatgpt-primary-source", the batch, the source, a verbatim quote and the
-  level given (High with a primary source and confirmed date; otherwise
-  Medium or Low).
+  level given.
 - Primary-source checks relayed from Gemini: the prompt and reply are in
   documents/chatgpt-verification/gemini-01.txt and the decision on each
   claim in documents/chatgpt-verification/decisions/gemini-01.md. Where the
   cited page could be opened from the build environment, the passage was
   found on it word for word ("method": "assistant-page-quote"); otherwise the
-  check carries "method": "gemini-primary-source" and is Medium at most.
+  check carries "method": "gemini-primary-source".
+- Levels for relayed checks (the project owner's decision of 2026-12-10,
+  codebook 1.2): a claim the ChatGPT or Gemini reply confirms in full is
+  High, also when the confirming page is a news report or undated. It is
+  Medium when the reply lists part of what the record states (a date, an
+  effective date, a bill's detailed provisions, a reported remark) as not
+  confirmed, and Low when the reply finds it only in part or not at all.
+  Neither reply states a confidence level of its own. The decision on each
+  record is in
+  documents/chatgpt-verification/decisions/confidence-2026-12-10.md.
 
 To verify a record:
 1. Find the primary source and check the wording, speaker, and date.

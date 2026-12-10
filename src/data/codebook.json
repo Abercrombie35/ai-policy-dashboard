@@ -1,6 +1,6 @@
 {
-  "version": "1.1",
-  "status": "Version 1.1 (Dec. 2, 2026): version 1.0 (frozen Nov. 30, 2026, after the coding check, AIPD-202, and the reliability test, AIPD-203: Krippendorff's alpha 0.90 to 1.0 on every dimension in round 2, between AI coders) plus one policy question for EU member states, EU AI Act implementation (AIPD-403), with its decision rule in documents/coding-review/coding-guide.md (revision rc3). No existing code changed. Any later change is a new version, listed in documents/codebook/CHANGELOG.md.",
+  "version": "1.2",
+  "status": "Version 1.2 (Dec. 10, 2026): version 1.1 with the confidence levels redefined by the project owner's decision: a claim confirmed in full by their ChatGPT or Gemini check is High, also where the confirming page was a news report or undated. No coding dimension, category, policy question or code changed. Version 1.1 (Dec. 2, 2026): version 1.0 (frozen Nov. 30, 2026, after the coding check, AIPD-202, and the reliability test, AIPD-203: Krippendorff's alpha 0.90 to 1.0 on every dimension in round 2, between AI coders) plus one policy question for EU member states, EU AI Act implementation (AIPD-403), with its decision rule in documents/coding-review/coding-guide.md (revision rc3). No existing code changed. Any later change is a new version, listed in documents/codebook/CHANGELOG.md.",
   "dimensions": [
     {
       "id": "regulatoryOrientation",
@@ -217,12 +217,12 @@
     {
       "id": "high",
       "label": "High",
-      "description": "Checked against a primary source; wording and date confirmed."
+      "description": "Checked against a primary source, wording and date confirmed; or confirmed in full by the project owner's ChatGPT or Gemini check of the cited page, including a news report or an undated page."
     },
     {
       "id": "medium",
       "label": "Medium",
-      "description": "Checked against a reliable secondary source."
+      "description": "Checked against a reliable secondary source, or only partly confirmed by the project owner's ChatGPT or Gemini check (part of what the record states, such as a date or a bill's detailed provisions, was not confirmed)."
     },
     {
       "id": "low",
@@ -742,6 +742,11 @@
       "version": "1.1",
       "date": "2026-12-02",
       "summary": "Added the policy question \"EU AI Act implementation\" (scope: EU member states; options: enforce fully or go further, implement as adopted, delay or simplify, reject), because EU members do not decide whether to regulate AI, only how to apply the Act (AIPD-403). Coding guide rc3 adds its decision rule. No existing code changed."
+    },
+    {
+      "version": "1.2",
+      "date": "2026-12-10",
+      "summary": "Confidence levels redefined by the project owner's decision: High also covers a claim confirmed in full by their ChatGPT or Gemini check, including one confirmed from a news report or an undated page; Medium also covers one those checks confirmed only in part. No coding dimension, category, policy question or code changed."
     }
   ]
 }
