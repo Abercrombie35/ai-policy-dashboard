@@ -14,6 +14,7 @@ import DataView from './pages/DataView';
 import AnalysisPage from './pages/AnalysisPage';
 import PeopleView, { PersonPage } from './pages/PeopleView';
 import ScenariosView from './pages/ScenariosView';
+import WalkthroughView from './pages/WalkthroughView';
 import ProposalsPanel from './components/ProposalsPanel';
 import WebsiteTour from './components/WebsiteTour';
 import ErrorBoundary from './components/ErrorBoundary';
@@ -40,6 +41,7 @@ const NAV = [
   { id: 'international', label: 'International', path: '/international' },
   { id: 'methods', label: 'Methodology', path: '/methods' },
   { id: 'data', label: 'Download data', path: '/data' },
+  { id: 'walkthrough', label: 'Walkthrough', path: '/walkthrough' },
 ];
 
 const MAP_FILTERS = [
@@ -203,6 +205,7 @@ function App() {
     case 'data': content = <DataView />; break;
     case 'people': content = <PeopleView />; break;
     case 'scenarios': content = <ScenariosView />; break;
+    case 'walkthrough': content = <WalkthroughView />; break;
     case 'person': content = <PersonPage id={params[0]} />; break;
     default: {
       // Race pages: #/state/MI/<race-id> in the U.S., #/country/FR/<race-id> abroad.

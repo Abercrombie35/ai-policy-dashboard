@@ -1,0 +1,154 @@
+.walkthrough-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.walkthrough-stage-col { display: flex; flex-direction: column; gap: 12px; }
+
+.walkthrough-stage {
+  background: #000;
+  border: 1px solid rgba(147, 177, 216, 0.2);
+  border-radius: 14px;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.walkthrough-stage img { width: 100%; height: 100%; object-fit: contain; }
+
+.walkthrough-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.walkthrough-count { color: #9eb7d7; font-size: 0.85rem; }
+
+.walkthrough-dots {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.walkthrough-dot {
+  width: 9px;
+  height: 9px;
+  padding: 0;
+  border-radius: 999px;
+  border: none;
+  background: rgba(147, 177, 216, 0.3);
+  cursor: pointer;
+}
+.walkthrough-dot.active { background: #7bb5f8; }
+.walkthrough-dot:hover { background: #a9cdfa; }
+
+.walkthrough-thumbstrip {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 6px;
+}
+.walkthrough-thumb {
+  flex: 0 0 auto;
+  width: 88px;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  background: rgba(12, 21, 32, 0.9);
+  padding: 0;
+  cursor: pointer;
+  overflow: hidden;
+  position: relative;
+}
+.walkthrough-thumb img { width: 100%; display: block; aspect-ratio: 16 / 9; object-fit: cover; opacity: 0.75; }
+.walkthrough-thumb span {
+  position: absolute;
+  bottom: 2px;
+  right: 4px;
+  font-size: 0.68rem;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.55);
+  border-radius: 4px;
+  padding: 0 4px;
+}
+.walkthrough-thumb.active { border-color: #7bb5f8; }
+.walkthrough-thumb.active img { opacity: 1; }
+
+.walkthrough-panel {
+  background: rgba(12, 21, 32, 0.9);
+  border: 1px solid rgba(147, 177, 216, 0.15);
+  border-radius: 14px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-height: 640px;
+  overflow-y: auto;
+}
+.walkthrough-panel h3 { color: #edf5ff; }
+.walkthrough-description { color: #c7d8ee; line-height: 1.6; }
+
+.walkthrough-takeaways h4 { margin-bottom: 6px; color: #9eb7d7; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.04em; }
+.walkthrough-takeaways ul { margin: 0; padding-left: 20px; color: #c7d8ee; line-height: 1.55; }
+.walkthrough-takeaways li { margin-bottom: 4px; }
+
+.walkthrough-transcript summary {
+  cursor: pointer;
+  color: #7bb5f8;
+  font-size: 0.88rem;
+  user-select: none;
+}
+.walkthrough-no-audio { color: #9eb7d7; font-size: 0.85rem; font-style: italic; }
+
+.walkthrough-play-slide:disabled { opacity: 0.45; cursor: not-allowed; background: rgba(147, 177, 216, 0.15); color: #9eb7d7; }
+
+.walkthrough-transcript p {
+  margin-top: 10px;
+  color: #9eb7d7;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  font-style: italic;
+}
+
+.walkthrough-player {
+  position: sticky;
+  bottom: 0;
+  margin-top: 20px;
+  background: rgba(7, 14, 22, 0.97);
+  border: 1px solid rgba(147, 177, 216, 0.2);
+  border-radius: 14px;
+  padding: 14px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.walkthrough-player-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.walkthrough-play-slide { background: linear-gradient(135deg, #3d74ff, #67c8ff); color: #fff; border-color: transparent; }
+.walkthrough-autoadvance { display: flex; align-items: center; gap: 6px; color: #9eb7d7; font-size: 0.85rem; cursor: pointer; }
+.walkthrough-autoadvance input { accent-color: #7bb5f8; }
+.walkthrough-time { margin-left: auto; color: #9eb7d7; font-size: 0.85rem; font-variant-numeric: tabular-nums; }
+.walkthrough-player audio { width: 100%; }
+
+.walkthrough-slide-progress {
+  height: 4px;
+  border-radius: 999px;
+  background: rgba(147, 177, 216, 0.18);
+  overflow: hidden;
+}
+.walkthrough-slide-progress-fill {
+  height: 100%;
+  background: #7bb5f8;
+  transition: width 0.15s linear;
+}
+
+@media (max-width: 900px) {
+  .walkthrough-grid { grid-template-columns: 1fr; }
+  .walkthrough-panel { max-height: none; }
+  .walkthrough-time { margin-left: 0; }
+}
