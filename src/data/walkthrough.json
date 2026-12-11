@@ -14,7 +14,8 @@
         "Covers the just-concluded US midterm elections",
         "Also covers upcoming European presidential elections, added at the professor's suggestion"
       ],
-      "transcript": "Hi, welcome to this presentation. I am presenting my project for this, which is essentially a tracker, and I'll show everyone the tracker in some time. The whole idea was to have a one-stop shop for AI policies—anything related to politics and AI in one bucket—which is why I evaluated the midterm elections that just happened, and on [Professor's] insistence I sort of also added a scenario where we track the upcoming European presidential elections."
+      "transcript": "Hi, welcome to this presentation. I am presenting my project for this, which is essentially a tracker, and I'll show everyone the tracker in some time. The whole idea was to have a one-stop shop for AI policies—anything related to politics and AI in one bucket—which is why I evaluated the midterm elections that just happened, and on [Professor's] insistence I sort of also added a scenario where we track the upcoming European presidential elections.",
+      "zoomRegions": []
     },
     {
       "index": 2,
@@ -28,7 +29,8 @@
         "Two sides of the study: data centers vs. everything else in AI",
         "Four research questions, plus a fifth planned for Phase II (US vs. Europe)"
       ],
-      "transcript": "Now, an overview of what I set out to build and what I ended up building."
+      "transcript": "Now, an overview of what I set out to build and what I ended up building.",
+      "zoomRegions": []
     },
     {
       "index": 3,
@@ -43,7 +45,25 @@
         "Tracks 14 US races (5 Senate, 5 governor) plus 5 European presidential elections",
         "Two tracked areas: data centers, and everything else (governance, regulation, safety, training, national security)"
       ],
-      "transcript": "What I set out to build was a one-stop shop for what politicians are saying with respect to AI. But because so much has changed between what my initial plan was at the start of the semester versus what it is now, I see that instead of tracking where politicians are making these public statements, we can categorize them into policy views. And in terms of policy views, what we did was obviously track what they're saying, what their statements are, and what their proposals are for each of the 14 races that you see there."
+      "transcript": "What I set out to build was a one-stop shop for what politicians are saying with respect to AI. But because so much has changed between what my initial plan was at the start of the semester versus what it is now, I see that instead of tracking where politicians are making these public statements, we can categorize them into policy views. And in terms of policy views, what we did was obviously track what they're saying, what their statements are, and what their proposals are for each of the 14 races that you see there.",
+      "zoomRegions": [
+        {
+          "x": 5,
+          "y": 13,
+          "w": 31,
+          "h": 60,
+          "label": "Original concept mockup",
+          "caption": "The original plan: a self-updating tracking site reading public AI statements across all 52 states."
+        },
+        {
+          "x": 53,
+          "y": 66,
+          "w": 37,
+          "h": 28,
+          "label": "Final site: Mapping the AI Policy Divide",
+          "caption": "What shipped instead: a site that categorizes statements and proposals into policy views, race by race."
+        }
+      ]
     },
     {
       "index": 4,
@@ -57,7 +77,25 @@
         "Europe side tracks France, Poland, Spain, Italy and Finland",
         "Map color-codes a tracked race vs. coded legislation with no race yet"
       ],
-      "transcript": "A quick overview of the states here. So as you can see, we are on the East Coast, we are in the Midwest, and we are tracking in the Northeast as well as in Florida. In Europe, we're tracking a few European countries which have elections next year."
+      "transcript": "A quick overview of the states here. So as you can see, we are on the East Coast, we are in the Midwest, and we are tracking in the Northeast as well as in Florida. In Europe, we're tracking a few European countries which have elections next year.",
+      "zoomRegions": [
+        {
+          "x": 6,
+          "y": 42,
+          "w": 47,
+          "h": 47,
+          "label": "US tracked-race map",
+          "caption": "US states tracked span the East Coast, Midwest, and Florida."
+        },
+        {
+          "x": 55,
+          "y": 42,
+          "w": 35,
+          "h": 40,
+          "label": "Europe tracked-race map",
+          "caption": "Europe side tracks France, Poland, Spain, Italy and Finland."
+        }
+      ]
     },
     {
       "index": 5,
@@ -72,7 +110,25 @@
         "Six policy buckets tracked: bans, governance laws, national security, AI safety, moratoriums, economy & labor markets",
         "Data centers and everything-else-in-AI are deliberately given equal space"
       ],
-      "transcript": "And to do this, I thought of two areas specifically, and I'll show some data regarding this: we thought about data centers and everything else in AI. Because data centers itself is a big bucket, which I wanted to separate from the AI policy bucket and then track everything else—and \"everything else\" doesn't mean that it's not important, I'm just saying I'm giving equal space to both. And then finally we sort of try to answer what legislators are trying to do in terms of laws, bills, and regulations."
+      "transcript": "And to do this, I thought of two areas specifically, and I'll show some data regarding this: we thought about data centers and everything else in AI. Because data centers itself is a big bucket, which I wanted to separate from the AI policy bucket and then track everything else—and \"everything else\" doesn't mean that it's not important, I'm just saying I'm giving equal space to both. And then finally we sort of try to answer what legislators are trying to do in terms of laws, bills, and regulations.",
+      "zoomRegions": [
+        {
+          "x": 3,
+          "y": 48,
+          "w": 52,
+          "h": 50,
+          "label": "Six tracked policy buckets",
+          "caption": "Six policy buckets tracked: bans, governance laws, national security, AI safety, moratoriums, economy & labor markets."
+        },
+        {
+          "x": 58,
+          "y": 3,
+          "w": 40,
+          "h": 97,
+          "label": "US map: tracked Senate & governor races",
+          "caption": "Mid-term Senate races: AK, CA, TX, CT, IA, MI, OH, CT, ME & FL; governor races: TX, MI, CT & FL."
+        }
+      ]
     },
     {
       "index": 6,
@@ -87,7 +143,8 @@
         "Opening a race compares each candidate's AI positions with a source for every claim",
         "Policy analysis highlights who breaks with their party"
       ],
-      "transcript": "A quick tour of the site. The home page shows the headline numbers. Start with the map and click a state. You'll see its races and who won. Open a race to compare each candidate's AI positions, with a source for every claim. Policy analysis shows who breaks with their party."
+      "transcript": "A quick tour of the site. The home page shows the headline numbers. Start with the map and click a state. You'll see its races and who won. Open a race to compare each candidate's AI positions, with a source for every claim. Policy analysis shows who breaks with their party.",
+      "zoomRegions": []
     },
     {
       "index": 7,
@@ -102,7 +159,25 @@
         "7 of the data-center actions are moratoriums or bans on new data centers",
         "13 of 24 candidates with a position say \"build,\" but only on conditions"
       ],
-      "transcript": "Right. So these are the two sides of the AI policy coin. One, we wanted to track data centers—as you can see, almost 35 bills for data centers itself versus 46 on AI itself. So you can see a majority out of those 70+ bills sort of fall with respect to data centers."
+      "transcript": "Right. So these are the two sides of the AI policy coin. One, we wanted to track data centers—as you can see, almost 35 bills for data centers itself versus 46 on AI itself. So you can see a majority out of those 70+ bills sort of fall with respect to data centers.",
+      "zoomRegions": [
+        {
+          "x": 3,
+          "y": 22,
+          "w": 46,
+          "h": 70,
+          "label": "Data centers: key stats",
+          "caption": "35 data-center bills and official actions tracked across five states and Congress; 7 are moratoriums or bans on new data centers."
+        },
+        {
+          "x": 51,
+          "y": 22,
+          "w": 46,
+          "h": 70,
+          "label": "AI policy: key stats",
+          "caption": "46 AI bills and laws tracked, led by child safety (13) and deepfakes (12)."
+        }
+      ]
     },
     {
       "index": 8,
@@ -117,7 +192,25 @@
         "80% want AI safety rules even if that slows AI (Gallup)",
         "AI ranked 4th of 4 issues for Iowa voters (Fox News)"
       ],
-      "transcript": "In this, there are different data representations again. So these are the two segmentations I have done here."
+      "transcript": "In this, there are different data representations again. So these are the two segmentations I have done here.",
+      "zoomRegions": [
+        {
+          "x": 12,
+          "y": 28,
+          "w": 48,
+          "h": 63,
+          "label": "Opposition to local data centers, by state poll",
+          "caption": "77% of Californians (PPIC) oppose a data center in their own community; 76% in Maine, 68% in Florida, 62% in Iowa, 59% in Connecticut, 57% in Texas."
+        },
+        {
+          "x": 65,
+          "y": 28,
+          "w": 30,
+          "h": 60,
+          "label": "National AI-safety sentiment",
+          "caption": "80% want AI safety rules even if that slows AI down (Gallup); AI ranked 4th of 4 issues for Iowa voters (Fox News)."
+        }
+      ]
     },
     {
       "index": 9,
@@ -131,7 +224,8 @@
         "Based on 28 US candidates across 14 races",
         "Grounded in 81 bills and 31 polls"
       ],
-      "transcript": "Let's quickly look at the data and look at my research questions, right?"
+      "transcript": "Let's quickly look at the data and look at my research questions, right?",
+      "zoomRegions": []
     },
     {
       "index": 10,
@@ -144,7 +238,8 @@
         "RQ1 has two parts: salience (how often/prominently) and substance (which risks, which tools)",
         "Salience is measured first, substance second"
       ],
-      "transcript": "This is the first question that I wanted to answer: party positions. How do both parties, how do their candidates differ in respect to AI? First step, we're going to see how often and how prominently they discuss it—how often are they making statements? And then we're going to evaluate what is the substance of their positions: what risks they emphasize, what tools they favor."
+      "transcript": "This is the first question that I wanted to answer: party positions. How do both parties, how do their candidates differ in respect to AI? First step, we're going to see how often and how prominently they discuss it—how often are they making statements? And then we're going to evaluate what is the substance of their positions: what risks they emphasize, what tools they favor.",
+      "zoomRegions": []
     },
     {
       "index": 11,
@@ -158,7 +253,33 @@
         "Evidence 2: where candidates from both parties meet and deviate",
         "Evidence 3: word clouds of risks and tools, for both US races and European elections"
       ],
-      "transcript": "First step, we're going to see how often and how prominently they discuss it—how often are they making statements? And then we're going to evaluate what is the substance of their positions: what risks they emphasize, what tools they favor."
+      "transcript": "First step, we're going to see how often and how prominently they discuss it—how often are they making statements? And then we're going to evaluate what is the substance of their positions: what risks they emphasize, what tools they favor.",
+      "zoomRegions": [
+        {
+          "x": 63,
+          "y": 3,
+          "w": 35,
+          "h": 22,
+          "label": "Preview: salience strip plot",
+          "caption": "Evidence 1: candidates' salience of AI, scored and plotted."
+        },
+        {
+          "x": 63,
+          "y": 28,
+          "w": 35,
+          "h": 22,
+          "label": "Preview: where parties meet and part",
+          "caption": "Evidence 2: where candidates from both parties meet and deviate."
+        },
+        {
+          "x": 63,
+          "y": 53,
+          "w": 35,
+          "h": 22,
+          "label": "Preview: risks & tools word clouds",
+          "caption": "Evidence 3: word clouds of risks and tools, for both US races and European elections."
+        }
+      ]
     },
     {
       "index": 12,
@@ -173,7 +294,25 @@
         "At the low end: 3 Republicans vs. 2 Democrats barely discuss AI",
         "At the high end: only 1 Democrat vs. 2 Republicans make AI a campaign centerpiece"
       ],
-      "transcript": "In terms of how they differ on AI, let me quickly present this small data here. We tracked four things in terms of salience: 1. If they make any statements (not just one statement, but 3+ statements), that counts as 1. 2. If they have a concrete proposal, that also counts as another point. 3. If their campaign page mentions AI, that is another point. 4. And then if they raised AI in an ad, or in the campaign, or in a debate, that also counts as a point. So every candidate is rated on this scale here. And you can see the Democratic candidates and the Republican candidates did not really differ much in terms of AI—the mean remains the same. However, you will see that when the salience signal is very low, there are 3 Republicans versus 2 Democrats [in that bucket]; when the salience is very high on the other side, only 1 Democrat versus 2 Republicans make AI a centerpiece of their campaign."
+      "transcript": "In terms of how they differ on AI, let me quickly present this small data here. We tracked four things in terms of salience: 1. If they make any statements (not just one statement, but 3+ statements), that counts as 1. 2. If they have a concrete proposal, that also counts as another point. 3. If their campaign page mentions AI, that is another point. 4. And then if they raised AI in an ad, or in the campaign, or in a debate, that also counts as a point. So every candidate is rated on this scale here. And you can see the Democratic candidates and the Republican candidates did not really differ much in terms of AI—the mean remains the same. However, you will see that when the salience signal is very low, there are 3 Republicans versus 2 Democrats [in that bucket]; when the salience is very high on the other side, only 1 Democrat versus 2 Republicans make AI a centerpiece of their campaign.",
+      "zoomRegions": [
+        {
+          "x": 12,
+          "y": 22,
+          "w": 75,
+          "h": 48,
+          "label": "Salience strip plot: Democratic vs. Republican",
+          "caption": "Democratic mean 2.36 (95% CI 1.69–3.02) vs. Republican mean 2.29 (95% CI 1.76–2.81) — essentially tied, though the low end has 3 Republicans vs. 2 Democrats and the high end has 2 Republicans vs. only 1 Democrat."
+        },
+        {
+          "x": 55,
+          "y": 88,
+          "w": 43,
+          "h": 11,
+          "label": "Four salience signals",
+          "caption": "Four salience signals: 3+ sourced statements, a concrete proposal, a campaign-site AI page, or raising AI in an ad or debate."
+        }
+      ]
     },
     {
       "index": 13,
@@ -187,7 +326,25 @@
         "Split: federal vs. state authority (D 1, R 9), worker protections vs. retraining (D 5, R 2), frontier AI safety (D 4, R 0)",
         "Attention to AI is nearly identical: 2.36 vs. 2.29 out of 4"
       ],
-      "transcript": "Now that you've seen where they differ on AI, let's see where they sort of meet and diverge. In this, they have the same attention, but different priorities. We want to see how AI featured in each campaign, the coverage, on what areas they agreed on, and where they split on. As you can see, they agree on electricity costs and the grid—a lot of the data center pieces they sort of agree on, because that is the hot topic right now. They split on federal versus state authority."
+      "transcript": "Now that you've seen where they differ on AI, let's see where they sort of meet and diverge. In this, they have the same attention, but different priorities. We want to see how AI featured in each campaign, the coverage, on what areas they agreed on, and where they split on. As you can see, they agree on electricity costs and the grid—a lot of the data center pieces they sort of agree on, because that is the hot topic right now. They split on federal versus state authority.",
+      "zoomRegions": [
+        {
+          "x": 3,
+          "y": 28,
+          "w": 46,
+          "h": 62,
+          "label": "Where the parties agree",
+          "caption": "Agree: electricity costs & the grid (D 9, R 10), water & environment (D 7, R 5), and rules against harmful AI content, which everyone with a position backs."
+        },
+        {
+          "x": 51,
+          "y": 28,
+          "w": 46,
+          "h": 62,
+          "label": "Where the parties split",
+          "caption": "Split: federal vs. state authority (D 1, R 9), worker protections vs. retraining (D 5, R 2), and frontier AI safety (D 4, R 0)."
+        }
+      ]
     },
     {
       "index": 14,
@@ -201,7 +358,25 @@
         "US Democrats add jobs, frontier AI safety, privacy; Republicans add consumer protection, China, security",
         "In the US both parties share most of the toolbox and fight over who holds it (states vs. Washington)"
       ],
-      "transcript": "Now let's quickly look at the third bucket which I wanted to understand: what risks do they highlight and what tools do they advocate? I'm tracking this for Europe as well, but in the US, how I'm segmenting it is: both parties talk about power bills, both talk about data centers and water, and they agree on protecting children from AI."
+      "transcript": "Now let's quickly look at the third bucket which I wanted to understand: what risks do they highlight and what tools do they advocate? I'm tracking this for Europe as well, but in the US, how I'm segmenting it is: both parties talk about power bills, both talk about data centers and water, and they agree on protecting children from AI.",
+      "zoomRegions": [
+        {
+          "x": 3,
+          "y": 30,
+          "w": 46,
+          "h": 60,
+          "label": "United States: risks & tools",
+          "caption": "US: both parties flag power bills, water, children online and deepfakes; Democrats add jobs, frontier AI safety and privacy, Republicans add consumer protection, China and security."
+        },
+        {
+          "x": 51,
+          "y": 30,
+          "w": 46,
+          "h": 60,
+          "label": "Europe: risks & tools",
+          "caption": "The Europe-side summary, setting up the detailed European word-cloud slides that follow."
+        }
+      ]
     },
     {
       "index": 15,
@@ -215,7 +390,33 @@
         "Democrats add: frontier AI safety, jobs & workers, privacy & surveillance",
         "Republicans add: consumer protection, chips & China, national security"
       ],
-      "transcript": "Democrats are focused primarily on the labor market—they're talking about AI safety and all of that. Republicans are more concerned about China and security. This is some data I have in terms of the risks they stress. The size of all the words that you see here is based on a word cloud that I created—with the help of AI, yes. As you can see, both parties sort of converge in terms of power bills and the grid, whereas they sort of diverge in terms of AI safety and China and all of that."
+      "transcript": "Democrats are focused primarily on the labor market—they're talking about AI safety and all of that. Republicans are more concerned about China and security. This is some data I have in terms of the risks they stress. The size of all the words that you see here is based on a word cloud that I created—with the help of AI, yes. As you can see, both parties sort of converge in terms of power bills and the grid, whereas they sort of diverge in terms of AI safety and China and all of that.",
+      "zoomRegions": [
+        {
+          "x": 5,
+          "y": 30,
+          "w": 25,
+          "h": 45,
+          "label": "Democrats: risks they stress",
+          "caption": "Democrats add: frontier AI safety, jobs & workers, privacy & surveillance."
+        },
+        {
+          "x": 33,
+          "y": 28,
+          "w": 34,
+          "h": 50,
+          "label": "Shared US risks",
+          "caption": "Shared risks: deepfakes, water & environment, power bills & grid, children & chatbots."
+        },
+        {
+          "x": 70,
+          "y": 30,
+          "w": 25,
+          "h": 45,
+          "label": "Republicans: risks they stress",
+          "caption": "Republicans add: consumer protection, chips & China, national security."
+        }
+      ]
     },
     {
       "index": 16,
@@ -229,7 +430,33 @@
         "Democrats add: freeze or public control, government purchasing, worker protections, broad guardrails",
         "Republicans add: voluntary standards, federal override of state laws, states keep power to regulate, targeted rules"
       ],
-      "transcript": "And again, in terms of tools—how do they mitigate this risk? They're talking about bans and moratoriums, which are a common thing for both parties. Whereas Democrats are more focused on worker protections, Republicans are looking at targeted rules, especially with regards to China. And similarly for the tools: bans and moratoriums are mentioned a lot, so that's why the word cloud for that is high, whereas there is some difference between Democrats and Republicans, but they sort of agree in that middle layer."
+      "transcript": "And again, in terms of tools—how do they mitigate this risk? They're talking about bans and moratoriums, which are a common thing for both parties. Whereas Democrats are more focused on worker protections, Republicans are looking at targeted rules, especially with regards to China. And similarly for the tools: bans and moratoriums are mentioned a lot, so that's why the word cloud for that is high, whereas there is some difference between Democrats and Republicans, but they sort of agree in that middle layer.",
+      "zoomRegions": [
+        {
+          "x": 5,
+          "y": 30,
+          "w": 25,
+          "h": 45,
+          "label": "Democrats: tools they favor",
+          "caption": "Democrats add: freeze or public control, government purchasing, worker protections, broad guardrails."
+        },
+        {
+          "x": 33,
+          "y": 28,
+          "w": 34,
+          "h": 50,
+          "label": "Shared US tools",
+          "caption": "Shared tools: licensing, public funding, bans & moratoriums, disclosure duties."
+        },
+        {
+          "x": 70,
+          "y": 30,
+          "w": 25,
+          "h": 45,
+          "label": "Republicans: tools they favor",
+          "caption": "Republicans add: voluntary standards, federal override of state laws, states keep power to regulate, targeted rules."
+        }
+      ]
     },
     {
       "index": 17,
@@ -243,7 +470,33 @@
         "Left adds: frontier AI safety, children & chatbots, water & environment, data center security",
         "Right names only national security, and mostly talks about opportunity (8 of 15 back public AI investment)"
       ],
-      "transcript": "Similarly for Europe, I have similar data. The Europe data we have to take as a caveat because the election cycle is next year, which means not a lot of campaigning has happened, which again means we don't really have a lot of data."
+      "transcript": "Similarly for Europe, I have similar data. The Europe data we have to take as a caveat because the election cycle is next year, which means not a lot of campaigning has happened, which again means we don't really have a lot of data.",
+      "zoomRegions": [
+        {
+          "x": 5,
+          "y": 30,
+          "w": 25,
+          "h": 45,
+          "label": "Europe left: risks they stress",
+          "caption": "Left adds: frontier AI safety, children & chatbots, water & environment, data center security."
+        },
+        {
+          "x": 33,
+          "y": 28,
+          "w": 34,
+          "h": 50,
+          "label": "Shared Europe risks",
+          "caption": "Shared: digital sovereignty, power bills & grid, deepfakes, jobs & workers."
+        },
+        {
+          "x": 70,
+          "y": 30,
+          "w": 25,
+          "h": 45,
+          "label": "Europe right: risks they stress",
+          "caption": "Right names only national security, and mostly talks about opportunity (8 of 15 back public AI investment)."
+        }
+      ]
     },
     {
       "index": 18,
@@ -258,7 +511,33 @@
         "Right's distinct tool: government purchasing; the right is split on the EU AI Act",
         "Flagged as a Phase II priority since Europe's data is still thin"
       ],
-      "transcript": "So this is something that I will do in the next phase of this project."
+      "transcript": "So this is something that I will do in the next phase of this project.",
+      "zoomRegions": [
+        {
+          "x": 5,
+          "y": 30,
+          "w": 25,
+          "h": 45,
+          "label": "Europe left: tools they favor",
+          "caption": "Left owns: bans & moratoriums, liability, broad binding guardrails, disclosure duties."
+        },
+        {
+          "x": 33,
+          "y": 28,
+          "w": 34,
+          "h": 50,
+          "label": "Shared Europe tools",
+          "caption": "Shared: licensing, public funding."
+        },
+        {
+          "x": 70,
+          "y": 30,
+          "w": 25,
+          "h": 45,
+          "label": "Europe right: tools they favor",
+          "caption": "Right's distinct tool: government purchasing; the right is split on the EU AI Act."
+        }
+      ]
     },
     {
       "index": 19,
@@ -272,7 +551,8 @@
         "Looks for patterns by state economic profile, incumbency, or race competitiveness",
         "Also asks whether a deviation is supported by others"
       ],
-      "transcript": "We track this thing called preemption. Now preemption—very specifically for the non-Americans here like myself—means when federal law overrides a state-level law on a subject."
+      "transcript": "We track this thing called preemption. Now preemption—very specifically for the non-Americans here like myself—means when federal law overrides a state-level law on a subject.",
+      "zoomRegions": []
     },
     {
       "index": 20,
@@ -285,7 +565,8 @@
         "Republican line is to speed up the data-center buildout; only 1 of 13 Republicans (Hilton, CA) agrees — 9 back the Democratic line, 3 want a pause",
         "Democratic line is to build with binding conditions; 8 of 13 agree, and 5 of those (including AES) want to go further to a pause or moratorium"
       ],
-      "transcript": "Currently, most of the laws with respect to AI are state-level laws—in California, in Connecticut, in the states that I'm tracking. But if there's a federal law that comes into effect, it overrides that specific area of the state law. So preemption is something that we track."
+      "transcript": "Currently, most of the laws with respect to AI are state-level laws—in California, in Connecticut, in the states that I'm tracking. But if there's a federal law that comes into effect, it overrides that specific area of the state law. So preemption is something that we track.",
+      "zoomRegions": []
     },
     {
       "index": 21,
@@ -299,7 +580,25 @@
         "AI data-center buildout: 16 of 24 candidates with a stance break with their party",
         "Child safety and deepfakes rules: 0 breaks — every candidate with a stance supports them"
       ],
-      "transcript": "And there is some difference in there: obviously the Republicans are favoring the Trump administration's party line, whereas the Democrats are away from it. And now it's interesting to see, based on the results of the elections, how that changes. We also check the deviation from the party line—do the candidates deviate from the party line, do they stick to the party line, etc.?"
+      "transcript": "And there is some difference in there: obviously the Republicans are favoring the Trump administration's party line, whereas the Democrats are away from it. And now it's interesting to see, based on the results of the elections, how that changes. We also check the deviation from the party line—do the candidates deviate from the party line, do they stick to the party line, etc.?",
+      "zoomRegions": [
+        {
+          "x": 3,
+          "y": 5,
+          "w": 72,
+          "h": 92,
+          "label": "Deviation grid: every candidate vs. their party line",
+          "caption": "Federal preemption of state AI laws: 5 of 9 Republicans with a stance break with their own party; AI data-center buildout: 16 of 24 candidates with a stance break with their party; child safety and deepfakes rules: 0 breaks."
+        },
+        {
+          "x": 18,
+          "y": 16,
+          "w": 22,
+          "h": 16,
+          "label": "Hover detail: one candidate's stance",
+          "caption": "Hovering a square shows the candidate, their stance and their party's line."
+        }
+      ]
     },
     {
       "index": 22,
@@ -312,7 +611,8 @@
         "Does what a candidate says match an actual bill they introduced?",
         "Is that bill introduced or supported by legislators of the same party?"
       ],
-      "transcript": "Now let's come to the third question here: rhetoric versus legislation. If there's a campaign talking about AI, etc., does this correspond to an actual policy, an actual bill that they've introduced? And does the party sort of support this?"
+      "transcript": "Now let's come to the third question here: rhetoric versus legislation. If there's a campaign talking about AI, etc., does this correspond to an actual policy, an actual bill that they've introduced? And does the party sort of support this?",
+      "zoomRegions": []
     },
     {
       "index": 23,
@@ -326,7 +626,8 @@
         "Only 14 of 28 candidates have an official legislation proposal to compare against their rhetoric",
         "Gap expected to close as more candidates are sworn in as senators"
       ],
-      "transcript": "Now the website has a side where I track this very rigorously, and the data shows me that for most of the candidates, they sort of have a policy that corresponds. However, 11 out of 28 candidates do not have any data right now, especially in terms of policy. This will likely change as the senators are sworn in—we sort of look at sworn-in senators and not candidates themselves."
+      "transcript": "Now the website has a side where I track this very rigorously, and the data shows me that for most of the candidates, they sort of have a policy that corresponds. However, 11 out of 28 candidates do not have any data right now, especially in terms of policy. This will likely change as the senators are sworn in—we sort of look at sworn-in senators and not candidates themselves.",
+      "zoomRegions": []
     },
     {
       "index": 24,
@@ -340,7 +641,25 @@
         "Democrats led on more data-center bills (21 vs. 12), and 6 of theirs are law vs. 4 Republican ones",
         "Republican-led bills drew Democratic backing in 7 of 12 cases with support data; Democratic-led bills drew Republican backing in only 3 of 20"
       ],
-      "transcript": "Now let's look at the data: you will see that in terms of data centers, there is a summary at the top, whereas for each of these topics within data centers—power bills, A, B, C—you will see that Democrats have maybe proposed 9 and only 4 of them have been enacted. So you will see there is some sort of tracking on the bills itself, and then which candidate supports the corresponding bill, how many candidates, and what they are supporting."
+      "transcript": "Now let's look at the data: you will see that in terms of data centers, there is a summary at the top, whereas for each of these topics within data centers—power bills, A, B, C—you will see that Democrats have maybe proposed 9 and only 4 of them have been enacted. So you will see there is some sort of tracking on the bills itself, and then which candidate supports the corresponding bill, how many candidates, and what they are supporting.",
+      "zoomRegions": [
+        {
+          "x": 28,
+          "y": 18,
+          "w": 33,
+          "h": 75,
+          "label": "Bills by sponsor party, topic by topic",
+          "caption": "Democrats led on more data-center bills (21 vs. 12), and 6 of theirs are law vs. 4 Republican ones."
+        },
+        {
+          "x": 63,
+          "y": 18,
+          "w": 33,
+          "h": 75,
+          "label": "Candidates who campaigned, topic by topic",
+          "caption": "8 of 8 Republicans who campaigned on power bills run where their own party backed a bill that became law."
+        }
+      ]
     },
     {
       "index": 25,
@@ -354,7 +673,25 @@
         "Most floor votes are bipartisan: 23 of 44 bills",
         "Biggest break is Texas: 25 Republicans voted \"no\""
       ],
-      "transcript": "So if you hover over any of these bars, you will see what the bills are within power bills and grid, what bills are introduced—Congress bills, some bills in specific states like Texas and Florida—and you also see data in terms of what the floor vote is."
+      "transcript": "So if you hover over any of these bars, you will see what the bills are within power bills and grid, what bills are introduced—Congress bills, some bills in specific states like Texas and Florida—and you also see data in terms of what the floor vote is.",
+      "zoomRegions": [
+        {
+          "x": 15,
+          "y": 3,
+          "w": 48,
+          "h": 42,
+          "label": "Hover detail: individual bills",
+          "caption": "Republicans led 6 bills on power bills and the grid, 3 enacted, backed by Democrats too; most floor votes are bipartisan (23 of 44 bills), with the biggest break in Texas (25 Republicans voted \"no\")."
+        },
+        {
+          "x": 65,
+          "y": 3,
+          "w": 33,
+          "h": 42,
+          "label": "Hover detail: candidates who campaigned",
+          "caption": "The matching hover panel for candidates: who campaigned on power bills and the grid, and whether their party's bill became law."
+        }
+      ]
     },
     {
       "index": 26,
@@ -369,7 +706,25 @@
         "Job security bills are introduced only by California Democrats",
         "Innovation/national security bills skew Republican (7 vs. 2), largely on federal power"
       ],
-      "transcript": "Similarly, this is also true for everything else in AI. I have four areas within everything else: AI safety and accountability (talking about frontier AI safety, etc., where Democrats have many bills). Job security (again, a lot of Democratic bills). Kids, chatbots, and deepfakes (both parties have bills—similar, 11 and 10). Power and national security (the GOP has more bills, primarily because it's coming from federal power and federal interventions)."
+      "transcript": "Similarly, this is also true for everything else in AI. I have four areas within everything else: AI safety and accountability (talking about frontier AI safety, etc., where Democrats have many bills). Job security (again, a lot of Democratic bills). Kids, chatbots, and deepfakes (both parties have bills—similar, 11 and 10). Power and national security (the GOP has more bills, primarily because it's coming from federal power and federal interventions).",
+      "zoomRegions": [
+        {
+          "x": 28,
+          "y": 16,
+          "w": 33,
+          "h": 60,
+          "label": "Everything-else bills by sponsor party",
+          "caption": "Kids, chatbots and deepfakes is the closest match: 7 of 7 campaigning candidates ran where their party backed a bill that became law; job security bills are introduced only by California Democrats."
+        },
+        {
+          "x": 63,
+          "y": 16,
+          "w": 33,
+          "h": 60,
+          "label": "Candidates who campaigned, by group",
+          "caption": "Innovation/national security bills skew Republican (7 vs. 2), largely on federal power."
+        }
+      ]
     },
     {
       "index": 27,
@@ -384,7 +739,25 @@
         "Enactment is low overall: only 13 of 57 Democratic-side and 21 of 48 Republican-side bills became law",
         "One federal bill (S.5653) and one California Democrat (Xavier Becerra, 7 of 13 bills) account for much of the \"became law\" count"
       ],
-      "transcript": "Similarly for candidates, if you hover over any of the bars, you'll see the candidates, of the total how many, who campaigned how, and what is the change. So you get to see very granular-level data on each bill—like I said, it's a one-stop shop, which is why I wanted to ensure this happened. You can definitely hover and look at what the bills are, and you'll also see which Republicans are campaigning on them."
+      "transcript": "Similarly for candidates, if you hover over any of the bars, you'll see the candidates, of the total how many, who campaigned how, and what is the change. So you get to see very granular-level data on each bill—like I said, it's a one-stop shop, which is why I wanted to ensure this happened. You can definitely hover and look at what the bills are, and you'll also see which Republicans are campaigning on them.",
+      "zoomRegions": [
+        {
+          "x": 3,
+          "y": 2,
+          "w": 48,
+          "h": 48,
+          "label": "Hover detail: bills across every topic",
+          "caption": "82% of Democrats' promises have a matching bill their party backs, vs. 73% of Republicans'; enactment is low overall, only 13 of 57 Democratic-side and 21 of 48 Republican-side bills became law."
+        },
+        {
+          "x": 55,
+          "y": 2,
+          "w": 44,
+          "h": 48,
+          "label": "Candidates who campaigned on power bills and the grid",
+          "caption": "9 of 14 Democrats and 8 of 14 Republicans campaigned on power bills and the grid; one federal bill (S.5653) and one California Democrat (Xavier Becerra, 7 of 13 bills) account for much of the \"became law\" count."
+        }
+      ]
     },
     {
       "index": 28,
@@ -397,7 +770,8 @@
         "Combines observed positions with the post-election balance of power",
         "Centers on federal preemption vs. state-level regulation"
       ],
-      "transcript": "Let's go to our regulatory outlook. This is the fourth and final question we're trying to understand: if they have this sort of position, what is the direction that AI policy may take? And this especially includes the question of federal preemption."
+      "transcript": "Let's go to our regulatory outlook. This is the fourth and final question we're trying to understand: if they have this sort of position, what is the direction that AI policy may take? And this especially includes the question of federal preemption.",
+      "zoomRegions": []
     },
     {
       "index": 29,
@@ -412,7 +786,41 @@
         "Step 3 — Laws in force: 81 US AI bills, which became law and which party backed them",
         "Step 4 — Directions: 4 projections, each with stated assumptions and what would change them"
       ],
-      "transcript": "So in regulatory outlook, I am looking at four things: 1. The position that these candidates and senators take. 2. The balance of power—who won the race (winning the race corresponds to what policies are coming). 3. Not just legislation that has been installed, but also legislation that has been proposed or is being enacted, to see the direction this is going. 4. Looking at the four areas: if an AI safety bill or this direction has to continue, what is the implication—what direction would policy take?"
+      "transcript": "So in regulatory outlook, I am looking at four things: 1. The position that these candidates and senators take. 2. The balance of power—who won the race (winning the race corresponds to what policies are coming). 3. Not just legislation that has been installed, but also legislation that has been proposed or is being enacted, to see the direction this is going. 4. Looking at the four areas: if an AI safety bill or this direction has to continue, what is the implication—what direction would policy take?",
+      "zoomRegions": [
+        {
+          "x": 4,
+          "y": 28,
+          "w": 20,
+          "h": 38,
+          "label": "Step 1 preview: Positions",
+          "caption": "28 candidates' stances on preemption, against each party's line."
+        },
+        {
+          "x": 28,
+          "y": 28,
+          "w": 20,
+          "h": 38,
+          "label": "Step 2 preview: Balance of power",
+          "caption": "Who won each of the 14 tracked US races, with sources."
+        },
+        {
+          "x": 52,
+          "y": 28,
+          "w": 20,
+          "h": 38,
+          "label": "Step 3 preview: Laws in force",
+          "caption": "81 US AI bills, which became law and which party backed them."
+        },
+        {
+          "x": 76,
+          "y": 28,
+          "w": 20,
+          "h": 38,
+          "label": "Step 4 preview: Directions",
+          "caption": "4 projections, each with stated assumptions and what would change them."
+        }
+      ]
     },
     {
       "index": 30,
@@ -426,7 +834,17 @@
         "Of 14 Democrats tracked, only 1 (Lamont) took a stance on federal rules — no party line yet",
         "Overall: 5 of 9 Republicans with a stance break with their own party line"
       ],
-      "transcript": "If there's a federal law, obviously the Republicans are supporting it, but since there's a House and Senate split/majority dynamic, there might be a standoff between the Republicans and the Democrats going into the immediate future."
+      "transcript": "If there's a federal law, obviously the Republicans are supporting it, but since there's a House and Senate split/majority dynamic, there might be a standoff between the Republicans and the Democrats going into the immediate future.",
+      "zoomRegions": [
+        {
+          "x": 3,
+          "y": 20,
+          "w": 94,
+          "h": 22,
+          "label": "Federal preemption: candidate grid",
+          "caption": "Of 9 Republicans who took a stance, only 4 support preemption (Fazio, Donalds, Rogers, James); 5 oppose it. Overall, 5 of 9 Republicans with a stance break with their own party line."
+        }
+      ]
     },
     {
       "index": 31,
@@ -439,7 +857,17 @@
         "Example: Maine Senate — Troy Jackson (D) won with 52.82% vs. Susan Collins (R) at 47.11%",
         "Result certified Nov. 23, 2026 by the Maine Secretary of State, High confidence"
       ],
-      "transcript": "The balance of power—who won the race (winning the race corresponds to what policies are coming)."
+      "transcript": "The balance of power—who won the race (winning the race corresponds to what policies are coming).",
+      "zoomRegions": [
+        {
+          "x": 3,
+          "y": 20,
+          "w": 94,
+          "h": 55,
+          "label": "Maine Senate: certified election result",
+          "caption": "Troy Jackson (D) won with 52.82% vs. Susan Collins (R) at 47.11%, certified Nov. 23, 2026 by the Maine Secretary of State."
+        }
+      ]
     },
     {
       "index": 32,
@@ -454,7 +882,17 @@
         "Kids, chatbots and deepfakes: 11 Democratic (8 enacted) vs. 10 Republican (6 enacted)",
         "Innovation, national security and federal power: 2 Democratic (1 enacted) vs. 7 Republican (1 enacted)"
       ],
-      "transcript": "Not just legislation that has been installed, but also legislation that has been proposed or is being enacted, to see the direction this is going."
+      "transcript": "Not just legislation that has been installed, but also legislation that has been proposed or is being enacted, to see the direction this is going.",
+      "zoomRegions": [
+        {
+          "x": 3,
+          "y": 28,
+          "w": 94,
+          "h": 68,
+          "label": "Legislation bills by topic and party",
+          "caption": "AI safety and accountability: 14 Democratic bills (8 enacted) vs. 9 Republican (2 enacted); kids, chatbots and deepfakes: 11 Democratic (8 enacted) vs. 10 Republican (6 enacted)."
+        }
+      ]
     },
     {
       "index": 33,
@@ -468,7 +906,17 @@
         "Assumes a Democratic Congress blocks the broad preemption law from the December 2025 executive order",
         "Assumes courts don't uphold executive-branch preemption, and funding conditions don't force states to repeal their laws"
       ],
-      "transcript": "Looking at the four areas: if an AI safety bill or this direction has to continue, what is the implication—what direction would policy take?"
+      "transcript": "Looking at the four areas: if an AI safety bill or this direction has to continue, what is the implication—what direction would policy take?",
+      "zoomRegions": [
+        {
+          "x": 3,
+          "y": 28,
+          "w": 94,
+          "h": 68,
+          "label": "Conditional scenario card: preemption stalls",
+          "caption": "Projection: federal preemption stalls, states keep legislating (confidence: medium), assuming a Democratic Congress blocks the broad preemption law from the December 2025 executive order."
+        }
+      ]
     },
     {
       "index": 34,
@@ -481,7 +929,17 @@
         "A Phase II research question, not yet fully answered",
         "Will compare US party approaches with European parties in the 2027 election cycle"
       ],
-      "transcript": "This is what we have for now. What I want to do next is sort of look at Europe. Currently the Europe data is very limited, but I'm still including it. We will seek to answer how Europe relates to the US Senate race next year."
+      "transcript": "This is what we have for now. What I want to do next is sort of look at Europe. Currently the Europe data is very limited, but I'm still including it. We will seek to answer how Europe relates to the US Senate race next year.",
+      "zoomRegions": [
+        {
+          "x": 65,
+          "y": 25,
+          "w": 33,
+          "h": 65,
+          "label": "Europe map: tracked 2027 elections",
+          "caption": "Will compare US party approaches with European parties in the 2027 election cycle."
+        }
+      ]
     },
     {
       "index": 35,
@@ -496,7 +954,17 @@
         "2 rounds: April 18 and May 2, 2027 — about four months for the campaign to heat up",
         "Example finding: moratoriums on foreign-owned data centers put sovereignty first"
       ],
-      "transcript": "Point being that we have some data on Europe and that also seems to be valuable as of now—especially for France, right? The France election is coming up in April. You will see that there are seven candidates from far left to far right; all of their positions are being recorded as of now. We have 10 sources, yes, but there is a significant amount of time—four months—for the election trail to heat up, so this data will come in and we'll be able to see a clearer picture."
+      "transcript": "Point being that we have some data on Europe and that also seems to be valuable as of now—especially for France, right? The France election is coming up in April. You will see that there are seven candidates from far left to far right; all of their positions are being recorded as of now. We have 10 sources, yes, but there is a significant amount of time—four months—for the election trail to heat up, so this data will come in and we'll be able to see a clearer picture.",
+      "zoomRegions": [
+        {
+          "x": 38,
+          "y": 18,
+          "w": 60,
+          "h": 68,
+          "label": "France candidates: moratoriums and bans on data centers",
+          "caption": "Example finding: moratoriums on foreign-owned data centers put sovereignty first."
+        }
+      ]
     },
     {
       "index": 36,
@@ -511,7 +979,8 @@
         "Keep tracking and designing Europe, as automated as possible",
         "Get the site its own domain (~$10) and explore publishing the findings"
       ],
-      "transcript": "What's next for this project? As you can see, this is supposed to be a one-stop shop, but building this site with a lot of data here—there's a lot of raw data that needs to be abstracted away. We need to move more towards inference, not show all the raw data to our users, show the inference, show what the data means. I'm also looking at open sourcing—so now I have developed this with Claude and with some paid sites, but maybe I want to connect it to an open-source model so this continues without me, and obviously the billing doesn't come to me. Since it's not a day-to-day update, the periodic updates that come into the site have to be automated. I can check in now and then, but I want this to be automated as much as possible, which is possible with an open-source model. Obviously, all the guidelines in building this site come out. We're looking at completion of verification and verified updates, and keeping track of Europe next—I want Europe to be as automated as possible. I'll also try to get the site its own domain—pay ~$10 and get a domain so that we go to a stage where this goes out and becomes a useful resource. And then I'm looking at the potential publication of the findings I've found so far, as well as making a hypothesis for the future."
+      "transcript": "What's next for this project? As you can see, this is supposed to be a one-stop shop, but building this site with a lot of data here—there's a lot of raw data that needs to be abstracted away. We need to move more towards inference, not show all the raw data to our users, show the inference, show what the data means. I'm also looking at open sourcing—so now I have developed this with Claude and with some paid sites, but maybe I want to connect it to an open-source model so this continues without me, and obviously the billing doesn't come to me. Since it's not a day-to-day update, the periodic updates that come into the site have to be automated. I can check in now and then, but I want this to be automated as much as possible, which is possible with an open-source model. Obviously, all the guidelines in building this site come out. We're looking at completion of verification and verified updates, and keeping track of Europe next—I want Europe to be as automated as possible. I'll also try to get the site its own domain—pay ~$10 and get a domain so that we go to a stage where this goes out and becomes a useful resource. And then I'm looking at the potential publication of the findings I've found so far, as well as making a hypothesis for the future.",
+      "zoomRegions": []
     },
     {
       "index": 37,
@@ -524,7 +993,8 @@
         "Presentation close",
         "Open invitation for questions and a repeat site walkthrough"
       ],
-      "transcript": "That's it. Any questions about the site or this? I'm happy to run you through the site once again."
+      "transcript": "That's it. Any questions about the site or this? I'm happy to run you through the site once again.",
+      "zoomRegions": []
     },
     {
       "index": 38,
@@ -536,7 +1006,8 @@
       "keyTakeaways": [
         "Marks the start of backup/appendix slides beyond the narrated talk"
       ],
-      "transcript": ""
+      "transcript": "",
+      "zoomRegions": []
     },
     {
       "index": 39,
@@ -551,7 +1022,41 @@
         "Kids, chatbots & deepfakes: chatbot/companion, sexual deepfake, and election-deepfake labeling bills",
         "Innovation/national security: Chip Security Act, AI Overwatch Act, MATCH Act, and state buildout/jobs bills"
       ],
-      "transcript": ""
+      "transcript": "",
+      "zoomRegions": [
+        {
+          "x": 2,
+          "y": 14,
+          "w": 23,
+          "h": 82,
+          "label": "AI safety & accountability bills",
+          "caption": "Broad AI laws, frontier AI safety, consumer protection, privacy & surveillance bills listed by state."
+        },
+        {
+          "x": 26,
+          "y": 14,
+          "w": 23,
+          "h": 30,
+          "label": "Job security bills",
+          "caption": "4 bills, all from California Democrats."
+        },
+        {
+          "x": 26,
+          "y": 46,
+          "w": 23,
+          "h": 50,
+          "label": "Kids, chatbots & deepfakes bills",
+          "caption": "Chatbot/companion, sexual deepfake, and election-deepfake labeling bills."
+        },
+        {
+          "x": 51,
+          "y": 14,
+          "w": 46,
+          "h": 40,
+          "label": "Innovation, national security & federal power bills",
+          "caption": "Chip Security Act, AI Overwatch Act, MATCH Act, and state buildout/jobs bills."
+        }
+      ]
     },
     {
       "index": 40,
@@ -566,7 +1071,25 @@
         "Of 81 tracked AI bills, 31 are law at the state level vs. 2 at the federal level",
         "Congress has acted only on deepfakes and data-center power costs (the Take It Down Act and S.5653)"
       ],
-      "transcript": ""
+      "transcript": "",
+      "zoomRegions": [
+        {
+          "x": 3,
+          "y": 26,
+          "w": 46,
+          "h": 30,
+          "label": "Who won: race results by chamber",
+          "caption": "Democrats won 12 of 14 tracked races (7 of 8 Senate, 4 of 5 governor, 1 of 1 House); four sitting Republican senators lost: Collins, Husted, Marshall, Sullivan."
+        },
+        {
+          "x": 51,
+          "y": 26,
+          "w": 46,
+          "h": 22,
+          "label": "What is already law: bills enacted",
+          "caption": "Of 81 tracked AI bills, 31 are law at the state level vs. 2 at the federal level; Congress has acted only on deepfakes and data-center power costs."
+        }
+      ]
     },
     {
       "index": 41,
@@ -581,7 +1104,41 @@
         "Local control and cost rules beat state bans (state/data centers, confidence low)",
         "Data centers pay their grid costs — already overtaken: S.5653 became law Dec. 3, 2026"
       ],
-      "transcript": ""
+      "transcript": "",
+      "zoomRegions": [
+        {
+          "x": 3,
+          "y": 28,
+          "w": 46,
+          "h": 30,
+          "label": "Preemption stalls; states keep legislating",
+          "caption": "Rests on a 99-1 vote with a split GOP and no Democratic line (federal, confidence medium)."
+        },
+        {
+          "x": 51,
+          "y": 28,
+          "w": 46,
+          "h": 30,
+          "label": "Frontier-AI rules pass one chamber, then stall",
+          "caption": "Federal, confidence low."
+        },
+        {
+          "x": 3,
+          "y": 60,
+          "w": 46,
+          "h": 30,
+          "label": "Local control and cost rules beat state bans",
+          "caption": "State/data centers, confidence low."
+        },
+        {
+          "x": 51,
+          "y": 60,
+          "w": 46,
+          "h": 30,
+          "label": "Data centers pay their grid costs",
+          "caption": "Already overtaken: S.5653 became law Dec. 3, 2026."
+        }
+      ]
     }
   ]
 }

@@ -1,9 +1,10 @@
-import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import React, { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import walkthrough from '../data/walkthrough.json';
 import '../styles/Walkthrough.css';
 
 const MEDIA = `${import.meta.env.BASE_URL}walkthrough`;
 const SLIDES = walkthrough.slides;
+const ZOOM_LEVELS = [1, 2, 3];
 
 const fmt = (s) => {
   if (!Number.isFinite(s)) return '0:00';
@@ -11,6 +12,175 @@ const fmt = (s) => {
   const sec = Math.floor(s % 60);
   return `${m}:${String(sec).padStart(2, '0')}`;
 };
+
+const clamp = (n, lo, hi) => Math.min(hi, Math.max(lo, n));
+
+// Pan (px, relative to the viewport) that centers focus point (fx%, fy%) of the image at the
+// given zoom level, clamped so the image always fully covers the viewport (no gaps at the edges).
+const centerPanAt = (fx, fy, level, w, h) => ({
+  left: clamp(w / 2 - (fx / 100) * w * level, w - w * level, 0),
+  top: clamp(h / 2 - (fy / 100) * h * level, h - h * level, 0),
+});
+
+// The inverse: which point of the image is currently centered, given a pan (used after a drag).
+const focusFromPan = (pan, level, w, h) => ({
+  x: ((w / 2 - pan.left) / (w * level)) * 100,
+  y: ((h / 2 - pan.top) / (h * level)) * 100,
+});
+
+// The zoom level that fits a region's bounding box snugly in the viewport, with a little margin.
+const fitLevel = (region) => {
+  const raw = Math.min(100 / Math.max(region.w, 1), 100 / Math.max(region.h, 1)) * 0.82;
+  return clamp(raw, 1, 3);
+};
+
+// A numbered pin over the center of a zoom region, usable both on the full stage and inside the
+// zoom view's own "back to full slide" state.
+function Pin({ region, number, onSelect }) {
+  return (
+    <button
+      type="button"
+      className="walkthrough-pin"
+      style={{ left: `${region.x + region.w / 2}%`, top: `${region.y + region.h / 2}%` }}
+      onClick={(e) => { e.stopPropagation(); onSelect(); }}
+      aria-label={`Zoom to ${region.label}`}
+      title={region.label}
+    >
+      {number}
+    </button>
+  );
+}
+
+// The click-to-zoom lightbox: pan/drag, a 1x/2x/3x toggle, and (when the slide has zoomRegions)
+// numbered hotspots with a caption card and Next/Back controls to step through every detail.
+function SlideZoom({ slide, zoom, setZoom, showPins, onClose }) {
+  const viewportRef = useRef(null);
+  const dragRef = useRef(null);
+  const regions = slide.zoomRegions || [];
+  const region = zoom.regionIndex != null ? regions[zoom.regionIndex] : null;
+
+  // Recompute pan whenever the focus point, zoom level or active region changes (open, region
+  // switch, level toggle, back-to-full) - not on every drag frame, which sets pan directly.
+  useLayoutEffect(() => {
+    const rect = viewportRef.current?.getBoundingClientRect();
+    if (!rect?.width || !rect.height) return;
+    const pan = centerPanAt(zoom.focusX, zoom.focusY, zoom.level, rect.width, rect.height);
+    setZoom((z) => {
+      if (!z) return z;
+      if (Math.round(z.pan.left) === Math.round(pan.left) && Math.round(z.pan.top) === Math.round(pan.top)) return z;
+      return { ...z, pan };
+    });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [zoom.level, zoom.focusX, zoom.focusY, zoom.regionIndex]);
+
+  useEffect(() => {
+    const onResize = () => {
+      const rect = viewportRef.current?.getBoundingClientRect();
+      if (!rect) return;
+      setZoom((z) => (z ? { ...z, pan: centerPanAt(z.focusX, z.focusY, z.level, rect.width, rect.height) } : z));
+    };
+    window.addEventListener('resize', onResize);
+    return () => window.removeEventListener('resize', onResize);
+  }, [setZoom]);
+
+  const goToRegion = (i) => {
+    const r = regions[i];
+    if (!r) return;
+    setZoom((z) => ({ ...z, level: fitLevel(r), regionIndex: i, focusX: r.x + r.w / 2, focusY: r.y + r.h / 2 }));
+  };
+  const backToFullSlide = () => setZoom((z) => ({ ...z, level: 1, regionIndex: null, focusX: 50, focusY: 50 }));
+  const nextRegion = () => {
+    if (regions.length === 0) return;
+    if (zoom.regionIndex == null) goToRegion(0);
+    else if (zoom.regionIndex >= regions.length - 1) backToFullSlide();
+    else goToRegion(zoom.regionIndex + 1);
+  };
+  const setLevel = (n) => setZoom((z) => ({ ...z, level: n }));
+
+  const onPointerDown = (e) => {
+    if (zoom.level <= 1) return;
+    e.currentTarget.setPointerCapture(e.pointerId);
+    dragRef.current = { x: e.clientX, y: e.clientY, pan: zoom.pan };
+  };
+  const onPointerMove = (e) => {
+    if (!dragRef.current) return;
+    const rect = viewportRef.current.getBoundingClientRect();
+    const dx = e.clientX - dragRef.current.x;
+    const dy = e.clientY - dragRef.current.y;
+    const left = clamp(dragRef.current.pan.left + dx, rect.width - rect.width * zoom.level, 0);
+    const top = clamp(dragRef.current.pan.top + dy, rect.height - rect.height * zoom.level, 0);
+    setZoom((z) => (z ? { ...z, pan: { left, top } } : z));
+  };
+  const onPointerUp = () => {
+    if (!dragRef.current) return;
+    dragRef.current = null;
+    const rect = viewportRef.current.getBoundingClientRect();
+    setZoom((z) => (z ? { ...z, ...focusFromPanState(z, rect) } : z));
+  };
+  const focusFromPanState = (z, rect) => {
+    const f = focusFromPan(z.pan, z.level, rect.width, rect.height);
+    return { focusX: f.x, focusY: f.y };
+  };
+
+  return (
+    <div className="zoom-overlay" role="dialog" aria-modal="true" aria-label={`Zoomed view of slide ${slide.index}`} onClick={onClose}>
+      <div className="zoom-content" onClick={(e) => e.stopPropagation()}>
+        <div className="zoom-toolbar">
+          <div className="zoom-level-group" role="group" aria-label="Zoom level">
+            {ZOOM_LEVELS.map((n) => (
+              <button
+                key={n}
+                type="button"
+                className={`chip zoom-level-btn ${Math.abs(zoom.level - n) < 0.05 ? 'active' : ''}`}
+                onClick={() => setLevel(n)}
+              >
+                {n}x
+              </button>
+            ))}
+          </div>
+          {regions.length > 0 && (
+            <div className="zoom-region-group">
+              <button type="button" className="chip" onClick={backToFullSlide}>Back to full slide</button>
+              <button type="button" className="chip zoom-next" onClick={nextRegion}>Next zoom region →</button>
+            </div>
+          )}
+          <button type="button" className="chip zoom-close" onClick={onClose} aria-label="Close zoom view">✕ Close</button>
+        </div>
+
+        <div
+          className="zoom-viewport"
+          ref={viewportRef}
+          style={{ cursor: zoom.level > 1 ? 'grab' : 'default' }}
+          onPointerDown={onPointerDown}
+          onPointerMove={onPointerMove}
+          onPointerUp={onPointerUp}
+          onPointerCancel={onPointerUp}
+        >
+          <img
+            className="zoom-img"
+            src={`${MEDIA}/slides/${slide.file}`}
+            alt={slide.title}
+            draggable={false}
+            style={{ width: `${zoom.level * 100}%`, height: `${zoom.level * 100}%`, left: zoom.pan.left, top: zoom.pan.top }}
+          />
+          {/* Pins are positioned as a plain percent of the viewport box, which only lines up with
+              the image when it exactly fills the viewport (level 1) - panned/zoomed-in views
+              would show them in the wrong place. */}
+          {showPins && zoom.level <= 1.001 && regions.map((r, i) => (
+            <Pin key={i} region={r} number={i + 1} onSelect={() => goToRegion(i)} />
+          ))}
+        </div>
+
+        {region && (
+          <div className="zoom-caption-card">
+            <strong>{region.label}</strong>
+            <p>{region.caption}</p>
+          </div>
+        )}
+      </div>
+    </div>
+  );
+}
 
 // A slideshow of the GLBL 6115 / CPSC 6110 final-project walkthrough, synced to its narration
 // audio: step through slides on their own, or press play and let the audio drive the slide that's
@@ -21,6 +191,8 @@ function WalkthroughView() {
   const [transcriptOpen, setTranscriptOpen] = useState(false);
   const [playing, setPlaying] = useState(false);
   const [currentTime, setCurrentTime] = useState(0);
+  const [showPins, setShowPins] = useState(true);
+  const [zoom, setZoom] = useState(null); // { level, regionIndex, focusX, focusY, pan: {left, top} } | null
   const audioRef = useRef(null);
   // A slide the viewer picked by hand (dot, thumbnail, arrow key) should not be immediately
   // overridden by the next timeupdate tick while audio keeps playing through an earlier range.
@@ -29,6 +201,7 @@ function WalkthroughView() {
 
   const slide = SLIDES[index];
   const last = SLIDES.length - 1;
+  const regions = slide.zoomRegions || [];
 
   const goTo = useCallback((i) => {
     const clamped = Math.max(0, Math.min(last, i));
@@ -40,8 +213,16 @@ function WalkthroughView() {
   const next = useCallback(() => goTo(index + 1), [goTo, index]);
   const prev = useCallback(() => goTo(index - 1), [goTo, index]);
 
+  // Changing slides (by any route, including auto-advance) closes any open zoom view - a zoomed
+  // view of the slide that was just left behind would otherwise linger on screen.
+  useEffect(() => { setZoom(null); }, [index]);
+
   useEffect(() => {
     const onKey = (e) => {
+      if (zoom) {
+        if (e.key === 'Escape') { e.preventDefault(); setZoom(null); }
+        return;
+      }
       const tag = document.activeElement?.tagName;
       if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'AUDIO') return;
       if (e.key === 'ArrowRight') { e.preventDefault(); next(); }
@@ -49,7 +230,7 @@ function WalkthroughView() {
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [next, prev]);
+  }, [next, prev, zoom]);
 
   // Continuous playback sync: while playing straight through (not clipped to one slide), move
   // the active slide forward as soon as currentTime crosses into the next slide's range.
@@ -100,6 +281,20 @@ function WalkthroughView() {
   const progressPct = slide && hasAudio ? Math.min(100, Math.max(0,
     ((currentTime - slide.audioStart) / (slide.audioEnd - slide.audioStart)) * 100)) : 0;
 
+  const openZoomAt = (x, y) => setZoom({ level: 2, regionIndex: null, focusX: x, focusY: y, pan: { left: 0, top: 0 } });
+  const openZoomRegion = (i) => {
+    const r = regions[i];
+    if (!r) return;
+    setZoom({ level: fitLevel(r), regionIndex: i, focusX: r.x + r.w / 2, focusY: r.y + r.h / 2, pan: { left: 0, top: 0 } });
+  };
+
+  const onStageClick = (e) => {
+    const rect = e.currentTarget.getBoundingClientRect();
+    const x = ((e.clientX - rect.left) / rect.width) * 100;
+    const y = ((e.clientY - rect.top) / rect.height) * 100;
+    openZoomAt(x, y);
+  };
+
   const thumbs = useMemo(() => SLIDES.map((s) => (
     <button
       key={s.index}
@@ -122,14 +317,18 @@ function WalkthroughView() {
         <p>
           A narrated, slide-by-slide tour of the final-project presentation for Computer Science and Global Affairs
           (CPSC 6110 / GLBL 6115): why the tracker is built the way it is, and what it found. Step through the {SLIDES.length}{' '}
-          slides on their own, or press play and let the narration drive them.
+          slides on their own, or press play and let the narration drive them. Click a slide to zoom in, or use its numbered
+          hotspots to jump straight to a chart or table.
         </p>
       </header>
 
       <div className="walkthrough-grid">
         <div className="walkthrough-stage-col">
-          <div className="walkthrough-stage">
+          <div className="walkthrough-stage" onClick={onStageClick}>
             <img src={`${MEDIA}/slides/${slide.file}`} alt={slide.title} />
+            {showPins && regions.map((r, i) => (
+              <Pin key={i} region={r} number={i + 1} onSelect={() => openZoomRegion(i)} />
+            ))}
           </div>
 
           <div className="walkthrough-nav">
@@ -137,6 +336,13 @@ function WalkthroughView() {
             <span className="walkthrough-count">Slide {slide.index} of {SLIDES.length}</span>
             <button className="chip" onClick={next} disabled={index === last} aria-label="Next slide">Next →</button>
           </div>
+
+          {regions.length > 0 && (
+            <label className="walkthrough-pin-toggle">
+              <input type="checkbox" checked={showPins} onChange={(e) => setShowPins(e.target.checked)} />
+              <span>Show hotspots ({regions.length})</span>
+            </label>
+          )}
 
           <div className="walkthrough-dots" role="tablist" aria-label="Slide progress">
             {SLIDES.map((s) => (
@@ -219,6 +425,8 @@ function WalkthroughView() {
           onEnded={() => { setPlaying(false); clipEndRef.current = null; }}
         />
       </div>
+
+      {zoom && <SlideZoom slide={slide} zoom={zoom} setZoom={setZoom} showPins={showPins} onClose={() => setZoom(null)} />}
     </div>
   );
 }
