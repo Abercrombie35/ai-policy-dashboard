@@ -182,32 +182,86 @@ function SlideZoom({ slide, zoom, setZoom, showPins, onClose }) {
   );
 }
 
-// A slideshow of the GLBL 6115 / CPSC 6110 final-project walkthrough, synced to its narration
-// audio: step through slides on their own, or press play and let the audio drive the slide that's
-// showing. Every description and takeaway on the right is grounded in what the narrator says.
+const SOURCE_LABEL = { walkthrough: 'Walkthrough Audio', tts: 'AI Voiceover (TTS)' };
+
+// A slideshow of the GLBL 6115 / CPSC 6110 final-project walkthrough. Most slides are synced to
+// the narration recording; a few (audioSource: "tts") play a separate per-slide AI voiceover clip
+// instead - the two <audio> elements below are the unified controller that makes "the slide
+// that's showing" and "the audio that's sounding" always agree, across both sources.
 function WalkthroughView() {
   const [index, setIndex] = useState(0);
   const [autoAdvance, setAutoAdvance] = useState(true);
   const [transcriptOpen, setTranscriptOpen] = useState(false);
   const [playing, setPlaying] = useState(false);
-  const [currentTime, setCurrentTime] = useState(0);
+  const [mainTime, setMainTime] = useState(0);
+  const [ttsTime, setTtsTime] = useState(0);
+  const [ttsDuration, setTtsDuration] = useState(0);
   const [showPins, setShowPins] = useState(true);
   const [zoom, setZoom] = useState(null); // { level, regionIndex, focusX, focusY, pan: {left, top} } | null
-  const audioRef = useRef(null);
+  const mainAudioRef = useRef(null);
+  const ttsAudioRef = useRef(null);
   // A slide the viewer picked by hand (dot, thumbnail, arrow key) should not be immediately
   // overridden by the next timeupdate tick while audio keeps playing through an earlier range.
   const manualRef = useRef(false);
-  const clipEndRef = useRef(null);
 
   const slide = SLIDES[index];
   const last = SLIDES.length - 1;
   const regions = slide.zoomRegions || [];
+  const hasAudio = slide.audioSource === 'tts' ? Boolean(slide.ttsAudio) : slide.audioEnd > slide.audioStart;
 
-  const goTo = useCallback((i) => {
+  // Only one of the two elements plays at a time: starting one always pauses the other first.
+  // Both elements are headless (no `controls`) - our own buttons and progress bar are the only
+  // transport, so `playing` is set explicitly at every call site instead of trusting native
+  // play/pause events (which would race: pausing one element to start the other fires an async
+  // `pause` event that can otherwise land after the new element's `play` and flip the state back).
+  const playWalkthroughSlide = (s) => {
+    const audio = mainAudioRef.current;
+    if (!audio) return;
+    ttsAudioRef.current?.pause();
+    audio.currentTime = s.audioStart;
+    audio.play();
+  };
+  const playTtsSlide = (s) => {
+    const audio = ttsAudioRef.current;
+    if (!audio || !s.ttsAudio) return;
+    mainAudioRef.current?.pause();
+    const src = `${MEDIA}/${s.ttsAudio}`;
+    if (audio.dataset.src !== src) {
+      audio.src = src;
+      audio.dataset.src = src;
+    }
+    audio.currentTime = 0;
+    audio.play();
+  };
+  const playSlideAudio = (s) => {
+    manualRef.current = false;
+    if (s.audioSource === 'tts') playTtsSlide(s);
+    else playWalkthroughSlide(s);
+  };
+
+  // When auto-advance is on and a slide's audio finishes (its own audioEnd for a walkthrough
+  // segment, the clip's natural end for TTS), move to the next slide and start its audio -
+  // walkthrough-to-walkthrough, walkthrough-to-TTS and TTS-to-TTS all go through this one path.
+  const advanceAuto = (fromIndex) => {
+    if (!autoAdvance || fromIndex >= last) {
+      setPlaying(false);
+      return;
+    }
+    const nextIndex = fromIndex + 1;
+    setIndex(nextIndex);
+    playSlideAudio(SLIDES[nextIndex]);
+    setPlaying(true);
+  };
+
+  const goTo = useCallback((i, { autoplay = false } = {}) => {
     const clamped = Math.max(0, Math.min(last, i));
     manualRef.current = true;
-    clipEndRef.current = null;
     setIndex(clamped);
+    if (autoplay) {
+      playSlideAudio(SLIDES[clamped]);
+      setPlaying(true);
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [last]);
 
   const next = useCallback(() => goTo(index + 1), [goTo, index]);
@@ -232,22 +286,26 @@ function WalkthroughView() {
     return () => window.removeEventListener('keydown', onKey);
   }, [next, prev, zoom]);
 
-  // Continuous playback sync: while playing straight through (not clipped to one slide), move
-  // the active slide forward as soon as currentTime crosses into the next slide's range.
-  const onTimeUpdate = () => {
-    const audio = audioRef.current;
+  // The main recording's own continuous timeline: every walkthrough slide's audioEnd is a
+  // boundary. Reaching one always pauses; auto-advance (if on) immediately starts the next
+  // slide's audio there. The very last walkthrough slide's boundary is the file's real end, left
+  // to the native `ended` event below instead, so the two paths can never both fire for it.
+  const onMainTimeUpdate = () => {
+    const audio = mainAudioRef.current;
     if (!audio) return;
     const t = audio.currentTime;
-    setCurrentTime(t);
+    setMainTime(t);
+    if (manualRef.current) return;
 
-    if (clipEndRef.current != null && t >= clipEndRef.current) {
+    const found = SLIDES.findIndex((s) => s.audioSource === 'walkthrough' && t >= s.audioStart && t < s.audioEnd);
+    if (found === -1) return;
+    if (found !== index) setIndex(found);
+
+    const atFileEnd = Math.abs(SLIDES[found].audioEnd - walkthrough.totalDuration) < 0.05;
+    if (!atFileEnd && t >= SLIDES[found].audioEnd - 0.05) {
       audio.pause();
-      clipEndRef.current = null;
-      return;
+      advanceAuto(found);
     }
-    if (!autoAdvance || manualRef.current) return;
-    const found = SLIDES.findIndex((s) => t >= s.audioStart && t < s.audioEnd);
-    if (found !== -1 && found !== index) setIndex(found);
   };
 
   // A fresh manual jump should stop blocking sync once playback has moved past that slide's
@@ -256,30 +314,29 @@ function WalkthroughView() {
     manualRef.current = false;
   }, [index]);
 
-  const hasAudio = slide.audioEnd > slide.audioStart;
-
   const playSlide = () => {
-    const audio = audioRef.current;
-    if (!audio || !hasAudio) return;
-    manualRef.current = false;
-    clipEndRef.current = slide.audioEnd;
-    audio.currentTime = slide.audioStart;
-    audio.play();
+    if (!hasAudio) return;
+    playSlideAudio(slide);
+    setPlaying(true);
   };
 
   const togglePlay = () => {
-    const audio = audioRef.current;
-    if (!audio) return;
-    if (audio.paused) {
-      clipEndRef.current = null;
-      audio.play();
-    } else {
-      audio.pause();
+    if (playing) {
+      mainAudioRef.current?.pause();
+      ttsAudioRef.current?.pause();
+      setPlaying(false);
+    } else if (hasAudio) {
+      playSlideAudio(slide);
+      setPlaying(true);
     }
   };
 
-  const progressPct = slide && hasAudio ? Math.min(100, Math.max(0,
-    ((currentTime - slide.audioStart) / (slide.audioEnd - slide.audioStart)) * 100)) : 0;
+  const progressPct = !hasAudio ? 0 : slide.audioSource === 'tts'
+    ? (ttsDuration ? Math.min(100, Math.max(0, (ttsTime / ttsDuration) * 100)) : 0)
+    : Math.min(100, Math.max(0, ((mainTime - slide.audioStart) / (slide.audioEnd - slide.audioStart)) * 100));
+  const timeLabel = slide.audioSource === 'tts'
+    ? `${fmt(ttsTime)} / ${fmt(ttsDuration)}`
+    : `${fmt(mainTime)} / ${fmt(walkthrough.totalDuration)}`;
 
   const openZoomAt = (x, y) => setZoom({ level: 2, regionIndex: null, focusX: x, focusY: y, pan: { left: 0, top: 0 } });
   const openZoomRegion = (i) => {
@@ -295,11 +352,14 @@ function WalkthroughView() {
     openZoomAt(x, y);
   };
 
+  // Clicking a slide in the progress dots or thumbnail strip selects it AND starts its audio;
+  // Prev/Next and the arrow keys stay pure navigation (so stepping through slides by hand doesn't
+  // force sound on and off).
   const thumbs = useMemo(() => SLIDES.map((s) => (
     <button
       key={s.index}
       className={`walkthrough-thumb ${s.index - 1 === index ? 'active' : ''}`}
-      onClick={() => goTo(s.index - 1)}
+      onClick={() => goTo(s.index - 1, { autoplay: true })}
       aria-label={`Go to slide ${s.index}: ${s.title}`}
       aria-current={s.index - 1 === index ? 'true' : undefined}
     >
@@ -329,6 +389,19 @@ function WalkthroughView() {
             {showPins && regions.map((r, i) => (
               <Pin key={i} region={r} number={i + 1} onSelect={() => openZoomRegion(i)} />
             ))}
+            <div className="walkthrough-stage-badges">
+              <span className={`walkthrough-source-badge ${slide.audioSource}`}>{SOURCE_LABEL[slide.audioSource]}</span>
+              <button
+                type="button"
+                className="walkthrough-stage-play"
+                onClick={(e) => { e.stopPropagation(); togglePlay(); }}
+                disabled={!hasAudio}
+                aria-label={playing ? 'Pause slide audio' : 'Play slide audio'}
+                title={hasAudio ? undefined : (slide.audioSource === 'tts' ? 'TTS narration not yet generated' : 'Not covered in the narrated audio')}
+              >
+                {playing ? '⏸' : '▶'}
+              </button>
+            </div>
           </div>
 
           <div className="walkthrough-nav">
@@ -352,7 +425,7 @@ function WalkthroughView() {
                 aria-selected={s.index - 1 === index}
                 aria-label={`Slide ${s.index}: ${s.title}`}
                 className={`walkthrough-dot ${s.index - 1 === index ? 'active' : ''}`}
-                onClick={() => goTo(s.index - 1)}
+                onClick={() => goTo(s.index - 1, { autoplay: true })}
               />
             ))}
           </div>
@@ -382,6 +455,15 @@ function WalkthroughView() {
               <summary>Transcript for this slide</summary>
               <p>{slide.transcript}</p>
             </details>
+          ) : slide.ttsScript ? (
+            <details
+              className="walkthrough-transcript"
+              open={transcriptOpen}
+              onToggle={(e) => setTranscriptOpen(e.target.open)}
+            >
+              <summary>AI voiceover script for this slide</summary>
+              <p>{slide.ttsScript}</p>
+            </details>
           ) : (
             <p className="walkthrough-no-audio">Appendix slide — not covered in the narrated audio.</p>
           )}
@@ -394,7 +476,7 @@ function WalkthroughView() {
             className="chip walkthrough-play-slide"
             onClick={playSlide}
             disabled={!hasAudio}
-            title={hasAudio ? undefined : 'Not covered in the narrated audio'}
+            title={hasAudio ? undefined : (slide.audioSource === 'tts' ? 'TTS narration not yet generated' : 'Not covered in the narrated audio')}
           >
             ▶ Play this slide
           </button>
@@ -407,22 +489,29 @@ function WalkthroughView() {
             />
             <span>Auto-advance slides</span>
           </label>
-          <span className="walkthrough-time">{fmt(currentTime)} / {fmt(walkthrough.totalDuration)}</span>
+          <span className="walkthrough-time">{timeLabel}</span>
         </div>
 
         <div className="walkthrough-slide-progress">
           <div className="walkthrough-slide-progress-fill" style={{ width: `${progressPct}%` }} />
         </div>
 
+        {/* Headless: both elements are driven entirely by the buttons above and the dots/thumbnails,
+            never shown with native controls - that avoids two separate native transport bars for
+            what the viewer should experience as a single continuous audio track. */}
         <audio
-          ref={audioRef}
+          ref={mainAudioRef}
           src={`${MEDIA}/${walkthrough.audioFile}`}
-          controls
           preload="metadata"
-          onTimeUpdate={onTimeUpdate}
-          onPlay={() => setPlaying(true)}
-          onPause={() => setPlaying(false)}
-          onEnded={() => { setPlaying(false); clipEndRef.current = null; }}
+          onTimeUpdate={onMainTimeUpdate}
+          onEnded={() => advanceAuto(index)}
+        />
+        <audio
+          ref={ttsAudioRef}
+          preload="none"
+          onTimeUpdate={(e) => setTtsTime(e.currentTarget.currentTime)}
+          onLoadedMetadata={(e) => setTtsDuration(e.currentTarget.duration)}
+          onEnded={() => advanceAuto(index)}
         />
       </div>
 
