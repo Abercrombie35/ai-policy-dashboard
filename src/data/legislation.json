@@ -6063,6 +6063,133 @@
       ]
     },
     {
+      "id": "ca-2027-ab1",
+      "state": "CA",
+      "session": "2027-2028 session",
+      "billNumber": "AB 1",
+      "title": "AI Safety Standards, Uniform Review, and Enforcement (ASSURE) Act",
+      "sponsors": [
+        {
+          "name": "Rebecca Bauer-Kahan",
+          "party": "Democratic",
+          "role": "author",
+          "linkedCandidateId": null
+        },
+        {
+          "name": "Robert Rivas",
+          "party": "Democratic",
+          "role": "coauthor (Assembly Speaker)",
+          "linkedCandidateId": null
+        },
+        {
+          "name": "Steve Padilla",
+          "party": "Democratic",
+          "role": "coauthor",
+          "linkedCandidateId": null
+        }
+      ],
+      "sponsorsNote": "Sponsored (backed) by Attorney General Rob Bonta, Encode AI and the Secure AI Project, according to the author's release.",
+      "status": "introduced",
+      "statusDate": "2026-12-07",
+      "statusNote": "Introduced Dec. 7, 2026, the first day of the 2027-28 session; it can be acted on after the 30-day in-print rule.",
+      "categories": [
+        "ai-frontier-safety"
+      ],
+      "summary": "As described by its author, would expand California's frontier AI law (SB 53, 2025): it widens the definition of a frontier model, lowers the catastrophic-risk threshold from 50 deaths or serious injuries to one, shortens critical-incident reporting from 15 days to 24 hours (one hour if lives are at imminent risk), requires developers to assess, test and mitigate catastrophic risk before using a model internally or releasing it, places state-assigned independent evaluators inside large frontier developers, strengthens whistleblower protections, and lets the Office of Emergency Services issue emergency orders, including suspending a model's training, use or release.",
+      "labelType": "source-summary",
+      "source": {
+        "title": "Asm. Rebecca Bauer-Kahan: Assemblymember Bauer-Kahan Introduces AB 1, The AI Safety Standards, Uniform Review, and Enforcement (ASSURE) Act (Dec. 7, 2026)",
+        "url": "https://bauer-kahan.asmdc.org/press-releases/20261207-assemblymember-bauer-kahan-introduces-ab-1-ai-safety-standards-uniform"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-13",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "precautionary",
+        "levelOfGovernment": [
+          "state"
+        ],
+        "instruments": [
+          "disclosure",
+          "audits",
+          "liability",
+          "bans"
+        ],
+        "issueAreas": [
+          "safety"
+        ],
+        "specificity": "legislative-action",
+        "evidenceType": "bill",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-13",
+          "note": "Added at the project owner's request as one of the California bills named by Anthropic CEO Dario Amodei in a post on X the day after they were announced (the post could not be opened from the build environment; its wording is from search results). Bill number, author, coauthors, sponsors, date and provisions read on Asm. Bauer-Kahan's Dec. 7, 2026 release on her official Assembly site; CalMatters (Dec. 9, 2026) also reports the bill. The provisions are as the author describes them and were not checked against the bill text, because the legislature's bill pages refuse automated readers, so Medium confidence. Coding and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
+      "id": "ca-2027-sb27",
+      "state": "CA",
+      "session": "2027-2028 session",
+      "billNumber": "SB 27",
+      "title": "Keeping Human Control of AI Act",
+      "sponsors": [
+        {
+          "name": "Josh Becker",
+          "party": "Democratic",
+          "role": "author",
+          "linkedCandidateId": null
+        }
+      ],
+      "sponsorsNote": "Sponsored (backed) by Attorney General Rob Bonta, Encode AI and the Secure AI Project, according to the author's release.",
+      "status": "introduced",
+      "statusDate": "2026-12-07",
+      "statusNote": "Introduction announced Dec. 7, 2026, the first day of the 2027-28 session. The author's release does not give the bill number; SB 27 is the number reported by KQED (as cited on Wikipedia) and other news reports.",
+      "categories": [
+        "ai-frontier-safety"
+      ],
+      "summary": "As described by its author, would require large frontier AI developers to publish monthly, independently verified reports on how they split computing resources among risk mitigation, research and development, and serving customers, and cap the computing power used to build more capable systems. When AI capabilities advance faster than developers can mitigate catastrophic or security risks, the Governor's Office of Emergency Services could limit computing for frontier AI research and development, delay or limit internal deployment of new models that automate AI research, and require a minimum share of research computing for risk mitigation; such steps would need specific findings and would be rescinded once the conditions end.",
+      "labelType": "source-summary",
+      "source": {
+        "title": "Sen. Josh Becker: Senator Becker Introduces First-of-Its-Kind Legislation to Ensure AI Safety Keeps Pace with Innovation (Dec. 7, 2026)",
+        "url": "https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure"
+      },
+      "publishedDate": null,
+      "lastVerified": "2026-12-13",
+      "confidence": "medium",
+      "coding": {
+        "regulatoryOrientation": "precautionary",
+        "levelOfGovernment": [
+          "state"
+        ],
+        "instruments": [
+          "disclosure",
+          "audits",
+          "bans"
+        ],
+        "issueAreas": [
+          "safety"
+        ],
+        "specificity": "legislative-action",
+        "evidenceType": "bill",
+        "coder": "model-draft",
+        "reviewed": false
+      },
+      "version": 1,
+      "history": [
+        {
+          "version": 1,
+          "date": "2026-12-13",
+          "note": "Added at the project owner's request as one of the California bills named by Anthropic CEO Dario Amodei in a post on X the day after they were announced (the post could not be opened from the build environment; its wording is from search results). Author, sponsors, date and provisions read on Sen. Becker's Dec. 7, 2026 release on his official Senate site. The release does not give the bill number: SB 27 is from Wikipedia's article on recursive self-improvement, which cites KQED, and from news reports found by search. The provisions are as the author describes them and were not checked against the bill text, because the legislature's bill pages refuse automated readers, so Medium confidence. Coding and categories were assigned by an AI model and have not been reviewed by a person."
+        }
+      ]
+    },
+    {
       "id": "us-s3062-guard-act",
       "state": "US",
       "session": "119th Congress (2025-2026)",

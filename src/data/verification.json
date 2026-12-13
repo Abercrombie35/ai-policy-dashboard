@@ -7089,6 +7089,53 @@
       ],
       "quote": "Asked about data centers at a Fairbanks Labor Day event, she said she takes her \"cue from the people of that region,\" deferring to local support provided it doesn't strain the grid for existing ratepayers.",
       "level": "high"
+    },
+    "ca-2027-ab1": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-13",
+      "method": "assistant-official-source",
+      "note": "Read on Asm. Rebecca Bauer-Kahan's official release of Dec. 7, 2026 (opened 2026-12-13): she introduced AB 1, the ASSURE Act, with coauthors Speaker Robert Rivas and Sen. Steve Padilla (D-San Diego), sponsored by Encode AI, the Secure AI Project and Attorney General Rob Bonta; the summary follows the release's list of key provisions. CalMatters (Dec. 9, 2026) also reports that her Assembly Bill 1 lowers the threshold to one death or serious injury and would let a state agency shut down models in an emergency. The bill text on leginfo.legislature.ca.gov refuses automated readers and was not read, so Medium.",
+      "sources": [
+        {
+          "title": "Asm. Rebecca Bauer-Kahan: Assemblymember Bauer-Kahan Introduces AB 1, The AI Safety Standards, Uniform Review, and Enforcement (ASSURE) Act (Dec. 7, 2026)",
+          "url": "https://bauer-kahan.asmdc.org/press-releases/20261207-assemblymember-bauer-kahan-introduces-ab-1-ai-safety-standards-uniform"
+        },
+        {
+          "title": "CalMatters: What counts as catastrophic risk? California revisits its 'nation-leading' AI law (Dec. 9, 2026)",
+          "url": "https://calmatters.org/economy/technology/2026/12/artificial-intelligence-catastrophic-risk-new-bills/"
+        }
+      ],
+      "quote": "Today, Assemblymember Bauer-Kahan, chair of the California State Assembly’s Privacy and Consumer Protection Committee, alongside coauthors Assembly Speaker Rivas and State Senator Padilla, introduced AB 1, the AI Safety Standards, Uniform Review, and Enforcement (ASSURE) Act, sponsored by Encode AI, Secure AI Project, and California State Attorney General Bonta.",
+      "unconfirmed": [
+        "The provisions, against the bill text."
+      ],
+      "level": "medium"
+    },
+    "ca-2027-sb27": {
+      "result": "confirmed",
+      "checkedOn": "2026-12-13",
+      "method": "assistant-official-source",
+      "note": "Read on Sen. Josh Becker's official release of Dec. 7, 2026 (opened 2026-12-13): on the first day of the 2027-28 session he announced the introduction of the Keeping Human Control of AI Act, sponsored by Attorney General Rob Bonta, Encode AI and the Secure AI Project; the summary follows the release. The release does not give the bill number: SB 27 is from Wikipedia's article on recursive self-improvement, which cites KQED, and from news reports found by search. The bill text on leginfo.legislature.ca.gov refuses automated readers and was not read, so Medium.",
+      "sources": [
+        {
+          "title": "Sen. Josh Becker: Senator Becker Introduces First-of-Its-Kind Legislation to Ensure AI Safety Keeps Pace with Innovation (Dec. 7, 2026)",
+          "url": "https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure"
+        },
+        {
+          "title": "Wikipedia: Recursive self-improvement (names SB 27, citing KQED)",
+          "url": "https://en.wikipedia.org/wiki/Recursive_self-improvement"
+        },
+        {
+          "title": "KQED: California lawmakers look to pace AI development amid concerns over explosive growth (cited by Wikipedia; not opened)",
+          "url": "https://www.kqed.org/news/12113018/california-lawmakers-look-to-pace-ai-development-amid-concerns-over-explosive-growth"
+        }
+      ],
+      "quote": "On day one of the 2027-28 Legislative Session, State Senator Josh Becker (D-Menlo Park) today announced the introduction of the Keeping Human Control of AI Act alongside Attorney General Rob Bonta, AI safety advocates, technical experts, an industry whistleblower, and an academic researcher at a press conference outside the California State Capitol.",
+      "unconfirmed": [
+        "The bill number SB 27, on an official page.",
+        "The provisions, against the bill text."
+      ],
+      "level": "medium"
     }
   },
   "relays": [
