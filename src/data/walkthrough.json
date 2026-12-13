@@ -107,10 +107,10 @@
       "title": "What the Site Tracks for the US (and Policy Buckets)",
       "audioStart": 114,
       "audioEnd": 159,
-      "description": "Lists the tracked midterm Senate and governor races and the six policy buckets the site codes (bans, governance laws, national security, AI safety, moratoriums, economy & labor markets).",
+      "description": "Lists the tracked midterm Senate, governor and House races and the six policy buckets the site codes (bans, governance laws, national security, AI safety, moratoriums, economy & labor markets).",
       "keyTakeaways": [
-        "Mid-term Senate races: AK, CA, TX, CT, IA, MI, OH, CT, ME, FL",
-        "Governor races: TX, MI, CT, FL",
+        "Mid-term Senate races: AK, FL, IA, KS, ME, MI, OH & TX",
+        "Governor races: CA, CT, FL, MI & TX; House race: CT-4",
         "Six policy buckets tracked: bans, governance laws, national security, AI safety, moratoriums, economy & labor markets",
         "Data centers and everything-else-in-AI are deliberately given equal space"
       ],
@@ -129,8 +129,8 @@
           "y": 3,
           "w": 40,
           "h": 97,
-          "label": "US map: tracked Senate & governor races",
-          "caption": "Mid-term Senate races: AK, CA, TX, CT, IA, MI, OH, CT, ME & FL; governor races: TX, MI, CT & FL."
+          "label": "US map: tracked Senate, governor & House races",
+          "caption": "Mid-term Senate races: AK, FL, IA, KS, ME, MI, OH & TX; governor races: CA, CT, FL, MI & TX; House race: CT-4."
         }
       ],
       "audioSource": "walkthrough"
