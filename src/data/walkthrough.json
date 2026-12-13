@@ -8,11 +8,11 @@
       "title": "One-Stop AI Policy Tracker",
       "audioStart": 0,
       "audioEnd": 15,
-      "description": "Title slide for the project: a one-stop tracker evaluating how US midterm candidates and upcoming European presidential candidates talk about AI policy.",
+      "description": "Title slide for the project: a one-stop tracker evaluating how candidates in the US midterms and in recent and upcoming European national elections talk about AI policy.",
       "keyTakeaways": [
         "Project goal: one tracker for everything politicians say and propose on AI",
         "Covers the just-concluded US midterm elections",
-        "Also covers upcoming European presidential elections, added at the professor's suggestion"
+        "Also covers five European national elections (one presidential, four parliamentary), added at the professor's suggestion"
       ],
       "transcript": "Hi, welcome to this presentation. I am presenting my project for this, which is essentially a tracker, and I'll show everyone the tracker in some time. The whole idea was to have a one-stop shop for AI policies—anything related to politics and AI in one bucket—which is why I evaluated the midterm elections that just happened, and on [Professor's] insistence I sort of also added a scenario where we track the upcoming European presidential elections.",
       "zoomRegions": [],
@@ -44,7 +44,7 @@
       "keyTakeaways": [
         "Original goal: a self-updating site tracking public AI statements across all 52 states",
         "Final build: categorizes statements and proposals into policy views, race by race",
-        "Tracks 14 US races (5 Senate, 5 governor) plus 5 European presidential elections",
+        "Tracks 14 US races (8 Senate, 5 governor, 1 House) plus 5 European elections (1 presidential, 4 parliamentary)",
         "Two tracked areas: data centers, and everything else (governance, regulation, safety, training, national security)"
       ],
       "transcript": "What I set out to build was a one-stop shop for what politicians are saying with respect to AI. But because so much has changed between what my initial plan was at the start of the semester versus what it is now, I see that instead of tracking where politicians are making these public statements, we can categorize them into policy views. And in terms of policy views, what we did was obviously track what they're saying, what their statements are, and what their proposals are for each of the 14 races that you see there.",
