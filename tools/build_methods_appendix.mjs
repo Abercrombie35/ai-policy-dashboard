@@ -42,7 +42,11 @@ const high = confirmed.filter(([, c]) => c.level === 'high');
 const byResult = count(checks.map(([, c]) => c), (c) => c.result);
 const METHOD_NAMES = { 'chatgpt-primary-source': 'primary source (relayed)', 'assistant-official-source': 'primary source (AI research assistant)', 'assistant-page-quote': 'passage found on the source page (AI research assistant)', 'gemini-primary-source': 'primary source (relayed, Gemini)' };
 const byMethod = count(checks.map(([, c]) => c), (c) => METHOD_NAMES[c.method] || 'web search, other reports');
-const candidates = races.flatMap((r) => r.candidates.map((c) => ({ ...c, race: r })));
+// Candidates still running are counted; one who withdrew stays in the data for reference.
+const active = (r) => r.candidates.filter((c) => !c.withdrawn);
+const candidates = races.flatMap((r) => active(r).map((c) => ({ ...c, race: r })));
+const MONTHS = ['Jan.', 'Feb.', 'March', 'April', 'May', 'June', 'July', 'Aug.', 'Sept.', 'Oct.', 'Nov.', 'Dec.'];
+const shortDate = (s) => { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s || ''); return m ? `${MONTHS[+m[2] - 1]} ${+m[3]}, ${m[1]}` : s; };
 const reviewed = research.filter((r) => r.coding?.reviewed).length;
 
 p('# Methods appendix');
@@ -54,7 +58,15 @@ p('## 1. Scope and sample');
 p();
 p(`${races.length} races (${races.filter((r) => r.state).length} in the United States, ${races.filter((r) => r.country).length} abroad), ${candidates.length} candidates, ${research.length} candidate records, ${bills.length} bills and announced proposals, ${partyLines.length} party-line positions and ${results.length} election results.`);
 p();
-table(['Race', 'Place', 'Election', 'Candidates', 'Records'], races.map((r) => [r.office, place(r), r.electionDate + (r.runoffDate ? ` / runoff ${r.runoffDate}` : ''), r.candidates.length, research.filter((x) => x.raceId === r.id).length]));
+table(['Race', 'Place', 'Election', 'Candidates', 'Records'], races.map((r) => [r.office, place(r), r.electionDate + (r.runoffDate ? ` / runoff ${r.runoffDate}` : ''), `${active(r).length}${r.candidateNote ? '\\*' : ''}`, research.filter((x) => x.raceId === r.id).length]));
+// Footnotes on the counts: candidates who withdrew, and a race's own note (France: Bardella).
+for (const r of races) {
+  const gone = r.candidates.filter((c) => c.withdrawn);
+  const parts = [];
+  if (r.candidateNote) parts.push(`${r.candidateNote.text} Source: [${r.candidateNote.sourceLabel}](${r.candidateNote.source.url}).`);
+  if (gone.length) parts.push(`${gone.map((c) => `${c.name} withdrew on ${shortDate(c.withdrawn)}`).join('; ')} and ${gone.length === 1 ? 'is' : 'are'} not counted; ${gone.length === 1 ? 'the record stays' : 'their records stay'} for reference and ${gone.length === 1 ? 'is' : 'are'} included in the Records column.`);
+  if (parts.length) { p(`${r.candidateNote ? '\\* ' : ''}${place(r)}: ${parts.join(' ')}`); p(); }
+}
 if (selection) {
   p('### Senate race selection');
   p();

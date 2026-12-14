@@ -2,7 +2,7 @@
 // with what they said and proposed, the bills they sponsored and how their
 // race turned out. Derived from the race, record, bill and result files, so a
 // person page can never disagree with the rest of the site.
-import { races, bills, results, itemsForRace, placeOf, isInternational, officeType } from './data';
+import { races, bills, results, itemsForRace, placeOf, isInternational, officeType, shortDate } from './data';
 
 export const personSlug = (name) =>
   name
@@ -15,6 +15,7 @@ export const personSlug = (name) =>
 const TITLES = { 'U.S. Senate': 'Senator', Governor: 'Governor', 'U.S. House': 'Representative', President: 'President' };
 
 function outcome(race, candidate) {
+  if (candidate.withdrawn) return { kind: 'withdrawn', label: `Withdrew ${shortDate(candidate.withdrawn)}` };
   const result = results.find((r) => r.raceId === race.id);
   if (!result || race.status === 'upcoming') return { kind: 'running', label: 'Candidate' };
   const won = result.winner?.candidateId === candidate.id || result.winner?.name === candidate.name;

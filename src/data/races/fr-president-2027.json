@@ -11,6 +11,16 @@
     "note": "President Emmanuel Macron cannot run for a third consecutive term."
   },
   "nomineesSource": "Candidacies are not final: the official list follows the Constitutional Council's validation of 500 sponsorships in early 2027. Listed here: declared candidates leading the polls and in coverage of AI policy, as of Nov. 2026, plus Jordan Bardella as the RN's alternate.",
+  "candidateNote": {
+    "candidateId": "jordan-bardella",
+    "text": "Includes Jordan Bardella, listed as the RN's alternate; Marine Le Pen is the RN's candidate and Bardella her intended prime minister.",
+    "sourceLabel": "RTL, Aug. 29, 2026",
+    "source": {
+      "title": "RTL: « Nous allons mener cette campagne côte à côte » : Jordan Bardella affirme qu’il sera « le premier soutien » de Marine Le Pen et son Premier ministre en cas de victoire",
+      "url": "https://www.rtl.fr/actu/politique/nous-allons-mener-cette-campagne-cote-a-cote-jordan-bardella-affirme-qu-il-sera-le-premier-soutien-de-marine-le-pen-et-son-premier-ministre-en-cas-de-victoire-7900666618"
+    },
+    "publishedDate": "2026-08-29"
+  },
   "candidates": [
     {
       "id": "marine-le-pen",

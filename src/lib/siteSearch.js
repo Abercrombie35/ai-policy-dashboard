@@ -3,7 +3,7 @@
 // opens a page that exists. Matching is plain text (no AI model): every word
 // typed must start a word of the entry, or the typed bill number must match
 // (spaces and dots ignored, so "HB149", "hb 149" and "HB 149" are the same).
-import { races, bills, billStatuses, placeOf, isVerified } from './data';
+import { races, bills, billStatuses, placeOf, isVerified, activeCandidates } from './data';
 import { people } from './people';
 
 // Lower case, accents removed: "Mélenchon" -> "melenchon".
@@ -41,7 +41,8 @@ function personEntry(p) {
 }
 
 function raceEntry(race) {
-  const names = (race.candidates || []).map((c) => c.name);
+  // Candidates still running; one who withdrew can still be found by name below.
+  const names = activeCandidates(race).map((c) => c.name);
   const shown = names.slice(0, 3).join(', ');
   return {
     kind: 'race',
@@ -51,7 +52,7 @@ function raceEntry(race) {
     link: raceLink(race),
     titleWords: words(raceTitle(race)),
     // Two-letter state codes and candidates' names and parties find a race too.
-    otherWords: [...words(race.state || race.country), ...names.flatMap(words), ...(race.candidates || []).flatMap((c) => words(c.party))],
+    otherWords: [...words(race.state || race.country), ...(race.candidates || []).flatMap((c) => [...words(c.name), ...words(c.party)])],
     numbers: [],
     draft: false,
   };
