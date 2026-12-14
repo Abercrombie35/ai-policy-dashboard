@@ -9,7 +9,7 @@ import {
   races, bills, results, researchRecords, itemsForRace, publicOpinion, voterPriorities, partyLines, codebook,
   internationalNextSteps, elections, stateName, countryName, placeOf, isInternational, officeType, headlineOf,
   categoriesOf, trackOf, shortDate, certificationText, figuresStatus, billStatuses, stanceLabel, questionById,
-  categoryById, geo, profileItemsForRace,
+  categoryById, geo, profileItemsForRace, activeCandidates,
 } from './data';
 import { people } from './people';
 import { US_REGIONS, NATIONAL, groupOfPersonPlace } from './regions';
@@ -100,7 +100,9 @@ export function buildIndex() {
 
   // Races: who is running, and when.
   for (const race of races) {
-    const cands = (race.candidates || []).map((c) => `${c.name} (${isInternational(race) ? c.party : partyTag(c.party)})`);
+    // Candidates still running; a footnote on the count (France: Bardella) follows the list.
+    const note = race.candidateNote;
+    const cands = activeCandidates(race).map((c) => `${c.name}${note?.candidateId === c.id ? '*' : ''} (${isInternational(race) ? c.party : partyTag(c.party)})`);
     const dates = race.runoffDate ? `${shortDate(race.electionDate)}, runoff ${shortDate(race.runoffDate)}` : shortDate(race.electionDate);
     add({
       id: `race:${race.id}`, kind: 'race', title: raceName(race),
@@ -108,6 +110,15 @@ export function buildIndex() {
       link: raceLink(race), linkLabel: `${raceName(race)} race`, entities: raceEntities(race),
       terms: `${race.office} race election candidates running ${race.seat?.note || ''}`,
     });
+    // The count and its footnote get their own short passage, so the note isn't cut off.
+    if (note) {
+      add({
+        id: `race-count:${race.id}`, kind: 'race', title: `${raceName(race)}: candidates counted`,
+        text: `${raceName(race)}: ${cands.length} candidates are counted*. *${note.text.replace(/\.$/, '')} (${note.sourceLabel}).`,
+        link: raceLink(race), linkLabel: `${raceName(race)} race`, entities: raceEntities(race),
+        terms: `how many candidates count number running ${race.office} race`,
+      });
+    }
   }
 
   // Results and certification.
@@ -229,6 +240,7 @@ export function buildIndex() {
       if (outcome.kind === 'won') return `won the ${raceName(race)} race (${status})`;
       if (outcome.kind === 'lost') return `lost the ${raceName(race)} race (${status})`;
       if (outcome.kind === 'largest' || outcome.kind === 'seats') return `${outcome.kind === 'largest' ? 'leads the largest party' : 'party leader'} in the ${raceName(race)} election, ${outcome.label.replace(/^[^:]*:\s*/, '')}`;
+      if (outcome.kind === 'withdrawn') return `withdrew from the ${raceName(race)} race (${outcome.label.replace(/^Withdrew /, '')})`;
       return `candidate in the ${raceName(race)} race`;
     });
     const billCount = person.bills.length ? `${roles.length ? '; ' : ''}sponsor of ${person.bills.length} tracked bill${person.bills.length === 1 ? '' : 's'}` : '';

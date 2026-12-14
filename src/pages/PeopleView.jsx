@@ -2,7 +2,7 @@ import React, { useMemo, useState } from 'react';
 import ItemCard, { HiddenDraftsNotice } from '../components/ItemCard';
 import BillCard from '../components/BillCard';
 import { people, personById, recordsForPerson } from '../lib/people';
-import { filterDrafts, placeOf, domains, domainsOf, trackOf } from '../lib/data';
+import { filterDrafts, placeOf, domains, domainsOf, trackOf, races, activeCandidates, shortDate } from '../lib/data';
 import { useDrafts } from '../lib/drafts';
 import { salienceFor } from '../lib/salience';
 import { SaliencePips } from '../components/Salience';
@@ -16,6 +16,22 @@ const lastName = (name) => name.replace(/\(.*?\)/g, '').trim().split(/\s+/).slic
 const byLastName = (a, b) => lastName(a.name).localeCompare(lastName(b.name)) || a.name.localeCompare(b.name);
 
 const partyClass = (p) => (p || '').toLowerCase().split(' ')[0];
+
+// A country group's note when its race's candidate count needs a footnote
+// (France: 7 candidates still running, Bardella's place among them).
+function countNote(groupId) {
+  const race = races.find((r) => r.country && `country-${r.country}` === groupId && r.candidateNote);
+  if (!race) return null;
+  const note = race.candidateNote;
+  const gone = (race.candidates || []).filter((c) => c.withdrawn);
+  return (
+    <>
+      {activeCandidates(race).length} candidates in the {race.cycle} {race.office === 'President' ? 'presidential election' : 'election'}*
+      {gone.map((c) => `, plus ${c.name}, who withdrew on ${shortDate(c.withdrawn)}`).join('')}. *{note.text.replace(/\.$/, '')} (
+      <a href={note.source.url} target="_blank" rel="noopener noreferrer">{note.sourceLabel}</a>).
+    </>
+  );
+}
 const raceLink = (race) => (race.country ? `#/country/${race.country}/${race.id}` : `#/state/${race.state}/${race.id}`);
 
 function PartyTag({ party }) {
@@ -143,14 +159,16 @@ function PeopleView() {
   const tip = useHoverTip();
   const data = useCandidateData();
   const match = (p) => (!q || p.name.toLowerCase().includes(q.toLowerCase())) && matches(groupOfPerson(p));
-  const candidates = useMemo(() => people.filter((p) => p.races.length > 0), []);
+  // Counted candidates are those still running; one who withdrew stays listed.
+  const candidates = useMemo(() => people.filter((p) => p.races.some((r) => !r.candidate.withdrawn)), []);
+  const withdrew = useMemo(() => people.filter((p) => p.races.length > 0 && p.races.every((r) => r.candidate.withdrawn)), []);
   const sponsors = useMemo(() => people.filter((p) => p.races.length === 0), []);
   const elected = candidates.filter((p) => p.races.some((r) => r.title));
   const groups = useMemo(() => {
     const map = new Map();
     for (const p of people) {
       const g = groupOfPersonPlace(p);
-      if (!map.has(g.id)) map.set(g.id, { ...g, people: [] });
+      if (!map.has(g.id)) map.set(g.id, { ...g, note: g.note || countNote(g.id), people: [] });
       map.get(g.id).people.push(p);
     }
     return [...map.values()]
@@ -178,7 +196,8 @@ function PeopleView() {
         <h2>People</h2>
         <p>
           A page for every candidate in a tracked race and every bill sponsor: what they said and proposed on AI, the bills
-          they sponsored and how their race turned out. {candidates.length} candidates ({elected.length} elected in 2026)
+          they sponsored and how their race turned out. {candidates.length} candidates ({elected.length} elected in 2026
+          {withdrew.length > 0 && `; ${withdrew.length} who withdrew ${withdrew.length === 1 ? 'is' : 'are'} listed but not counted`})
           and {sponsors.length} other bill sponsors, grouped by U.S. region (<a href="#/methods#people-regions">which
           states</a>) and, outside the U.S., by country.
         </p>

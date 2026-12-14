@@ -8,9 +8,28 @@ import { RaceDeviation, RaceStances } from './Analysis';
 import { CheckNote } from './PolicyBox';
 import { VoterPriorities } from './OpinionCharts';
 import { RaceSalience } from './Salience';
-import { filterDrafts, placeOf, blocs, BLOC_IDS, supersededForRace, shortDate, signalsForRace } from '../lib/data';
+import { filterDrafts, placeOf, blocs, BLOC_IDS, supersededForRace, shortDate, signalsForRace, activeCandidates } from '../lib/data';
 import { useDrafts } from '../lib/drafts';
 import '../styles/RaceView.css';
+
+// How many candidates are counted, when a candidate withdrew or the count needs
+// a footnote (France: Jordan Bardella). Withdrawn candidates stay listed below.
+function CandidateCount({ race }) {
+  const note = race.candidateNote;
+  const gone = (race.candidates || []).filter((c) => c.withdrawn);
+  if (!note && !gone.length) return null;
+  return (
+    <p className="race-source">
+      Counted: {activeCandidates(race).length} candidates{note ? '*' : ''}
+      {gone.map((c) => `; ${c.name} withdrew on ${shortDate(c.withdrawn)} and is listed for reference`).join('')}.
+      {note && (
+        <>
+          {' '}*{note.text.replace(/\.$/, '')} (<a href={note.source.url} target="_blank" rel="noopener noreferrer">{note.sourceLabel}</a>).
+        </>
+      )}
+    </p>
+  );
+}
 
 // AIPD-104: prototype drafts replaced by sourced records are named, not shown.
 function SupersededNote({ race }) {
@@ -88,6 +107,7 @@ function RaceView({ race, onBack }) {
           <span title={race.seat?.note}>{SEAT_LABELS[race.seat?.type] || race.seat?.type}{abroad && race.seat?.note ? `: ${race.seat.note}` : ''}</span>
         </p>
         {race.nomineesSource && <p className="race-source">Candidates listed: {race.nomineesSource}</p>}
+        <CandidateCount race={race} />
         <SupersededNote race={race} />
         {abroad && <ContextNotes race={race} />}
         {abroad && <BlocLegend />}

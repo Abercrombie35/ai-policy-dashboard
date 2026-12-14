@@ -171,6 +171,12 @@ for (const file of raceFiles) {
     if (c.bloc != null && !BLOCS.has(c.bloc)) fail(where, `candidate ${c.id}: unknown bloc "${c.bloc}"`);
     checkDate(where, `candidate ${c.id} withdrawn`, c.withdrawn);
   }
+  if (race.candidateNote) {
+    const n = race.candidateNote;
+    if (!n.text || !n.source?.url || !n.sourceLabel) fail(`${where} candidateNote`, 'needs text, a sourceLabel and a source URL');
+    if (n.candidateId && !candidateIds.has(n.candidateId)) fail(`${where} candidateNote`, `unknown candidate "${n.candidateId}"`);
+    checkDate(`${where} candidateNote`, 'publishedDate', n.publishedDate, false, true);
+  }
   raceCandidates[race.id] = candidateIds;
   raceCountry[race.id] = race.country || null;
   // Results are separately labeled records in results.json. The old

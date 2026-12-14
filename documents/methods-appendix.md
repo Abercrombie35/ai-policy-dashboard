@@ -1,10 +1,10 @@
 # Methods appendix
 
-Generated from the dashboard's data on 2026-12-13 (site version 2026-12-13.3, codebook 1.2) by `npm run appendix`. The Methodology page on the site is the readable version of the same definitions; this appendix adds the current counts, the reliability results (when available) and the limitations.
+Generated from the dashboard's data on 2026-12-14 (site version 2026-12-14.1, codebook 1.2) by `npm run appendix`. The Methodology page on the site is the readable version of the same definitions; this appendix adds the current counts, the reliability results (when available) and the limitations.
 
 ## 1. Scope and sample
 
-19 races (14 in the United States, 5 abroad), 60 candidates, 183 candidate records, 119 bills and announced proposals, 12 party-line positions and 15 election results.
+19 races (14 in the United States, 5 abroad), 59 candidates, 183 candidate records, 119 bills and announced proposals, 12 party-line positions and 15 election results.
 
 | Race | Place | Election | Candidates | Records |
 |---|---|---|---|---|
@@ -16,7 +16,7 @@ Generated from the dashboard's data on 2026-12-13 (site version 2026-12-13.3, co
 | Parliament (Eduskunta) | FI | 2027-04-18 | 7 | 18 |
 | Governor | FL | 2026-11-03 | 2 | 9 |
 | U.S. Senate (special) | FL | 2026-11-03 | 2 | 5 |
-| President | FR | 2027-04-18 / runoff 2027-05-02 | 8 | 19 |
+| President | FR | 2027-04-18 / runoff 2027-05-02 | 7\* | 19 |
 | U.S. Senate | IA | 2026-11-03 | 2 | 4 |
 | Parliament | IT | 2027-12-22 | 6 | 14 |
 | U.S. Senate | KS | 2026-11-03 | 2 | 10 |
@@ -27,6 +27,8 @@ Generated from the dashboard's data on 2026-12-13 (site version 2026-12-13.3, co
 | Parliament (Sejm and Senate) | PL | 2027-11-11 | 7 | 16 |
 | Governor | TX | 2026-11-03 | 2 | 10 |
 | U.S. Senate | TX | 2026-11-03 | 2 | 6 |
+
+\* FR: Includes Jordan Bardella, listed as the RN's alternate; Marine Le Pen is the RN's candidate and Bardella her intended prime minister. Source: [RTL, Aug. 29, 2026](https://www.rtl.fr/actu/politique/nous-allons-mener-cette-campagne-cote-a-cote-jordan-bardella-affirme-qu-il-sera-le-premier-soutien-de-marine-le-pen-et-son-premier-ministre-en-cas-de-victoire-7900666618). François Ruffin withdrew on Nov. 22, 2026 and is not counted; the record stays for reference and is included in the Records column.
 
 ### Senate race selection
 
@@ -194,7 +196,7 @@ Inter-coder reliability, 2026-11-29: 2 coders, 37 items coded by both. Round 2: 
 
 ## 10. Limitations
 
-- Sample size: 19 races and 60 candidates; findings describe these races, not all 2026 contests.
+- Sample size: 19 races and 59 candidates; findings describe these races, not all 2026 contests.
 - Search-based checks: 212 claims were last checked by comparing other published reports on the web, not the primary source; these are at most Medium confidence.
 - Relayed primary-source checks: primary sources were opened by the project owner through ChatGPT or Gemini, not directly by the build environment; each relay and decision is kept in documents/chatgpt-verification so it can be audited. By the project owner's decision (Dec. 10, 2026), a claim a relay confirms in full is High even when the confirming page was a news report or undated, so High does not always mean the primary source itself was read; such records say so in their history.
 - Assistant primary-source checks: 12 claims were last checked by the AI research assistant against the official or pollster's own release, opened directly; each check names that release in src/data/verification.json.

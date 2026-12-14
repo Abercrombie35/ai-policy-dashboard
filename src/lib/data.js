@@ -235,6 +235,10 @@ const supersededIds = new Set(supersededData.items.map((i) => i.id));
 export const isSuperseded = (item) => supersededIds.has(item.id);
 export const supersededForRace = (raceId) => (supersededData.raceId === raceId ? supersededData : null);
 export const signalsForRace = (race) => (race.contextSignals || []).filter((s) => !isSuperseded(s));
+// Candidates still running: a candidate who withdrew stays listed, with their
+// record, but is not counted.
+export const activeCandidates = (race) => (race.candidates || []).filter((c) => !c.withdrawn);
+
 export const itemsForRace = (race) => [...(race.items || []).filter((i) => !isSuperseded(i)), ...researchRecords.filter((r) => r.raceId === race.id)];
 
 // Profiles, endorsements and projections for the U.S. candidates (the race page's
