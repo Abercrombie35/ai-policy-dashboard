@@ -56,7 +56,7 @@ Built from the project proposal and the dashboard as deployed on Nov. 26, 2026 (
 | AIPD-301 | Track B: officeholders and state legislation | Officeholder profiles | 13 | **Must** | Done (Nov. 27; People pages for every candidate and bill sponsor; structured votes wait for AIPD-305) | - |
 | AIPD-302 | Track B: officeholders and state legislation | Check licences for legislative data sources | 2 | **Must** | Done (Nov. 26, with AIPD-312) | - |
 | AIPD-303 | Track B: officeholders and state legislation | Automatic bill data from official or open sources | 13 | **Must** | In progress (Dec. 4: built; the sync script, weekly GitHub Action and tests are in place and tested with stand-in data; waiting for two API keys (Congress.gov, Open States) and one repository setting, then a first run; see documents/bill-sync) | AIPD-302 |
-| AIPD-306 | Track B: officeholders and state legislation | Rhetoric-versus-action measure | 8 | **Must** | Done (Nov. 29; topic and position matching on the Policy analysis page, per politician and per state, method on the Methodology page, rhetoric-action.csv; votes data waits for AIPD-305) | AIPD-301, AIPD-305 |
+| AIPD-306 | Track B: officeholders and state legislation | Rhetoric-versus-action measure | 8 | **Must** | Done (Nov. 29; topic and position matching on the Policy analysis page, per politician and per state, method on the Methodology page, rhetoric-action.csv; since Dec. 15, 2026, recorded floor votes on the tracked bills count as actions, for topics only) | AIPD-301, AIPD-305 |
 | AIPD-404 | Track C: elections outside the U.S. (2027) | Record France's two-round result | 3 | **Must** | In progress (two-round model built; results after Apr. 18 and May 2, 2027) | - |
 | AIPD-501 | Analysis and paper | RQ1 party comparison for the paper | 5 | **Must** | Done (Nov. 29; three figures on the Party comparison page with 95% intervals, each downloadable as SVG, PNG and CSV; re-run once AIPD-202 review is done) | AIPD-106, AIPD-202 |
 | AIPD-503 | Analysis and paper | Conditional regulatory scenarios | 8 | **Must** | Done (Nov. 27; four labelled projections on #/scenarios with assumptions and evidence; all reviewed Dec. 9, and the data center cost scenario rewritten after that rule became law) | - |
@@ -410,7 +410,7 @@ Acceptance criteria:
 - [ ] Shown on bill and person pages
 
 #### AIPD-306: Rhetoric-versus-action measure
-*Must · 8 points · Done (Nov. 29; topic and position matching on the Policy analysis page, per politician and per state, method on the Methodology page, rhetoric-action.csv; votes data waits for AIPD-305) · Proposal: RQ3, §6 item 3 · Depends on: AIPD-301, AIPD-305*
+*Must · 8 points · Done (Nov. 29; topic and position matching on the Policy analysis page, per politician and per state, method on the Methodology page, rhetoric-action.csv; since Dec. 15, 2026, recorded floor votes on the tracked bills count as actions, for topics only) · Proposal: RQ3, §6 item 3 · Depends on: AIPD-301, AIPD-305*
 
 As a researcher, I want each politician's statements compared with their bills and votes so that RQ3 is answered with a stated method.
 
@@ -419,7 +419,7 @@ Acceptance criteria:
 - [x] A table per politician and per state on the Policy analysis page
 - [x] Included in downloads
 
-Note: Core contribution of the paper.
+Note: Core contribution of the paper. Dec. 15, 2026, by the project owner's decision: each candidate's recorded floor votes (yes or no on a passage vote in the official roll calls) on the bills in the legislation dataset now count as actions. Votes carry no position coding, so they change who has an action and the topic overlap, not the position comparison. With them, 16 of 28 U.S. candidates have a recorded action (was 14; Jim Himes and Angie Nixon added).
 
 #### AIPD-307: Notable officials beyond candidates
 *Could · 8 points · To do · Proposal: §1 Stage 2 · Depends on: AIPD-301*

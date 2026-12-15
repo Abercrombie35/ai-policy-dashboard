@@ -203,8 +203,9 @@ function MethodsView() {
         <p>
           Words are a politician's sourced records coded as general rhetoric, a stated principle or a concrete proposal (a
           campaign promise is still words). Actions are records coded as legislative action (a bill, vote, signed law,
-          executive order or official act) plus bills in the legislation dataset that list the politician as a sponsor. Drafts
-          are left out.
+          executive order or official act), bills in the legislation dataset that list the politician as a sponsor, and their
+          recorded floor votes on those bills: each yes or no on a passage vote in the official roll calls of the tracked
+          legislatures (procedural votes and not voting are left out). Drafts are left out.
         </p>
         <p>
           <strong>Topics.</strong> The policy categories of their words are compared with the categories of their actions.
@@ -213,7 +214,7 @@ function MethodsView() {
         </p>
         <p>
           <strong>Positions.</strong> For each policy question, the set of positions in their words is compared with the set
-          in their action records (bills carry no position coding, so they count for topics only):
+          in their action records (bills and floor votes carry no position coding, so they count for topics only):
         </p>
         <ul>{Object.entries(MATCH).map(([id, m]) => <li key={id}><strong>{m.label}</strong>: {m.description}</li>)}</ul>
         <p>

@@ -128,7 +128,7 @@ p('The unit is a Democratic or Republican candidate in a tracked U.S. race. Figu
 p();
 p('### Rhetoric versus action (AIPD-306)');
 p();
-p('Words are records coded as general rhetoric, a stated principle or a concrete proposal; actions are records coded as legislative action plus bills listing the politician as a sponsor. Topics: the share of policy categories in a politician\'s words that also appear in their actions. Positions: for each policy question, the set of positions in words against the set in action records (bills carry no position coding): consistent (same set), partly consistent (overlap), diverges (no overlap), words only, or action only. Results per politician and per state are on the Policy analysis page and in rhetoric-action.csv.');
+p('Words are records coded as general rhetoric, a stated principle or a concrete proposal; actions are records coded as legislative action, bills listing the politician as a sponsor, and their recorded floor votes on those bills (yes or no on a passage vote in the official roll calls; procedural votes and not voting left out). Topics: the share of policy categories in a politician\'s words that also appear in their actions. Positions: for each policy question, the set of positions in words against the set in action records (bills and floor votes carry no position coding): consistent (same set), partly consistent (overlap), diverges (no overlap), words only, or action only. Results per politician and per state are on the Policy analysis page and in rhetoric-action.csv.');
 p();
 
 p('## 7. Voter priorities, public opinion and trackers');

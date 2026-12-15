@@ -196,6 +196,12 @@ export function checkSummary() {
 }
 export const filterDrafts = (records, includeDrafts) => (includeDrafts ? records : records.filter(isVerified));
 
+// Codebook specificity values that count as words and as actions in the
+// rhetoric-versus-action comparison (src/lib/rhetoric.js) and the campaign
+// topics compared with bills (src/lib/billSupport.js).
+export const WORD_SPECIFICITY = ['general-rhetoric', 'stated-principle', 'concrete-proposal'];
+export const ACTION_SPECIFICITY = 'legislative-action';
+
 // "Said" (rhetoric, stated principles) vs "proposed" (concrete proposals and
 // official actions), derived from the codebook's specificity coding.
 export function trackOf(record) {
