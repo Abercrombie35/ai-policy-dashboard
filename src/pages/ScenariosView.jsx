@@ -1,5 +1,6 @@
 import React from 'react';
 import { scenarios, researchRecords, bills, partyLines, raceById, headlineOf, confidenceLevels, domains, questionById } from '../lib/data';
+import RegulatoryOutlook from '../components/RegulatoryOutlook';
 
 const recordIndex = new Map(researchRecords.map((r) => [r.id, r]));
 const billIndex = new Map(bills.map((b) => [b.id, b]));
@@ -32,6 +33,8 @@ function ScenariosView() {
           read the assumptions first. Reviewed {scenarios.asOf}.
         </p>
       </header>
+      <RegulatoryOutlook />
+      <h3 className="ro-proj-head" id="projections">Projections</h3>
       {scenarios.scenarios.map((sc) => (
         <article key={sc.id} className="item-card scenario-card" id={sc.id}>
           <div className="label-badges">

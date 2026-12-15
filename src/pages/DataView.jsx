@@ -6,6 +6,7 @@ import { allCandidates, deviationCell } from '../lib/analysis';
 import { useDrafts } from '../lib/drafts';
 import { allSalience, SALIENCE_SIGNALS } from '../lib/salience';
 import { rhetoricRows, allRhetoric } from '../lib/rhetoric';
+import { outlookCandidatesCsv, outlookBillsCsv } from '../lib/outlook';
 import { usePartyFilter, groupOfParty, groupOfBill, groupOfPerson, groupOfCandidate } from '../lib/partyFilter';
 
 const ALL = () => true;
@@ -204,6 +205,8 @@ function DataView() {
     { name: `ai-salience${fsuffix}.csv`, label: 'AI salience (CSV)', desc: 'One row per candidate: the four salience signals, the 0-4 score and level, and the records and campaign pages behind them.', make: () => salienceRows(keep), type: 'text/csv' },
     ...(raceVariables ? [{ name: `race-variables${fsuffix}.csv`, label: 'Race-level variables (CSV)', desc: `One row per U.S. race, for research question 2: ${Object.values(raceVariables.definitions).join(' ')}`, make: () => toCsv(RACE_VARIABLE_COLUMNS, raceVariableRows().filter((row) => keep(groupOfParty(row[8])))), type: 'text/csv' }] : []),
     { name: `rhetoric-action${fsuffix}.csv`, label: 'Rhetoric versus action (CSV)', desc: 'One row per politician per policy question compared, plus a topic row: words and action records, sponsored bills, floor votes, topic overlap, positions in words and in action, and the match.', make: () => rhetoricRows(allRhetoric().filter((r) => keep(groupOfCandidate(r.race, r.candidate)))), type: 'text/csv' },
+    { name: `regulatory-outlook-candidates${fsuffix}.csv`, label: 'Regulatory outlook: candidates (CSV)', desc: 'Research question 4, one row per U.S. candidate: stance on federal preemption of state AI laws in words and in actions, party line, the stance search result, and for winners where they serve from January 2027 and their links to bills.', make: () => outlookCandidatesCsv((race, c) => keep(groupOfCandidate(race, c))), type: 'text/csv' },
+    { name: `regulatory-outlook-bills${fsuffix}.csv`, label: 'Regulatory outlook: bills (CSV)', desc: 'Research question 4, one row per U.S. bill or proposal: lead party, whether it can still move in 2027 and its session date, whose votes it would need from January 2027, and the winners linked to it.', make: () => outlookBillsCsv((bill) => keep(groupOfBill(bill))), type: 'text/csv' },
     { name: 'codebook.json', label: 'Codebook (JSON)', desc: 'Dimensions, categories, label types and confidence levels.', make: () => JSON.stringify(codebook, null, 2), type: 'application/json' },
   ];
 

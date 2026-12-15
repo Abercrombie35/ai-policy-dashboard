@@ -1,0 +1,502 @@
+{
+  "note": "Research question 4 (regulatory outlook). Who holds each legislature and executive from January 2027, when each bill's session ends or begins, which in-office acts of tracked winners name a tracked bill, and the fixed search run for candidates with no coded stance on federal preemption of state AI laws. Every election result is treated as final for this analysis, by the project owner's decision of Dec. 15, 2026; the results pages keep their own certified or unofficial labels.",
+  "asOf": "2026-12-15",
+  "president": {
+    "name": "Donald Trump",
+    "party": "R",
+    "since": "2025-01-20",
+    "source": {
+      "title": "Wikipedia: List of presidents of the United States",
+      "url": "https://en.wikipedia.org/wiki/List_of_presidents_of_the_United_States"
+    },
+    "accessed": "2026-12-15",
+    "quote": "The incumbent president is Donald Trump, who assumed office on January 20, 2025."
+  },
+  "chambers": [
+    {
+      "jurisdiction": "US",
+      "chamber": "House",
+      "term": "2027",
+      "seats": {
+        "D": 260,
+        "R": 175,
+        "other": 0,
+        "vacant": 0
+      },
+      "majority": "D",
+      "source": {
+        "title": "Wikipedia: 2026 United States House of Representatives elections",
+        "url": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections"
+      },
+      "accessed": "2026-12-15",
+      "quote": "Infobox: Democratic 260 seats, Republican 175 seats; majority 218."
+    },
+    {
+      "jurisdiction": "US",
+      "chamber": "Senate",
+      "term": "2027",
+      "seats": {
+        "D": 54,
+        "R": 44,
+        "other": 2,
+        "vacant": 0
+      },
+      "majority": "D",
+      "source": {
+        "title": "Wikipedia: 2026 United States Senate elections",
+        "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_elections"
+      },
+      "accessed": "2026-12-15",
+      "quote": "Infobox: Democratic 54 seats, Republican 44, Independent 2. \"Both independent senators—Bernie Sanders (VT) and Angus King (ME)—caucus with the Democratic Party.\"",
+      "note": "The two independents caucus with Democrats, so Democrats hold the majority (56 of 100). The page names Chuck Schumer as majority leader after the election."
+    },
+    {
+      "jurisdiction": "CA",
+      "chamber": "Assembly",
+      "term": "2027",
+      "seats": {
+        "D": 68,
+        "R": 12,
+        "other": 0,
+        "vacant": 0
+      },
+      "majority": "D",
+      "source": {
+        "title": "Wikipedia: 2026 California State Assembly election",
+        "url": "https://en.wikipedia.org/wiki/2026_California_State_Assembly_election"
+      },
+      "accessed": "2026-12-15",
+      "quote": "Infobox: Democratic 68 seats, Republican 12; majority 41."
+    },
+    {
+      "jurisdiction": "CA",
+      "chamber": "Senate",
+      "term": "2027",
+      "seats": {
+        "D": 32,
+        "R": 8,
+        "other": 0,
+        "vacant": 0
+      },
+      "majority": "D",
+      "source": {
+        "title": "Wikipedia: 2026 California State Senate election",
+        "url": "https://en.wikipedia.org/wiki/2026_California_State_Senate_election"
+      },
+      "accessed": "2026-12-15",
+      "quote": "Infobox: Democratic seats after 32, Republican seats after 8; majority 21."
+    },
+    {
+      "jurisdiction": "CT",
+      "chamber": "House",
+      "term": "2027",
+      "seats": {
+        "D": 116,
+        "R": 35,
+        "other": 0,
+        "vacant": 0
+      },
+      "majority": "D",
+      "source": {
+        "title": "Wikipedia: 2026 Connecticut House of Representatives election",
+        "url": "https://en.wikipedia.org/wiki/2026_Connecticut_House_of_Representatives_election"
+      },
+      "accessed": "2026-12-15",
+      "quote": "Infobox: Democratic 116 seats, Republican 35; majority 76."
+    },
+    {
+      "jurisdiction": "CT",
+      "chamber": "Senate",
+      "term": "2027",
+      "seats": {
+        "D": 33,
+        "R": 3,
+        "other": 0,
+        "vacant": 0
+      },
+      "majority": "D",
+      "source": {
+        "title": "Wikipedia: 2026 Connecticut Senate election",
+        "url": "https://en.wikipedia.org/wiki/2026_Connecticut_Senate_election"
+      },
+      "accessed": "2026-12-15",
+      "quote": "Infobox: Democratic 33 seats, Republican 3; majority 19."
+    },
+    {
+      "jurisdiction": "FL",
+      "chamber": "House",
+      "term": "2027",
+      "seats": {
+        "D": 50,
+        "R": 70,
+        "other": 0,
+        "vacant": 0
+      },
+      "majority": "R",
+      "source": {
+        "title": "Wikipedia: 2026 Florida House of Representatives election",
+        "url": "https://en.wikipedia.org/wiki/2026_Florida_House_of_Representatives_election"
+      },
+      "accessed": "2026-12-15",
+      "quote": "Infobox: Republican 70 seats, Democratic 50; majority 61."
+    },
+    {
+      "jurisdiction": "FL",
+      "chamber": "Senate",
+      "term": "2027",
+      "seats": {
+        "D": 13,
+        "R": 26,
+        "other": 1,
+        "vacant": 0
+      },
+      "majority": "R",
+      "source": {
+        "title": "Wikipedia: 2026 Florida Senate election",
+        "url": "https://en.wikipedia.org/wiki/2026_Florida_Senate_election"
+      },
+      "accessed": "2026-12-15",
+      "quote": "Infobox: Republican 26 seats (down 1 from 27), Democratic 13 (up 1 from 12), Independent 1 before the election and none of its 4 candidates elected. \"While Republicans maintained the majority, they lost their two-thirds supermajority, as Democrats gained one seat.\"",
+      "note": "The independent seat (one before the election) was not up in 2026."
+    },
+    {
+      "jurisdiction": "MI",
+      "chamber": "House",
+      "term": "2027",
+      "seats": {
+        "D": 63,
+        "R": 47,
+        "other": 0,
+        "vacant": 0
+      },
+      "majority": "D",
+      "source": {
+        "title": "Wikipedia: 2026 Michigan House of Representatives election",
+        "url": "https://en.wikipedia.org/wiki/2026_Michigan_House_of_Representatives_election"
+      },
+      "accessed": "2026-12-15",
+      "quote": "Infobox: Democratic 63 seats, Republican 47; majority 56."
+    },
+    {
+      "jurisdiction": "MI",
+      "chamber": "Senate",
+      "term": "2027",
+      "seats": {
+        "D": 23,
+        "R": 15,
+        "other": 0,
+        "vacant": 0
+      },
+      "majority": "D",
+      "source": {
+        "title": "Wikipedia: 2026 Michigan Senate election",
+        "url": "https://en.wikipedia.org/wiki/2026_Michigan_Senate_election"
+      },
+      "accessed": "2026-12-15",
+      "quote": "Infobox: Democratic seats after 23, Republican seats after 15; majority 20."
+    },
+    {
+      "jurisdiction": "TX",
+      "chamber": "House",
+      "term": "2027",
+      "seats": {
+        "D": 82,
+        "R": 67,
+        "other": 0,
+        "vacant": 1
+      },
+      "majority": "D",
+      "source": {
+        "title": "Texas Tribune: Democrat who won North Texas House seat declared ineligible by secretary of state (Dec. 4, 2026)",
+        "url": "https://www.texastribune.org/2026/12/04/texas-house-district-93-ericka-lomick-felony-ineligible-secretary-of-state/"
+      },
+      "accessed": "2026-12-15",
+      "quote": "If Lomick's seat is vacant at the start of the legislative session in January, Democrats are set to hold 82 seats to Republicans' 67 in the Texas House. One other race has yet to be firmly settled, however: In Collin County's House District 61, a recount is underway",
+      "note": "District 93 is expected to be vacant in January; District 61 (counted as Republican) was in a recount on Dec. 4. Wikipedia's election page gives Democrats 83–84 seats and Republicans 66–67 before the District 93 ruling."
+    },
+    {
+      "jurisdiction": "TX",
+      "chamber": "Senate",
+      "term": "2027",
+      "seats": {
+        "D": 12,
+        "R": 19,
+        "other": 0,
+        "vacant": 0
+      },
+      "majority": "R",
+      "source": {
+        "title": "Wikipedia: 2026 Texas Senate election",
+        "url": "https://en.wikipedia.org/wiki/2026_Texas_Senate_election"
+      },
+      "accessed": "2026-12-15",
+      "quote": "Infobox: Republican 19 seats, Democratic 12; majority 16."
+    }
+  ],
+  "sessions": [
+    {
+      "jurisdiction": "US",
+      "legislationSessions": [
+        "119th Congress (2025-2026)"
+      ],
+      "kind": "ending",
+      "event": "ends",
+      "date": "2027-01-03",
+      "label": "The 119th Congress ends",
+      "source": {
+        "title": "U.S. Senate: Dates of Sessions of the Congress",
+        "url": "https://www.senate.gov/legislative/DatesofSessionsofCongress.htm"
+      },
+      "accessed": "2026-12-15",
+      "quote": "Since 1935, in accordance with the 20th Amendment to the Constitution, Congresses have begun and ended at noon on January 3 of odd-numbered years.",
+      "note": "A bill not enacted by the end of a Congress has to be reintroduced in the next one; this is the rule the site's bill tracker applies (tools/sync_bills.mjs). No page stating it could be read from this environment."
+    },
+    {
+      "jurisdiction": "MI",
+      "legislationSessions": [
+        "2025-2026 session"
+      ],
+      "kind": "ending",
+      "event": "ends by",
+      "date": "2027-01-13",
+      "label": "Michigan's 2025–2026 session ends by",
+      "source": {
+        "title": "Michigan Legislature: Constitution of Michigan of 1963, Article IV, Section 13",
+        "url": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-Article-IV-13"
+      },
+      "accessed": "2026-12-15",
+      "quote": "The legislature shall meet at the seat of government on the second Wednesday in January of each year at twelve o'clock noon. Each regular session shall adjourn without day, on a day determined by concurrent resolution, at twelve o'clock noon. Any business, bill or joint resolution pending at the final adjournment of a regular session held in an odd numbered year shall carry over with the same status to the next regular session.",
+      "note": "Only bills pending at the end of an odd-year session carry over, so bills pending when the 2026 session adjourns do not. The adjournment day is set by concurrent resolution and was not found; Jan. 13, 2027, the second Wednesday in January, is when the next session meets, so the 2026 session ends by then."
+    },
+    {
+      "jurisdiction": "CA",
+      "legislationSessions": [
+        "2027-2028 session"
+      ],
+      "kind": "2027",
+      "event": "convened",
+      "date": "2026-12-07",
+      "label": "California's 2027–2028 session convened",
+      "source": {
+        "title": "Wikipedia: California State Legislature, 2027–2028 session",
+        "url": "https://en.wikipedia.org/wiki/California_State_Legislature,_2027–2028_session"
+      },
+      "accessed": "2026-12-15",
+      "quote": "The session first convened in Sacramento, California, on December 7, 2026, and will end on November 30, 2028"
+    },
+    {
+      "jurisdiction": "TX",
+      "legislationSessions": [
+        "90th Legislature (2027), prefiled"
+      ],
+      "kind": "2027",
+      "event": "convenes",
+      "date": "2027-01-12",
+      "label": "Texas's 90th Legislature convenes",
+      "source": {
+        "title": "Wikipedia: Texas Legislature",
+        "url": "https://en.wikipedia.org/wiki/Texas_Legislature"
+      },
+      "accessed": "2026-12-15",
+      "quote": "It meets every two years in regular session, starting on the second Tuesday in January of odd-numbered years, and sessions can last up to 140 days.",
+      "note": "Jan. 12, 2027 is the second Tuesday in January 2027."
+    },
+    {
+      "jurisdiction": "CT",
+      "legislationSessions": [
+        "2027 session (announced)"
+      ],
+      "kind": "2027",
+      "event": "meets",
+      "date": null,
+      "label": "Connecticut's 2027 session, January to June",
+      "source": {
+        "title": "Wikipedia: Connecticut General Assembly",
+        "url": "https://en.wikipedia.org/wiki/Connecticut_General_Assembly"
+      },
+      "accessed": "2026-12-15",
+      "quote": "In odd-numbered years, when the state budget is completed, session lasts from January to June.",
+      "note": "The exact opening day could not be read: the General Assembly's site does not load from this environment."
+    }
+  ],
+  "actionBillLinks": [
+    {
+      "recordId": "cr-ct-gov-lamont-4",
+      "billId": "ct-2026-sb5",
+      "act": "signed",
+      "note": "The record says Lamont signed SB 5 (Public Act 26-15)."
+    }
+  ],
+  "stanceSearch": {
+    "date": "2026-12-15",
+    "question": "preemption",
+    "method": "For each tracked U.S. candidate with no coded stance on federal preemption of state AI laws, an AI research agent ran the same five web searches, then checked the candidate's campaign site and, for officeholders, their official press releases. Only the candidate's own words or official acts about federal preemption count: the 2025 proposed 10-year moratorium on state AI laws, the Dec. 11, 2025 executive order on a national AI policy framework, preemption language in the defense bill, and bills to preempt or protect state AI laws. A vote on a whole omnibus bill, general statements on AI rules, and statements by party leaders or allies do not count. \"None found\" is a result, not missing data.",
+    "queries": [
+      "\"<full name>\" AI preemption",
+      "\"<full name>\" \"state AI laws\"",
+      "\"<full name>\" AI moratorium",
+      "\"<full name>\" executive order artificial intelligence states",
+      "\"<full name>\" federal AI regulation states"
+    ],
+    "candidates": [
+      {
+        "candidateId": "mary-peltola",
+        "raceId": "ak-senate-2026",
+        "result": "none-found",
+        "note": "Nothing on preemption; her campaign site has no AI content. She held no office in 2025–2026."
+      },
+      {
+        "candidateId": "xavier-becerra",
+        "raceId": "ca-governor-2026",
+        "result": "lead-not-confirmed",
+        "leadSource": {
+          "title": "Xavier Becerra for Governor: Artificial Intelligence (campaign platform page, undated)",
+          "url": "https://www.xavierbecerra2026.com/priorities/ai/"
+        },
+        "note": "A search result pointed to this source, but the page could not be read from this environment, so it is not counted until it is checked."
+      },
+      {
+        "candidateId": "jim-himes",
+        "raceId": "ct-house-04-2026",
+        "result": "lead-not-confirmed",
+        "leadSource": {
+          "title": "CT Examiner interview (copy in a reporter's online portfolio; date not seen)",
+          "url": "https://media.journoportfolio.com/users/363082/uploads/819e490a-5410-476d-85bd-528e54f23214.pdf"
+        },
+        "note": "A search result pointed to this source, but the page could not be read from this environment, so it is not counted until it is checked. Separately, govinfo.gov bill status files for the 119th Congress show no bill on AI preemption or protecting state AI laws among the bills he sponsored or cosponsored."
+      },
+      {
+        "candidateId": "josh-turek",
+        "raceId": "ia-senate-2026",
+        "result": "none-found",
+        "note": "Nothing on preemption. Not checked: whether he signed the state lawmakers' letters against the 2025 moratorium."
+      },
+      {
+        "candidateId": "steve-hilton",
+        "raceId": "ca-governor-2026",
+        "result": "lead-not-confirmed",
+        "leadSource": {
+          "title": "POLITICO: Without federal action, candidates for governor see an opening on AI (Sept. 19, 2026), syndicated on Yahoo News",
+          "url": "https://www.yahoo.com/news/politics/articles/states-candidates-governor-race-ai-140000329.html"
+        },
+        "note": "A search result pointed to this source, but the page could not be read from this environment, so it is not counted until it is checked."
+      },
+      {
+        "candidateId": "michael-goldstein",
+        "raceId": "ct-house-04-2026",
+        "result": "none-found",
+        "note": "Nothing on preemption; his campaign site could not be identified."
+      },
+      {
+        "candidateId": "adam-hamilton",
+        "raceId": "ks-senate-2026",
+        "result": "none-found",
+        "note": "Nothing on preemption. He called for a federal AI regulatory commission, which does not address federal versus state power."
+      },
+      {
+        "candidateId": "troy-jackson",
+        "raceId": "me-senate-2026",
+        "result": "none-found",
+        "note": "Nothing on preemption. In the Oct. 13, 2026 debate he wanted \"the federal government or the state of Maine\" to set data-center guardrails, which does not say which should prevail."
+      },
+      {
+        "candidateId": "abdul-el-sayed",
+        "raceId": "mi-senate-2026",
+        "result": "lead-not-confirmed",
+        "leadSource": {
+          "title": "Abdul El-Sayed for U.S. Senate: AI Under Control (Oct. 13, 2026)",
+          "url": "https://abdulforsenate.com/2026/10/ai-under-control/"
+        },
+        "note": "A search result pointed to this source, but the page could not be read from this environment, so it is not counted until it is checked."
+      },
+      {
+        "candidateId": "jocelyn-benson",
+        "raceId": "mi-governor-2026",
+        "result": "lead-not-confirmed",
+        "leadSource": {
+          "title": "Bridge Michigan: Fact check: John James, Jocelyn Benson debate data centers, tariffs, more (Oct. 2026)",
+          "url": "https://bridgemi.com/michigan-politics/fact-check-john-james-jocelyn-benson-debate-data-centers-tariffs-more/"
+        },
+        "note": "A search result pointed to this source, but the page could not be read from this environment, so it is not counted until it is checked. It is an attack on her opponent's votes and may not state a position on preemption."
+      },
+      {
+        "candidateId": "angie-nixon",
+        "raceId": "fl-senate-2026",
+        "result": "none-found",
+        "note": "Nothing in her own words; a voter guide's reading of her position does not count. Not checked: her Florida House page and the full signer lists of the 2025 state lawmakers' letters."
+      },
+      {
+        "candidateId": "david-jolly",
+        "raceId": "fl-governor-2026",
+        "result": "not-searched",
+        "note": "Not yet searched: the search limit ran out before his queries ran."
+      },
+      {
+        "candidateId": "sherrod-brown",
+        "raceId": "oh-senate-2026",
+        "result": "none-found",
+        "note": "Nothing on preemption. He was out of office from January 2025, so he had no vote on the 2025 moratorium."
+      },
+      {
+        "candidateId": "james-talarico",
+        "raceId": "tx-senate-2026",
+        "result": "found",
+        "stance": "opposes-preemption",
+        "kind": "statement",
+        "specificity": "stated-principle",
+        "headline": "States' AI policies shouldn't be preempted by federal law",
+        "question": "Should the federal government preempt states from regulating AI?",
+        "quote": "No. In the Legislature, we established the AI Advisory Council to create guidelines for the responsible use of AI in state agencies — and these policies shouldn’t be preempted.",
+        "source": {
+          "title": "The Texas Tribune: On the issues: a Q&A with the Texas Democrats running for U.S. Senate (Feb. 4, 2026)",
+          "url": "https://www.texastribune.org/2026/02/04/on-the-issues-a-qa-with-the-texas-democrats-running-for-u-s-senate/"
+        },
+        "publishedDate": "2026-02-04",
+        "checked": "2026-12-15",
+        "note": "Answered \"No\" to the Texas Tribune's question on preemption; the question and answer were found word for word on the page on Dec. 15, 2026. Kept here, not added to the candidate records, so the other analyses do not change. Stance assigned by an AI model; not reviewed."
+      },
+      {
+        "candidateId": "gina-hinojosa",
+        "raceId": "tx-governor-2026",
+        "result": "lead-not-confirmed",
+        "leadSource": {
+          "title": "POLITICO: Without federal action, candidates for governor see an opening on AI (Sept. 19, 2026)",
+          "url": "https://www.politico.com/news/2026/09/19/governor-candidates-ai-regulation-states-midterms-01084879"
+        },
+        "note": "A search result pointed to this source, but the page could not be read from this environment, so it is not counted until it is checked. The statement reported may not mention preemption."
+      },
+      {
+        "candidateId": "ashley-hinson",
+        "raceId": "ia-senate-2026",
+        "result": "none-found",
+        "note": "Nothing on preemption. Her vote for the whole 2025 reconciliation bill is an omnibus vote and does not count; govinfo.gov shows no House companion to S. 3557 and no cosponsors of H.R. 5388."
+      },
+      {
+        "candidateId": "ken-paxton",
+        "raceId": "tx-senate-2026",
+        "result": "none-found",
+        "note": "Nothing on preemption. The Texas Tribune's Republican primary questionnaire says: \"The Tribune could not find public comments from Paxton about proposed AI preemption.\"",
+        "source": {
+          "title": "The Texas Tribune: Q&A: Republican candidates in Texas' 2026 Senate primary (Feb. 5, 2026)",
+          "url": "https://www.texastribune.org/2026/02/05/texas-us-senate-republicans-2026-primary-q-and-a-voter-guide-cornyn-hunt-paxton/"
+        }
+      },
+      {
+        "candidateId": "greg-abbott",
+        "raceId": "tx-governor-2026",
+        "result": "lead-not-confirmed",
+        "leadSource": {
+          "title": "Office of the Governor of Texas: message on signing H.B. 149 (June 22, 2025), as reproduced by Sidley Austin",
+          "url": "https://www.sidley.com/-/media/resource-pages/ai-monitor/laws-and-regulations/texas-hb-149-responsible-artificial-intelligence-act.pdf?la=en"
+        },
+        "note": "A search result pointed to this source, but the page could not be read from this environment, so it is not counted until it is checked."
+      }
+    ],
+    "results": {
+      "found": "A stance found and its wording checked on the page itself; counted in Step 1.",
+      "none-found": "The protocol ran and found no statement or act on federal preemption.",
+      "lead-not-confirmed": "A possible statement turned up only in search results; the page could not be read here, so it is not counted.",
+      "not-searched": "The protocol has not run yet (the search limit ran out); not a finding."
+    }
+  }
+}
