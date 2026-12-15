@@ -2,6 +2,7 @@ import React from 'react';
 import RaceSelection from '../components/RaceSelection';
 import { SALIENCE_SIGNALS } from '../lib/salience';
 import { MATCH } from '../lib/rhetoric';
+import outlook from '../data/regulatory-outlook.json';
 // Written by the automated coding check (tools/coding_review.py); the section is hidden until it exists.
 const codingCheck = Object.values(import.meta.glob('../data/coding-check.json', { eager: true, import: 'default' }))[0] || null;
 import { codebook, dimensions, resultLabel, domains, categoryLabel, partyLines, verification, CHECK_RESULTS, blocs, BLOC_IDS, results, raceById, placeOf, resultStatuses, certificationStatuses, certificationText, figuresStatus } from '../lib/data';
@@ -222,6 +223,43 @@ function MethodsView() {
           consistent, and consistent if every compared question matches. No official action in this dataset does not mean
           no action at all: it means none was found and sourced. Results are on the{' '}
           <a href="#/analysis">Policy analysis</a> page and in rhetoric-action.csv on the <a href="#/data">Data</a> page.
+        </p>
+      </section>
+
+      <section id="regulatory-outlook">
+        <h3>Regulatory outlook (research question 4)</h3>
+        <p>
+          Four steps, each counted from the site's data and shown on the <a href="#/scenarios">Scenarios</a> page. Every
+          election result is treated as final for this analysis; each race page keeps its own certified or unofficial label.
+        </p>
+        <p>
+          <strong>1. Positions.</strong> Each tracked U.S. candidate's stance on federal preemption of state AI laws, from
+          their coded records on that question: words (statements, principles, proposals) and actions (coded legislative
+          actions), compared with their party's line. The {outlook.stanceSearch.candidates.length} candidates with no coded
+          record were searched on {outlook.stanceSearch.date} with the same five queries each. {outlook.stanceSearch.method} A
+          stance counts only when its wording was found on the page itself; a lead seen only in search results is listed but
+          not counted until the page is checked.
+        </p>
+        <p>
+          <strong>2. Balance of power.</strong> Seats by party in each chamber of Congress and of the California, Connecticut,
+          Florida, Michigan and Texas legislatures for the 2027 term, from the pages cited on the Scenarios page, with the
+          President and the governors-elect as the executive. A jurisdiction is unified when one party holds both chambers
+          and the executive.
+        </p>
+        <p>
+          <strong>3. Four links between winners and bills.</strong> (1) The winner is listed as a sponsor or co-sponsor; (2)
+          they cast a recorded yes or no vote on passage; (3) a coded record of theirs says they signed, vetoed or otherwise
+          acted on the bill; (4) their party backs the bill in the legislature where they serve from January 2027 (Congress for
+          senators and House members, their state for governors), by the backing rule of the campaign-vs-bills charts.
+        </p>
+        <p>
+          <strong>4. Directions.</strong> (a) Can the bill still move in 2027: it is law, failed or vetoed by its status;
+          otherwise its session decides whether it dies when the session ends (the 119th Congress on Jan. 3, 2027; Michigan's
+          2025–2026 session) or is filed or announced for a 2027 session. (b) Whose votes would it need: the lead sponsor's
+          party against who holds each chamber and the executive from January 2027; a bill needs the other party if that
+          party holds either chamber or the executive. The projections below the dashboards build on these steps.
+          regulatory-outlook-candidates.csv and regulatory-outlook-bills.csv are on the Scenarios and <a href="#/data">Data</a>{' '}
+          pages.
         </p>
       </section>
 

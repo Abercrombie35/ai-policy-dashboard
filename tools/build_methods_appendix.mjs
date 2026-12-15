@@ -130,6 +130,14 @@ p('### Rhetoric versus action (AIPD-306)');
 p();
 p('Words are records coded as general rhetoric, a stated principle or a concrete proposal; actions are records coded as legislative action, bills listing the politician as a sponsor, and their recorded floor votes on those bills (yes or no on a passage vote in the official roll calls; procedural votes and not voting left out). Topics: the share of policy categories in a politician\'s words that also appear in their actions. Positions: for each policy question, the set of positions in words against the set in action records (bills and floor votes carry no position coding): consistent (same set), partly consistent (overlap), diverges (no overlap), words only, or action only. Results per politician and per state are on the Policy analysis page and in rhetoric-action.csv.');
 p();
+p('### Regulatory outlook (research question 4)');
+p();
+{
+  const o = read('regulatory-outlook.json');
+  const r = (k) => o.stanceSearch.candidates.filter((x) => x.result === k).length;
+  p(`Four steps, shown on the Scenarios page; every election result is treated as final for this analysis. (1) Each tracked U.S. candidate's stance on federal preemption of state AI laws, from coded records in words and in actions, against their party's line; the ${o.stanceSearch.candidates.length} candidates with no coded record were searched on ${o.stanceSearch.date} with the same five queries (${r('found')} stance found and checked on the page, ${r('none-found')} none found, ${r('lead-not-confirmed')} leads seen only in search results and not counted, ${r('not-searched')} not yet searched). (2) Seats by party for the 2027 term in ${o.chambers.length} chambers (Congress and the five tracked states), each from a cited page, with the President and the governors-elect as the executive. (3) Four links between each winner and the bills: sponsored or co-sponsored; voted yes or no on passage; signed, vetoed or otherwise acted on it per a coded record (${o.actionBillLinks.length} such link); their party backs it where they serve from January 2027. (4) Whether each bill can still move in 2027 (law, failed or vetoed, dies when its session ends, or filed or announced for a 2027 session) and whose votes it would need (the lead sponsor's party against who holds each chamber and the executive). Data in regulatory-outlook-candidates.csv and regulatory-outlook-bills.csv.`);
+}
+p();
 
 p('## 7. Voter priorities, public opinion and trackers');
 p();

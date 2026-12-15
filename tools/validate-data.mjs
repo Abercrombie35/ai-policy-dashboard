@@ -784,6 +784,84 @@ if (!correctionsFile.responseTime?.text) fail('corrections.json', 'a stated resp
   }
 }
 
+// Regulatory outlook (research question 4): who holds each legislature and
+// executive from January 2027, session dates, in-office acts that name a bill,
+// and the fixed preemption search. Every figure cites the page it was read on.
+{
+  const o = read('regulatory-outlook.json');
+  const W = 'regulatory-outlook.json';
+  const MAJ = new Set(['D', 'R']);
+  const billIds = new Set(legislation.bills.map((b) => b.id));
+  const recById = new Map(read('candidate-research.json').records.map((r) => [r.id, r]));
+  const needSource = (w, x) => {
+    if (!x?.source?.title || !/^https:\/\//.test(x.source?.url || '')) fail(w, 'needs a source title and https url');
+    if (!x?.quote) fail(w, 'needs the passage read on the source (quote)');
+  };
+  checkDate(W, 'asOf', o.asOf, true);
+  if (!o.president || !MAJ.has(o.president.party) || !o.president.name) fail(`${W} president`, 'needs name and party D or R');
+  needSource(`${W} president`, o.president);
+  const seenCh = new Set();
+  (o.chambers || []).forEach((c, i) => {
+    const w = `${W} chambers[${i}] (${c.jurisdiction} ${c.chamber})`;
+    if (!JURISDICTIONS.has(c.jurisdiction)) fail(w, 'unknown jurisdiction');
+    if (!['House', 'Assembly', 'Senate'].includes(c.chamber)) fail(w, 'chamber must be House, Assembly or Senate');
+    if (seenCh.has(`${c.jurisdiction}-${c.chamber}`)) fail(w, 'listed twice');
+    seenCh.add(`${c.jurisdiction}-${c.chamber}`);
+    const s = c.seats || {};
+    for (const k of ['D', 'R', 'other', 'vacant']) if (!Number.isInteger(s[k]) || s[k] < 0) fail(w, `seats.${k} must be a whole number`);
+    const total = s.D + s.R + s.other + s.vacant;
+    const expect = s.D > total / 2 ? 'D' : s.R > total / 2 ? 'R' : null;
+    if (c.majority !== expect && !(c.note && MAJ.has(c.majority))) fail(w, `majority "${c.majority}" does not follow from the seats; explain it in a note`);
+    needSource(w, c);
+    checkDate(w, 'accessed', c.accessed, true);
+  });
+  const sessionNames = new Set();
+  (o.sessions || []).forEach((x, i) => {
+    const w = `${W} sessions[${i}] (${x.jurisdiction})`;
+    if (!JURISDICTIONS.has(x.jurisdiction)) fail(w, 'unknown jurisdiction');
+    if (!['ending', '2027'].includes(x.kind)) fail(w, 'kind must be "ending" or "2027"');
+    (x.legislationSessions || []).forEach((n) => {
+      if (!legislation.bills.some((b) => b.state === x.jurisdiction && b.session === n)) fail(w, `no ${x.jurisdiction} bill has session "${n}"`);
+      sessionNames.add(`${x.jurisdiction}|${n}`);
+    });
+    if (x.date != null) checkDate(w, 'date', x.date, true);
+    needSource(w, x);
+  });
+  // Every pending U.S. bill must fall in a session listed here (or be an announced item with no session rule).
+  legislation.bills.filter((b) => !b.country && !['enacted', 'failed', 'vetoed', 'announced'].includes(b.status) && b.confidence !== 'unverified').forEach((b) => {
+    if (!sessionNames.has(`${b.state}|${b.session}`)) fail(`${W} sessions`, `pending bill ${b.id} (session "${b.session}") is in no listed session`);
+  });
+  (o.actionBillLinks || []).forEach((l, i) => {
+    const w = `${W} actionBillLinks[${i}]`;
+    const rec = recById.get(l.recordId);
+    if (!rec) fail(w, `record "${l.recordId}" not found`);
+    else if (rec.coding?.specificity !== 'legislative-action') fail(w, `record "${l.recordId}" is not a coded legislative action`);
+    if (!billIds.has(l.billId)) fail(w, `bill "${l.billId}" not found`);
+    if (!['signed', 'vetoed', 'other'].includes(l.act)) fail(w, 'act must be signed, vetoed or other');
+  });
+  const ss = o.stanceSearch || {};
+  checkDate(`${W} stanceSearch`, 'date', ss.date, true);
+  if (!(ss.queries || []).length || !ss.method) fail(`${W} stanceSearch`, 'needs the method and the queries run');
+  const seenCand = new Set();
+  (ss.candidates || []).forEach((c, i) => {
+    const w = `${W} stanceSearch.candidates[${i}] (${c.candidateId})`;
+    if (!raceIds.has(c.raceId)) fail(w, `race "${c.raceId}" not found`);
+    else if (!raceCandidates[c.raceId].has(c.candidateId)) fail(w, `candidate "${c.candidateId}" is not in ${c.raceId}`);
+    if (seenCand.has(c.candidateId)) fail(w, 'listed twice');
+    seenCand.add(c.candidateId);
+    if (!['found', 'none-found', 'lead-not-confirmed', 'not-searched'].includes(c.result)) fail(w, 'unknown result');
+    if (!c.note) fail(w, 'needs a note');
+    if (c.result === 'found') {
+      if (!QUESTIONS.preemption?.has(c.stance)) fail(w, `stance "${c.stance}" is not a preemption option`);
+      needSource(w, c);
+      checkDate(w, 'checked', c.checked, true);
+      if (!c.headline) fail(w, 'needs a headline');
+    }
+    if (c.result === 'lead-not-confirmed' && !/^https:\/\//.test(c.leadSource?.url || '')) fail(w, 'a lead names the page it points to');
+    if (c.stance && c.result !== 'found') fail(w, 'only a confirmed finding carries a stance');
+  });
+}
+
 if (warnings.length) console.warn(`Warning:\n- ${warnings.join('\n- ')}`);
 if (errors.length) {
   console.error(`Data validation failed with ${errors.length} problem(s):\n- ${errors.join('\n- ')}`);
