@@ -19,8 +19,7 @@
 //   voted, read from the same roll call. They feed each candidate's own votes
 //   (the hover boxes and the People tab), never the party counts.
 import supportData from '../data/bill-support.json';
-import { bills, usRaces, itemsForRace, filterDrafts, categoriesOf, stateName } from './data';
-import { WORD_SPECIFICITY } from './rhetoric';
+import { bills, usRaces, itemsForRace, filterDrafts, categoriesOf, stateName, WORD_SPECIFICITY } from './data';
 
 export const SUPPORT = supportData;
 
@@ -159,6 +158,12 @@ function memberVotes(billList) {
 }
 const ALL_MEMBER_VOTES = memberVotes(bills);
 const SITTING = new Set(ALL_MEMBER_VOTES.keys());
+// A tracked candidate's recorded floor votes for the rhetoric-versus-action
+// comparison: yes or no on a passage vote (procedural votes and not voting are
+// left out) on a bill in the legislation dataset, drafts excluded.
+const VOTE_BILLS = new Set(filterDrafts(bills, false).map((b) => b.id));
+export const floorVotesFor = (id) =>
+  (ALL_MEMBER_VOTES.get(id) || []).filter((v) => !v.procedural && (v.vote === 'yes' || v.vote === 'no') && VOTE_BILLS.has(v.bill.id));
 // Where each of them sits (jurisdiction and chamber), to spot bills their chamber
 // passed without a roll call, such as by unanimous consent.
 const SEATS = new Map([...ALL_MEMBER_VOTES].map(([id, list]) => [id, { state: list[0].bill.state, chamber: list[0].chamber }]));

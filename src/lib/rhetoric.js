@@ -4,28 +4,30 @@
 // Words: the politician's sourced campaign records coded as general rhetoric,
 // a stated principle or a concrete proposal (a promise is still words).
 // Actions: records coded as legislative action (a bill, vote, signed law,
-// executive order or official act) and bills in the legislation dataset that
-// list them as a sponsor.
+// executive order or official act), bills in the legislation dataset that
+// list them as a sponsor, and their recorded floor votes (yes or no on a
+// passage vote) on those bills, from the official roll calls.
 //
 // Two comparisons, both on the codebook's own coding:
 //   1. Topics: which policy categories they talk about, which they act on, and
 //      the share of their talked-about topics with a matching action.
 //   2. Positions: for each policy question, the positions taken in words and
-//      in actions. Bills carry no position coding, so only action records
-//      count here.
+//      in actions. Bills and floor votes carry no position coding, so only
+//      action records count here.
 // Drafts are excluded. This is model-coded analysis, checked by an independent
 // AI recode; no person has reviewed it.
-import { usRaces, itemsForRace, isVerified, categoriesOf, categoryById, codebook, placeOf, filterDrafts } from './data';
+import { usRaces, itemsForRace, isVerified, categoriesOf, categoryById, codebook, placeOf, filterDrafts, bills as allBills, WORD_SPECIFICITY, ACTION_SPECIFICITY } from './data';
 import { personById } from './people';
+import { floorVotesFor } from './billSupport';
 
-export const WORD_SPECIFICITY = ['general-rhetoric', 'stated-principle', 'concrete-proposal'];
-export const ACTION_SPECIFICITY = 'legislative-action';
+export { WORD_SPECIFICITY, ACTION_SPECIFICITY };
+const billById = new Map(allBills.map((b) => [b.id, b]));
 
 export const MATCH = {
   consistent: { label: 'Consistent', icon: '=', description: 'Words and actions take the same position.' },
   partly: { label: 'Partly consistent', icon: '≈', description: 'Words and actions share a position but at least one side takes another as well.' },
   diverges: { label: 'Diverges', icon: '≠', description: 'Words and actions take different positions.' },
-  'words-only': { label: 'Words only', icon: '…', description: 'A position in words, no recorded action on the question.' },
+  'words-only': { label: 'Words only', icon: '…', description: 'A position in words, no recorded action with a position on the question.' },
   'action-only': { label: 'Action only', icon: '▪', description: 'A recorded action with a position, nothing said on the question.' },
 };
 
@@ -44,10 +46,13 @@ export function rhetoricFor(race, candidate) {
   const actionRecs = recs.filter((r) => r.coding?.specificity === ACTION_SPECIFICITY);
   const person = personById(candidate.id);
   const bills = filterDrafts((person?.bills || []).map(({ bill }) => bill), false);
-  const actions = [...actionRecs, ...bills];
+  // Each recorded floor vote counts as one action; its topics are the bill's.
+  const votes = floorVotesFor(candidate.id).map((v) => ({ ...v, id: `vote:${v.bill.id}:${v.chamber}:${v.date}` }));
+  const votedBills = [...new Set(votes.map((v) => v.bill.id))].map((id) => billById.get(id)).filter(Boolean);
+  const actions = [...actionRecs, ...bills, ...votes];
 
   const wordTopics = new Set(words.flatMap(categoriesOf));
-  const actionTopics = new Set(actions.flatMap(categoriesOf));
+  const actionTopics = new Set([...actionRecs, ...bills, ...votedBills].flatMap(categoriesOf));
   const both = [...wordTopics].filter((c) => actionTopics.has(c));
   const topics = {
     both,
@@ -74,7 +79,7 @@ export function rhetoricFor(race, candidate) {
   else if (compared.length) verdict = { id: 'consistent', label: 'Consistent where both can be compared' };
   else verdict = { id: 'topics-only', label: 'Topics only: no position to compare' };
 
-  return { race, candidate, place: placeOf(race), state: race.state, words, actionRecs, bills, actions, topics, questions, compared, verdict };
+  return { race, candidate, place: placeOf(race), state: race.state, words, actionRecs, bills, votes, actions, topics, questions, compared, verdict };
 }
 
 // Every candidate in a tracked U.S. race.
@@ -114,10 +119,10 @@ function csvCell(v) {
   return /[",\r\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
 }
 export function rhetoricRows(rows = allRhetoric()) {
-  const header = ['candidate_id', 'name', 'party', 'race_id', 'state', 'words_records', 'action_records', 'sponsored_bills', 'topics_talked', 'topics_acted', 'topics_both', 'topic_overlap', 'question', 'words_positions', 'action_positions', 'match', 'evidence_ids', 'overall'];
+  const header = ['candidate_id', 'name', 'party', 'race_id', 'state', 'words_records', 'action_records', 'sponsored_bills', 'floor_votes', 'topics_talked', 'topics_acted', 'topics_both', 'topic_overlap', 'question', 'words_positions', 'action_positions', 'match', 'evidence_ids', 'overall'];
   const out = [];
   for (const r of rows) {
-    const base = [r.candidate.id, r.candidate.name, r.candidate.party, r.race.id, r.state, r.words.length, r.actionRecs.length, r.bills.length,
+    const base = [r.candidate.id, r.candidate.name, r.candidate.party, r.race.id, r.state, r.words.length, r.actionRecs.length, r.bills.length, r.votes.length,
       r.topics.both.length + r.topics.wordsOnly.length, r.topics.both.length + r.topics.actionOnly.length, r.topics.both.join('; '),
       r.topics.overlap == null ? '' : r.topics.overlap.toFixed(3)];
     out.push([...base, '', '', '', 'topics', [...r.words, ...r.actions].map((x) => x.id).join('; '), r.verdict.label]);

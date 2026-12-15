@@ -42,8 +42,10 @@ export default function RhetoricAction() {
       <p className="section-note">
         Research question 3. For each politician, what they said and promised on AI (rhetoric, stated principles and
         concrete proposals) is compared with what they did: bills, votes, signed laws and official acts on record, plus
-        bills that list them as a sponsor. Two comparisons: the <strong>topics</strong> they talk about against the
-        topics they acted on, and their <strong>positions</strong> on the six policy questions in words and in action.{' '}
+        bills that list them as a sponsor and their recorded floor votes on the tracked bills. Two comparisons: the{' '}
+        <strong>topics</strong> they talk about against the topics they acted on, and their <strong>positions</strong> on
+        the six policy questions in words and in action (sponsored bills and floor votes carry no position, so they count
+        for topics only).{' '}
         <a href="#/methods#rhetoric-action">The method</a>.
       </p>
       <div className="warning-panel" role="note">
@@ -85,6 +87,7 @@ export default function RhetoricAction() {
                 <td>
                   {r.actions.length}
                   {r.bills.length ? <span className="rhetoric-meta">{r.bills.length} sponsored bill{r.bills.length > 1 ? 's' : ''}</span> : null}
+                  {r.votes.length ? <span className="rhetoric-meta">{r.votes.length} floor vote{r.votes.length > 1 ? 's' : ''}</span> : null}
                 </td>
                 <td>
                   {r.topics.overlap == null ? 'n/a' : `${r.topics.both.length} of ${r.topics.both.length + r.topics.wordsOnly.length} (${pct(r.topics.overlap)})`}
