@@ -9,3 +9,7 @@ tools/walkthrough-video/audio/
 tools/walkthrough-video/*.mp4
 tools/walkthrough-video/markers.json
 tools/walkthrough-video/pads.json
+tools/walkthrough-video/markers_*.json
+tools/walkthrough-video/dry_*/
+tools/walkthrough-video/rec_*.log
+tools/walkthrough-video/website-tour-portrait.vtt

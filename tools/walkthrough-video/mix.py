@@ -1,9 +1,9 @@
 """Lay each narration clip at its scene marker (+LEAD), normalise loudness and mux with the
-video. Usage: python3 mix.py video_in.mp4 video_out.mp4"""
+video. Usage: python3 mix.py video_in.mp4 video_out.mp4 [markers_<orient>.json]"""
 import json, os, subprocess, sys
 D = os.path.dirname(os.path.abspath(__file__))
 FPS, LEAD = 30, 0.2
-m = json.load(open(os.path.join(D, 'markers.json')))
+m = json.load(open(os.path.join(D, sys.argv[3] if len(sys.argv) > 3 else 'markers.json')))
 sc = m['scenes']
 order = sorted(sc, key=sc.get)
 args, chains = [], []
