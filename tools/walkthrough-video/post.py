@@ -1,15 +1,27 @@
-"""Downscale the 2560x1440 frames to 1920x1080 and zoom the camera in on the Ask chat box
-(between the zoomIn and zoomOut markers the recorder wrote), with eased ramps."""
+"""Finish a raw recording from record.cjs into a silent video.
+Landscape: scale the 2560x1440 frames to 1920x1080 and zoom the camera in on the Ask chat
+box between the zoomIn and zoomOut markers, with eased ramps. Portrait: re-encode as is (1080x1920).
+Frames are streamed through ffmpeg, so nothing is written per frame.
+Usage: python3 post.py landscape|portrait   -> tour_silent_<orient>.mp4"""
 import json
 import os
-import shutil
+import subprocess
 import sys
 
 from PIL import Image
 
 D = os.path.dirname(os.path.abspath(__file__))
-SRC, OUT = os.path.join(D, 'frames'), os.path.join(D, 'frames_out')
-m = json.load(open(os.path.join(D, 'markers.json')))
+ORIENT = sys.argv[1] if len(sys.argv) > 1 else 'landscape'
+RAW = os.path.join(D, f'raw_{ORIENT}.mp4')
+OUT = os.path.join(D, f'tour_silent_{ORIENT}.mp4')
+ENC = ['-c:v', 'libx264', '-preset', 'slow', '-crf', '21', '-pix_fmt', 'yuv420p', '-movflags', '+faststart']
+
+if ORIENT == 'portrait':
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', RAW, *ENC, OUT], check=True)
+    print('wrote', OUT)
+    sys.exit()
+
+m = json.load(open(os.path.join(D, f'markers_{ORIENT}.json')))
 dsf, n = m['dsf'], m['frames']
 FW, FH = round(1600 * dsf), round(900 * dsf)
 FPS, RAMP_IN, RAMP_OUT = 30, 18, 15
@@ -44,12 +56,22 @@ def amount(i):
     return 0.0
 
 
-shutil.rmtree(OUT, ignore_errors=True)
-os.makedirs(OUT)
-for i in range(n):
-    im = Image.open(os.path.join(SRC, f'f{i:05d}.jpg'))
+dec = subprocess.Popen(['ffmpeg', '-loglevel', 'error', '-i', RAW, '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'],
+                       stdout=subprocess.PIPE)
+enc = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '1920x1080',
+                        '-framerate', str(FPS), '-i', '-', *ENC, OUT], stdin=subprocess.PIPE)
+size = FW * FH * 3
+i = 0
+while True:
+    buf = dec.stdout.read(size)
+    if len(buf) < size:
+        break
+    im = Image.frombytes('RGB', (FW, FH), buf)
     u = amount(i)
     box = tuple(f + (zv - f) * u for f, zv in zip(FULL, ZOOM))
-    im = im.resize((1920, 1080), Image.LANCZOS, box=box)
-    im.save(os.path.join(OUT, f'f{i:05d}.jpg'), quality=93)
-print('done', n)
+    enc.stdin.write(im.resize((1920, 1080), Image.LANCZOS, box=box).tobytes())
+    i += 1
+enc.stdin.close()
+enc.wait()
+dec.wait()
+print('wrote', OUT, 'frames', i, 'of', n)

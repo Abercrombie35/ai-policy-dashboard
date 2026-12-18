@@ -73,8 +73,8 @@ export default function WebsiteTour({ hold = false }) {
         <h2 id="website-tour-title">Website Tour</h2>
       </div>
       <p className="panel-note" id="website-tour-note">
-        A short narrated walkthrough of the map, each page and the Ask chat box. It plays without sound while it is on screen
-        and pauses when you scroll past. Use the player for sound or captions.
+        A narrated walkthrough of each page and what its data shows, from the map to the Ask chat box. It plays without sound
+        while it is on screen and pauses when you scroll past. Use the player for sound or captions.
       </p>
       <video
         ref={ref}
