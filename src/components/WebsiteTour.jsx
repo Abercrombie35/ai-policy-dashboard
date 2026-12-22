@@ -1,6 +1,10 @@
 import { useEffect, useRef } from 'react';
+import { APP_VERSION } from '../version';
 
 const MEDIA = `${import.meta.env.BASE_URL}media/website-tour`;
+// The files keep their names when the tour is rebuilt, so the site version goes in the address:
+// a browser that cached part of an older video then fetches the new one instead of mixing the two.
+const V = `?v=${APP_VERSION}`;
 // Opening a pop-up rebuilds the Map page, so the tour keeps its place (and a viewer's pause) here.
 const memory = { time: 0, viewerPaused: false };
 
@@ -83,12 +87,12 @@ export default function WebsiteTour({ hold = false }) {
         muted
         playsInline
         preload="metadata"
-        poster={`${MEDIA}-poster.jpg`}
+        poster={`${MEDIA}-poster.jpg${V}`}
         aria-describedby="website-tour-note"
       >
-        <source src={`${MEDIA}.mp4`} type="video/mp4" />
-        <track kind="captions" src={`${MEDIA}.vtt`} srcLang="en" label="English" />
-        <a href={`${MEDIA}.mp4`}>Download the Website Tour video</a>
+        <source src={`${MEDIA}.mp4${V}`} type="video/mp4" />
+        <track kind="captions" src={`${MEDIA}.vtt${V}`} srcLang="en" label="English" />
+        <a href={`${MEDIA}.mp4${V}`}>Download the Website Tour video</a>
       </video>
     </section>
   );
