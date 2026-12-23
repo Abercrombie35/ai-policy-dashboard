@@ -5,10 +5,19 @@ const MEDIA = `${import.meta.env.BASE_URL}media/website-tour`;
 // The files keep their names when the tour is rebuilt, so the site version goes in the address:
 // a browser that cached part of an older video then fetches the new one instead of mixing the two.
 const V = `?v=${APP_VERSION}`;
-// Phones get the same tour recorded in the site's phone layout, upright (9:16). The two
-// recordings have identical timings, so switching keeps the viewer's place.
-const PHONE = '(max-width: 600px)';
-const isPhone = () => typeof window !== 'undefined' && Boolean(window.matchMedia?.(PHONE).matches);
+// Phones get the same tour recorded in the site's phone layout, upright (9:16); desktops and
+// laptops get the landscape recording whatever the window's size. A phone is a touch-first
+// device (coarse pointer) whose screen's short side is under 600px, so turning it sideways
+// keeps the phone version, and tablets get the landscape one. The two recordings have identical
+// timings, so a switch keeps the viewer's place.
+const TOUCH = '(pointer: coarse)';
+const isPhone = () => {
+  if (typeof window === 'undefined') return false;
+  const touch = window.matchMedia ? window.matchMedia(TOUCH).matches : 'ontouchstart' in window;
+  const scr = window.screen || {};
+  const shortSide = Math.min(scr.width || Infinity, scr.height || Infinity);
+  return touch && shortSide < 600;
+};
 // Opening a pop-up rebuilds the Map page, so the tour keeps its place (and a viewer's pause) here.
 const memory = { time: 0, viewerPaused: false };
 
@@ -24,9 +33,10 @@ export default function WebsiteTour({ hold = false }) {
   const media = phone ? `${MEDIA}-portrait` : MEDIA;
 
   useEffect(() => {
-    const mq = window.matchMedia?.(PHONE);
+    // A device's main pointer can change (a tablet docked to a keyboard, say): check again then.
+    const mq = window.matchMedia?.(TOUCH);
     if (!mq) return undefined;
-    const onChange = () => setPhone(mq.matches);
+    const onChange = () => setPhone(isPhone());
     if (mq.addEventListener) mq.addEventListener('change', onChange);
     else mq.addListener(onChange);
     return () => (mq.removeEventListener ? mq.removeEventListener('change', onChange) : mq.removeListener(onChange));
