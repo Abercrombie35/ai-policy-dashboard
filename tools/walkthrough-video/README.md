@@ -1,8 +1,10 @@
 # Website Tour video
 
 The narrated tour under the maps on the Map page (`public/media/website-tour.*`) is
-recorded from the live site, not edited by hand. `build.sh` regenerates it, and also a
-phone-layout copy (`website-tour-portrait.mp4` and `.vtt`, 1080x1920) that is kept out of the site.
+recorded from the live site, not edited by hand. `build.sh` regenerates it, and the same tour
+recorded in the site's phone layout: `public/media/website-tour-portrait.*` (720x1280), which the
+page plays on screens up to 600px wide, and a full-size master for publicity
+(`website-tour-portrait.mp4` and `.vtt`, 1080x1920, in this folder and not committed).
 
 The tour goes page by page and says what each page's data shows (the findings of the paper):
 the home page, the map and a state, a race page, Party comparison (salience and substance),

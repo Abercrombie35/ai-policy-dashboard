@@ -1,10 +1,14 @@
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { APP_VERSION } from '../version';
 
 const MEDIA = `${import.meta.env.BASE_URL}media/website-tour`;
 // The files keep their names when the tour is rebuilt, so the site version goes in the address:
 // a browser that cached part of an older video then fetches the new one instead of mixing the two.
 const V = `?v=${APP_VERSION}`;
+// Phones get the same tour recorded in the site's phone layout, upright (9:16). The two
+// recordings have identical timings, so switching keeps the viewer's place.
+const PHONE = '(max-width: 600px)';
+const isPhone = () => typeof window !== 'undefined' && Boolean(window.matchMedia?.(PHONE).matches);
 // Opening a pop-up rebuilds the Map page, so the tour keeps its place (and a viewer's pause) here.
 const memory = { time: 0, viewerPaused: false };
 
@@ -15,7 +19,18 @@ const memory = { time: 0, viewerPaused: false };
 // system for reduced motion.
 export default function WebsiteTour({ hold = false }) {
   const ref = useRef(null);
+  const [phone, setPhone] = useState(isPhone);
   const state = useRef({ visible: false, hold, viewerPaused: false, ours: null, reduceMotion: false });
+  const media = phone ? `${MEDIA}-portrait` : MEDIA;
+
+  useEffect(() => {
+    const mq = window.matchMedia?.(PHONE);
+    if (!mq) return undefined;
+    const onChange = () => setPhone(mq.matches);
+    if (mq.addEventListener) mq.addEventListener('change', onChange);
+    else mq.addListener(onChange);
+    return () => (mq.removeEventListener ? mq.removeEventListener('change', onChange) : mq.removeListener(onChange));
+  }, []);
 
   const update = () => {
     const video = ref.current;
@@ -64,7 +79,7 @@ export default function WebsiteTour({ hold = false }) {
       video.removeEventListener('play', onPlay);
       video.removeEventListener('pause', onPause);
     };
-  }, []);
+  }, [phone]);
 
   useEffect(() => {
     state.current.hold = hold;
@@ -81,18 +96,19 @@ export default function WebsiteTour({ hold = false }) {
         while it is on screen and pauses when you scroll past. Use the player for sound or captions.
       </p>
       <video
+        key={phone ? 'portrait' : 'landscape'}
         ref={ref}
-        className="tour-video"
+        className={`tour-video${phone ? ' portrait' : ''}`}
         controls
         muted
         playsInline
         preload="metadata"
-        poster={`${MEDIA}-poster.jpg${V}`}
+        poster={`${media}-poster.jpg${V}`}
         aria-describedby="website-tour-note"
       >
-        <source src={`${MEDIA}.mp4${V}`} type="video/mp4" />
-        <track kind="captions" src={`${MEDIA}.vtt${V}`} srcLang="en" label="English" />
-        <a href={`${MEDIA}.mp4${V}`}>Download the Website Tour video</a>
+        <source src={`${media}.mp4${V}`} type="video/mp4" />
+        <track kind="captions" src={`${media}.vtt${V}`} srcLang="en" label="English" />
+        <a href={`${media}.mp4${V}`}>Download the Website Tour video</a>
       </video>
     </section>
   );
